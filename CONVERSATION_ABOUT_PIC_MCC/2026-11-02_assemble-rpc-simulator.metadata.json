@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "conversation_id": "6ae8a39e-c048-83eb-b303-f078654c10a6",
+  "title": "Assemble RPC Simulator",
+  "created_at": 1793631135.499725,
+  "updated_at": 1793635972.9698,
+  "exported_at": "2026-11-03T09:53:16.969Z",
+  "message_count": 16,
+  "branch": "current",
+  "branch_count": 1,
+  "project_id": null,
+  "project_title": null,
+  "archived": false,
+  "shared": false,
+  "share_id": null,
+  "workspace_id": "cc01791d-0189-4066-b763-d27549b87383",
+  "export_formats": {
+    "markdown": true,
+    "html": true,
+    "embedded_markdown": false,
+    "raw_json": true,
+    "thinking_summaries": false
+  },
+  "capability_snapshot": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T09:53:15.150Z"
+    }
+  }
+}

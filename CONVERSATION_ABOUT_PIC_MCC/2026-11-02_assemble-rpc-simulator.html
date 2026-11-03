@@ -1,0 +1,2938 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assemble RPC Simulator</title>
+<style>
+:root{--bg:#ffffff;--ink:#0d0d0d;--muted:#5d5d5d;--line:#e5e5e5;--chip:#f0f0f0;--chip-ink:#4a4a4a;--bubble:#e3ebf8;--bubble-ink:#0d0d0d;--link:#1f5fbf;--card:#f7f7f8;--pop:#ffffff;
+--font:ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#000000;--ink:#ececec;--muted:#afafaf;--line:#303030;--chip:#2f2f2f;--chip-ink:#cdcdcd;--bubble:#1c3b73;--bubble-ink:#ffffff;--link:#8ab4f8;--card:#171717;--pop:#2a2a2a}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 var(--font);-webkit-font-smoothing:antialiased}
+.page{max-width:768px;margin:0 auto;padding:32px 20px 80px}
+header.conv{margin-bottom:40px}
+header.conv h1{font-size:18px;font-weight:600;line-height:1.4;margin:0}
+header.conv p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.turn{margin-bottom:40px}
+.turn-label{margin-bottom:10px;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.turn.assistant{border-left:3px solid var(--accent);padding-left:20px}
+.turn.user{display:flex;justify-content:flex-end}
+.turn.user .turn-label{align-self:flex-start;margin:10px 14px 0 0}
+.bubble{background:var(--bubble);color:var(--bubble-ink);padding:10px 20px;border-radius:24px;max-width:70%;line-height:1.6}
+.bubble .plain{white-space:pre-wrap;overflow-wrap:anywhere}
+.bubble figure{margin:6px 0}
+.bubble img{max-width:100%;border-radius:16px}
+.thought{color:var(--muted);font-size:15px;margin-bottom:12px}.thinking{border-left:3px solid var(--accent);padding-left:16px;opacity:.9}
+.body{overflow-wrap:break-word}
+.body p{margin:0 0 16px}
+.body strong{font-weight:600}
+.body h1{font-size:26px}.body h2{font-size:22px}.body h3{font-size:20px}.body h4{font-size:17px}
+.body h1,.body h2,.body h3,.body h4{font-weight:600;line-height:1.35;margin:28px 0 10px}
+.body a{color:var(--link);text-decoration:none}
+.body ul,.body ol{margin:0 0 16px;padding-left:26px}
+.body li{margin:4px 0}
+.body hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+.body pre{background:var(--card);border-radius:12px;padding:14px 16px;overflow-x:auto;font-size:14px;line-height:1.55}
+.body code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.875em}
+.body :not(pre)>code{background:var(--chip);padding:2px 5px;border-radius:5px}
+.body blockquote{margin:0 0 16px;padding-left:16px;border-left:3px solid var(--line);color:var(--muted)}
+.table-wrap{overflow-x:auto;margin:4px 0 20px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.7}
+th,td{padding:10px 20px 10px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th:last-child,td:last-child{padding-right:0}
+th{font-weight:600}
+tbody tr:last-child td{border-bottom:0}
+th[align=right],td[align=right]{text-align:right;white-space:nowrap}
+th[align=center],td[align=center]{text-align:center}
+.cite{position:relative;display:inline-block;vertical-align:1px}
+.cite>a{display:inline-flex;align-items:center;gap:4px;font-size:12px;line-height:1;background:var(--chip);color:var(--chip-ink);padding:5px 9px;border-radius:999px;white-space:nowrap;max-width:190px;overflow:hidden;text-overflow:ellipsis}
+.cite>a:hover{filter:brightness(1.15)}
+.cite .more{opacity:.7}
+.cite .pop{display:none;position:absolute;left:0;top:100%;z-index:5;min-width:260px;max-width:360px;background:var(--pop);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.cite:hover .pop,.cite:focus-within .pop{display:block}
+.pop a{display:block;padding:6px 8px;border-radius:8px;font-size:13px;line-height:1.35;color:var(--ink)}
+.pop a:hover{background:var(--chip)}
+.pop small{display:block;color:var(--muted);font-size:11.5px}
+.gallery{display:flex;gap:4px;overflow-x:auto;margin:4px 0 20px;scrollbar-width:thin}
+.gallery a{flex:0 0 calc((100% - 8px) / 3)}
+.gallery img{display:block;width:100%;height:222px;border-radius:12px;object-fit:cover;object-position:top}
+.carousel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin:8px 0 24px;padding-bottom:6px;scrollbar-width:thin}
+.product{flex:0 0 300px;scroll-snap-align:start;display:flex;flex-direction:column;color:inherit;text-decoration:none}
+.body a.product{color:inherit}
+.product img,.product .noimg{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;background:var(--card);display:block;margin-bottom:10px}
+.product strong{font-size:16px;font-weight:500;line-height:1.4}
+.product .meta{color:var(--muted);font-size:15px;line-height:1.5}
+figure.asset{margin:0 0 16px}
+figure.asset img{max-width:min(100%,600px);border-radius:24px;display:block}
+.attachment{font-size:14px;color:var(--muted)}
+.filecite{font-size:12px;background:var(--chip);color:var(--chip-ink);padding:3px 7px;border-radius:999px;text-decoration:none}
+.index{list-style:none;padding:0;margin:0}
+.index li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.index a{color:var(--link);text-decoration:none}
+.index span{color:var(--muted);font-size:14px;white-space:nowrap}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer code{overflow-wrap:anywhere}
+@media (max-width:560px){.bubble{max-width:90%}.gallery a{flex-basis:45%}.gallery img{height:160px}.product{flex-basis:240px}}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="conv"><h1>Assemble RPC Simulator</h1></header>
+<section class="turn user" aria-label="User"><div class="turn-label">User</div><div class="bubble"><div class="plain">I want to assemble an RPC avalanche space charge simulator.</div></div></section>
+<section class="turn assistant" aria-label="ChatGPT"><div class="turn-label">ChatGPT</div><div class="body"><p>Yes. Given the simulator you already have, I would build the avalanche-space-charge code as a <strong>separate microscopic/event-level layer</strong>, then couple its output back to the existing macroscopic MRPC model.</p>
+<p>Your present solver describes the detector on the long time scale through</p>
+<h1>[
+\mathbf C\dot{\mathbf V}+\mathbf G\mathbf V</h1>
+<p>\mathbf I_{\rm av}(\mathbf V),
+]</p>
+<p>where the avalanche contribution is an internal current source. &lt;span class=&quot;filecite&quot;&gt;file&lt;/span&gt; It parameterizes that source using (j_0=\Phi\langle q_{\rm av}\rangle) and an empirical field-response function. &lt;span class=&quot;filecite&quot;&gt;file&lt;/span&gt; What it does <strong>not</strong> presently simulate is the electron/ion cloud inside an individual avalanche.</p>
+<p>That is exactly the new layer we should build.</p>
+<h2>Recommended model</h2>
+<p>I recommend starting with a <strong>1.5-D Lippmann-type avalanche simulator</strong>, not immediately with a full 3-D microscopic Garfield++ calculation.</p>
+<p>This is well motivated by the established RPC literature. Lippmann and Riegler developed 1-D, 1.5-D, and 2-D models specifically for RPC avalanche space charge, showing that dynamically recomputing the avalanche electric field reproduces avalanche saturation and realistic charge spectra. <span class="cite"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203026421" title="Space charge effects in Resistive Plate Chambers - ScienceDirect">sciencedirect.com<span class="more">+1</span></a><span class="pop"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203026421">Space charge effects in Resistive Plate Chambers - ScienceDirect<small>sciencedirect.com</small></a><a href="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf">Simulation of Space Charge Effects in Resistive<small>web-docs.gsi.de</small></a></span></span> Modern Garfield++ implementations can calculate RPC space charge in considerably greater detail, including axisymmetric grids and 3-D approaches, but the computational cost becomes substantial. <span class="cite"><a href="https://www.sciencedirect.com/science/article/pii/S0010465523002898" title="Parallelization of Garfield++ and neBEM to simulate space-charge effects in RPCs - ScienceDirect">sciencedirect.com<span class="more">+1</span></a><span class="pop"><a href="https://www.sciencedirect.com/science/article/pii/S0010465523002898">Parallelization of Garfield++ and neBEM to simulate space-charge effects in RPCs - ScienceDirect<small>sciencedirect.com</small></a><a href="https://garfieldpp.web.cern.ch/doxygen/Garfield_Manual.pdf">Garfield
+0.3
+Generated by Doxygen 1.14.0<small>garfieldpp.web.cern.ch</small></a></span></span></p>
+<p>I would therefore construct this hierarchy:</p>
+<p>[
+\boxed{
+\text{single-electron 1-D}
+\rightarrow
+\text{1.5-D + diffusion + space charge}
+\rightarrow
+\text{primary clusters}
+\rightarrow
+\text{signals}
+\rightarrow
+\text{coupling to MRPC solver}
+}
+]</p>
+<p>Only after this is validated would I consider full 2-D or 3-D transport.</p>
+<h3>1. Background field</h3>
+<p>For one avalanche, the existing detector solver supplies a local gap voltage</p>
+<p>[
+V_{\rm gap},
+]</p>
+<p>giving the background field</p>
+<p>[
+E_0=\frac{V_{\rm gap}}{d}.
+]</p>
+<p>During the few-nanosecond avalanche, I would initially treat (V_{\rm gap}) as constant. The slow electrode charging model and the fast avalanche evolution are therefore separated in time.</p>
+<p>This is an important conceptual distinction:</p>
+<p>[
+\text{slow model}
+\quad\longrightarrow\quad
+E_0
+\quad\longrightarrow\quad
+\text{avalanche simulator}.
+]</p>
+<p>The avalanche simulator then predicts (q_{\rm av}(E_0)), rather than assuming it.</p>
+<hr>
+<h2>2. Gas transport data</h2>
+<p>The avalanche model should not invent gas parameters. We need field-dependent tables for</p>
+<p>[
+v_e(E),\qquad
+\alpha(E),\qquad
+\eta(E),\qquad
+D_L(E),\qquad
+D_T(E).
+]</p>
+<p>Here:</p>
+<ul>
+<li>(v_e): electron drift velocity</li>
+<li>(\alpha): Townsend ionisation coefficient</li>
+<li>(\eta): attachment coefficient</li>
+<li>(D_L,D_T): longitudinal and transverse diffusion</li>
+</ul>
+<p>Garfield++/Magboltz is the appropriate source. Garfield++ directly exposes electron velocity, Townsend coefficient, attachment coefficient, and diffusion as functions of electric field. <span class="cite"><a href="https://garfieldpp.web.cern.ch/doxygen/UserGuide.pdf" title="Garfield++ User GuideVersion 2025.1March 2025">garfieldpp.web.cern.ch</a></span></p>
+<p>This is especially important for RPC mixtures containing SF(_6), because attachment cannot reasonably be neglected.</p>
+<p>I would store these as tabulated functions and interpolate them during the simulation.</p>
+<hr>
+<h2>3. Avalanche evolution</h2>
+<p>Consider initially one electron at</p>
+<p>[
+z=z_0.
+]</p>
+<p>Without space charge,</p>
+<h1>[
+\frac{dN_e}{dz}</h1>
+<p>(\alpha-\eta)N_e,
+]</p>
+<p>giving</p>
+<h1>[
+N_e(z)</h1>
+<p>N_0
+\exp\left[
+\int_{z_0}^{z}
+(\alpha-\eta),dz&#39;
+\right].
+]</p>
+<p>This must be the <strong>first validation test</strong>.</p>
+<p>But the real simulation will be stochastic.</p>
+<p>For a sufficiently small displacement (\Delta s),</p>
+<p>[
+P_{\rm ion}\simeq \alpha\Delta s,
+]</p>
+<p>and</p>
+<p>[
+P_{\rm att}\simeq \eta\Delta s.
+]</p>
+<p>Ionisation produces</p>
+<p>[
+e^- \rightarrow 2e^- + i^+,
+]</p>
+<p>while attachment gives approximately</p>
+<p>[
+e^- \rightarrow i^-.
+]</p>
+<p>So we explicitly keep track of</p>
+<p>[
+N_e,\qquad N_+,\qquad N_-.
+]</p>
+<p>Initially I would use macro-electrons or weighted charge packets rather than individually tracking (10^7) electrons.</p>
+<hr>
+<h2>4. Space charge</h2>
+<p>This is the critical part.</p>
+<p>The avalanche charge density is</p>
+<h1>[
+\boxed{
+\rho(\mathbf r,t)</h1>
+<h2>e\left[
+n_+(\mathbf r,t)</h2>
+<h2>n_e(\mathbf r,t)</h2>
+<p>n_-(\mathbf r,t)
+\right].
+}
+]</p>
+<p>It generates a space-charge potential satisfying</p>
+<h1>[
+\nabla\cdot
+\left(
+\epsilon\nabla\phi_{\rm sc}
+\right)</h1>
+<p>-\rho,
+]</p>
+<p>and</p>
+<h1>[
+\mathbf E_{\rm sc}</h1>
+<p>-\nabla\phi_{\rm sc}.
+]</p>
+<p>The electrons actually experience</p>
+<h1>[
+\boxed{
+\mathbf E_{\rm tot}</h1>
+<p>\mathbf E_0+\mathbf E_{\rm sc}.
+}
+]</p>
+<p>Therefore the loop is</p>
+<p>[
+E
+\rightarrow
+\alpha,\eta,v,D
+\rightarrow
+\text{avalanche growth}
+\rightarrow
+\rho
+\rightarrow
+E_{\rm sc}
+\rightarrow
+E.
+]</p>
+<p>That nonlinear feedback is the physical origin of avalanche saturation.</p>
+<p>The classic RPC simulations show precisely this effect: the space-charge field becomes comparable with the externally applied field and suppresses further multiplication, explaining why measured avalanche charges remain small. <span class="cite"><a href="https://repository.cern/records/7e0p4-dy664" title="Detector Physics of Resistive Plate Chambers | CDS">repository.cern<span class="more">+1</span></a><span class="pop"><a href="https://repository.cern/records/7e0p4-dy664">Detector Physics of Resistive Plate Chambers | CDS<small>repository.cern</small></a><a href="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf">Simulation of Space Charge Effects in Resistive<small>web-docs.gsi.de</small></a></span></span></p>
+<hr>
+<h1>Why I suggest 1.5-D</h1>
+<p>A pure 1-D calculation has a serious problem: it implicitly represents the avalanche charge as infinite transverse sheets.</p>
+<p>That gives the wrong space-charge field.</p>
+<p>Instead, we represent each longitudinal charge slice as a finite transverse distribution.</p>
+<p>For example,</p>
+<p>[
+\rho(r,z)
+\propto
+\exp\left(-\frac{r^2}{2\sigma_T^2}\right),
+]</p>
+<p>with</p>
+<h1>[
+\sigma_T^2(t+\Delta t)</h1>
+<p>\sigma_T^2(t)+2D_T\Delta t.
+]</p>
+<p>The longitudinal distribution can similarly include (D_L).</p>
+<p>An even simpler implementation, closely related to existing RPC models, is to represent each avalanche slice as a <strong>charged disk</strong> whose radius evolves according to transverse diffusion. Recent simplified RPC simulations still use this disk-based approach because it gives a large computational speed advantage while retaining the dominant space-charge physics. <span class="cite"><a href="https://link.springer.com/article/10.1140/epjc/s10052-026-15576-5" title="A standalone simulation program for resistive cylindrical chamber (RCC) | The European Physical Journal C | Springer Nature Link">link.springer.com</a></span></p>
+<p>So each slice could contain something like</p>
+<p>[
+\left(
+z_i,,
+N_{e,i},,
+N_{+,i},,
+N_{-,i},,
+\sigma_{T,i}
+\right).
+]</p>
+<p>This is what makes the model “1.5-D”: propagation is essentially longitudinal, but the transverse size matters when calculating the field.</p>
+<hr>
+<h2>5. Time stepping</h2>
+<p>I would make the fundamental integration variable <strong>time</strong>, even though some avalanche calculations use spatial steps.</p>
+<p>At every step:</p>
+<h1>[
+z_e(t+\Delta t)</h1>
+<p>z_e(t)+v_e(E)\Delta t
+]</p>
+<p>with the appropriate sign convention.</p>
+<p>Then:</p>
+<ol>
+<li>calculate (\mathbf E_{\rm sc});</li>
+<li>form (\mathbf E_{\rm tot});</li>
+<li>interpolate (\alpha,\eta,v_e,D_L,D_T);</li>
+<li>drift electrons;</li>
+<li>diffuse the charge cloud;</li>
+<li>perform ionisation/attachment;</li>
+<li>create positive and negative ions;</li>
+<li>update charge distributions;</li>
+<li>calculate induced signal;</li>
+<li>repeat.</li>
+</ol>
+<p>The time step must resolve both drift and multiplication. A useful numerical criterion will be something like</p>
+<p>[
+v_e\Delta t \ll
+\min
+\left(
+\Delta z,,
+1/\alpha,,
+1/\eta
+\right).
+]</p>
+<p>I would implement adaptive stepping eventually, but not in version 1.</p>
+<hr>
+<h1>6. Ion motion</h1>
+<p>During the electron avalanche itself, positive ions are approximately stationary compared with electrons.</p>
+<p>So version 1 can use</p>
+<p>[
+\mathbf v_i\approx0
+]</p>
+<p>during the few-nanosecond multiplication process.</p>
+<p>This is physically useful because the slowly moving ion trail is actually responsible for much of the space-charge structure behind the electron swarm.</p>
+<p>Later we can add</p>
+<h1>[
+\mathbf v_+</h1>
+<h1>\mu_+\mathbf E,
+\qquad
+\mathbf v_-</h1>
+<p>-\mu_-\mathbf E.
+]</p>
+<p>That matters for the longer tail of the signal and post-avalanche evolution.</p>
+<hr>
+<h1>7. Primary ionisation</h1>
+<p>Do <strong>not</strong> start with cosmic/muon primary ionisation.</p>
+<p>Start with one electron.</p>
+<p>Once that works, introduce primary clusters:</p>
+<p>[
+{z_k,N_k}.
+]</p>
+<p>Eventually these should come from HEED or an equivalent primary-ionisation calculation. This is also how traditional detailed RPC simulation chains are organized: primary clusters are generated first and individual avalanches develop from them. <span class="cite"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203012701" title="Space charge effects and induced signals in resistive plate chambers - ScienceDirect">sciencedirect.com<span class="more">+1</span></a><span class="pop"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203012701">Space charge effects and induced signals in resistive plate chambers - ScienceDirect<small>sciencedirect.com</small></a><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203003371">Detector physics and simulation of resistive plate chambers - ScienceDirect<small>sciencedirect.com</small></a></span></span></p>
+<p>Then one charged-particle event becomes a superposition of multiple avalanches that share the same space-charge field.</p>
+<p>This distinction matters because once avalanches overlap,</p>
+<p>[
+\mathbf E_{\rm sc}
+\neq
+\sum\text{independent saturated-avalanche responses}
+]</p>
+<p>in any simple statistical sense. They interact through the field.</p>
+<hr>
+<h1>8. Signal calculation</h1>
+<p>Once electron transport is correct, we calculate the induced signal using Shockley-Ramo:</p>
+<h1>[
+i(t)</h1>
+<p>\sum_k
+q_k,
+\mathbf v_k\cdot
+\mathbf E_w.
+]</p>
+<p>Here (\mathbf E_w) is the weighting field of the readout electrode.</p>
+<p>This gives us:</p>
+<p>[
+i(t),
+]</p>
+<p>then</p>
+<h1>[
+Q_{\rm ind}(t)</h1>
+<p>\int_0^t i(t&#39;),dt&#39;.
+]</p>
+<p>For an MRPC this is extremely useful because we can then extract:</p>
+<ul>
+<li>induced charge;</li>
+<li>threshold-crossing time;</li>
+<li>signal rise time;</li>
+<li>time resolution;</li>
+<li>charge/time correlation;</li>
+<li>avalanche charge spectrum.</li>
+</ul>
+<p>Those are precisely among the observables studied in the established RPC simulations. <span class="cite"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203026421" title="Space charge effects in Resistive Plate Chambers - ScienceDirect">sciencedirect.com<span class="more">+1</span></a><span class="pop"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203026421">Space charge effects in Resistive Plate Chambers - ScienceDirect<small>sciencedirect.com</small></a><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203003371">Detector physics and simulation of resistive plate chambers - ScienceDirect<small>sciencedirect.com</small></a></span></span></p>
+<hr>
+<h1>9. How it connects to your existing simulator</h1>
+<p>This is perhaps the most interesting part.</p>
+<p>At present your long-time-scale model uses</p>
+<h1>[
+j_0</h1>
+<p>\Phi\langle q_{\rm av}\rangle
+]</p>
+<p>and then applies its field-response law. &lt;span class=&quot;filecite&quot;&gt;file&lt;/span&gt;</p>
+<p>Instead, the new simulator can calculate</p>
+<p>[
+P(q_{\rm av}\mid E)
+]</p>
+<p>and therefore</p>
+<p>[
+\langle q_{\rm av}\rangle(E).
+]</p>
+<p>Then your macroscopic model becomes</p>
+<h1>[
+\boxed{
+j(E)</h1>
+<p>\Phi,
+\langle q_{\rm av}(E)\rangle.
+}
+]</p>
+<p>That is much more physically satisfying.</p>
+<p>The complete multiscale loop would eventually be</p>
+<p>[
+\boxed{
+V_{\rm gap}
+\rightarrow
+E_{\rm gap}
+\rightarrow
+\text{avalanche simulation}
+\rightarrow
+\langle q(E)\rangle
+\rightarrow
+j
+\rightarrow
+\text{glass charging}
+\rightarrow
+V_{\rm gap}.
+}
+]</p>
+<p>We should <strong>not</strong> run the microscopic avalanche simulation every time the macroscopic solver evaluates (j(E)). That would be prohibitively expensive.</p>
+<p>Instead we calculate a response table:</p>
+<p>[
+E
+\longrightarrow
+\begin{cases}
+\langle q\rangle\
+\sigma_q\
+P(q)\
+\epsilon\
+t_{\rm threshold}\
+\ldots
+\end{cases}
+]</p>
+<p>over the relevant field range, interpolate it, and feed that surrogate into your existing 2-D detector solver.</p>
+<p>That gives a clean separation between microscopic and macroscopic physics.</p>
+<hr>
+<h1>Proposed code structure</h1>
+<p>I would assemble the first implementation approximately as:</p>
+<pre><code class="language-text">rpc_avalanche/
+├── config.py
+├── geometry.py
+├── gas.py
+├── transport.py
+├── avalanche.py
+├── spacecharge.py
+├── diffusion.py
+├── primary.py
+├── signal.py
+├── simulation.py
+├── diagnostics.py
+│
+├── data/
+│   └── magboltz/
+│
+├── validation/
+│   ├── exponential_gain.py
+│   ├── diffusion.py
+│   ├── single_charge_field.py
+│   ├── spacecharge_saturation.py
+│   └── garfield_comparison.py
+│
+└── tests/
+</code></pre>
+<p>With a central state approximately</p>
+<pre><code class="language-python">AvalancheState(
+    time,
+    electrons,
+    positive_ions,
+    negative_ions,
+    electric_field,
+    induced_current,
+)
+</code></pre>
+<p>and the principal call eventually looking roughly like</p>
+<pre><code class="language-python">result = simulate_avalanche(
+    gap=0.25e-3,
+    voltage=3000.0,
+    gas=gas,
+    initial_electrons=[...],
+)
+</code></pre>
+<p>producing</p>
+<pre><code class="language-python">result.total_charge
+result.induced_charge
+result.current
+result.time
+result.electron_distribution
+result.ion_distribution
+result.space_charge_field
+</code></pre>
+<hr>
+<h1>Validation sequence</h1>
+<p>I would impose a strict sequence before trusting any RPC result.</p>
+<p><strong>A. Transport without multiplication</strong></p>
+<p>Verify</p>
+<p>[
+z(t)=z_0+v_dt.
+]</p>
+<p><strong>B. Diffusion</strong></p>
+<p>Verify</p>
+<p>[
+\sigma^2(t)=\sigma_0^2+2Dt.
+]</p>
+<p><strong>C. Townsend multiplication, no space charge</strong></p>
+<p>Verify</p>
+<h1>[
+\langle N(z)\rangle</h1>
+<p>N_0e^{(\alpha-\eta)z}.
+]</p>
+<p><strong>D. Charge conservation</strong></p>
+<p>At every ionisation,</p>
+<p>[
+\Delta Q_{\rm total}=0.
+]</p>
+<p><strong>E. Space-charge field</strong></p>
+<p>Compare the numerical field of one charged disk/Gaussian with an analytic result.</p>
+<p><strong>F. Saturation</strong></p>
+<p>Show explicitly that</p>
+<p>[
+N_e^{\rm SC}
+&lt;
+N_e^{\rm no,SC}
+]</p>
+<p>once the avalanche becomes large.</p>
+<p><strong>G. RPC literature benchmark</strong></p>
+<p>Reproduce one of the standard Lippmann/Riegler configurations before using your own detector.</p>
+<p><strong>H. Garfield++ cross-check</strong></p>
+<p>Garfield++ now contains dedicated grid-space-charge functionality, including diffusion, Monte Carlo multiplication and several space-charge field calculation modes. <span class="cite"><a href="https://garfieldpp.web.cern.ch/doxygen/Garfield_Manual.pdf" title="Garfield
+0.3
+Generated by Doxygen 1.14.0">garfieldpp.web.cern.ch</a></span> That makes it an excellent independent reference implementation.</p>
+<hr>
+<h2>The first simulator I would actually build</h2>
+<p>I would keep version 0 deliberately constrained:</p>
+<p>[
+\boxed{\text{one gas gap + one seed electron + axisymmetric/1.5-D space charge}}
+]</p>
+<p>with:</p>
+<ul>
+<li>constant background field;</li>
+<li>Magboltz transport tables;</li>
+<li>field-dependent (\alpha,\eta,v_d,D_T,D_L);</li>
+<li>stochastic ionisation and attachment;</li>
+<li>stationary ions during avalanche growth;</li>
+<li>Gaussian or disk transverse charge representation;</li>
+<li>self-consistent space-charge field;</li>
+<li>planar Shockley-Ramo signal;</li>
+<li>no spacer;</li>
+<li>no resistive-electrode relaxation during the avalanche;</li>
+<li>no primary-particle simulation initially;</li>
+<li>no streamer physics initially.</li>
+</ul>
+<p>That version is small enough that every piece of its physics can be audited.</p>
+<p>Once it reproduces avalanche saturation properly, we can add the MRPC complications one at a time.</p>
+<p>Most importantly, I would <strong>not modify the existing macroscopic solver to do this directly</strong>. Its present internal-source formulation is appropriate for the rate/charging problem. &lt;span class=&quot;filecite&quot;&gt;file&lt;/span&gt; The avalanche code should become a second solver operating on a very different spatial and temporal scale, with a controlled interface between the two.</p>
+<p>That architecture gives us a realistic route from the current model to a genuinely predictive RPC space-charge simulation.</p>
+</div></section>
+<section class="turn user" aria-label="User"><div class="turn-label">User</div><div class="bubble"><div class="plain">What I want is another approach. I want to keep track of the electron position and momentum, and I want to consider the gas a continous media. And there is a probability of ionising according to the energy of each electron individually per each step. So don&#39;t use alphaE, but depending on the energy of the electron, does this maje sense?</div></div></section>
+<section class="turn assistant" aria-label="ChatGPT"><div class="turn-label">ChatGPT</div><div class="body"><p>Yes. This makes physical sense, and the model you are describing has a standard interpretation: a <strong>microscopic Monte Carlo collision model</strong>, coupled to a self-consistent electrostatic field. If space charge is included on a mesh, the overall method is essentially <strong>PIC-MCC</strong>, Particle-In-Cell plus Monte Carlo Collisions.</p>
+<p>The important conceptual change is exactly what you propose:</p>
+<p>[
+\boxed{\alpha(E)\ \text{is not an input}}
+]</p>
+<p>Instead, each electron has its own instantaneous</p>
+<p>[
+\mathbf x_j,\qquad \mathbf p_j,\qquad \varepsilon_j,
+]</p>
+<p>and its ionisation probability is determined from the <strong>electron-neutral ionisation cross section</strong></p>
+<p>[
+\sigma_{\rm ion}(\varepsilon_j).
+]</p>
+<p>Garfield++&#39;s microscopic tracking uses essentially this philosophy: electrons are followed from collision to collision, with collision rates tabulated as functions of the individual electron energy; between collisions they follow a classical trajectory in the local electric field. <span class="cite"><a href="https://garfieldpp.web.cern.ch/doxygen/UserGuide.pdf" title="Garfield++ User GuideVersion 2025.1March 2025">garfieldpp.web.cern.ch</a></span></p>
+<h3>1. What “continuous gas” should mean</h3>
+<p>I would not explicitly generate molecular positions. Instead, the neutral gas is represented by a continuous number density</p>
+<p>[
+N=\frac{P}{k_B T},
+]</p>
+<p>and composition fractions (f_s) for each gas species (s).</p>
+<p>Thus the electron moves continuously through the gas, while interactions with molecules occur probabilistically according to cross sections.</p>
+<p>For an electron of kinetic energy (\varepsilon),</p>
+<p>[
+v(\varepsilon)=\sqrt{\frac{2\varepsilon}{m_e}},
+]</p>
+<p>and for a particular process (i) on species (s),</p>
+<h1>[
+\boxed{
+\nu_{s,i}(\varepsilon)</h1>
+<p>N f_s,\sigma_{s,i}(\varepsilon),v(\varepsilon)
+}
+]</p>
+<p>is the collision rate.</p>
+<p>This is the key equation for the model you have in mind.</p>
+<p>LXCat explicitly provides the kinds of microscopic datasets required for this: elastic, excitation, ionisation, and attachment cross sections as functions of electron energy. <span class="cite"><a href="https://master.lxcat.net/data/set_type.php" title="data type">master.lxcat.net<span class="more">+1</span></a><span class="pop"><a href="https://master.lxcat.net/data/set_type.php">data type<small>master.lxcat.net</small></a><a href="https://us.lxcat.net/home/">About the project<small>us.lxcat.net</small></a></span></span></p>
+<h3>2. Electron dynamics between collisions</h3>
+<p>Each electron follows Newton&#39;s equation</p>
+<p>[
+\frac{d\mathbf x}{dt}=\mathbf v,
+]</p>
+<h1>[
+\frac{d\mathbf p}{dt}</h1>
+<p>q_e
+\left(
+\mathbf E+\mathbf v\times\mathbf B
+\right).
+]</p>
+<p>For an RPC we can initially take (B=0):</p>
+<h1>[
+\frac{d\mathbf p}{dt}</h1>
+<p>-e\mathbf E.
+]</p>
+<p>At RPC avalanche energies the non-relativistic relation is normally appropriate:</p>
+<p>with</p>
+<p>[
+\varepsilon=\frac{p^2}{2m_e}.
+]</p>
+<p>So an electron accelerates in the local electric field until a collision changes its momentum and energy.</p>
+<p>This naturally produces a distribution of electron energies rather than assigning every electron a drift velocity or an average energy.</p>
+<h3>3. Probability of a collision</h3>
+<p>Suppose all possible collision channels have rates</p>
+<p>[
+\nu_1(\varepsilon),\nu_2(\varepsilon),\ldots
+]</p>
+<p>Then</p>
+<p>[
+\nu_{\rm tot}(\varepsilon)=\sum_i\nu_i(\varepsilon).
+]</p>
+<p>If the energy is approximately constant during a sufficiently short timestep (\Delta t),</p>
+<h1>[
+\boxed{
+P_{\rm coll}</h1>
+<p>1-\exp[-\nu_{\rm tot}(\varepsilon)\Delta t].
+}
+]</p>
+<p>If a collision occurs, its type is sampled according to</p>
+<h1>[
+\boxed{
+P(i\mid{\rm collision})</h1>
+<p>\frac{\nu_i(\varepsilon)}
+{\nu_{\rm tot}(\varepsilon)}.
+}
+]</p>
+<p>So ionisation is simply one possible collision channel.</p>
+<p>For ionisation specifically,</p>
+<h1>[
+\nu_{\rm ion}</h1>
+<p>N\sigma_{\rm ion}(\varepsilon)v,
+]</p>
+<p>and therefore</p>
+<p>[
+P_{\rm ion}
+\simeq
+N\sigma_{\rm ion}(\varepsilon)v\Delta t
+]</p>
+<p>for very small (\Delta t).</p>
+<p>Equivalently, over a path length (\Delta s=v\Delta t),</p>
+<p>[
+P_{\rm ion}
+\simeq
+N\sigma_{\rm ion}(\varepsilon)\Delta s.
+]</p>
+<p>So yes, your intuition is correct: <strong>the probability depends on the actual energy of that particular electron.</strong></p>
+<h3>4. But ionisation alone is not enough</h3>
+<p>This is the most important correction I would make to the proposed model.</p>
+<p>We cannot just accelerate electrons and ask whether they ionise. The energy distribution itself is largely determined by all the collisions that <strong>do not ionise</strong>.</p>
+<p>At minimum we need:</p>
+<p>[
+\boxed{
+\begin{array}{ll}
+\text{elastic scattering} &amp;
+e^-+M\rightarrow e^-+M,\[2mm]
+\text{excitation} &amp;
+e^-+M\rightarrow e^-+M^*,\[2mm]
+\text{ionisation} &amp;
+e^-+M\rightarrow 2e^-+M^+,\[2mm]
+\text{attachment} &amp;
+e^-+M\rightarrow M^-.
+\end{array}
+}
+]</p>
+<p>For RPC mixtures, attachment is particularly important when electronegative components such as SF(_6) are present.</p>
+<p>LXCat describes a complete electron-neutral cross-section set as including elastic momentum-transfer, excitation, ionisation, and attachment processes, precisely because all are needed to predict the electron energy distribution. <span class="cite"><a href="https://master.lxcat.net/data/set_type.php" title="data type">master.lxcat.net</a></span></p>
+<h3>5. Ionisation event</h3>
+<p>Suppose an electron has</p>
+<p>[
+\varepsilon=35\ {\rm eV}
+]</p>
+<p>and collides with a molecule whose ionisation threshold is, schematically,</p>
+<p>[
+I=12\ {\rm eV}.
+]</p>
+<p>After ionisation,</p>
+<h1>[
+\varepsilon_{\rm available}</h1>
+<h1>35-12</h1>
+<p>23\ {\rm eV}.
+]</p>
+<p>We now have <strong>two electrons</strong>.</p>
+<p>The 23 eV must be distributed between the outgoing primary and the secondary:</p>
+<h1>[
+\varepsilon_1+\varepsilon_2</h1>
+<p>\varepsilon_{\rm available}
+]</p>
+<p>apart from molecular recoil and additional internal excitations.</p>
+<p>This is not something I would distribute 50/50 arbitrarily. Ideally we use a <strong>differential ionisation cross section</strong> or an experimentally/physically motivated secondary-energy distribution.</p>
+<p>The directions also have to be sampled.</p>
+<p>So an ionisation event transforms</p>
+<p>[
+(\mathbf x,\mathbf p)
+]</p>
+<p>into</p>
+<p>[
+(\mathbf x,\mathbf p_1)
++
+(\mathbf x,\mathbf p_2)
++
+M^+.
+]</p>
+<p>Then both electrons continue independently.</p>
+<p>That is how the avalanche grows.</p>
+<h3>6. Elastic collisions are very important</h3>
+<p>For an elastic collision with a much heavier molecule, the electron loses comparatively little kinetic energy, but its direction can change substantially.</p>
+<p>So we need an angular distribution</p>
+<p>[
+\frac{d\sigma}{d\Omega}(\varepsilon,\theta)
+]</p>
+<p>where available.</p>
+<p>A simpler first implementation could assume isotropic scattering, but that should be considered an approximation, not the final physical model.</p>
+<p>The same principle applies to excitation:</p>
+<h1>[
+\varepsilon&#39;</h1>
+<p>\varepsilon-E_{\rm exc}
+]</p>
+<p>with a new direction sampled after the collision.</p>
+<p>This is what determines whether electrons repeatedly gain enough energy from the field to reach the ionisation threshold.</p>
+<h3>7. Therefore (\alpha) should emerge from your simulation</h3>
+<p>This is one of the strongest reasons for doing the model this way.</p>
+<p>Run many electrons in a uniform field (E). Suppose the population grows approximately as</p>
+<p>[
+N_e(z)
+\sim
+N_0e^{\alpha_{\rm eff}z}.
+]</p>
+<p>Then you can measure</p>
+<h1>[
+\boxed{
+\alpha_{\rm eff}</h1>
+<p>\frac{d\ln N_e}{dz}.
+}
+]</p>
+<p>So instead of</p>
+<p>[
+E\rightarrow\alpha(E)\rightarrow\text{avalanche},
+]</p>
+<p>your calculation is</p>
+<p>[
+\boxed{
+E
+\rightarrow
+\text{electron acceleration}
+\rightarrow
+f(\varepsilon)
+\rightarrow
+\sigma_i(\varepsilon)
+\rightarrow
+\text{collisions}
+\rightarrow
+\text{avalanche}
+}
+]</p>
+<p>and only afterwards</p>
+<p>[
+\text{avalanche statistics}
+\rightarrow
+\alpha(E).
+]</p>
+<p>This is much closer to first-principles electron transport.</p>
+<p>It is also an excellent validation test: once our microscopic simulator works, its emergent (\alpha(E)), drift velocity and diffusion should be compared against Magboltz or measured swarm data.</p>
+<h3>8. There is an even better algorithm than fixed tiny timesteps</h3>
+<p>Your proposed &quot;per each step&quot; implementation is valid if (\Delta t) is sufficiently small.</p>
+<p>But it can become extremely expensive because the collision mean free time may be much shorter than the avalanche timescale.</p>
+<p>A better implementation is <strong>event-driven collision sampling</strong>.</p>
+<p>For constant collision frequency,</p>
+<p>[
+P(t_{\rm free}&gt;t)=e^{-\nu t},
+]</p>
+<p>so</p>
+<h1>[
+t_{\rm free}</h1>
+<p>-\frac{\ln U}{\nu},
+]</p>
+<p>where</p>
+<p>[
+U\sim\mathcal U(0,1).
+]</p>
+<p>The electron is then propagated directly to its next collision.</p>
+<p>There is one complication: while it accelerates,</p>
+<p>[
+\varepsilon(t)
+]</p>
+<p>changes, and therefore</p>
+<p>[
+\nu(\varepsilon(t))
+]</p>
+<p>also changes.</p>
+<p>Garfield++ solves this using the <strong>null-collision method</strong>, which is specifically designed for microscopic tracking when the collision rate changes as the electron accelerates. <span class="cite"><a href="https://garfieldpp.web.cern.ch/doxygen/UserGuide.pdf" title="Garfield++ User GuideVersion 2025.1March 2025">garfieldpp.web.cern.ch</a></span></p>
+<p>That is probably the algorithm we should eventually adopt.</p>
+<p>For a first implementation, however, sufficiently small adaptive timesteps are easier to debug.</p>
+<hr>
+<h1>Then add space charge</h1>
+<p>Now the approach becomes particularly interesting for your project.</p>
+<p>Every electron has a position</p>
+<p>[
+\mathbf x_e.
+]</p>
+<p>Every ionisation also creates a positive ion at approximately</p>
+<p>[
+\mathbf x_i=\mathbf x_{\rm collision}.
+]</p>
+<p>Therefore we know the microscopic particle distribution.</p>
+<p>We deposit those charges onto a spatial grid:</p>
+<h1>[
+\rho(\mathbf x)</h1>
+<p>\rho_e+\rho_++\rho_-.
+]</p>
+<p>Then solve</p>
+<h1>[
+\boxed{
+\nabla\cdot
+\left(
+\epsilon\nabla\phi_{\rm sc}
+\right)</h1>
+<p>-\rho.
+}
+]</p>
+<p>This gives</p>
+<h1>[
+\mathbf E_{\rm sc}</h1>
+<p>-\nabla\phi_{\rm sc}.
+]</p>
+<p>Each electron then moves under</p>
+<h1>[
+\boxed{
+\mathbf E_{\rm local}(\mathbf x_e)</h1>
+<p>\mathbf E_{\rm external}(\mathbf x_e)
++
+\mathbf E_{\rm sc}(\mathbf x_e).
+}
+]</p>
+<p>Now we have the complete feedback:</p>
+<p>[
+\mathbf x,\mathbf p
+]</p>
+<p>[
+\downarrow
+]</p>
+<p>[
+\varepsilon
+]</p>
+<p>[
+\downarrow
+]</p>
+<p>[
+\sigma_{\rm elastic},
+\sigma_{\rm excitation},
+\sigma_{\rm ion},
+\sigma_{\rm attachment}
+]</p>
+<p>[
+\downarrow
+]</p>
+<p>new particles</p>
+<p>[
+\downarrow
+]</p>
+<p>[
+\rho(\mathbf x)
+]</p>
+<p>[
+\downarrow
+]</p>
+<p>[
+\mathbf E_{\rm sc}
+]</p>
+<p>[
+\downarrow
+]</p>
+<p>new trajectories and collision probabilities.</p>
+<p>That is the simulator I think you actually have in mind.</p>
+<hr>
+<h2>And there is a name for essentially this architecture</h2>
+<p>It is approximately</p>
+<p>[
+\boxed{\textbf{PIC-MCC}}
+]</p>
+<p>where:</p>
+<p><strong>PIC, Particle-In-Cell</strong></p>
+<p>handles</p>
+<p>[
+{\mathbf x_j,q_j}
+\rightarrow
+\rho(\mathbf x)
+\rightarrow
+\phi
+\rightarrow
+\mathbf E
+\rightarrow
+\text{particle forces},
+]</p>
+<p>while</p>
+<p><strong>MCC, Monte Carlo Collisions</strong></p>
+<p>handles</p>
+<p>[
+\varepsilon_j
+\rightarrow
+\sigma_i(\varepsilon_j)
+\rightarrow
+\text{random collision}
+\rightarrow
+(\mathbf p_j,\varepsilon_j,\text{new particles}).
+]</p>
+<p>The gas remains a continuous neutral background.</p>
+<p>There are already Monte Carlo electron-transport codes following this general philosophy. For example, METHES tracks electron positions, velocities and populations using energy-dependent scattering cross sections and is designed to work with LXCat datasets. <span class="cite"><a href="https://nl.lxcat.net/download/METHES/" title="METHES code">nl.lxcat.net</a></span></p>
+<hr>
+<h2>For our RPC simulator, I would therefore change the architecture substantially</h2>
+<p>I would make the primitive simulated entity an electron:</p>
+<pre><code class="language-python">Electron:
+    x: float
+    y: float
+    z: float
+
+    px: float
+    py: float
+    pz: float
+
+    t: float
+</code></pre>
+<p>Its energy is derived, not separately authoritative:</p>
+<pre><code class="language-python">energy = (
+    px**2 + py**2 + pz**2
+) / (2 * electron_mass)
+</code></pre>
+<p>Then the gas defines microscopic processes:</p>
+<pre><code class="language-text">Gas
+ ├── elastic_cross_section(E)
+ ├── excitation_channels(E)
+ ├── ionization_cross_section(E)
+ ├── attachment_cross_section(E)
+ └── differential_scattering(...)
+</code></pre>
+<p>and one iteration conceptually becomes:</p>
+<pre><code class="language-text">for electron in electrons:
+
+    1. interpolate E(x)
+
+    2. propagate x,p under Lorentz force
+
+    3. calculate kinetic energy
+
+    4. calculate all collision rates
+       ν_i = N σ_i(ε) v
+
+    5. determine whether a collision occurs
+
+    6. choose collision type
+
+    7. modify momentum/energy
+
+    8. if ionisation:
+           create second electron
+           create positive ion
+
+       if attachment:
+           delete electron
+           create negative ion
+</code></pre>
+<p>Then periodically:</p>
+<pre><code class="language-text">particles
+   ↓
+deposit charge
+   ↓
+Poisson solve
+   ↓
+space-charge E field
+   ↓
+particles
+</code></pre>
+<p>I think this is a substantially more interesting model than using (\alpha(E)) for what you want to study.</p>
+<p>The first target should therefore <strong>not</strong> be an RPC avalanche. It should be a single electron in a uniform gas and field. We should demonstrate from the microscopic collision model that it produces the correct electron energy distribution, drift velocity, diffusion, attachment rate and Townsend coefficient. Once those emerge correctly, adding avalanche branching and finally self-consistent space charge is technically well founded.</p>
+</div></section>
+<section class="turn user" aria-label="User"><div class="turn-label">User</div><div class="bubble"><div class="plain">Yes, exactly. Have RPCs been simulated with this method?</div></div></section>
+<section class="turn assistant" aria-label="ChatGPT"><div class="turn-label">ChatGPT</div><div class="body"><p>Yes, but with an important qualification: <strong>the exact approach you described has been used for RPC electron transport, but fully microscopic tracking of every avalanche electron together with self-consistent space charge is still computationally difficult. Modern RPC simulations therefore often become hybrid once the avalanche gets large.</strong></p>
+<p>The microscopic part is already essentially implemented in Garfield++ as <code>AvalancheMicroscopic</code>. Garfield++ follows each electron <strong>from collision to collision</strong>, using collision rates for every process as functions of that electron&#39;s instantaneous energy. Between collisions, the electron follows its classical trajectory in the local electric field, and the next collision is sampled with the null-collision technique. This is almost precisely the formulation we discussed. <span class="cite"><a href="https://garfieldpp.web.cern.ch/doxygen/UserGuide.pdf" title="Garfield++ User GuideVersion 2025.1March 2025">garfieldpp.web.cern.ch</a></span></p>
+<h3>What has actually been done for RPCs</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Approach</th>
+<th align="right">Individual electron energy/collisions?</th>
+<th align="right">Dynamic space charge?</th>
+<th align="right">RPC application?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Classical Lippmann-type models</td>
+<td align="right">No, uses (\alpha,\eta,v_d,D)</td>
+<td align="right">Yes</td>
+<td align="right">Yes</td>
+</tr>
+<tr>
+<td>Garfield++ <code>AvalancheMicroscopic</code></td>
+<td align="right"><strong>Yes</strong></td>
+<td align="right">Normally no</td>
+<td align="right"><strong>Yes</strong></td>
+</tr>
+<tr>
+<td><code>pAvalancheMC</code> RPC model</td>
+<td align="right">No, not fully microscopic</td>
+<td align="right"><strong>Yes</strong></td>
+<td align="right"><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>Microscopic → grid hybrid</td>
+<td align="right">Initially yes</td>
+<td align="right"><strong>Yes after transition</strong></td>
+<td align="right"><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>Fully microscopic + self-consistent SC</td>
+<td align="right"><strong>Yes</strong></td>
+<td align="right"><strong>Yes</strong></td>
+<td align="right">Emerging / computationally expensive</td>
+</tr>
+</tbody></table></div>
+<p>The distinction between the second and third rows is particularly important.</p>
+<h3>1. Microscopic RPC simulations definitely exist</h3>
+<p>RPC and MRPC simulations using Garfield++ microscopic electron tracking have been performed. A 2024 CERN RPC conference contribution explicitly describes MRPC simulation in which microscopic tracking follows electrons <strong>collision by collision</strong> and notes that the large number of carriers necessitates a mixed method. <span class="cite"><a href="https://indico.cern.ch/event/1354736/contributions/contributions.pdf" title="XVII Conference on Resistive">indico.cern.ch<span class="more">+1</span></a><span class="pop"><a href="https://indico.cern.ch/event/1354736/contributions/contributions.pdf">XVII Conference on Resistive<small>indico.cern.ch</small></a><a href="https://indico.global/event/6191/timetable/?print=1&amp;view=standard">XVII Conference on Resistive Plate Chambers and Related Detectors (9-13 September 2024) · Indico Global<small>indico.global</small></a></span></span></p>
+<p>That microscopic algorithm is:</p>
+<p>[
+\varepsilon_i
+\rightarrow
+\left{
+\nu_{\rm elastic}(\varepsilon_i),
+\nu_{\rm excitation}(\varepsilon_i),
+\nu_{\rm ion}(\varepsilon_i),
+\nu_{\rm attach}(\varepsilon_i)
+\right}
+]</p>
+<p>followed by sampling the next interaction.</p>
+<p>So this part corresponds extremely closely to what you proposed.</p>
+<p>Garfield++ obtains those microscopic collision data through <code>MediumMagboltz</code>; it does <strong>not</strong> have to explicitly place gas molecules in space. <span class="cite"><a href="https://garfieldpp.web.cern.ch/doxygen/UserGuide.pdf" title="Garfield++ User GuideVersion 2025.1March 2025">garfieldpp.web.cern.ch</a></span></p>
+<p>Thus your idea of</p>
+<p>[
+\text{continuous neutral gas}
++
+\text{discrete electrons}
++
+\sigma_i(\varepsilon)
+]</p>
+<p>is established gaseous-detector methodology.</p>
+<h3>2. The problem is space charge</h3>
+<p>The difficulty appears when the avalanche reaches</p>
+<p>[
+10^5-10^7
+]</p>
+<p>electrons.</p>
+<p>If you retain every electron individually, then for every collision you have to perform microscopic transport while simultaneously updating a field generated by perhaps millions of electrons and ions.</p>
+<p>This is why recent literature explicitly states that a completely microscopic treatment becomes impractical for RPC avalanches containing more than roughly (10^6) electrons. <span class="cite"><a href="https://link.springer.com/article/10.1140/epjc/s10052-026-15576-5" title="A standalone simulation program for resistive cylindrical chamber (RCC) | The European Physical Journal C | Springer Nature Link">link.springer.com</a></span></p>
+<p>This computational problem is precisely why most established RPC space-charge models are not fully microscopic.</p>
+<h3>3. The 2024 <code>pAvalancheMC</code> RPC work is close, but it is <strong>not exactly our proposal</strong></h3>
+<p>There is a particularly relevant paper:</p>
+<p><strong>T. Dey et al., “Parallelization of Garfield++ and neBEM to simulate space-charge effects in RPCs,” Computer Physics Communications 294 (2024) 108944.</strong></p>
+<p>They simulate RPC avalanche growth with a dynamically updated space-charge field and compare induced-charge distributions with experiment. <span class="cite"><a href="https://www.sciencedirect.com/science/article/pii/S0010465523002898" title="Parallelization of Garfield++ and neBEM to simulate space-charge effects in RPCs - ScienceDirect">sciencedirect.com</a></span></p>
+<p>However, this point matters for us: their new <code>pAvalancheMC</code> class is explicitly described as being based on Garfield++ <strong>Monte Carlo tracking</strong>, not <code>AvalancheMicroscopic</code>. <span class="cite"><a href="https://indico.cern.ch/event/1273825/contributions/5444157/attachments/2669322/4626654/RD51_PGarfield_TD_SM.pdf" title="Parallelization of Garfield++ and neBEM to simulate space charge effects in RPCs">indico.cern.ch</a></span></p>
+<p>So although the particles are represented individually and the dynamic space-charge field is calculated, it is not exactly</p>
+<p>[
+\sigma_i(\varepsilon_{\rm individual})
+]</p>
+<p>at every microscopic molecular collision in the sense we are proposing.</p>
+<p>I would therefore <strong>not</strong> cite that paper as evidence that our exact algorithm has already been routinely implemented.</p>
+<p>It is nevertheless highly relevant for the space-charge-field part of our simulator.</p>
+<h3>4. The direction the field is currently taking is almost exactly our idea</h3>
+<p>A recent Garfield++ development is particularly interesting. Work reported in 2025 introduced a space-charge implementation explicitly designed to be compatible with <code>AvalancheMicroscopic</code>, using axisymmetric charged rings and either grid-free or grid-based field calculations. <span class="cite"><a href="https://repository.cern/records/fpfgq-hc985" title="Space Charge Effects in Simulations of Large Avalanche Dynamics | CDS">repository.cern</a></span></p>
+<p>That is conceptually extremely close to:</p>
+<p>[
+\boxed{
+\texttt{AvalancheMicroscopic}
++
+\text{self-consistent Poisson/space-charge solver}
+}
+]</p>
+<p>which is what we are proposing.</p>
+<p>There is therefore active development precisely in this direction.</p>
+<h3>5. But the practical solution being adopted for RPCs is currently hybrid</h3>
+<p>An especially relevant 2026 MRPC simulation presented at the XVIII RPC conference used:</p>
+<p>[
+\boxed{
+\text{microscopic transport initially}
+\rightarrow
+\text{grid transport when avalanche becomes large}
+}
+]</p>
+<p>The authors simulate a four-stack, six-gap-per-stack MRPC. They use CRY and HEED for primary ionisation, then treat <strong>early avalanches with microscopic electron transport</strong>, after which the electrons are transferred to a grid-based calculation including diffusion and space charge. <span class="cite"><a href="https://indico.global/event/15349/contributions/162208/" title="XVIII Conference on Resistive Plate Chambers and Related Detectors (14-18 September 2026): Extending Garfield++ for Efficient Multi-Stack MRPC Simulation with Space-Charge Effects and Differential Readout · Indico Global">indico.global</a></span></p>
+<p>That is very revealing.</p>
+<p>They did not abandon microscopic transport because it is physically inappropriate. They abandon it because after sufficient multiplication it becomes too expensive.</p>
+<p>Garfield++ developers similarly recommend running <code>AvalancheMicroscopic</code> only during early multiplication and then importing the resulting electrons into <code>AvalancheGridSpaceCharge</code>. In the grid representation, the individual electron energies are no longer available because electrons are evolved as bundles or superparticles. <span class="cite"><a href="https://root-forum.cern.ch/t/how-to-get-information-of-avalanche-electron-with-avalanchegridspacecharge-class/63051" title="How to get information of avalanche electron with AvalancheGridSpaceCharge class - Garfield++ - ROOT Forum">ROOT Forum</a></span></p>
+<p>So current practice is approximately:</p>
+<p>[
+1
+\rightarrow
+10
+\rightarrow
+10^2
+\rightarrow
+10^3
+\quad
+\underbrace{\text{microscopic}}_{\sigma(\varepsilon)}
+]</p>
+<p>then</p>
+<p>[
+10^3
+\rightarrow
+10^4
+\rightarrow
+10^5
+\rightarrow
+10^6
+\quad
+\underbrace{\text{grid / swarm model}}_{\alpha(E),,D(E),,v(E)}
+]</p>
+<p>with space charge dominating the latter stage.</p>
+<hr>
+<h2>What this means for our simulator</h2>
+<p>I think there is a genuinely interesting niche here.</p>
+<p>We could deliberately attempt to go <strong>further microscopically</strong> than the normal RPC implementations:</p>
+<p>[
+\boxed{
+\mathbf x_i,\mathbf p_i,\varepsilon_i
+\quad\text{for every electron}
+}
+]</p>
+<p>with</p>
+<h1>[
+\nu_k(\varepsilon_i)</h1>
+<p>N\sigma_k(\varepsilon_i)v_i
+]</p>
+<p>and explicitly generate</p>
+<p>[
+e^-+M
+\rightarrow
+e^-+e^-+M^+
+]</p>
+<p>while maintaining the positive-ion population.</p>
+<p>Then periodically:</p>
+<h1>[
+{\mathbf x_e,\mathbf x_i}
+\rightarrow
+\rho(\mathbf r)
+\rightarrow
+\nabla^2\phi_{\rm sc}</h1>
+<p>-\rho/\epsilon
+\rightarrow
+\mathbf E_{\rm sc}
+]</p>
+<p>and every electron subsequently experiences</p>
+<h1>[
+\mathbf E_{\rm total}</h1>
+<p>\mathbf E_{\rm applied}
++
+\mathbf E_{\rm sc}.
+]</p>
+<p>That would be much closer to a true <strong>PIC-MCC RPC avalanche simulation</strong> than the traditional RPC models.</p>
+<p>The decisive numerical question is how far we can carry explicit electrons. If an avalanche reaches</p>
+<p>[
+N_e\sim10^7,
+]</p>
+<p>a literal one-object-per-electron Python implementation would be hopelessly inefficient. But with a compiled/vectorized kernel, GPU execution, adaptive field updates and eventually particle weighting, it becomes a much more interesting computational problem. Recent work has even accelerated Garfield++&#39;s <code>AvalancheMicroscopic</code> with CUDA, reflecting precisely how severe this computational bottleneck is. <span class="cite"><a href="https://doi.org/10.1088/1748-0221/20/12/p12019" title="Accelerating Garfield++ with CUDA - IOPscience">DOI</a></span></p>
+<p>So the answer is <strong>yes, the constituent ideas have absolutely been applied to RPCs; however, a fully microscopic, individual-energy, collision-level avalanche with self-consistent space charge maintained all the way through a saturated RPC avalanche is not the conventional method. It remains sufficiently difficult that current RPC work usually switches to a grid/swarm representation.</strong></p>
+<p>That means our proposed simulator would not merely reproduce the old Lippmann model. It could occupy a genuinely different level of microscopic description.</p>
+</div></section>
+<section class="turn user" aria-label="User"><div class="turn-label">User</div><div class="bubble"><div class="plain">But has this been calculated once, at least, so that we are sure that the continous approximations used are at least correct?</div></div></section>
+<section class="turn assistant" aria-label="ChatGPT"><div class="turn-label">ChatGPT</div><div class="body"><p>Yes, but only <strong>partially in the exact sense you mean</strong>. There is a direct RPC comparison showing that the macroscopic (\alpha,\eta,v_d) description reproduces microscopic collision-by-collision avalanche growth reasonably well in its domain of validity. What I have <strong>not</strong> found is a definitive published benchmark in which a complete saturated RPC avalanche is followed collision-by-collision with self-consistent space charge all the way to (10^6!-!10^7) electrons and then compared directly with the continuous model.</p>
+<p>The clearest RPC-specific test I found is Frederic Van Assche&#39;s 2016 RPC simulation work. For a <strong>200 μm RPC gap</strong>, he compared three approaches over approximately (15) to (60~\mathrm{kV/cm}): Garfield++ microscopic transport using electron-molecule cross sections, Garfield++ <code>AvalancheMC</code> using macroscopic (v_d,\alpha,\eta), and a custom statistical/hybrid model based on (\alpha dz) and (\eta dz). The microscopic method is explicitly described as using collision cross sections, whereas the other methods use the statistical transport parameters. <span class="cite"><a href="https://libstore.ugent.be/fulltxt/RUG01/002/272/581/RUG01-002272581_2016_0001_AC.pdf" title="Faculty of Sciences">libstore.ugent.be</a></span></p>
+<p>The result is particularly relevant to us: the hybrid (\alpha,\eta) model was reported to remain <strong>compatible with the microscopic transport calculation in avalanche size</strong>. <span class="cite"><a href="https://libstore.ugent.be/fulltxt/RUG01/002/272/581/RUG01-002272581_2016_0001_AC.pdf" title="Faculty of Sciences">libstore.ugent.be</a></span></p>
+<p>So there is a direct test of essentially</p>
+<p>[
+\boxed{
+\sigma_i(\varepsilon)\ \text{electron-by-electron}
+}
+]</p>
+<p>against</p>
+<p>[
+\boxed{
+\alpha(E),\eta(E)\ \text{continuous/swarm description}
+}
+]</p>
+<p>in an RPC geometry.</p>
+<p>However, the comparison was <strong>not perfect</strong>. At about (55~\mathrm{kV/cm}), their standard Garfield++ <code>AvalancheMC</code> calculation produced avalanches almost an order of magnitude larger than the microscopic calculation, and the author attributed this to a more accurate treatment of attachment in the microscopic simulation. <span class="cite"><a href="https://libstore.ugent.be/fulltxt/RUG01/002/272/581/RUG01-002272581_2016_0001_AC.pdf" title="Faculty of Sciences">libstore.ugent.be</a></span> That is actually useful for our purposes: it demonstrates that the continuum approximation is not something we should regard as automatically exact.</p>
+<p>There is also a deeper reason why the macroscopic coefficients usually work. Magboltz does not obtain (\alpha(E)), (\eta(E)), (v_d(E)), etc. from an arbitrary parameterization. It calculates them by transporting electrons microscopically through the gas using the electron-molecule scattering cross sections. The RPC study explicitly describes Magboltz doing exactly this. <span class="cite"><a href="https://libstore.ugent.be/fulltxt/RUG01/002/272/581/RUG01-002272581_2016_0001_AC.pdf" title="Faculty of Sciences">libstore.ugent.be</a></span> Schematically,</p>
+<p>[
+\sigma_i(\varepsilon)
+\quad\longrightarrow\quad
+f(\varepsilon;E/N)
+\quad\longrightarrow\quad
+\alpha(E),\eta(E),v_d(E),D(E).
+]</p>
+<p>Thus the continuous model is really a <strong>coarse-graining of microscopic transport</strong>.</p>
+<p>The crucial approximation is not primarily the cross sections. It is the assumption that the electron population at a point can be represented by the equilibrium swarm corresponding to the <strong>local field</strong>:</p>
+<p>[
+f(\varepsilon,\mathbf x,t)
+\approx
+f_{\mathrm{swarm}}
+\left(\varepsilon;E(\mathbf x,t)/N\right).
+]</p>
+<p>Then one writes</p>
+<p>[
+v_d=v_d(E),\qquad
+\alpha=\alpha(E),\qquad
+\eta=\eta(E),\qquad
+D=D(E).
+]</p>
+<p>This is essentially a <strong>local-field/local-equilibrium approximation</strong>.</p>
+<p>That approximation should work when the field changes slowly compared with the characteristic electron energy-relaxation length and time. The 2016 RPC comparison explicitly notes that the macroscopic methods are most appropriate when detector dimensions are much larger than the electron mean free path and detailed excitation/ionisation information is not required. <span class="cite"><a href="https://libstore.ugent.be/fulltxt/RUG01/002/272/581/RUG01-002272581_2016_0001_AC.pdf" title="Faculty of Sciences">libstore.ugent.be</a></span></p>
+<h3>Where the evidence becomes weaker: strong space charge</h3>
+<p>The classic Lippmann-Riegler calculation does include strong space charge, but it uses the continuous/swarm quantities. It dynamically recalculates the field and then evaluates (v_d(E),\alpha(E),\eta(E)). This model reproduces RPC charge spectra and mean avalanche charges rather successfully. <span class="cite"><a href="https://repository.cern/records/7e0p4-dy664" title="Detector Physics of Resistive Plate Chambers | CDS">repository.cern</a></span></p>
+<p>So experimentally we know that</p>
+<p>[
+\text{continuous transport}
++
+\text{self-consistent space charge}
+]</p>
+<p>can reproduce RPC behaviour quite well.</p>
+<p>There are also modern particle-based RPC calculations with dynamic space charge. Dey et al. found avalanche saturation and space-charge effects of similar magnitude to the earlier Lippmann-type calculations, and compared induced-charge distributions with experiment. <span class="cite"><a href="https://www.sciencedirect.com/science/article/pii/S0010465523002898" title="Parallelization of Garfield++ and neBEM to simulate space-charge effects in RPCs - ScienceDirect">sciencedirect.com</a></span></p>
+<p>But this is the key qualification: their <code>pAvalancheMC</code> is based on Garfield++&#39;s <strong>macroscopic Monte Carlo transport</strong>, not the fully microscopic <code>AvalancheMicroscopic</code> collision-by-collision calculation. So it does not provide the exact microscopic benchmark you are asking about.</p>
+<p>And recent CERN documentation still describes the established RPC space-charge implementation as grid-based, while extension of the space-charge machinery to the microscopic transport engine is a more recent development. <span class="cite"><a href="https://cds.cern.ch/record/2962322/files/DT_Annual_Report_2025_version_final.pdf" title="Detector 
+Technologies 
+Group        
+EP-DT 
+2025">cds.cern.ch</a></span></p>
+<h3>Therefore, I would summarize the state of evidence as follows</h3>
+<p>There are really three separate validations:</p>
+<p>[
+\boxed{\text{Microscopic collisions}
+\rightarrow
+\alpha,\eta,v_d,D}
+]</p>
+<p>This is very well established through Magboltz, swarm measurements, microscopic Garfield++ calculations, etc.</p>
+<p>Then:</p>
+<p>[
+\boxed{
+\text{microscopic avalanche}
+\leftrightarrow
+\text{(\alpha,\eta)-based avalanche}
+}
+]</p>
+<p>This <strong>has been tested directly in RPC-like gaps</strong>, including the 200 μm comparison above. Agreement is generally good, but discrepancies appear in some regimes. <span class="cite"><a href="https://libstore.ugent.be/fulltxt/RUG01/002/272/581/RUG01-002272581_2016_0001_AC.pdf" title="Faculty of Sciences">libstore.ugent.be</a></span></p>
+<p>Finally:</p>
+<p>[
+\boxed{
+\text{fully microscopic avalanche + self-consistent SC}
+\leftrightarrow
+\text{continuous avalanche + self-consistent SC}
+}
+]</p>
+<p>For a <strong>large saturated RPC avalanche</strong>, this is the comparison for which I cannot find a convincing published gold-standard calculation.</p>
+<p>And that last comparison is scientifically interesting.</p>
+<p>Because once the avalanche space-charge field becomes comparable to the applied field,</p>
+<p>[
+E_{\rm sc}\sim E_0,
+]</p>
+<p>the field can change significantly over very short distances and times. The assumption</p>
+<p>[
+f(\varepsilon,\mathbf x,t)
+\rightarrow
+f_{\rm equilibrium}(\varepsilon;E(\mathbf x,t))
+]</p>
+<p>may cease to be perfect. An electron remembers the field it experienced over its preceding collisions. If the local field suddenly drops because of the ion cloud, its energy distribution does <strong>not instantaneously become the equilibrium distribution corresponding to the new field</strong>.</p>
+<p>Your model would retain that memory naturally because every electron has</p>
+<p>[
+\mathbf x_i(t),\qquad\mathbf p_i(t),\qquad\varepsilon_i(t).
+]</p>
+<p>That gives us a particularly good research question:</p>
+<p>[
+\boxed{
+\text{How accurate is the local-field approximation during RPC avalanche saturation?}
+}
+]</p>
+<p>I think this should actually become one of the primary objectives of the simulator. We could first reproduce the known microscopic-vs-(\alpha,\eta) comparison <strong>without space charge</strong>, where we already have a benchmark. Then switch on self-consistent space charge in both descriptions and determine exactly when they diverge.</p>
+<p>That would tell us quantitatively whether the standard RPC space-charge approximation is merely convenient or whether it remains genuinely accurate during the strongly nonlinear saturation phase.</p>
+</div></section>
+<section class="turn user" aria-label="User"><div class="turn-label">User</div><div class="bubble"><div class="plain">&quot;may cease to be perfect. An electron remembers the field it experienced over its preceding collisions. If the local field suddenly drops because of the ion cloud, its energy distribution does not instantaneously become the equilibrium distribution corresponding to the new field.&quot;
+
+This I want to save it very clearly. Let&#39;s dig into this a bit, which might be the most fundamental test that the simulations are overall incomplete</div></div></section>
+<section class="turn assistant" aria-label="ChatGPT"><div class="turn-label">ChatGPT</div><div class="body"><p>Yes. This is potentially one of the most fundamental questions to test, but I would formulate it carefully. It is not yet justified to say that existing RPC simulations are globally “wrong”; rather, there is a <strong>specific kinetic closure assumption whose validity during the strongest part of RPC avalanche evolution has not been demonstrated convincingly</strong>.</p>
+<p>A concise statement worth preserving is:</p>
+<blockquote>
+<p><strong>Kinetic-memory hypothesis for RPC avalanche simulations</strong></p>
+<p>Standard hydrodynamic RPC avalanche simulations assume that the electron swarm is always in the stationary state corresponding to the local, instantaneous electric field. In practice, when space charge changes the field, the simulation immediately replaces the transport and reaction coefficients by (v_d(E)), (D(E)), (\alpha(E)), and (\eta(E)) evaluated at the new field.</p>
+<p>A real electron does not behave this way. Its probability of ionisation, attachment, or excitation depends on its instantaneous kinetic energy, and that energy results from its complete recent history of acceleration and collisions. Therefore, after a rapid spatial or temporal change of electric field, the electron-energy distribution requires a finite relaxation time and relaxation distance before becoming the stationary distribution associated with the new field.</p>
+<p>If the electric field generated by an RPC avalanche varies on spatial or temporal scales comparable to these electron-energy relaxation scales, then the usual local-field closure
+[
+\alpha=\alpha(E),\qquad \eta=\eta(E),\qquad v_d=v_d(E),\qquad D=D(E)
+]
+is not strictly valid. The same instantaneous local electric field can then correspond to different electron-energy distributions and different ionisation or attachment rates depending on the electrons&#39; previous histories.</p>
+<p>A fundamental test of present RPC avalanche simulations is therefore to determine whether electron kinetic relaxation is fast enough compared with the spatial and temporal evolution of the avalanche space-charge field. If it is not, a microscopic collision-by-collision treatment may predict avalanche growth and saturation differently from conventional local-field space-charge simulations.</p>
+</blockquote>
+<p>That is the hypothesis I would keep as the central motivation.</p>
+<h2>1. What the conventional RPC calculation actually assumes</h2>
+<p>Consider the classic Lippmann-Riegler space-charge model.</p>
+<p>They calculate the space-charge field dynamically. Then at every position and every time step they calculate the current local field and use it to obtain</p>
+<p>[
+\alpha(E),\qquad
+\eta(E),\qquad
+v_d(E)
+]</p>
+<p>from Magboltz/IMONTE tables. This is stated explicitly in their simulation description. <span class="cite"><a href="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf" title="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf">web-docs.gsi.de</a></span></p>
+<p>In abstract form, the calculation does this:</p>
+<p>[
+E(\mathbf r,t)
+]</p>
+<p>[
+\Downarrow
+]</p>
+<p>[
+f_{\rm ss}(\varepsilon;E/N)
+]</p>
+<p>[
+\Downarrow
+]</p>
+<p>[
+\alpha(E),\eta(E),v_d(E),D(E).
+]</p>
+<p>The middle line is implicit.</p>
+<p>The coefficients tabulated by Magboltz correspond to an electron swarm that has evolved under the given conditions sufficiently to acquire the appropriate swarm distribution.</p>
+<p>The hydrodynamic RPC simulation effectively assumes</p>
+<p>[
+\boxed{
+f(\mathbf r,\mathbf v,t)
+\approx
+f_{\rm ss}
+\left(\mathbf v;\frac{E(\mathbf r,t)}{N}\right)
+}
+]</p>
+<p>at every point and every instant.</p>
+<p>That is the <strong>local-field approximation</strong>, or more precisely a local, quasi-stationary swarm closure.</p>
+<p>And that equation contains the questionable assumption.</p>
+<hr>
+<h1>2. What a real electron actually knows</h1>
+<p>An individual electron does not know what (\alpha(E)) is.</p>
+<p>At time (t), it has</p>
+<p>[
+\mathbf x_i(t),\qquad
+\mathbf p_i(t),
+]</p>
+<p>and therefore an energy</p>
+<p>[
+\varepsilon_i(t)=\frac{p_i^2}{2m_e}.
+]</p>
+<p>Its ionisation probability is determined by</p>
+<h1>[
+\nu_{\rm ion}</h1>
+<p>N\sigma_{\rm ion}(\varepsilon_i)v_i.
+]</p>
+<p>But (\varepsilon_i(t)) depends on what happened beforehand:</p>
+<h1>[
+\varepsilon_i(t)</h1>
+<p>\mathcal F
+\left[
+E(t&#39;&lt;t),
+\text{collisions at }t&#39;&lt;t
+\right].
+]</p>
+<p>Therefore the real microscopic relation is closer to</p>
+<h1>[
+\boxed{
+\nu_{\rm ion}(t)</h1>
+<p>\nu_{\rm ion}
+\left[
+E(t),E(t-\Delta t),\ldots,
+\text{collision history}
+\right].
+}
+]</p>
+<p>It is not fundamentally</p>
+<p>[
+\nu_{\rm ion}=\nu_{\rm ion}[E(t)].
+]</p>
+<p>The latter only emerges after sufficient relaxation.</p>
+<p>This is what I mean by <strong>kinetic memory</strong>.</p>
+<hr>
+<h1>3. Remarkably, Riegler, Lippmann and Veenhof explicitly identified part of this problem in 2003</h1>
+<p>This is important.</p>
+<p>In <em>Detector physics and simulation of resistive plate chambers</em>, they explicitly wrote that at high fields:</p>
+<blockquote>
+<p>“The assumption that the ionisation probability is independent of the history of previous collisions will not hold…”</p>
+</blockquote>
+<p>They give a very RPC-relevant example at</p>
+<p>[
+E=100\ {\rm kV/cm}.
+]</p>
+<p>For</p>
+<p>[
+\alpha=123/{\rm mm},
+]</p>
+<p>the average distance between ionising collisions is</p>
+<p>[
+\frac{1}{\alpha}=8.13~\mu{\rm m}.
+]</p>
+<p>If roughly (25) eV is required for ionisation, an electron starting with insufficient energy must travel approximately</p>
+<p>[
+x_0=\frac{25\ {\rm eV}}{100\ {\rm kV/cm}}
+=2.5~\mu{\rm m}
+]</p>
+<p>to acquire 25 eV from the field.</p>
+<p>So after an ionising collision, there is effectively a region during which the electron has not yet reacquired enough energy to ionise again.</p>
+<p>And</p>
+<p>[
+2.5~\mu{\rm m}
+]</p>
+<p>is not negligible compared with</p>
+<p>[
+8.13~\mu{\rm m}.
+]</p>
+<p>Therefore ionisation events are <strong>not memoryless</strong>. <span class="cite"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203003371" title="Detector physics and simulation of resistive plate chambers - ScienceDirect">ScienceDirect<span class="more">+1</span></a><span class="pop"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203003371">Detector physics and simulation of resistive plate chambers - ScienceDirect<small>sciencedirect.com</small></a><a href="https://www.le.infn.it/~chiodini/allow_listing/la_fisica_degli_rpc.pdf">Nuclear Instruments and Methods in Physics Research A 500 (2003) 144–162<small>le.infn.it</small></a></span></span></p>
+<p>This is almost exactly the physical intuition that motivated your proposal.</p>
+<p>They even built a simplified model in which the ionisation probability depended explicitly on the distance (\xi) since the previous ionising collision rather than using a constant (\alpha). <span class="cite"><a href="https://project-cms-rpc-endcap.web.cern.ch/rpc/Physics/GasPhysics/RPC/Seminal%20paper/Detector%20physics%20and%20simulation%20of%20resistive%20plate%20chambers%20-%20ScienceDirect.pdf" title="10/10/24, 12:48 PM">project-cms-rpc-endcap.web.cern.ch</a></span></p>
+<p>So the issue is not speculative. It was already recognized as a limitation of the standard avalanche-statistics picture.</p>
+<hr>
+<h1>4. But there is an even deeper memory effect</h1>
+<p>The argument above exists <strong>even in a uniform constant field</strong>.</p>
+<p>What interests us even more is what happens when space charge creates a rapidly changing field.</p>
+<p>Lippmann and Riegler found that during an RPC avalanche, the space-charge field can become comparable to the applied field. <span class="cite"><a href="https://repository.cern/records/7e0p4-dy664" title="Detector Physics of Resistive Plate Chambers | CDS">repository.cern</a></span></p>
+<p>Their simulations show regions where the field experienced by the main electron population is strongly reduced, while it is enhanced at the front and rear of the avalanche. <span class="cite"><a href="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf" title="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf">web-docs.gsi.de</a></span></p>
+<p>For example, their calculation describes a stage where the field in part of the electron cloud falls to roughly half the applied field while the field at the avalanche tip can exceed twice the applied value. <span class="cite"><a href="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf" title="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf">web-docs.gsi.de</a></span></p>
+<p>This produces precisely the scenario where locality needs examination.</p>
+<p>Imagine an electron moving from</p>
+<p>[
+E_1=100~{\rm kV/cm}
+]</p>
+<p>into a region where space charge has suddenly produced</p>
+<p>[
+E_2=40~{\rm kV/cm}.
+]</p>
+<p>The conventional simulation immediately says:</p>
+<p>[
+E=40~{\rm kV/cm}
+]</p>
+<p>therefore</p>
+<p>[
+\alpha=\alpha(40),
+\qquad
+\eta=\eta(40),
+\qquad
+v=v(40).
+]</p>
+<p>But the electron might have entered that region carrying, for example,</p>
+<p>[
+20~{\rm eV}
+]</p>
+<p>of kinetic energy acquired in the preceding high-field region.</p>
+<p>It does not immediately become a typical 40 kV/cm electron.</p>
+<p>It has to lose that energy through collisions.</p>
+<p>So for some finite interval,</p>
+<p>[
+f(\varepsilon)
+\neq
+f_{\rm ss}(\varepsilon;40~{\rm kV/cm}).
+]</p>
+<p>The converse is equally important.</p>
+<p>An electron going from a low-field region into a high-field region does not instantly acquire the energetic tail characteristic of the higher field.</p>
+<p>It needs to <strong>heat up</strong>.</p>
+<p>Thus:</p>
+<p>[
+\boxed{
+\text{high}\ E\rightarrow\text{low}\ E:
+\quad\text{electrons may remain temporarily too hot}
+}
+]</p>
+<p>while</p>
+<p>[
+\boxed{
+\text{low}\ E\rightarrow\text{high}\ E:
+\quad\text{electrons may remain temporarily too cold}.
+}
+]</p>
+<p>That asymmetry can be extremely important for ionisation because (\sigma_{\rm ion}(\varepsilon)) has a threshold and strong energy dependence.</p>
+<hr>
+<h1>5. Therefore the same (E) need not imply the same ionisation rate</h1>
+<p>This gives us a beautiful diagnostic.</p>
+<p>Take two populations of electrons at</p>
+<p>[
+E=E_*.
+]</p>
+<p>Population A has arrived from</p>
+<p>[
+E&gt;E_*.
+]</p>
+<p>Population B has arrived from</p>
+<p>[
+E&lt;E_*.
+]</p>
+<p>The local-field model necessarily predicts</p>
+<p>[
+\alpha_A=\alpha_B=\alpha(E_*).
+]</p>
+<p>A microscopic calculation does <strong>not</strong> require that.</p>
+<p>It could give</p>
+<p>[
+f_A(\varepsilon)\neq f_B(\varepsilon),
+]</p>
+<p>and consequently</p>
+<p>[
+\boxed{
+R_{{\rm ion},A}
+\neq
+R_{{\rm ion},B}
+}
+]</p>
+<p>despite</p>
+<p>[
+E_A=E_B.
+]</p>
+<p>That would be an extremely clean demonstration of nonlocal kinetic behaviour.</p>
+<p>In other words, we could literally demonstrate that</p>
+<p>[
+\boxed{\alpha\neq\alpha(E)}
+]</p>
+<p>as an instantaneous microscopic state variable under those conditions.</p>
+<p>More correctly,</p>
+<h1>[
+\alpha_{\rm instantaneous}</h1>
+<p>\alpha
+\left(
+E,
+f(\varepsilon)
+\right),
+]</p>
+<p>and</p>
+<p>[
+f(\varepsilon)
+]</p>
+<p>contains history.</p>
+<hr>
+<h1>6. There are two relaxation scales we need to measure</h1>
+<p>The relevant quantities are an <strong>energy relaxation time</strong></p>
+<p>[
+\tau_\varepsilon
+]</p>
+<p>and an <strong>energy relaxation length</strong></p>
+<p>[
+\lambda_\varepsilon.
+]</p>
+<p>The local-field approximation requires approximately</p>
+<p>[
+\tau_\varepsilon
+\ll
+\tau_E,
+]</p>
+<p>where</p>
+<h1>[
+\tau_E</h1>
+<p>\left|
+\frac{1}{E}\frac{dE}{dt}
+\right|^{-1}
+]</p>
+<p>is the characteristic temporal variation scale of the field.</p>
+<p>Likewise spatially we need</p>
+<p>[
+\lambda_\varepsilon
+\ll
+L_E,
+]</p>
+<p>where a convenient local field-gradient scale is</p>
+<h1>[
+L_E</h1>
+<p>\frac{|E|}
+{|\nabla E|}.
+]</p>
+<p>Equivalently, define</p>
+<h1>[
+\boxed{
+K_t</h1>
+<p>\tau_\varepsilon
+\left|
+\frac{1}{E}\frac{dE}{dt}
+\right|
+}
+]</p>
+<p>and</p>
+<h1>[
+\boxed{
+K_x</h1>
+<p>\lambda_\varepsilon
+\frac{|\nabla E|}{|E|}.
+}
+]</p>
+<p>Then:</p>
+<p>[
+K_t\ll1,\quad K_x\ll1
+]</p>
+<p>means the local approximation should be safe.</p>
+<p>But if</p>
+<p>[
+K_t\sim1
+]</p>
+<p>or</p>
+<p>[
+K_x\sim1,
+]</p>
+<p>we should expect non-equilibrium effects.</p>
+<p>This criterion is standard in non-equilibrium discharge physics. A recent Monte Carlo study of nanosecond discharges formulates the temporal LFA criterion essentially as requiring the electron energy relaxation frequency to greatly exceed the characteristic frequency at which (E/N) changes. <span class="cite"><a href="https://doi.org/10.1088/1361-6463/adc277" title="Are local-field and local-energy approximations appropriate for modeling nanosecond discharges? - IOPscience">DOI<span class="more">+1</span></a><span class="pop"><a href="https://doi.org/10.1088/1361-6463/adc277">Are local-field and local-energy approximations appropriate for modeling nanosecond discharges? - IOPscience<small>doi.org</small></a><a href="https://research.tue.nl/en/publications/are-local-field-and-local-energy-approximations-appropriate-for-m/">Are local-field and local-energy approximations appropriate for modeling nanosecond discharges? - Research portal Eindhoven University of Technology<small>research.tue.nl</small></a></span></span> Spatially, the electron energy relaxation length must likewise be small relative to the characteristic gradient length. <span class="cite"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5668321/" title="Ambipolar field role in formation of electron distribution function in gas discharge plasma">PubMed Central (PMC)</a></span></p>
+<hr>
+<h1>7. This is known to fail in other rapidly evolving discharges</h1>
+<p>This is not just a mathematical concern.</p>
+<p>The modern streamer literature explicitly warns that the local-field approximation can become inaccurate when fields vary rapidly, particularly near streamer heads, and that it cannot reproduce kinetic and nonlocal effects. <span class="cite"><a href="https://doi.org/10.1088/1361-6595%2Fabaa05" title="The physics of streamer discharge phenomena - IOPscience">DOI</a></span></p>
+<p>A 2025 study directly compared local-field and local-energy fluid approximations against a time-dependent Monte Carlo calculation. It found that finite electron relaxation can substantially alter reaction rates when the field changes too rapidly; the local-energy approximation was generally superior because it retains at least some temporal memory through an electron-energy equation. <span class="cite"><a href="https://doi.org/10.1088/1361-6463/adc277" title="Are local-field and local-energy approximations appropriate for modeling nanosecond discharges? - IOPscience">DOI<span class="more">+1</span></a><span class="pop"><a href="https://doi.org/10.1088/1361-6463/adc277">Are local-field and local-energy approximations appropriate for modeling nanosecond discharges? - IOPscience<small>doi.org</small></a><a href="https://research.tue.nl/en/publications/are-local-field-and-local-energy-approximations-appropriate-for-m/">Are local-field and local-energy approximations appropriate for modeling nanosecond discharges? - Research portal Eindhoven University of Technology<small>research.tue.nl</small></a></span></span></p>
+<p>The physics is therefore firmly established.</p>
+<p>The open question is:</p>
+<p>[
+\boxed{\text{How large is it under RPC avalanche conditions?}}
+]</p>
+<hr>
+<h1>8. And the RPC community itself has essentially posed this question</h1>
+<p>This is perhaps the most striking source I found.</p>
+<p>In the 2013 review <em>Challenges for resistive gaseous detectors towards RPC2014</em>, Gonzalez-Diaz and Sharma discuss precisely the limitations of the hydrodynamic RPC approach.</p>
+<p>They state that the hydrodynamic framework requires an assumption of statistical equilibrium of the electron swarm between consecutive ionising collisions and explicitly say that this assumption <strong>does not hold at high fields</strong>. <span class="cite"><a href="https://www.researchgate.net/publication/258309878_Challenges_for_resistive_gaseous_detectors_towards_RPC2014" title="(PDF) Challenges for resistive gaseous detectors towards RPC2014">ResearchGate</a></span></p>
+<p>They then describe the microscopic alternative as tracking electrons in 3-D, calculating interactions from the energy gained while drifting in the local field, and evaluating all cross sections at the actual electron energy. They further state that this must be connected to a field solver because of the strong RPC avalanche space charge. <span class="cite"><a href="https://www.researchgate.net/publication/258309878_Challenges_for_resistive_gaseous_detectors_towards_RPC2014" title="(PDF) Challenges for resistive gaseous detectors towards RPC2014">ResearchGate</a></span></p>
+<p>That is extraordinarily close to the simulator you proposed.</p>
+<p>So I would not present our project as inventing the concern.</p>
+<p>Rather:</p>
+<p>[
+\boxed{
+\text{RPC literature identified the kinetic limitation;}
+\quad
+\text{we want to quantify it directly.}
+}
+]</p>
+<hr>
+<h1>9. The most revealing part of the old space-charge calculation</h1>
+<p>There is a passage in the Lippmann-Riegler simulation that now deserves re-reading in this context.</p>
+<p>As their avalanche develops, they find a stage where the electrons enter a strongly reduced field. They then immediately obtain strong attachment and reduced drift velocity from the corresponding field-dependent gas parameters. <span class="cite"><a href="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf" title="https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf">web-docs.gsi.de</a></span></p>
+<p>Schematically their calculation performs</p>
+<p>[
+E:100\rightarrow40~{\rm kV/cm}
+]</p>
+<p>followed immediately by</p>
+<p>[
+\eta:
+\eta(100)\rightarrow\eta(40).
+]</p>
+<p>But a microscopic simulation would perform</p>
+<p>[
+E:100\rightarrow40
+]</p>
+<p>while retaining</p>
+<h1>[
+\varepsilon_i(t^-)</h1>
+<p>\varepsilon_i(t^+)
+]</p>
+<p>at the instant of field change.</p>
+<p>Only subsequent collisions alter the electron energy.</p>
+<p>Therefore</p>
+<p>[
+\eta_{\rm effective}(t^+)
+]</p>
+<p>cannot necessarily equal the steady-state</p>
+<p>[
+\eta(40~{\rm kV/cm})
+]</p>
+<p>immediately.</p>
+<p>This could affect exactly the mechanism that <strong>terminates the avalanche</strong>.</p>
+<p>And that is why the question becomes particularly important.</p>
+<hr>
+<h1>10. It potentially affects the very mechanism of RPC avalanche saturation</h1>
+<p>The standard picture is approximately</p>
+<p>[
+N_e\uparrow
+]</p>
+<p>[
+\Downarrow
+]</p>
+<p>[
+\rho_{\rm SC}\uparrow
+]</p>
+<p>[
+\Downarrow
+]</p>
+<p>[
+E_{\rm centre}\downarrow
+]</p>
+<p>[
+\Downarrow
+]</p>
+<p>[
+\alpha(E)\downarrow,\qquad
+\eta(E)\uparrow
+]</p>
+<p>[
+\Downarrow
+]</p>
+<p>[
+\text{avalanche stops}.
+]</p>
+<p>But suppose the electron population retains significant kinetic energy after</p>
+<p>[
+E_{\rm centre}\downarrow.
+]</p>
+<p>Then we might instead get</p>
+<p>[
+E_{\rm centre}\downarrow
+]</p>
+<p>but temporarily</p>
+<p>[
+\langle\varepsilon\rangle</p>
+<blockquote>
+</blockquote>
+<p>\langle\varepsilon\rangle_{\rm ss}(E_{\rm centre}),
+]</p>
+<p>and therefore possibly</p>
+<p>[
+R_{\rm ion}</p>
+<blockquote>
+</blockquote>
+<p>R_{\rm ion}^{\rm LFA}.
+]</p>
+<p>Avalanche growth would continue for some additional time.</p>
+<p>Conversely, at the high-field avalanche front the LFA might overestimate multiplication because newly arriving electrons have not yet heated to the stationary high-field distribution.</p>
+<p>These two errors could even partially cancel in total charge while still changing:</p>
+<p>[
+\text{avalanche morphology},
+]</p>
+<p>[
+\text{timing},
+]</p>
+<p>[
+\text{electron energy spectrum},
+]</p>
+<p>[
+\text{streamer probability},
+]</p>
+<p>and</p>
+<p>[
+\text{local ionisation distribution}.
+]</p>
+<p>That last point is important: agreement of a hydrodynamic simulation with the <strong>total measured charge</strong> does not prove that the microscopic dynamics are correct.</p>
+<p>Integrated observables can hide compensating errors.</p>
+<hr>
+<h1>11. I would make one experiment the first fundamental test</h1>
+<p>We do not initially need an RPC.</p>
+<p>Take the actual RPC mixture and an ensemble of equilibrium electrons at</p>
+<p>[
+E_1.
+]</p>
+<p>At</p>
+<p>[
+t=0
+]</p>
+<p>instantaneously change the field to</p>
+<p>[
+E_2.
+]</p>
+<p>Track the electrons collision-by-collision.</p>
+<p>Measure</p>
+<p>[
+f(\varepsilon,t),
+]</p>
+<p>[
+\langle\varepsilon\rangle(t),
+]</p>
+<p>[
+R_{\rm ion}(t),
+]</p>
+<p>[
+R_{\rm attach}(t),
+]</p>
+<p>and</p>
+<p>[
+v_d(t).
+]</p>
+<p>The local-field prediction is extremely simple:</p>
+<h1>[
+t&gt;0:
+\qquad
+R_{\rm ion}^{\rm LFA}</h1>
+<p>R_{\rm ion}^{\rm ss}(E_2).
+]</p>
+<p>The microscopic simulation will instead give a transient:</p>
+<p>[
+R_{\rm ion}(t)
+\rightarrow
+R_{\rm ion}^{\rm ss}(E_2).
+]</p>
+<p>From that we measure</p>
+<p>[
+\boxed{\tau_\varepsilon(E_1\rightarrow E_2)}.
+]</p>
+<p>Do both directions:</p>
+<p>[
+100\rightarrow40~{\rm kV/cm}
+]</p>
+<p>and</p>
+<p>[
+40\rightarrow100~{\rm kV/cm}.
+]</p>
+<p>The relaxation need not even be symmetric.</p>
+<hr>
+<h1>12. Then perform the spatial equivalent</h1>
+<p>Construct</p>
+<p>[
+E(z)=
+\begin{cases}
+E_1,&amp;z&lt;0,\
+E_2,&amp;z&gt;0.
+\end{cases}
+]</p>
+<p>Electrons equilibrated in (E_1) cross into (E_2).</p>
+<p>Measure</p>
+<p>[
+f(\varepsilon,z)
+]</p>
+<p>and</p>
+<p>[
+R_{\rm ion}(z).
+]</p>
+<p>We determine how far they travel before</p>
+<p>[
+f(\varepsilon,z)
+\approx
+f_{\rm ss}(\varepsilon;E_2).
+]</p>
+<p>That gives</p>
+<p>[
+\boxed{\lambda_\varepsilon}.
+]</p>
+<p>Then we compare that number to the dimensions of the space-charge structures in the RPC.</p>
+<p>If, for example,</p>
+<p>[
+\lambda_\varepsilon=0.2~\mu{\rm m}
+]</p>
+<p>while the field varies over</p>
+<p>[
+30~\mu{\rm m},
+]</p>
+<p>the conventional approach is probably excellent.</p>
+<p>If instead</p>
+<p>[
+\lambda_\varepsilon=10~\mu{\rm m}
+]</p>
+<p>and the space-charge field varies over</p>
+<p>[
+10-30~\mu{\rm m},
+]</p>
+<p>we have a serious kinetic correction.</p>
+<p>I do <strong>not</strong> want to guess which result we will obtain. That needs to be calculated for the actual RPC mixture.</p>
+<hr>
+<h1>13. Then comes the decisive RPC experiment</h1>
+<p>Before doing fully self-consistent PIC-MCC, we can make a very clever intermediate test.</p>
+<p>Run the established Lippmann-style simulation and save</p>
+<p>[
+E(z,t).
+]</p>
+<p>Then take exactly that field history and feed it into the microscopic simulator.</p>
+<p>So we compare:</p>
+<h3>Standard calculation</h3>
+<p>[
+E(z,t)
+\rightarrow
+\alpha[E(z,t)],\eta[E(z,t)].
+]</p>
+<h3>Microscopic replay</h3>
+<p>[
+E(z,t)
+\rightarrow
+{\mathbf x_i,\mathbf p_i}
+\rightarrow
+\sigma_j(\varepsilon_i)
+\rightarrow
+R_{\rm ion}(z,t).
+]</p>
+<p>Importantly, <strong>both simulations see exactly the same field</strong>.</p>
+<p>Therefore any difference cannot be blamed on different space-charge calculations.</p>
+<p>It isolates precisely:</p>
+<p>[
+\boxed{\text{the local-field approximation}.}
+]</p>
+<p>That is a very strong numerical experiment.</p>
+<hr>
+<h1>14. And there is an extremely clean falsification observable</h1>
+<p>At some instant (t), collect electrons located where</p>
+<p>[
+E=E_* \pm \delta E.
+]</p>
+<p>Divide them according to their history.</p>
+<p>For example:</p>
+<p>[
+\mathcal A:
+\qquad
+E(t-\Delta t)&gt;E_*,
+]</p>
+<p>and</p>
+<p>[
+\mathcal B:
+\qquad
+E(t-\Delta t)&lt;E_*.
+]</p>
+<p>Then compare</p>
+<p>[
+f_A(\varepsilon)
+\quad\text{vs}\quad
+f_B(\varepsilon),
+]</p>
+<p>and especially</p>
+<p>[
+R_{{\rm ion},A}
+\quad\text{vs}\quad
+R_{{\rm ion},B}.
+]</p>
+<p>The local-field approximation predicts:</p>
+<h1>[
+\boxed{
+R_{{\rm ion},A}</h1>
+<p>R_{{\rm ion},B}
+}
+]</p>
+<p>because both populations see the same (E_*).</p>
+<p>Microscopic kinetics permits</p>
+<p>[
+\boxed{
+R_{{\rm ion},A}
+\neq
+R_{{\rm ion},B}.
+}
+]</p>
+<p>If that difference is large compared with statistical uncertainties, we have directly demonstrated <strong>kinetic memory in an RPC avalanche</strong>.</p>
+<p>I think that should be one of the central plots of the project.</p>
+<hr>
+<h2>What we can claim now, and what we cannot</h2>
+<p>There is already strong evidence that the issue is physically legitimate. Riegler, Lippmann and Veenhof explicitly showed that high-field RPC avalanche statistics violate the assumption of collision-history independence. <span class="cite"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203003371" title="Detector physics and simulation of resistive plate chambers - ScienceDirect">ScienceDirect<span class="more">+1</span></a><span class="pop"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0168900203003371">Detector physics and simulation of resistive plate chambers - ScienceDirect<small>sciencedirect.com</small></a><a href="https://cds.cern.ch/record/570462/files/ep-2002-046.pdf">paper.dvi<small>cds.cern.ch</small></a></span></span> Gonzalez-Diaz and Sharma later explicitly identified statistical-equilibrium assumptions of hydrodynamic RPC models as problematic at high fields and pointed toward microscopic tracking plus a field solver as the natural next level of description. <span class="cite"><a href="https://www.researchgate.net/publication/258309878_Challenges_for_resistive_gaseous_detectors_towards_RPC2014" title="(PDF) Challenges for resistive gaseous detectors towards RPC2014">ResearchGate</a></span> Modern non-equilibrium plasma work independently demonstrates that instantaneous local-field closures can fail when fields evolve faster than electron energy relaxation. <span class="cite"><a href="https://doi.org/10.1088/1361-6595%2Fabaa05" title="The physics of streamer discharge phenomena - IOPscience">DOI<span class="more">+1</span></a><span class="pop"><a href="https://doi.org/10.1088/1361-6595%2Fabaa05">The physics of streamer discharge phenomena - IOPscience<small>doi.org</small></a><a href="https://doi.org/10.1088/1361-6463/adc277">Are local-field and local-energy approximations appropriate for modeling nanosecond discharges? - IOPscience<small>doi.org</small></a></span></span></p>
+<p>What we <strong>cannot yet claim</strong> is that this produces a significant error in normal RPC observables. At atmospheric pressure, electron collision and energy-relaxation times can be very short. It is entirely possible that we will find</p>
+<p>[
+\tau_\varepsilon\ll\tau_E,\qquad
+\lambda_\varepsilon\ll L_E
+]</p>
+<p>through almost the entire RPC avalanche, in which case we would provide a strong microscopic justification for the conventional models.</p>
+<p>But the opposite result would be much more consequential.</p>
+<p>The scientifically clean question is therefore not initially <strong>“are existing RPC simulations incomplete?”</strong> It is:</p>
+<p>[
+\boxed{
+\textbf{Does the electron energy distribution remain in local quasi-equilibrium during the rapid space-charge-driven evolution of an RPC avalanche?}
+}
+]</p>
+<p>If the answer is no, then a large class of existing RPC space-charge simulations contains a demonstrably incomplete kinetic closure. That is a precise, falsifiable, and potentially significant question.</p>
+</div></section>
+<section class="turn user" aria-label="User"><div class="turn-label">User</div><div class="bubble"><div class="plain">What is the slow part of the computation for the microscopic case?</div></div></section>
+<section class="turn assistant" aria-label="ChatGPT"><div class="turn-label">ChatGPT</div><div class="body"><p>There are <strong>two different computational bottlenecks</strong>, and which one dominates depends on whether space charge is switched on.</p>
+<p>For the microscopic model <strong>without space charge</strong>, the expensive part is the enormous number of electron-neutral collisions that must be sampled. Garfield++ describes <code>AvalancheMicroscopic</code> exactly this way: each electron is propagated collision-to-collision, with null-collision sampling, energy-dependent collision-rate lookup, process selection, and momentum/energy updates at every collision. <span class="cite"><a href="https://garfieldpp.web.cern.ch/doxygen/UserGuide.pdf" title="Garfield++ User GuideVersion 2025.1March 2025">garfieldpp.web.cern.ch</a></span> The 2025 CUDA work calls <code>AvalancheMicroscopic</code> one of Garfield++&#39;s most demanding algorithms and finds the benefit of GPU acceleration grows strongly for high-gain avalanches. <span class="cite"><a href="https://doi.org/10.1088/1748-0221/20/12/p12019" title="Accelerating Garfield++ with CUDA - IOPscience">DOI</a></span></p>
+<p>A rough scale explains why. At atmospheric pressure,</p>
+<p>[
+N_{\rm gas}\sim 2.5\times10^{25}\ {\rm m^{-3}}.
+]</p>
+<p>For representative values</p>
+<p>[
+\sigma\sim10^{-20}\ {\rm m^2},\qquad v\sim10^6\ {\rm m/s},
+]</p>
+<p>the collision frequency is approximately</p>
+<p>[
+\nu=N\sigma v
+\sim2.5\times10^{11}\ {\rm s^{-1}},
+]</p>
+<p>corresponding to a mean free time of only</p>
+<p>[
+\tau\sim4\ {\rm ps}.
+]</p>
+<p>The exact value varies strongly with energy, gas and collision channel, but the scale illustrates the issue: an electron may undergo many tens or hundreds of collisions while crossing an RPC gap.</p>
+<p>And every ionisation creates another electron.</p>
+<p>So the cost grows approximately with the <strong>total number of electron collision events</strong>, not simply with the final number of avalanche electrons.</p>
+<p>If an avalanche reaches</p>
+<p>[
+10^6
+]</p>
+<p>electrons, it is easy to reach something like</p>
+<p>[
+10^7-10^9
+]</p>
+<p>microscopic collision operations, depending on the avalanche history.</p>
+<p>Each one requires, at minimum,</p>
+<p>[
+\varepsilon
+\rightarrow
+{\nu_i(\varepsilon)}
+\rightarrow
+\text{random collision time}
+\rightarrow
+\text{collision type}
+\rightarrow
+\text{new energy/direction}.
+]</p>
+<p>These operations are individually cheap, but there are extraordinarily many of them.</p>
+<h2>With space charge, however, there is a second potentially worse bottleneck</h2>
+<p>Every electron and ion contributes to</p>
+<p>[
+\rho(\mathbf r,t),
+]</p>
+<p>which modifies</p>
+<h1>[
+\nabla\cdot(\epsilon\nabla\phi)</h1>
+<p>-\rho
+]</p>
+<p>and therefore</p>
+<p>[
+\mathbf E=-\nabla\phi.
+]</p>
+<p>The naïve solution would be to calculate the Coulomb field at every electron due to every other charge:</p>
+<h1>[
+\mathbf E_i</h1>
+<p>\sum_{j\ne i}\mathbf E_{ij}.
+]</p>
+<p>That scales as</p>
+<p>[
+\boxed{O(N^2)}.
+]</p>
+<p>At</p>
+<p>[
+N=10^6,
+]</p>
+<p>that means of order</p>
+<p>[
+10^{12}
+]</p>
+<p>pair interactions <strong>per field update</strong>.</p>
+<p>That is essentially unusable.</p>
+<p>This is why we would use a PIC approach.</p>
+<p>Instead:</p>
+<p>[
+{\mathbf x_i,q_i}
+\rightarrow
+\rho_{\rm grid}
+\rightarrow
+\phi_{\rm grid}
+\rightarrow
+\mathbf E_{\rm grid}
+\rightarrow
+\mathbf E(\mathbf x_i).
+]</p>
+<p>The costs become roughly</p>
+<p>[
+O(N)
+]</p>
+<p>for depositing particles onto the grid,</p>
+<p>plus the Poisson solution, which can approach</p>
+<p>[
+O(M)
+]</p>
+<p>with good multigrid methods or</p>
+<p>[
+O(M\log M)
+]</p>
+<p>for suitable FFT-based geometries, where (M) is the number of mesh cells/nodes.</p>
+<p>Then another</p>
+<p>[
+O(N)
+]</p>
+<p>operation interpolates (\mathbf E) back to the electrons.</p>
+<p>This is dramatically better than (O(N^2)).</p>
+<h3>The mesh can nevertheless become expensive</h3>
+<p>The avalanche-space-charge field has structure on micrometre and sub-micrometre scales.</p>
+<p>A recent Garfield++ microscopic-space-charge implementation investigated precisely this issue and reported good field convergence at approximately <strong>20,000 nodes/cm in each direction</strong>, corresponding to a spacing of about</p>
+<p>[
+0.5~\mu{\rm m}.
+]</p>
+<p> <span class="cite"><a href="https://repository.cern/records/fpfgq-hc985" title="Space Charge Effects in Simulations of Large Avalanche Dynamics | CDS">repository.cern</a></span></p>
+<p>For an RPC gap of</p>
+<p>[
+250~\mu{\rm m},
+]</p>
+<p>that alone means roughly</p>
+<p>[
+500
+]</p>
+<p>nodes across the gap.</p>
+<p>In an axisymmetric (r-z) model, that is quite manageable.</p>
+<p>In a full 3-D domain, however, something like</p>
+<p>[
+500\times400\times400
+]</p>
+<p>would already be</p>
+<p>[
+8\times10^7
+]</p>
+<p>grid cells.</p>
+<p>So <strong>3-D Poisson resolution rapidly becomes a major memory and computation problem</strong>.</p>
+<hr>
+<h2>Therefore there are approximately four costs</h2>
+<p>For the simulator we are discussing, I would rank them as follows.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Operation</th>
+<th align="right">Scaling</th>
+<th>Importance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Microscopic collision tracking</td>
+<td align="right">(\sim O(N_{\rm collisions}))</td>
+<td>Very large</td>
+</tr>
+<tr>
+<td>Charge deposition + field interpolation</td>
+<td align="right">(O(N)) per SC update</td>
+<td>Large</td>
+</tr>
+<tr>
+<td>Poisson/space-charge solve</td>
+<td align="right">(O(M)) to (O(M\log M)) ideally</td>
+<td>Potentially very large</td>
+</tr>
+<tr>
+<td>Direct particle-particle Coulomb field</td>
+<td align="right">(O(N^2))</td>
+<td>Prohibitive</td>
+</tr>
+</tbody></table></div>
+<p>The last one should simply be avoided.</p>
+<p>RPC-specific work already emphasizes that detailed particle simulations become especially expensive once dynamic space charge is included, and this is one of the reasons parallel implementations have been developed. <span class="cite"><a href="https://indico.cern.ch/event/1123140/contributions/4994314/" title="XVI Workshop on Resistive Plate Chambers and Related Detectors (26-30 September 2022): Parallelization of Garfield++ and neBEM to simulate space charge effects in RPCs · Indico">indico.cern.ch<span class="more">+1</span></a><span class="pop"><a href="https://indico.cern.ch/event/1123140/contributions/4994314/">XVI Workshop on Resistive Plate Chambers and Related Detectors (26-30 September 2022): Parallelization of Garfield++ and neBEM to simulate space charge effects in RPCs · Indico<small>indico.cern.ch</small></a><a href="https://indico.cern.ch/event/1123140/book-of-abstracts.pdf">XVI Workshop on Resistive<small>indico.cern.ch</small></a></span></span></p>
+<h2>There is another important distinction: the field does not need updating after every collision</h2>
+<p>This could save us enormously.</p>
+<p>Microscopic collisions happen on perhaps</p>
+<p>[
+\mathrm{ps}
+]</p>
+<p>or sub-ps scales, while the total avalanche charge distribution changes on a slower collective scale.</p>
+<p>We do <strong>not</strong> necessarily need:</p>
+<p>[
+\text{collision}
+\rightarrow
+\text{Poisson solve}
+\rightarrow
+\text{collision}
+\rightarrow
+\text{Poisson solve}.
+]</p>
+<p>Instead we can have two clocks.</p>
+<p>Microscopic transport:</p>
+<p>[
+\Delta t_{\rm collision}
+\sim \mathrm{ps}
+]</p>
+<p>while the space-charge field is updated every</p>
+<p>[
+\Delta t_{\rm SC}
+]</p>
+<p>such that many electron collisions can occur between field solves:</p>
+<p>[
+\Delta t_{\rm SC}
+\gg
+\Delta t_{\rm collision}.
+]</p>
+<p>The correct (\Delta t_{\rm SC}) would have to be established by convergence tests.</p>
+<p>That separation could be critical.</p>
+<hr>
+<h1>What I expect to be the slowest part in our particular project</h1>
+<p>Initially, <strong>collision-by-collision electron tracking</strong>.</p>
+<p>For</p>
+<p>[
+1,\ 10,\ 10^2,\ 10^3
+]</p>
+<p>electrons, the field calculation is trivial compared with repeatedly processing microscopic collisions.</p>
+<p>As the avalanche approaches</p>
+<p>[
+10^5-10^7
+]</p>
+<p>charges, a properly designed PIC Poisson solver and the microscopic transport both become substantial.</p>
+<p>If we restrict ourselves initially to an <strong>axisymmetric (r,z) space-charge grid</strong>, I strongly suspect the electron collision engine will remain the principal computational load. The Poisson problem in two dimensions is comparatively cheap.</p>
+<p>That is attractive because microscopic electron trajectories are exceptionally parallel:</p>
+<pre><code class="language-text">electron 1 ── collision ── collision ── collision
+electron 2 ─ collision ─ collision ── collision
+electron 3 ─── collision ─ collision ─ collision
+...
+</code></pre>
+<p>Between global space-charge updates, electrons can essentially be evolved independently.</p>
+<p>This maps extremely naturally onto a GPU. The recent CUDA Garfield++ work demonstrates substantial acceleration of <code>AvalancheMicroscopic</code>, especially as avalanche size increases. <span class="cite"><a href="https://doi.org/10.1088/1748-0221/20/12/p12019" title="Accelerating Garfield++ with CUDA - IOPscience">DOI</a></span></p>
+<p>The global synchronization would then be:</p>
+<p>[
+\boxed{
+\begin{array}{c}
+\text{GPU microscopic transport}\
+\downarrow\
+\text{deposit charges onto grid}\
+\downarrow\
+\text{Poisson solve}\
+\downarrow\
+\text{update }E(r,z)\
+\downarrow\
+\text{GPU microscopic transport}\
+\vdots
+\end{array}}
+]</p>
+<p>That is computationally much more plausible than it might initially sound.</p>
+<p>And importantly for the scientific question we were discussing, <strong>we do not need (10^7) explicit electrons initially</strong>. To test the kinetic-memory/local-field approximation, we can first prescribe an RPC-like (E(z,t)) and microscopically transport perhaps (10^4!-!10^5) independent electrons through it. That completely removes the expensive self-consistent Poisson loop while directly testing whether</p>
+<p>[
+f(\varepsilon,t)
+\stackrel{?}{=}
+f_{\rm ss}(\varepsilon;E(t)).
+]</p>
+<p>That experiment is computationally far easier than the eventual fully self-consistent microscopic avalanche, and it tests the central physics first.</p>
+</div></section>
+<section class="turn user" aria-label="User"><div class="turn-label">User</div><div class="bubble"><div class="plain">Maybe a machine learning solver can be made which receives the positions of all the electrons and returns the field. I dont know if this is well defined and makes sense</div></div></section>
+<section class="turn assistant" aria-label="ChatGPT"><div class="turn-label">ChatGPT</div><div class="body"><p>Yes. It is well defined, and remarkably, a paper published as an arXiv preprint only a few days ago proposes almost exactly what you just described.</p>
+<p>For a fixed RPC geometry, define the instantaneous charged-particle state as</p>
+<p>[
+\mathcal P=
+{(\mathbf x_i,q_i)}_{i=1}^{N}.
+]</p>
+<p>More properly, this must contain <strong>electrons, positive ions, and any negative ions</strong>, not electrons alone. The corresponding microscopic charge distribution is</p>
+<h1>[
+\rho(\mathbf r)</h1>
+<p>\sum_i q_i\delta(\mathbf r-\mathbf x_i),
+]</p>
+<p>or, numerically, a suitably regularized particle shape rather than an ideal delta function. The field is then determined by</p>
+<h1>[
+\nabla\cdot[\epsilon(\mathbf r)\nabla\phi(\mathbf r)]</h1>
+<p>-\rho(\mathbf r),
+\qquad
+\mathbf E=-\nabla\phi ,
+]</p>
+<p>together with the RPC boundary conditions.</p>
+<p>Therefore there is a perfectly well-defined operator</p>
+<p>[
+\boxed{
+\mathcal F:
+{(\mathbf x_i,q_i)}_{i=1}^N
+\longrightarrow
+\mathbf E(\mathbf r)
+}
+]</p>
+<p>or, even more economically,</p>
+<p>[
+\boxed{
+\mathcal F:
+{(\mathbf x_i,q_i)}
+\longrightarrow
+{\mathbf E(\mathbf x_i)}
+}
+]</p>
+<p>because for microscopic tracking we primarily need the field <strong>at the particle positions</strong>.</p>
+<h2>Someone has just proposed essentially this</h2>
+<p>A preprint submitted on <strong>October 29, 2026</strong>, called <strong>NEOPIC: A Neural Operator Framework for Particle-based Kinetic Plasma Simulations</strong>, introduces a neural operator that takes the empirical distribution of particles <strong>directly</strong>, without first depositing them onto a grid, and returns the electric field at the particle positions. It is intended specifically to replace the electrostatic field solver inside kinetic particle simulations. <span class="cite"><a href="https://arxiv.org/abs/2610.40528" title="NEOPIC: A Neural Operator Framework for Particle-based Kinetic Plasma Simulations">arXiv</a></span></p>
+<p>Their structure is essentially</p>
+<p>[
+{\mathbf x_i,q_i}
+\xrightarrow{\text{neural operator}}
+{\mathbf E_i}.
+]</p>
+<p>They report an (O(N_p)) complexity with respect to particle number and test it on several 2-D and 3-D electrostatic plasma problems. Importantly, it handles a variable number of particles through the <strong>empirical particle measure</strong>, rather than concatenating particle coordinates into a fixed-size neural-network input. <span class="cite"><a href="https://arxiv.org/abs/2610.40528" title="NEOPIC: A Neural Operator Framework for Particle-based Kinetic Plasma Simulations">arXiv</a></span></p>
+<p>So your idea is not only mathematically sensible; it is essentially an active research direction <strong>right now</strong>.</p>
+<p>However, this is a very new preprint, not an established RPC technique, and the reported benchmarks are plasma test problems, not RPC avalanches.</p>
+<h2>There is an important simplification specific to our RPC</h2>
+<p>We should separate</p>
+<h1>[
+\mathbf E_{\rm total}</h1>
+<p>\mathbf E_{\rm HV}
++
+\mathbf E_{\rm SC}.
+]</p>
+<p>The externally applied RPC field</p>
+<p>[
+\mathbf E_{\rm HV}
+]</p>
+<p>does not need machine learning at all. For a fixed detector geometry and applied voltage, calculate it once with a conventional high-accuracy electrostatic solver.</p>
+<p>Then the ML model only needs to predict</p>
+<p>[
+\boxed{\mathbf E_{\rm SC}}.
+]</p>
+<p>That makes the learning problem substantially cleaner.</p>
+<p>The input is</p>
+<h2>[
+\mu(\mathbf r)=
+-e\sum_{j\in e}\delta(\mathbf r-\mathbf x_j)
++
+e\sum_{k\in +}\delta(\mathbf r-\mathbf x_k)</h2>
+<p>e\sum_{\ell\in -}\delta(\mathbf r-\mathbf x_\ell),
+]</p>
+<p>and we learn</p>
+<p>[
+\mu\longrightarrow\mathbf E_{\rm SC}.
+]</p>
+<p>The collision model then sees</p>
+<h1>[
+\boxed{
+\mathbf E_i</h1>
+<p>\mathbf E_{\rm HV}(\mathbf x_i)
++
+\mathbf E_{\rm SC}(\mathbf x_i).
+}
+]</p>
+<p>That is precisely what our microscopic tracker needs.</p>
+<hr>
+<h2>There is an interesting catch: Poisson&#39;s equation is linear</h2>
+<p>For fixed geometry and fixed permittivities,</p>
+<p>[
+\nabla\cdot(\epsilon\nabla\phi)=-\rho
+]</p>
+<p>is linear in (\rho).</p>
+<p>Consequently,</p>
+<h1>[
+\mathcal F(a\rho_1+b\rho_2)</h1>
+<p>a\mathcal F(\rho_1)
++
+b\mathcal F(\rho_2).
+]</p>
+<p>This makes me slightly cautious about immediately using a generic neural network.</p>
+<p>We would be training a nonlinear approximator to reproduce a <strong>known linear operator</strong>.</p>
+<p>In principle the exact answer can be expressed with a Green function:</p>
+<h1>[
+\phi(\mathbf r)</h1>
+<p>\int
+G(\mathbf r,\mathbf r&#39;)
+\rho(\mathbf r&#39;),d^3r&#39;,
+]</p>
+<p>so for particles,</p>
+<h1>[
+\phi(\mathbf r)</h1>
+<p>\sum_i
+q_iG(\mathbf r,\mathbf x_i).
+]</p>
+<p>And therefore</p>
+<h1>[
+\boxed{
+\mathbf E(\mathbf r)</h1>
+<p>-\sum_iq_i\nabla_{\mathbf r}
+G(\mathbf r,\mathbf x_i).
+}
+]</p>
+<p>For our fixed RPC geometry, that is extremely attractive.</p>
+<p>Instead of teaching a neural network all of electrostatics, we might calculate or learn only</p>
+<p>[
+\boxed{G(\mathbf r,\mathbf r&#39;)}
+]</p>
+<p>for the RPC geometry.</p>
+<p>Then arbitrary avalanche configurations follow automatically by superposition.</p>
+<h3>This gives us several possible algorithms</h3>
+<p>A brute-force evaluation would be</p>
+<h1>[
+E_i</h1>
+<p>\sum_{j\ne i}
+K(\mathbf x_i,\mathbf x_j)q_j
+]</p>
+<p>and cost</p>
+<p>[
+O(N^2).
+]</p>
+<p>But there are established ways to accelerate exactly this sort of summation:</p>
+<p>[
+\text{Fast Multipole Method}
+\sim O(N),
+]</p>
+<p>or approximately (O(N\log N)) depending on implementation;</p>
+<p>particle-mesh/FFT methods:</p>
+<p>[
+\sim O(N+M\log M);
+]</p>
+<p>tree methods:</p>
+<p>[
+\sim O(N\log N);
+]</p>
+<p>and now neural operators such as NEOPIC:</p>
+<p>[
+\sim O(N)
+]</p>
+<p>according to its complexity analysis. <span class="cite"><a href="https://arxiv.org/abs/2610.40528" title="NEOPIC: A Neural Operator Framework for Particle-based Kinetic Plasma Simulations">arXiv</a></span></p>
+<p>So ML has to beat <strong>very strong classical competitors</strong>, not the naïve (N^2) calculation.</p>
+<hr>
+<h1>Why raw particle positions are slightly tricky</h1>
+<p>We cannot make a conventional network with</p>
+<pre><code class="language-text">x1,y1,z1,x2,y2,z2,... → field
+</code></pre>
+<p>because during an avalanche</p>
+<p>[
+N=1\rightarrow2\rightarrow10^3\rightarrow10^6
+]</p>
+<p>and therefore the input dimension changes constantly.</p>
+<p>Also,</p>
+<p>[
+{x_1,x_2,x_3}
+]</p>
+<p>and</p>
+<p>[
+{x_3,x_1,x_2}
+]</p>
+<p>must give exactly the same result.</p>
+<p>The architecture therefore has to be <strong>permutation invariant/equivariant</strong>.</p>
+<p>Suitable families include:</p>
+<ul>
+<li>neural operators acting on particle measures;</li>
+<li>graph neural networks;</li>
+<li>set-based networks;</li>
+<li>learned Green-function/kernel methods;</li>
+<li>nonuniform Fourier neural operators.</li>
+</ul>
+<p>NEOPIC uses the neural-operator route specifically to handle this issue. <span class="cite"><a href="https://arxiv.org/abs/2610.40528" title="NEOPIC: A Neural Operator Framework for Particle-based Kinetic Plasma Simulations">arXiv</a></span></p>
+<hr>
+<h1>The self-field also has to be treated carefully</h1>
+<p>For ideal point charges,</p>
+<p>[
+|\mathbf E_i|\rightarrow\infty
+]</p>
+<p>at the location of particle (i) itself.</p>
+<p>But an electron must not exert a Coulomb force on itself.</p>
+<p>Thus when evaluating</p>
+<p>[
+\mathbf E(\mathbf x_i),
+]</p>
+<p>we require</p>
+<h1>[
+\boxed{
+\mathbf E_i</h1>
+<p>\sum_{j\ne i}
+\mathbf E_{j\rightarrow i}.
+}
+]</p>
+<p>PIC methods instead give particles a finite shape and consistently handle the corresponding self-force.</p>
+<p>A neural solver must reproduce the same convention. Otherwise it can learn a numerically pathological field near individual particles.</p>
+<p>This is not a minor detail for our case.</p>
+<hr>
+<h2>The RPC boundary conditions are actually helpful</h2>
+<p>Our geometry is much more constrained than a generic plasma simulation.</p>
+<p>We have approximately planar layers:</p>
+<pre><code class="language-text">electrode
+────────────────────────
+
+glass
+────────────────────────
+
+gas
+       e−   e−
+     e−  +   e−
+       +   +
+
+────────────────────────
+glass
+
+────────────────────────
+electrode
+</code></pre>
+<p>The geometry does not change.</p>
+<p>The dielectric constants do not change.</p>
+<p>The boundary positions do not change.</p>
+<p>Only</p>
+<p>[
+{\mathbf x_e,\mathbf x_+,\mathbf x_-}
+]</p>
+<p>change.</p>
+<p>Therefore the neural operator would not have to learn “electrostatics everywhere.” It would learn a <strong>single fixed RPC electrostatic operator</strong>.</p>
+<p>That is a much easier problem.</p>
+<hr>
+<h1>But I would not initially make ML responsible for correctness</h1>
+<p>Because the scientific purpose of our project is to test whether conventional RPC approximations fail, we should avoid introducing another uncontrolled approximation at the very beginning.</p>
+<p>For example, suppose our microscopic model predicts 10% more multiplication than the hydrodynamic calculation.</p>
+<p>We need to know whether that is due to</p>
+<p>[
+\text{kinetic memory}
+]</p>
+<p>or simply because</p>
+<p>[
+\mathbf E_{\rm ML}
+]</p>
+<p>has a 2% systematic error near the avalanche head.</p>
+<p>And because ionisation rates can depend very strongly on field, a small field error can produce a disproportionately large avalanche error.</p>
+<p>There are already PIC studies using learned Poisson solvers, but recent work also reports degradation from noisy particle charge distributions and therefore uses hybrid neural/classical methods rather than relying blindly on the neural field solution. <span class="cite"><a href="https://pst.hfcas.ac.cn/article/doi/10.1088/2058-6272/ae055d" title="Accelerated field solver for PIC/MCC simulations via physics-informed neural networks">Hfcas</a></span></p>
+<p>So for the <strong>reference simulator</strong>, I would insist on an ordinary high-accuracy solver.</p>
+<p>Then ML can be an acceleration layer.</p>
+<hr>
+<h1>A very strong architecture would therefore be</h1>
+<h3>Reference mode</h3>
+<p>[
+{\mathbf x_i,q_i}
+]</p>
+<p>[
+\downarrow
+]</p>
+<p>exact/reference charge-field algorithm</p>
+<p>[
+\downarrow
+]</p>
+<p>[
+\mathbf E_{\rm SC}^{\rm ref}.
+]</p>
+<p>Use this for validation and generating training data.</p>
+<h3>Fast mode</h3>
+<p>[
+{\mathbf x_i,q_i}
+]</p>
+<p>[
+\downarrow
+]</p>
+<p>neural operator</p>
+<p>[
+\downarrow
+]</p>
+<p>[
+\mathbf E_{\rm SC}^{\rm ML}.
+]</p>
+<p>Then continuously check</p>
+<p>[
+\frac{
+|\mathbf E_{\rm ML}-\mathbf E_{\rm ref}|
+}{
+|\mathbf E_{\rm ref}|
+}.
+]</p>
+<p>Most importantly, compare errors specifically where the electrons are located, rather than over empty space.</p>
+<hr>
+<h2>I would go one step further</h2>
+<p>Instead of training the model to predict the <strong>whole field everywhere</strong>, train it to answer exactly the question required by the collision engine:</p>
+<p>[
+\boxed{
+{(\mathbf x_j,q_j)}<em>{j=1}^N,\quad\mathbf x_i
+\rightarrow
+\mathbf E</em>{\rm SC}(\mathbf x_i).
+}
+]</p>
+<p>For all particles simultaneously:</p>
+<p>[
+\boxed{
+{(\mathbf x_j,q_j)}<em>{j=1}^N
+\rightarrow
+{\mathbf E</em>{\rm SC}(\mathbf x_i)}_{i=1}^N.
+}
+]</p>
+<p>No gigantic 3-D field array needs to exist.</p>
+<p>This is precisely the particularly interesting aspect of the very recent NEOPIC approach: it maps the empirical particle measure directly to fields at particle locations rather than requiring a mesh representation. <span class="cite"><a href="https://arxiv.org/abs/2610.40528" title="NEOPIC: A Neural Operator Framework for Particle-based Kinetic Plasma Simulations">arXiv</a></span></p>
+<h3>So your idea is more than plausible</h3>
+<p>The architecture could ultimately be</p>
+<p>[
+\boxed{
+\begin{array}{c}
+\text{electron positions + momenta}\
+\text{ion positions}\
+\downarrow\
+\textbf{neural field operator}\
+\downarrow\
+\mathbf E_{\rm SC}(\mathbf x_i)\
+\downarrow\
+\mathbf E_{\rm HV}+\mathbf E_{\rm SC}\
+\downarrow\
+\text{microscopic collision engine}\
+\sigma_j(\varepsilon_i)\
+\downarrow\
+\text{new positions/momenta/particles}\
+\downarrow\
+\textbf{neural field operator}\
+\vdots
+\end{array}}
+]</p>
+<p>There is therefore a potentially very modern computational project here: <strong>microscopic RPC transport with kinetic memory, accelerated by a particle-to-field neural operator</strong>.</p>
+<p>My main reservation is that, because the RPC electrostatic operator is fixed and linear, I would benchmark a neural operator against a <strong>precomputed Green-function/Fast-Multipole/FFT solution first</strong>. It is entirely possible that the classical structure of the RPC problem lets us calculate the field just as fast, with controlled numerical error and no training at all. If ML wins that benchmark, then it becomes genuinely compelling rather than merely fashionable.</p>
+</div></section>
+<section class="turn user" aria-label="User"><div class="turn-label">User</div><div class="bubble"><div class="plain">Please search extensively in RPC conferences , DRD1 workshops and schools about this</div></div></section>
+<section class="turn assistant" aria-label="ChatGPT"><div class="turn-label">ChatGPT</div><div class="body"><p>Yes. I searched the RPC-conference, RD51/DRD1 workshop, school, and associated simulation material specifically for microscopic transport, PIC/MCC, local-field approximations, self-consistent space charge, and machine-learning field solvers.</p>
+<p>The most important result is that I found something <strong>stronger than what I had told you earlier</strong>:</p>
+<blockquote>
+<p><strong>At RPC2024, Bošnjaković, Simonović and Dujko presented an RPC simulation that is essentially the microscopic model we have been discussing: a 2.5-D PIC/MCC calculation in which individual electron trajectories and electron-neutral collisions are treated microscopically, charges are deposited onto a 2-D axisymmetric mesh, Poisson&#39;s equation is solved self-consistently, and the result is compared directly with a fluid RPC model using the local-field approximation.</strong> <span class="cite"><a href="https://indico.cern.ch/event/1354736/contributions/contributions.pdf" title="XVII Conference on Resistive">indico.cern.ch<span class="more">+1</span></a><span class="pop"><a href="https://indico.cern.ch/event/1354736/contributions/contributions.pdf">XVII Conference on Resistive<small>indico.cern.ch</small></a><a href="https://indico.global/event/6191/sessions/9267/">XVII Conference on Resistive Plate Chambers and Related Detectors (9-13 September 2024): Physics and simulations (part I) · Indico Global<small>indico.global</small></a></span></span></p>
+</blockquote>
+<p>That substantially changes the scientific landscape.</p>
+<h2>What I found chronologically</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Date / venue</th>
+<th>Work</th>
+<th>What was actually simulated</th>
+<th>Relevance to us</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>RPC Workshop 2014</td>
+<td>Bošnjaković et al., microscopic MC RPC</td>
+<td>Individual electrons and gas collisions; 0.3-mm timing RPC</td>
+<td>Establishes genuine microscopic RPC transport long ago, but no self-consistent large-avalanche SC in that model. <span class="cite"><a href="https://indico.ipb.ac.rs/event/462/attachments/392/770/Danko_Bosnjakovic_-_Kopije_radova.pdf" title="Jinst
+
+Published by IOP Publishing for Sissa Media">ipbIndico (Indico)<span class="more">+1</span></a><span class="pop"><a href="https://indico.ipb.ac.rs/event/462/attachments/392/770/Danko_Bosnjakovic_-_Kopije_radova.pdf">Jinst
+
+Published by IOP Publishing for Sissa Media<small>indico.ipb.ac.rs</small></a><a href="https://mail.ipb.ac.rs/~sasha/pub.html">Sasa Dujko Publications<small>mail.ipb.ac.rs</small></a></span></span></td>
+</tr>
+<tr>
+<td>2014 transport studies</td>
+<td>Bošnjaković, Petrović, White, Dujko</td>
+<td>Boltzmann and microscopic MC electron swarm transport for RPC gases</td>
+<td>Detailed foundation for flux/bulk coefficients and non-conservative collisions. <span class="cite"><a href="https://researchonline.jcu.edu.au/35892/" title="Boltzmann equation and Monte Carlo studies of electron transport in resistive plate chambers">researchonline.jcu.edu.au</a></span></td>
+</tr>
+<tr>
+<td>RD51 Mini-Week 2016</td>
+<td>Dujko + Bošnjaković</td>
+<td>Dedicated talks on “kinetic and fluid description” and “microscopic and fluid modeling of RPCs”</td>
+<td>The kinetic-vs-fluid problem was already explicitly being studied in RD51. <span class="cite"><a href="https://indico.cern.ch/event/532518/sessions/195213/" title="RD51 Mini-Week (6-9 June 2016): WG4 - Modelling of Physics Processes and Software Tools · Indico">indico.cern.ch<span class="more">+1</span></a><span class="pop"><a href="https://indico.cern.ch/event/532518/sessions/195213/">RD51 Mini-Week (6-9 June 2016): WG4 - Modelling of Physics Processes and Software Tools · Indico<small>indico.cern.ch</small></a><a href="https://indico.cern.ch/event/532518/?print=1&amp;view=standard_inline_minutes">RD51 Mini-Week (6-9 June 2016) · Indico<small>indico.cern.ch</small></a></span></span></td>
+</tr>
+<tr>
+<td>J. Phys. D / RD51-era work, 2016</td>
+<td>Bošnjaković et al.</td>
+<td>Fluid RPC simulation with transport coefficients derived microscopically</td>
+<td>Explicitly states that LFA assumes electrons are in equilibrium with the local field. Also points toward higher-order models for non-local effects. <span class="cite"><a href="https://mail.ipb.ac.rs/~sasha/papers/Bosnjakovic_Dujko_16_jpd_RPC_Fluid_Models.pdf" title="https://mail.ipb.ac.rs/~sasha/papers/Bosnjakovic_Dujko_16_jpd_RPC_Fluid_Models.pdf">mail.ipb.ac.rs</a></span></td>
+</tr>
+<tr>
+<td>RPC2022</td>
+<td>Dey et al. / Garfield++ + neBEM</td>
+<td>Dynamic RPC space charge with <code>pAvalancheMC</code>, parallelized</td>
+<td>Self-consistent particle/space-charge direction, but not full collision-by-collision microscopic transport.</td>
+</tr>
+<tr>
+<td>RD51 2023</td>
+<td>Garfield++/neBEM RPC SC development</td>
+<td>Continued parallel space-charge calculations</td>
+<td>Direct predecessor of present DRD1 development.</td>
+</tr>
+<tr>
+<td>DRD1 2024 topical work</td>
+<td>Garfield++ large avalanches/space charge</td>
+<td>Riegler-Lippmann/grid approaches; neBEM developments</td>
+<td>Community focus remains efficient large-avalanche SC computation.</td>
+</tr>
+<tr>
+<td><strong>RPC2024</strong></td>
+<td><strong>Bošnjaković, Simonović, Dujko</strong></td>
+<td><strong>2.5-D PIC/MCC versus 2-D LFA fluid model, both with Poisson SC</strong></td>
+<td><strong>Directly addresses our principal question.</strong> <span class="cite"><a href="https://indico.global/event/6191/contributions/" title="XVII Conference on Resistive Plate Chambers and Related Detectors (9-13 September 2024): Contribution List · Indico Global">indico.global<span class="more">+1</span></a><span class="pop"><a href="https://indico.global/event/6191/contributions/">XVII Conference on Resistive Plate Chambers and Related Detectors (9-13 September 2024): Contribution List · Indico Global<small>indico.global</small></a><a href="https://indico.global/event/6191/timetable/?view=standard_numbered">XVII Conference on Resistive Plate Chambers and Related Detectors (9-13 September 2024) · Indico Global<small>indico.global</small></a></span></span></td>
+</tr>
+<tr>
+<td>DRD1 School 2024 / 2025 Garfield updates</td>
+<td>Garfield++ RPC avalanche grid methods</td>
+<td>Microscopic early avalanche → grid representation for large avalanche</td>
+<td>Practical production approach uses a hybrid because fully microscopic evolution is expensive.</td>
+</tr>
+<tr>
+<td>DRD1 2025</td>
+<td>Garfield++ / RCC / space-charge work</td>
+<td>Classical numerical field solvers and grid SC</td>
+<td>No neural particle-to-field solver found. <span class="cite"><a href="https://indico.cern.ch/event/1489983/timetable/?print=1&amp;view=standard" title="4th DRD1 Collaboration Meeting and Topical Workshop on Detector Manufacturing and Production (24-28 February 2025) · Indico">indico.cern.ch</a></span></td>
+</tr>
+<tr>
+<td>DRD1 Simulation School 2026</td>
+<td>Monte Carlo, FEM, Magboltz/LXCat, Garfield++</td>
+<td>Full detector simulation training</td>
+<td>Current educational baseline remains classical MC + FEM/field solvers. <span class="cite"><a href="https://indico.cern.ch/event/1606443/program" title="DRD1 Gaseous Detectors Simulation School 2026 (18-22 May 2026): Scientific Programme · Indico">indico.cern.ch</a></span></td>
+</tr>
+<tr>
+<td>DRD1 July 2026</td>
+<td>Dutta</td>
+<td><strong>Self-consistent space-charge modelling using neBEM within Garfield++</strong></td>
+<td>Very current work still attacks the field bottleneck with a classical BEM solver rather than ML. <span class="cite"><a href="https://indico.cern.ch/event/1662850/timetable/?view=nicecompact" title="8th DRD1 Collaboration Meeting (29 June 2026 - 3 July 2026) · Indico">indico.cern.ch<span class="more">+1</span></a><span class="pop"><a href="https://indico.cern.ch/event/1662850/timetable/?view=nicecompact">8th DRD1 Collaboration Meeting (29 June 2026 - 3 July 2026) · Indico<small>indico.cern.ch</small></a><a href="https://indico.cern.ch/event/1662850/contributions/">8th DRD1 Collaboration Meeting (29 June 2026 - 3 July 2026): Contribution List · Indico<small>indico.cern.ch</small></a></span></span></td>
+</tr>
+<tr>
+<td>DRD1 School 2026 ML</td>
+<td>Giannandrea</td>
+<td>Dense NN predicts RPC efficiency vs gas composition</td>
+<td>ML appears in RPC work, but <strong>not as the microscopic field solver we proposed</strong>. <span class="cite"><a href="https://indico.cern.ch/event/1606443/contributions/7084826/" title="DRD1 Gaseous Detectors Simulation School 2026 (18-22 May 2026): Predicting RPC Detector Efficiency with Eco-Friendly Gas Mixtures Using a Dense Neural Network · Indico">indico.cern.ch</a></span></td>
+</tr>
+</tbody></table></div>
+<h2>The RPC2024 calculation is the critical one</h2>
+<p>The talk is titled <strong>“Microscopic and fluid modelling of RPCs under LHC-like conditions”</strong>, by Danko Bošnjaković, Ilija Simonović and Saša Dujko.</p>
+<p>Their microscopic model is explicitly described as:</p>
+<p>[
+\boxed{\text{PIC/MCC}}
+]</p>
+<p>with electrons tracked in three dimensions.</p>
+<p>The collision probabilities are calculated from electron scattering cross sections. They use a null-collision Monte Carlo procedure, so the interaction channel is chosen according to energy-dependent cross sections. In other words, this side of their calculation is very close to what you proposed:</p>
+<p>[
+\mathbf x_i,\mathbf v_i,\varepsilon_i
+\rightarrow
+\sigma_j(\varepsilon_i)
+\rightarrow
+\text{collision}.
+]</p>
+<p>The particle charges, including electrons and positive/negative ions, are mapped onto a 2-D axisymmetric numerical grid. Then they solve Poisson&#39;s equation to obtain the instantaneous field, interpolate the field back to the particles, and continue microscopic tracking. The implementation uses AMReX and its multigrid Poisson solver. <span class="cite"><a href="https://indico.cern.ch/event/1354736/contributions/contributions.pdf" title="XVII Conference on Resistive">indico.cern.ch<span class="more">+1</span></a><span class="pop"><a href="https://indico.cern.ch/event/1354736/contributions/contributions.pdf">XVII Conference on Resistive<small>indico.cern.ch</small></a><a href="https://www.spig2024.ipb.ac.rs/Spig2024-Book-Onine.pdf">Publ. Astron. Obs. Belgrade No. 103 (2024), 37<small>spig2024.ipb.ac.rs</small></a></span></span></p>
+<p>So this is essentially</p>
+<p>[
+\boxed{
+\text{microscopic MCC}
++
+\text{PIC charge deposition}
++
+\text{self-consistent Poisson}
+}
+]</p>
+<p>for an RPC.</p>
+<p>That is exactly the class of calculation we were contemplating.</p>
+<p>There is one important computational qualification: they use <strong>particle rescaling / superparticles</strong> to control the explosion in particle number. Therefore, at very large avalanche size, they are not necessarily maintaining one computational object for every physical electron. But the dynamics of the computational particles remain microscopic collision-based rather than replacing them completely with (\alpha(E)).</p>
+<hr>
+<h1>And they compare it directly with the approximation we want to test</h1>
+<p>Their second code is a fluid model:</p>
+<h1>[
+\frac{\partial n_e}{\partial t}
++
+\nabla\cdot
+\left(
+n_e\mathbf W-D\nabla n_e
+\right)</h1>
+<p>n_e(\alpha-\eta)|\mathbf W|,
+]</p>
+<p>with corresponding ion equations and Poisson&#39;s equation.</p>
+<p>And the slides explicitly state:</p>
+<blockquote>
+<p><strong>local field approximation is assumed</strong></p>
+</blockquote>
+<p>meaning</p>
+<p>[
+\mathbf W=\mathbf W(E),\qquad
+D=D(E),\qquad
+\alpha=\alpha(E),\qquad
+\eta=\eta(E).
+]</p>
+<p> <span class="cite"><a href="https://indico.global/event/6191/contributions/51195/attachments/25783/44497/D%20Bosnjakovic%20RPC%202024.pdf" title="Modelovanje gasnih detektora čestica visokih energija primenom tehnike elektronskih rojeva">indico.global</a></span></p>
+<p>This is therefore a remarkably clean comparison:</p>
+<p>[
+\boxed{
+\begin{array}{ccc}
+\text{PIC/MCC} &amp;&amp; \text{Fluid/LFA}\[2mm]
+\varepsilon_i(t) &amp;&amp; \alpha(E),\eta(E),W(E),D(E)\
+\sigma_j(\varepsilon_i) &amp;&amp; \text{swarm coefficients}\
+\text{collision history retained} &amp;&amp; \text{local equilibrium assumed}\
+\text{Poisson SC} &amp;&amp; \text{Poisson SC}
+\end{array}}
+]</p>
+<p>This is much closer to the experiment we wanted than I initially realized.</p>
+<hr>
+<h1>What does their comparison show?</h1>
+<p>This is where the result becomes particularly interesting.</p>
+<p>Their RPC2024 plots show PIC/MCC, fluid with flux coefficients, and fluid with bulk coefficients evolving under the same kind of RPC conditions. The induced-current curves and avalanche development are <strong>of the same overall magnitude and shape</strong> rather than diverging catastrophically. Around the maximum of the pulse, the plotted fluid and PIC/MCC currents differ at roughly the tens-of-percent level rather than by orders of magnitude. One shown comparison has peak currents around approximately (3.5) mA for PIC/MCC, (4.1) mA for one fluid formulation and (3.4) mA for the other. <span class="cite"><a href="https://indico.global/event/6191/contributions/51195/attachments/25783/44497/D%20Bosnjakovic%20RPC%202024.pdf" title="Modelovanje gasnih detektora čestica visokih energija primenom tehnike elektronskih rojeva">indico.global</a></span></p>
+<p>This is scientifically important for our hypothesis.</p>
+<p>It suggests that, at least for the specific RPC conditions investigated,</p>
+<p>[
+\boxed{\text{LFA is not catastrophically wrong.}}
+]</p>
+<p>In fact, it appears to reproduce a surprisingly large amount of the fully kinetic avalanche behaviour.</p>
+<p>But it does <strong>not</strong> demonstrate that kinetic memory is negligible.</p>
+<p>There are visible differences, and the answer depends materially on which macroscopic transport coefficients are used.</p>
+<p>That connects directly to work this group had already done a decade earlier.</p>
+<hr>
+<h1>A subtle point I had underestimated: flux versus bulk transport</h1>
+<p>Their 2016 work is very relevant.</p>
+<p>They explicitly warn that there are two different sets of swarm transport quantities:</p>
+<p>[
+\text{flux coefficients}
+]</p>
+<p>and</p>
+<p>[
+\text{bulk coefficients}.
+]</p>
+<p>In gases with ionisation and attachment, these need not coincide because creation/destruction of particles alters the motion of the swarm centre of mass.</p>
+<p>At typical RPC fields of roughly (200{-}400) Td, they reported differences of about (5{-}15%) in some transport quantities. <span class="cite"><a href="https://mail.ipb.ac.rs/~sasha/papers/Bosnjakovic_Dujko_16_jpd_RPC_Fluid_Models.pdf" title="https://mail.ipb.ac.rs/~sasha/papers/Bosnjakovic_Dujko_16_jpd_RPC_Fluid_Models.pdf">mail.ipb.ac.rs</a></span></p>
+<p>This matters because some apparent disagreement between microscopic and fluid simulations need not be caused by the kinetic-memory effect we identified. It may come from using the wrong macroscopic closure coefficients.</p>
+<p>Their paper says explicitly:</p>
+<p>[
+\text{LFA assumes electrons are in equilibrium with the local electric field}
+]</p>
+<p>and hence the transport coefficients are functions only of the local field. <span class="cite"><a href="https://mail.ipb.ac.rs/~sasha/papers/Bosnjakovic_Dujko_16_jpd_RPC_Fluid_Models.pdf" title="https://mail.ipb.ac.rs/~sasha/papers/Bosnjakovic_Dujko_16_jpd_RPC_Fluid_Models.pdf">mail.ipb.ac.rs</a></span></p>
+<p>Even more interestingly, immediately afterward they discuss higher-order fluid models, including a local-mean-energy approach and models developed for <strong>non-local effects in streamer dynamics</strong>, and state that application of higher-order fluid models to RPCs was an intended direction. <span class="cite"><a href="https://mail.ipb.ac.rs/~sasha/papers/Bosnjakovic_Dujko_16_jpd_RPC_Fluid_Models.pdf" title="https://mail.ipb.ac.rs/~sasha/papers/Bosnjakovic_Dujko_16_jpd_RPC_Fluid_Models.pdf">mail.ipb.ac.rs</a></span></p>
+<p>So the exact conceptual weakness we identified was already understood by the Belgrade transport group.</p>
+<hr>
+<h1>The historical path is clearer now</h1>
+<p>There is a continuous research line here.</p>
+<p>In 2014 they published a genuinely microscopic RPC Monte Carlo model in which <strong>individual electrons and their collisions with gas molecules are followed</strong>. It was applied to a 0.3-mm timing RPC and used to calculate timing resolution, efficiency, and avalanche fluctuations. <span class="cite"><a href="https://indico.ipb.ac.rs/event/462/attachments/392/770/Danko_Bosnjakovic_-_Kopije_radova.pdf" title="Jinst
+
+Published by IOP Publishing for Sissa Media">ipbIndico (Indico)</a></span></p>
+<p>Also in 2014 they performed detailed Boltzmann/Monte Carlo studies of RPC electron transport, explicitly investigating non-conservative ionisation/attachment effects and spatially resolved swarm properties. <span class="cite"><a href="https://researchonline.jcu.edu.au/35892/" title="Boltzmann equation and Monte Carlo studies of electron transport in resistive plate chambers">researchonline.jcu.edu.au</a></span></p>
+<p>At the June 2016 RD51 Mini-Week, the programme put two talks consecutively:</p>
+<p><strong>Saša Dujko:</strong> <em>Kinetic and fluid description of charged particle swarms and its application in modeling of gaseous detectors</em></p>
+<p>followed by</p>
+<p><strong>Danko Bošnjaković:</strong> <em>Microscopic and fluid modeling of resistive plate chambers</em>. <span class="cite"><a href="https://indico.cern.ch/event/532518/sessions/195213/" title="RD51 Mini-Week (6-9 June 2016): WG4 - Modelling of Physics Processes and Software Tools · Indico">indico.cern.ch</a></span></p>
+<p>Then, by RPC2024, they had added self-consistent PIC space charge to the microscopic model and put it head-to-head with the fluid model.</p>
+<p>This is almost exactly the trajectory of the research project we were independently constructing in this discussion.</p>
+<hr>
+<h1>What has <em>not</em> been done, as far as I can find</h1>
+<p>This is where I think there is still a valuable research question.</p>
+<p>I have not found in the RPC/RD51/DRD1 material a dedicated experiment that asks:</p>
+<p>[
+\boxed{
+E(t)=E_*
+\quad\text{but}\quad
+f_e(\varepsilon,t)
+\stackrel{?}{=}
+f_{\rm ss}(\varepsilon;E_*)
+}
+]</p>
+<p>during an actual space-charge-saturated avalanche.</p>
+<p>In particular, I did not find an RPC study plotting something like</p>
+<p>[
+f_e(\varepsilon\mid E=E_*,\text{previously high field})
+]</p>
+<p>against</p>
+<p>[
+f_e(\varepsilon\mid E=E_*,\text{previously low field}),
+]</p>
+<p>or measuring</p>
+<h2>[
+R_{\rm ion}^{\rm microscopic}(t)</h2>
+<p>R_{\rm ion}^{\rm LFA}[E(t)]
+]</p>
+<p>as the space-charge field changes.</p>
+<p>That is a <strong>much more surgical test</strong> than simply comparing total avalanche sizes or induced currents.</p>
+<p>The RPC2024 comparison tells us:</p>
+<p>[
+\text{PIC/MCC output}
+\approx
+\text{fluid output}
+]</p>
+<p>to a certain level.</p>
+<p>It does not tell us <strong>why</strong>, nor whether local kinetic errors cancel when integrated over the avalanche.</p>
+<p>That distinction remains important.</p>
+<p>For example, the fluid model could overestimate ionisation at the high-field avalanche head while underestimating it after electrons enter a field-depleted region. Total charge could remain similar while the local physics differs.</p>
+<p>So our proposed test remains meaningful.</p>
+<hr>
+<h1>The RPC2024 calculation also answers our computational question</h1>
+<p>Their architecture is essentially what I suggested before:</p>
+<p>[
+\text{microscopic particles}
+\rightarrow
+\text{charge deposition}
+\rightarrow
+\text{Poisson}
+\rightarrow
+\text{field interpolation}
+\rightarrow
+\text{microscopic particles}.
+]</p>
+<p>They implement it with <strong>AMReX</strong>, a high-performance C++ framework supporting parallelism and adaptive-mesh infrastructure. The associated PIC/MCC work uses a multigrid Poisson solver. <span class="cite"><a href="https://indico.cern.ch/event/1354736/contributions/contributions.pdf" title="XVII Conference on Resistive">indico.cern.ch<span class="more">+1</span></a><span class="pop"><a href="https://indico.cern.ch/event/1354736/contributions/contributions.pdf">XVII Conference on Resistive<small>indico.cern.ch</small></a><a href="https://www.spig2024.ipb.ac.rs/Spig2024-Book-Onine.pdf">Publ. Astron. Obs. Belgrade No. 103 (2024), 37<small>spig2024.ipb.ac.rs</small></a></span></span></p>
+<p>This means we should study their implementation very carefully before writing a solver from scratch.</p>
+<p>There is also now broader work involving Saša Dujko on massively GPU-parallel 3-D PIC/MCC streamer simulations. A 2026 implementation reports scaling PIC/MCC to hundreds of GPUs and explicitly targets the enormous particle-count problem. It is not an RPC-specific paper, but the numerical methodology is extremely relevant. <span class="cite"><a href="https://www.sciencedirect.com/science/article/pii/S001046552600384X" title="GPU-accelerated 3D avalanche and streamer PIC-MCC simulations using pre-exascale supercomputers - ScienceDirect">ScienceDirect</a></span></p>
+<hr>
+<h1>What DRD1 is doing about the field solver</h1>
+<p>Here I found an interesting contrast with your machine-learning idea.</p>
+<p>At the <strong>8th DRD1 Collaboration Meeting, July 1, 2026</strong>, WG4 had a dedicated presentation:</p>
+<p><strong>“Self-Consistent Space-Charge Modeling for Avalanche Simulation Using neBEM within Garfield++”</strong>, Shubhabrata Dutta. <span class="cite"><a href="https://indico.cern.ch/event/1662850/timetable/?view=nicecompact" title="8th DRD1 Collaboration Meeting (29 June 2026 - 3 July 2026) · Indico">indico.cern.ch<span class="more">+1</span></a><span class="pop"><a href="https://indico.cern.ch/event/1662850/timetable/?view=nicecompact">8th DRD1 Collaboration Meeting (29 June 2026 - 3 July 2026) · Indico<small>indico.cern.ch</small></a><a href="https://indico.cern.ch/event/1662850/contributions/">8th DRD1 Collaboration Meeting (29 June 2026 - 3 July 2026): Contribution List · Indico<small>indico.cern.ch</small></a></span></span></p>
+<p>At the 2025 DRD1 meetings, there were already presentations on making neBEM computationally efficient and incorporating dynamic space-charge fields into Garfield++. <span class="cite"><a href="https://indico.cern.ch/event/1543925/timetable/?print=1&amp;view=standard_numbered_inline_minutes" title="5th DRD1 Collaboration Meeting and Topical Workshop Towards Sustainable Gas Mixtures for Future Detectors (16-20 June 2025) · Indico">indico.cern.ch</a></span></p>
+<p>So the DRD1 community is very actively attacking exactly</p>
+<p>[
+\rho(\mathbf r,t)
+\longrightarrow
+\mathbf E(\mathbf r,t),
+]</p>
+<p>but the approach I found in RPC/DRD1 material is currently classical:</p>
+<p>[
+\text{multigrid},
+\quad
+\text{FEM},
+\quad
+\text{BEM/neBEM},
+\quad
+\text{semi-analytical methods},
+\quad
+\text{GPU parallelization}.
+]</p>
+<p>I did <strong>not</strong> find an RPC/DRD1 presentation using a neural operator to map particle positions directly to the self-consistent electric field.</p>
+<p>That makes your ML idea less redundant than I initially expected.</p>
+<hr>
+<h1>There is ML in DRD1, but for other problems</h1>
+<p>For example, at the <strong>2026 DRD1 Gaseous Detector Simulation School</strong>, Giulia Giannandrea presented a dense neural network to predict RPC efficiency curves as functions of eco-gas composition. <span class="cite"><a href="https://indico.cern.ch/event/1606443/contributions/7084826/" title="DRD1 Gaseous Detectors Simulation School 2026 (18-22 May 2026): Predicting RPC Detector Efficiency with Eco-Friendly Gas Mixtures Using a Dense Neural Network · Indico">indico.cern.ch</a></span></p>
+<p>At DRD1 2025 there was also CNN work for TPC denoising and track recognition. <span class="cite"><a href="https://indico.cern.ch/event/1489983/timetable/?print=1&amp;view=standard" title="4th DRD1 Collaboration Meeting and Topical Workshop on Detector Manufacturing and Production (24-28 February 2025) · Indico">indico.cern.ch</a></span></p>
+<p>But I found nothing in these RPC/DRD1 venues equivalent to</p>
+<p>[
+{(\mathbf x_i,q_i)}
+\overset{\rm NN}{\longrightarrow}
+{\mathbf E(\mathbf x_i)}.
+]</p>
+<p>So a learned electrostatic operator appears, on the basis of this search, to be outside the current mainstream RPC simulation programme.</p>
+<p>That does <strong>not</strong> automatically make ML preferable. The electrostatic mapping is linear and has very strong exact classical structure, so multigrid/FMM/BEM may remain the better solution.</p>
+<hr>
+<h1>The schools are also revealing</h1>
+<p>The <strong>DRD1 Gaseous Detector Simulation School 2026</strong> explicitly organizes the simulation chain around:</p>
+<p>[
+\text{Monte Carlo physics}
+]</p>
+<p>[
+\text{FEM electric-field calculation}
+]</p>
+<p>[
+\text{Magboltz/LXCat electron transport}
+]</p>
+<p>[
+\text{signal induction}
+]</p>
+<p>[
+\text{Garfield++ full detector simulation}.
+]</p>
+<p> <span class="cite"><a href="https://indico.cern.ch/event/1606443/program" title="DRD1 Gaseous Detectors Simulation School 2026 (18-22 May 2026): Scientific Programme · Indico">indico.cern.ch</a></span></p>
+<p>That is useful evidence for what the community regards as the current standard methodology.</p>
+<p>There is no neural Poisson component in that curriculum.</p>
+<hr>
+<h1>My revised assessment of our proposed research</h1>
+<p>The search changes my view in an important way.</p>
+<p>I would <strong>not</strong> frame the project as:</p>
+<blockquote>
+<p>Nobody has ever simulated an RPC avalanche microscopically with self-consistent space charge.</p>
+</blockquote>
+<p>That would be false. RPC2024 demonstrates that it has been done. <span class="cite"><a href="https://indico.cern.ch/event/1354736/contributions/contributions.pdf" title="XVII Conference on Resistive">indico.cern.ch</a></span></p>
+<p>Nor should we initially frame it as:</p>
+<blockquote>
+<p>Existing fluid RPC models are probably invalid because of kinetic memory.</p>
+</blockquote>
+<p>The RPC2024 comparison provides evidence against such a strong statement. Under at least one set of relevant conditions, PIC/MCC and LFA fluid evolution are fairly close.</p>
+<p>Instead, I think the genuinely unresolved question is more precise:</p>
+<p>[
+\boxed{
+\begin{gathered}
+\textbf{During the strongly space-charge-distorted phase of an RPC avalanche,}\
+\textbf{how far does the instantaneous electron energy distribution depart}\
+\textbf{from the stationary swarm distribution associated with the local field,}\
+\textbf{and what observable errors does that produce in the LFA closure?}
+\end{gathered}}
+]</p>
+<p>That means examining directly</p>
+<p>[
+f(\varepsilon,\mathbf r,t)
+]</p>
+<p>rather than just</p>
+<p>[
+N_e(t)
+]</p>
+<p>or</p>
+<p>[
+I(t).
+]</p>
+<p>Specifically, the cleanest new diagnostic remains the one we discussed:</p>
+<p>[
+E_A(t)=E_B(t)
+]</p>
+<p>but</p>
+<p>[
+E_A(t-\Delta t)\neq E_B(t-\Delta t),
+]</p>
+<p>followed by testing whether</p>
+<p>[
+f_A(\varepsilon)\neq f_B(\varepsilon)
+]</p>
+<p>and consequently</p>
+<p>[
+R_{{\rm ion},A}\neq R_{{\rm ion},B}.
+]</p>
+<p><strong>I have not found that test in the RPC, RD51 or DRD1 material I searched.</strong></p>
+<p>That is where I currently see the strongest original physics question.</p>
+<p>And computationally, before considering a neural field solver, I would now inspect the <strong>Bošnjaković/Simonović/Dujko AMReX PIC/MCC implementation in detail</strong>. It is extremely close to the simulator you described, and reproducing one of their RPC2024 PIC/MCC-vs-fluid cases would give us an exceptionally strong starting benchmark.</p>
+</div></section>
+<footer>Exported with ChatGPT Markdown Export.</footer>
+</main>
+</body>
+</html>

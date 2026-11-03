@@ -1,0 +1,45 @@
+{
+  "schema_version": 4,
+  "exported_at": "2026-11-03T09:53:16.969Z",
+  "conversation_count": 1,
+  "embedded_markdown": false,
+  "capabilities": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T09:53:15.150Z"
+    },
+    "conversation_api": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T09:53:16.969Z"
+    }
+  },
+  "files": [
+    {
+      "path": "2026-11-02_assemble-rpc-simulator.md",
+      "size": 107983,
+      "sha256": "c150bbe725544fbedb67c7d386f1e1b904e6d15aa14d48c5ccd514996f23dc03"
+    },
+    {
+      "path": "2026-11-02_assemble-rpc-simulator.html",
+      "size": 141344,
+      "sha256": "5ab1d9ef86abf045c2bd507a3cf6d538804f220db6bdf79f330ff0162049d3c0"
+    },
+    {
+      "path": "2026-11-02_assemble-rpc-simulator.json",
+      "size": 2984382,
+      "sha256": "f816aa542d7c9bf1514527708d058e1badbcf971301e28e0e0c4d57e7d90344f"
+    },
+    {
+      "path": "2026-11-02_assemble-rpc-simulator.metadata.json",
+      "size": 777,
+      "sha256": "c1dc09c665b3fa4b922f3fc2c48951d20ab3b0ef9c84702e59d8a5acfa7d11b3"
+    },
+    {
+      "path": "_capabilities.json",
+      "size": 236,
+      "sha256": "7a4e6464d4f4a06df5cc14b452315018db42c1ede32444b88423959f74ef0c1a"
+    }
+  ]
+}
