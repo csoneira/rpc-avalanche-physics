@@ -1,0 +1,7 @@
+field_kV_per_mm,charge_pC,figure,observable,setup,digitization_note,model_Qind_pC,model_over_data
+9.663739910114892,0.4692674568737763,6a,Qind,one electron at cathode; average avalanche,sampled from plotted curve; not independent MC points,0.07706919156839523,0.1642329772488897
+9.994945882883083,0.604686564333,6a,Qind,one electron at cathode; average avalanche,sampled from plotted curve; not independent MC points,0.14622373946928766,0.2418174110261237
+10.329306198249068,0.7558467398630294,6a,Qind,one electron at cathode; average avalanche,sampled from plotted curve; not independent MC points,0.23702811605409907,0.3135928271610354
+10.663666513615052,0.9273888796537404,6a,Qind,one electron at cathode; average avalanche,sampled from plotted curve; not independent MC points,0.34248403574201264,0.36929926943903624
+10.998026828981036,1.1039461583624188,6a,Qind,one electron at cathode; average avalanche,sampled from plotted curve; not independent MC points,0.45848939269703354,0.4153186178727697
+11.326078459151434,1.272160000520175,6a,Qind,one electron at cathode; average avalanche,sampled from plotted curve; not independent MC points,0.5796710151181159,0.45565889108374225

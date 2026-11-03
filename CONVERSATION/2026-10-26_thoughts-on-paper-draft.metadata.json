@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "conversation_id": "6adf16c3-e0a0-83ed-90de-b682d3812430",
+  "title": "Thoughts on Paper Draft",
+  "created_at": 1793005252.221994,
+  "updated_at": 1793629106.645788,
+  "exported_at": "2026-11-03T07:12:36.382Z",
+  "message_count": 391,
+  "branch": "current",
+  "branch_count": 1,
+  "project_id": null,
+  "project_title": null,
+  "archived": false,
+  "shared": false,
+  "share_id": null,
+  "workspace_id": "cc01791d-0189-4066-b763-d27549b87383",
+  "export_formats": {
+    "markdown": true,
+    "html": true,
+    "embedded_markdown": false,
+    "raw_json": true,
+    "thinking_summaries": false
+  },
+  "capability_snapshot": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T06:51:14.981Z"
+    },
+    "file_asset_download": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T07:12:34.628Z"
+    },
+    "sandbox_download": {
+      "status": "available",
+      "detail": "/backend-api/conversation/<id>/interpreter/download",
+      "checked_at": "2026-11-03T07:12:32.763Z"
+    }
+  }
+}

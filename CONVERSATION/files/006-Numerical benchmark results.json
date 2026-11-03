@@ -1,0 +1,203 @@
+{
+  "benchmark_definition": {
+    "A_alpha_star_g": 14.0,
+    "G0": 1202604.2841647768,
+    "nu_r_lambda_g": 2.9411764705882355,
+    "zero_charge_probability_exp_minus_nu": 0.05280357033430051,
+    "Townsend_relative_variance": 4.7601029119230125,
+    "note": "A=14 is a benchmark choice. nu=A/4.76 is chosen so the Townsend relative variance matches the 4.76 value quoted in the draft."
+  },
+  "benchmarks": {
+    "0.1": {
+      "Model1": {
+        "mean_over_townsend": 0.9999996973474354,
+        "relative_variance": 4.760069854350712,
+        "skewness": 4.363227773328045
+      },
+      "B=1": {
+        "mean_over_townsend": 0.9574160675114688,
+        "relative_variance": 4.411328997782517,
+        "skewness": 3.940839978889978
+      },
+      "B=2": {
+        "mean_over_townsend": 0.9969017464091176,
+        "relative_variance": 4.70542569442245,
+        "skewness": 4.2607486217654715
+      },
+      "B=4": {
+        "mean_over_townsend": 0.9998878630520914,
+        "relative_variance": 4.756071816836817,
+        "skewness": 4.35070885460662
+      },
+      "B=8": {
+        "mean_over_townsend": 0.9999957749682987,
+        "relative_variance": 4.759822748415223,
+        "skewness": 4.362031428905155
+      },
+      "B=16": {
+        "mean_over_townsend": 0.9999994205646267,
+        "relative_variance": 4.760048134399272,
+        "skewness": 4.363106549625897
+      }
+    },
+    "1.0": {
+      "Model1": {
+        "mean_over_townsend": 0.949348703716886,
+        "relative_variance": 3.9639564406488086,
+        "skewness": 3.1997157775337417
+      },
+      "B=1": {
+        "mean_over_townsend": 0.7736757653705771,
+        "relative_variance": 3.44951167505262,
+        "skewness": 3.0566192083560515
+      },
+      "B=2": {
+        "mean_over_townsend": 0.899576003430348,
+        "relative_variance": 3.8017346809007986,
+        "skewness": 3.2253719225034123
+      },
+      "B=4": {
+        "mean_over_townsend": 0.9427592972299366,
+        "relative_variance": 3.9940686368320204,
+        "skewness": 3.3147455306585627
+      },
+      "B=8": {
+        "mean_over_townsend": 0.9545790587143008,
+        "relative_variance": 4.0541906635317,
+        "skewness": 3.3278401542251705
+      },
+      "B=16": {
+        "mean_over_townsend": 0.9562295490634863,
+        "relative_variance": 4.050848586940795,
+        "skewness": 3.3034052121470716
+      }
+    },
+    "10.0": {
+      "Model1": {
+        "mean_over_townsend": 0.49865599275764155,
+        "relative_variance": 2.041154748398086,
+        "skewness": 1.8221580194154305
+      },
+      "B=1": {
+        "mean_over_townsend": 0.42862243192808575,
+        "relative_variance": 2.354812313068495,
+        "skewness": 2.2427709334124497
+      },
+      "B=2": {
+        "mean_over_townsend": 0.5170131251845549,
+        "relative_variance": 2.328186185330398,
+        "skewness": 2.130176833479895
+      },
+      "B=4": {
+        "mean_over_townsend": 0.5431120127246315,
+        "relative_variance": 2.2662315492749463,
+        "skewness": 2.0284579014757638
+      },
+      "B=8": {
+        "mean_over_townsend": 0.5401046756990284,
+        "relative_variance": 2.198262208603073,
+        "skewness": 1.9521077366269695
+      },
+      "B=16": {
+        "mean_over_townsend": 0.5291357192627585,
+        "relative_variance": 2.1425988362825694,
+        "skewness": 1.9007316121866527
+      }
+    },
+    "100.0": {
+      "Model1": {
+        "mean_over_townsend": 0.1395589142795511,
+        "relative_variance": 1.222103369286279,
+        "skewness": 1.31888122678412
+      },
+      "B=1": {
+        "mean_over_townsend": 0.15892652085314055,
+        "relative_variance": 1.6318075237797984,
+        "skewness": 1.7378202688742908
+      },
+      "B=2": {
+        "mean_over_townsend": 0.17742753678458292,
+        "relative_variance": 1.4893805378076255,
+        "skewness": 1.575426919028201
+      },
+      "B=4": {
+        "mean_over_townsend": 0.17403540441696252,
+        "relative_variance": 1.3877209287100472,
+        "skewness": 1.4686236602203255
+      },
+      "B=8": {
+        "mean_over_townsend": 0.16448386502829732,
+        "relative_variance": 1.3216396664629269,
+        "skewness": 1.4044051118186176
+      },
+      "B=16": {
+        "mean_over_townsend": 0.1557736749145739,
+        "relative_variance": 1.2806058683186958,
+        "skewness": 1.3671379261961072
+      }
+    }
+  },
+  "representative_gamma_test": {
+    "chi": 100.0,
+    "B": 4,
+    "stats": {
+      "single_m1": 14949.508029794453,
+      "single_m2": 912172599.8709201,
+      "single_m3": 69388355687993.9,
+      "mean": 43969.14126410134,
+      "variance": 2682860587.8556476,
+      "relative_variance": 1.3877209287100472,
+      "skewness": 1.4686236602203255
+    },
+    "fits": {
+      "1": {
+        "weights": [
+          1.0
+        ],
+        "shapes": [
+          0.3085924318326364
+        ],
+        "scaled_rates": [
+          0.17330184498142176
+        ],
+        "max_abs_transform_error": 0.04154232065721719,
+        "rms_abs_transform_error": 0.019195610624805754
+      },
+      "2": {
+        "weights": [
+          0.32443972260476533,
+          0.6755602773952346
+        ],
+        "shapes": [
+          0.31594645061218835,
+          1.507425133594858
+        ],
+        "scaled_rates": [
+          8.22200565166774,
+          0.9552964389277532
+        ],
+        "max_abs_transform_error": 0.0017329692319916212,
+        "rms_abs_transform_error": 0.0008512633005262786
+      },
+      "3": {
+        "weights": [
+          0.0353906881438266,
+          0.5494924155682791,
+          0.41511689628789433
+        ],
+        "shapes": [
+          0.4958168665087119,
+          2.5108649343765235,
+          0.3274300032138003
+        ],
+        "scaled_rates": [
+          228.36162732836283,
+          1.3929302022683137,
+          2.036501465079021
+        ],
+        "max_abs_transform_error": 0.0001585163846840043,
+        "rms_abs_transform_error": 7.071744598637624e-05
+      }
+    }
+  }
+}

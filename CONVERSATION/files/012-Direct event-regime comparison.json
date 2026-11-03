@@ -1,0 +1,26 @@
+{
+  "Townsend-only": {
+    "gamma_component": 1,
+    "KS_distance": 0.5071923032653237,
+    "physical_weight": 0.34933054790618173,
+    "gamma_weight": 0.03524178866246382,
+    "physical_mean": 0.03922330834626042,
+    "gamma_mean": 0.002139290803795649
+  },
+  "Transition-reaching": {
+    "gamma_component": 2,
+    "KS_distance": 0.733768012117535,
+    "physical_weight": 0.3823104274153557,
+    "gamma_weight": 0.41230803041782876,
+    "physical_mean": 0.9155387022217895,
+    "gamma_mean": 0.15683316507214706
+  },
+  "Deep-space-charge-reaching": {
+    "gamma_component": 3,
+    "KS_distance": 0.4093896876463999,
+    "physical_weight": 0.26835902467846257,
+    "gamma_weight": 0.5524501809197075,
+    "physical_mean": 2.586419601340684,
+    "gamma_mean": 1.7974005393301253
+  }
+}

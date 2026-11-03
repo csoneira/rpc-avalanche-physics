@@ -1,0 +1,75 @@
+---
+geometry: margin=2.2cm
+fontsize: 11pt
+papersize: a4
+header-includes:
+  - |
+    \usepackage{microtype}
+  - |
+    \usepackage{parskip}
+  - |
+    \setlength{\parindent}{0pt}
+  - |
+    \usepackage{enumitem}
+    \setlist[itemize]{leftmargin=*,itemsep=0.65em,topsep=0.65em}
+---
+
+Indeed, the general philosophy of the work is clear from reading your drafts. There is a gap now in the understanding of the problem due to the "black-boxyness" of the Monte-Carlo, especially the well known HEED & Magboltz & Garfield++, which is not only opaque physically, but also heavily convoluted and codependent on so many variables and ancillary calculations...
+
+Let alone the fact that maybe an overly complicated Monte-Carlo like this might not even be physically precise... then it's not only a black box, but a not very useful one.
+
+The programme you propose is clear: I see why there is a need to understand/discover the most relevant dimensions of the parameter space with the objective of establishing a good formula with reasonable complexity from which the charge spectrum could be obtained.
+
+So, if I understood correctly, your custom Monte-Carlo is fundamented on the analytical formulas and is used to test the approximations taken and also the randomization of the variables as it's done in Paper 2, if I'm not mistaken. It's not a computationally heavy simulation with the intention of obtaining the avalanche development from first principles that could "inspire" new $\alpha(N,\ldots)$ expressions, but actually a simulation to check the internal consistency of the derivations and approximations done.
+
+Then Paper 1 would compare the model conclusions for observables, for example the induced charge, with real experimental data?
+
+I was tempted to think that, if a complex Monte-Carlo such as Lippmann-Riegler can explain the average of the experimental induced charge, let's say, and the simplified model predicts $N(z,z_0)$, it's not only necessary that the $Q_{\rm ind}$ (integrated) coincides, but also that, within a regime of pure deterministic space charge propagation (large enough avalanche + far from the electrodes) the $N(z,z_0)$ curve should be described as well. So I could see the interest of adding to Paper 1 also a comparison of this kind with a more elaborate simulation, just to not suffer from the $Q_{\rm ind}$ integral degeneracy for different $N(z)$ stories.
+
+I made a silly calculation with a toy, static avalanche: a cone which has negative charge on the base and positive charge in the upper part, being the total charge zero, represents far from the electrodes the same relative perturbation on the electric field in the gap no matter its position, but dependent on the nominal electric field. In other words, the value of the field changes the definition of what is a "large avalanche". This gave me the idea to use not only $N_s$, but also the nominal field, relative to a reference point, as a variable that could help explain evolution.
+
+So I digitized some $N(z)$ curves shown by Lippmann and Riegler for the avalanche evolution one electron in the cathode and I calculated from $N(t)$ an approximation of $N(z)$, and from $N(z)$ the
+
+$$
+\frac{1}{N}\frac{dN}{dz},
+$$
+
+which is exactly the $\alpha_{\rm eff}(N)$ as the models formulate it.There it can be seen that, under a reduced variable which is
+
+$$
+\left(\frac{N}{N_s}\right)\left(\frac{E}{E_{\rm ref}}\right)^p,
+$$
+
+the $\alpha_{\rm eff}(N)$ curves collapse. This is only purely conceptual work, since I don't have access to large simulated datasets, but only some examples of individual avalanches published by Riegler and Lippmann.
+
+But this "cone toy model" also came with another idea. For an avalanche that is close to the electrode, the relative perturbation of the electric field gets reduced, hence "recovering" part of the gain when it is closer to the anode. This is also interestingly seen in a result from Lippman and Riegler ([Simulation of RPC Performance for 511 keV Photon Detection](https://web-docs.gsi.de/~lippmann/files/paper/NIMA-2009-602-735.pdf)). Then the electron collection starts and the curve becomes negative, since attachment dominates because the avalanche electrons are being collected. Hence, this indicated to me that indeed an interesting division in regimes could be done:
+
+- **Regime I: stochastic** Townsend-like initial evolution.
+
+- **Regime II**: free far-from-electrode **deterministic** propagation, where the evolution of the avalanche is already affected by space-charge effects, but maybe not only depending on $N$ and $N_s$ but also on the nominal field, allowing for some variable addition that adds physical understanding. The evolution may be independent of the gap size and previous history (universality of the space charge effect?).
+
+  $$
+  F(N)=\frac{\alpha(N)}{\alpha_0}
+  $$
+
+  encodes this evolution.
+
+- **Regime III:** **deterministic** field recovery due to avalanche approach to the anode. Not yet collection. Might be formulated as a overall factor over the $\alpha(N)$ used for Regime II:
+
+  $$
+  G(N,d)=A(d)-\bigl(1-A(d)\bigr)F(N).
+  $$
+
+  Might have a small effect on the integrated induced charge.
+
+- **Regime IV: deterministic** electron avalanche collection in the anode. May be small in the total induced charge.
+
+Also I could see how a more realistic simulation could help the Paper 2 work, for example understanding better the random variable $N_0$ that gives rise to the deterministic avalanche. Currently the draft performs a backward extrapolation and generates values according to an exponential (with some extinction probability). Maybe a more direct physical distribution could be given for $N_0$ if we have the opportunity to study the Monte-Carlo output of this starting growth. This could also help determine clearly what is the regime in which the avalanche can be considered deterministic, and would be a proof of what is indeed suggested in Paper 2 to justify the use of the Paper 1 derived knowledge on the formulas for deterministic evolution. And it wouldn't change at all the analytical derivation that is developed afterwards, it would only modify the underlying distribution in which the deterministic $Q(z,N_0)$ is applied.
+
+All of the above fits within the structure clearly stated in the drafts, which I find extremely clear and concise, very much in line with the programme.
+
+These are only some ideas, of many that arose from studying your draft and reviewing the literature, that we can talk about on Wednesday, at the time that works best for you.
+
+With kind regards,
+
+Cayetano

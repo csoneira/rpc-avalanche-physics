@@ -1,0 +1,92 @@
+{
+  "benchmark": {
+    "A": 14.0,
+    "nu": 2.9411764705882355,
+    "chi": 100.0,
+    "S": 12026.042841647768,
+    "note": "Our benchmark; Paulo's intended parameter table is absent in the draft."
+  },
+  "branches": {
+    "L": {
+      "primary_probability": 0.7127632830703613,
+      "poisson_mean": 2.0963625972657685,
+      "zero_weight": 0.12290266267508775,
+      "conditional_mean": 2911.71581232543,
+      "conditional_variance": 16668194.997889657,
+      "shape": 0.5086386962007188,
+      "rate_q_units": 0.00017468692997016648,
+      "rate_y_units": 6.159199635015941,
+      "shape_paulo_formula": 0.5086386962007188,
+      "rate_paulo_formula_q_units": 0.00017468692997016648,
+      "exact_conditional_cumulants": {
+        "1": 2911.71581232543,
+        "2": 16668194.997889657,
+        "3": 127849514076.37003,
+        "4": 1096365823897528.5,
+        "5": 1.0044083494765308e+19
+      },
+      "gamma_cumulants": {
+        "1": 2911.71581232543,
+        "2": 16668194.997889657,
+        "3": 190835055613.33405,
+        "4": 3277321130652283.5,
+        "5": 7.504444966116224e+19
+      },
+      "ratios": {
+        "k3_exact_over_gamma": 0.6699477392425006,
+        "k4_exact_over_gamma": 0.33453109420477184,
+        "k5_exact_over_gamma": 0.1338417903004947,
+        "R31_exact": 1.3398954784850012,
+        "R42_exact": 1.1180105410511716,
+        "R53_exact": 1.0683127648541169
+      },
+      "max_transform_error": 0.10986755194690467,
+      "rms_transform_error": 0.04863766235737193
+    },
+    "H": {
+      "primary_probability": 0.2872367169296386,
+      "poisson_mean": 0.8448138733224665,
+      "zero_weight": 0.4296373177357025,
+      "conditional_mean": 57340.08513728251,
+      "conditional_variance": 1224039260.5548935,
+      "shape": 2.686094694430235,
+      "rate_q_units": 4.684497220398678e-05,
+      "rate_y_units": 1.6516835904689768,
+      "shape_paulo_formula": 2.6860946944302357,
+      "rate_paulo_formula_q_units": 4.684497220398679e-05,
+      "exact_conditional_cumulants": {
+        "1": 57340.08513728251,
+        "2": 1224039260.5548935,
+        "3": 57653443897355.375,
+        "4": 3.7332116292662886e+18,
+        "5": 2.8334659409775056e+23
+      },
+      "gamma_cumulants": {
+        "1": 57340.08513728251,
+        "2": 1224039260.5548935,
+        "3": 52259151962981.45,
+        "4": 3.346729617134914e+18,
+        "5": 2.8577065667252874e+23
+      },
+      "ratios": {
+        "k3_exact_over_gamma": 1.1032219569539714,
+        "k4_exact_over_gamma": 1.11548050077085,
+        "k5_exact_over_gamma": 0.9915174545805241,
+        "R31_exact": 2.2064439139079433,
+        "R42_exact": 1.3747617756745247,
+        "R53_exact": 1.17213607199537
+      },
+      "max_transform_error": 0.008173567467506686,
+      "rms_transform_error": 0.002562688125777826
+    }
+  },
+  "three_continuous_term_weights": {
+    "G_L": 0.3978411822502334,
+    "G_H": 0.0740069220547292,
+    "G_LxG_H": 0.5281518956950373
+  },
+  "total_two_factor_moment_gamma": {
+    "max_transform_error": 0.043709240237152794,
+    "rms_transform_error": 0.019306403263194133
+  }
+}

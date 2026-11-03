@@ -1,0 +1,367 @@
+#!/usr/bin/env python3
+"""
+Extend Paper 2's stochastic avalanche methodology to Paper 1 Model 3.
+
+Dimensionless variables
+-----------------------
+A  = alpha_star * g
+x  = r * N
+S  = r * Ns
+q  = r * alpha_star * Q / gamma
+nu = r * lambda * g
+
+For an active avalanche:
+    x0 ~ Exp(1)
+    u = alpha_star*z ~ Uniform(0,A)
+
+Model 3:
+    alpha_star(N) = alpha_star / (1 + (N/Ns)^B)
+
+Let y=(x/S)^B. Then
+    y = W(y0 exp(y0 + B*u))
+    x = S*y^(1/B)
+
+and the dimensionless fast charge is
+    q = x-x0 + (x*y-x0*y0)/(B+1).
+
+For an event containing a Poisson number of active primaries,
+    K ~ Poisson(nu),
+
+the Laplace transform is
+    L(t) = exp(nu * (phi(t)-1)),
+    phi(t) = E[exp(-t*q)].
+
+The exact zero-charge probability is exp(-nu).
+
+The program evaluates the expectations with Gauss-Laguerre quadrature in
+x0 and Gauss-Legendre quadrature in u. It also fits the positive-spectrum
+Laplace transform with mixtures of 1, 2 and 3 gamma distributions.
+"""
+
+import json
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.special import roots_laguerre, roots_legendre, wrightomega
+from scipy.optimize import least_squares
+
+A = 14.0
+G0 = np.exp(A)
+
+# Benchmark normalization. The draft quotes a Townsend relative variance 4.76.
+# For G0 >> 1, R_Townsend ~= A/nu, hence:
+nu = A / 4.76
+w0 = np.exp(-nu)
+
+N_LAG = 90
+N_LEG = 90
+
+x_nodes, x_weights = roots_laguerre(N_LAG)
+z_nodes, z_weights = roots_legendre(N_LEG)
+
+X = x_nodes[:, None]
+U = (0.5*A*(z_nodes+1.0))[None, :]
+WQ = x_weights[:, None] * (0.5*z_weights[None, :])
+
+
+def q_townsend():
+    return X*np.expm1(U)
+
+
+def q_model1(S):
+    us = np.log(S/X)
+    unsaturated = X*np.expm1(U)
+    saturated = (S-X) + S*(U-us)
+    return np.where(U <= us, unsaturated, saturated)
+
+
+def q_model3(S, B):
+    logy0 = B*np.log(X/S)
+    y0 = np.exp(np.clip(logy0, -745.0, 700.0))
+
+    # W(exp(a)) = WrightOmega(a), used for numerical stability.
+    y = wrightomega(logy0 + y0 + B*U)
+    x = S*np.exp(np.log(y)/B)
+
+    return (x-X) + (x*y-X*y0)/(B+1.0)
+
+
+def event_stats(q):
+    m1 = float(np.sum(WQ*q))
+    m2 = float(np.sum(WQ*q*q))
+    m3 = float(np.sum(WQ*q*q*q))
+
+    mean = nu*m1
+    variance = nu*m2
+
+    return {
+        "mean": mean,
+        "variance": variance,
+        "relative_variance": variance/mean**2,
+        "skewness": (nu*m3)/variance**1.5,
+    }
+
+
+def exact_positive_transform(q, y_grid):
+    st = event_stats(q)
+    mean = st["mean"]
+    t_grid = y_grid/mean
+
+    qf = q.ravel()
+    wf = WQ.ravel()
+
+    phi = np.array([
+        np.sum(wf*np.exp(-t*qf))
+        for t in t_grid
+    ])
+
+    L = np.exp(nu*(phi-1.0))
+
+    # Conditional transform given Q>0.
+    H = (L-w0)/(1.0-w0)
+    return H, st
+
+
+def unpack(theta, K):
+    shapes = np.exp(theta[:K])
+    rates = np.exp(theta[K:2*K])
+
+    if K == 1:
+        weights = np.array([1.0])
+    else:
+        logits = np.r_[theta[2*K:], 0.0]
+        logits -= logits.max()
+        weights = np.exp(logits)
+        weights /= weights.sum()
+
+    return weights, shapes, rates
+
+
+def fit_gamma_transform(H, y, K, starts=8):
+    mask = H > 1e-9
+    yy = y[mask]
+    hh = H[mask]
+
+    rng = np.random.default_rng(20261026+K)
+
+    def residual(theta):
+        a, k, p = unpack(theta, K)
+        pred = np.sum(
+            a[:, None] *
+            (p[:, None]/(p[:, None]+yy[None, :]))**k[:, None],
+            axis=0,
+        )
+
+        # Fit both logarithmic and absolute transform errors.
+        return np.r_[
+            np.log(pred+1e-12)-np.log(hh+1e-12),
+            2.0*(pred-hh),
+        ]
+
+    best = None
+
+    for _ in range(starts):
+        k0 = np.exp(rng.uniform(np.log(0.2), np.log(8.0), K))
+        component_mean0 = np.exp(
+            rng.uniform(np.log(0.1), np.log(5.0), K)
+        )
+        p0 = k0/component_mean0
+
+        if K == 1:
+            theta0 = np.r_[np.log(k0), np.log(p0)]
+        else:
+            theta0 = np.r_[
+                np.log(k0),
+                np.log(p0),
+                rng.normal(size=K-1),
+            ]
+
+        result = least_squares(
+            residual,
+            theta0,
+            max_nfev=5000,
+        )
+
+        score = float(np.mean(result.fun**2))
+        if best is None or score < best[0]:
+            best = score, result.x
+
+    a, k, p = unpack(best[1], K)
+
+    pred = np.sum(
+        a[:, None] *
+        (p[:, None]/(p[:, None]+y[None, :]))**k[:, None],
+        axis=0,
+    )
+
+    return {
+        "weights": a,
+        "shapes": k,
+        "scaled_rates": p,
+        "prediction": pred,
+        "max_abs_error": float(np.max(np.abs(pred-H))),
+        "rms_abs_error": float(np.sqrt(np.mean((pred-H)**2))),
+    }
+
+
+def main():
+    town = event_stats(q_townsend())
+    town_mean = town["mean"]
+
+    chi_grid = np.logspace(-2, 3, 70)
+    B_values = [1, 2, 4, 8, 16]
+
+    scan = {}
+
+    for B in B_values:
+        mr = []
+        rv = []
+
+        for chi in chi_grid:
+            S = G0/chi
+            st = event_stats(q_model3(S, B))
+            mr.append(st["mean"]/town_mean)
+            rv.append(st["relative_variance"])
+
+        scan[f"B={B}"] = {
+            "mean_ratio": np.array(mr),
+            "relative_variance": np.array(rv),
+        }
+
+    mr = []
+    rv = []
+
+    for chi in chi_grid:
+        st = event_stats(q_model1(G0/chi))
+        mr.append(st["mean"]/town_mean)
+        rv.append(st["relative_variance"])
+
+    scan["Model 1"] = {
+        "mean_ratio": np.array(mr),
+        "relative_variance": np.array(rv),
+    }
+
+    fig, ax = plt.subplots(figsize=(7.2, 4.8))
+    for label, values in scan.items():
+        ax.plot(
+            chi_grid,
+            values["relative_variance"],
+            label=label,
+        )
+
+    ax.axhline(
+        town["relative_variance"],
+        linestyle="--",
+        label="Townsend",
+    )
+    ax.set_xscale("log")
+    ax.set_xlabel(r"$\chi=G_0/(rN_s)$")
+    ax.set_ylabel(r"$\mathrm{Var}(Q)/\langle Q\rangle^2$")
+    ax.set_title("Model 3 extension: relative charge variance")
+    ax.grid(True, which="both", alpha=0.25)
+    ax.legend(ncol=2)
+    fig.tight_layout()
+    fig.savefig("model3_relative_variance.png", dpi=180)
+    plt.close(fig)
+
+    fig, ax = plt.subplots(figsize=(7.2, 4.8))
+    for label, values in scan.items():
+        ax.plot(
+            chi_grid,
+            values["mean_ratio"],
+            label=label,
+        )
+
+    ax.set_xscale("log")
+    ax.set_xlabel(r"$\chi=G_0/(rN_s)$")
+    ax.set_ylabel(
+        r"$\langle Q\rangle/"
+        r"\langle Q\rangle_{\mathrm{Townsend}}$"
+    )
+    ax.set_title(
+        "Model 3 extension: mean fast-charge suppression"
+    )
+    ax.grid(True, which="both", alpha=0.25)
+    ax.legend(ncol=2)
+    fig.tight_layout()
+    fig.savefig("model3_mean_charge.png", dpi=180)
+    plt.close(fig)
+
+    chi_rep = 100.0
+    B_rep = 4
+
+    q = q_model3(G0/chi_rep, B_rep)
+    y = np.logspace(-3, 3, 180)
+    H, rep_stats = exact_positive_transform(q, y)
+
+    fits = {
+        K: fit_gamma_transform(H, y, K)
+        for K in (1, 2, 3)
+    }
+
+    fig, ax = plt.subplots(figsize=(7.2, 4.8))
+    ax.plot(
+        y,
+        H,
+        linewidth=2.0,
+        label="Exact numerical transform",
+    )
+
+    for K in (1, 2, 3):
+        ax.plot(
+            y,
+            fits[K]["prediction"],
+            linestyle="--",
+            label=f"{K}-gamma fit",
+        )
+
+    ax.set_xscale("log")
+    ax.set_yscale("log")
+    ax.set_xlabel(r"$y=t\langle Q\rangle$")
+    ax.set_ylabel(
+        "Conditional positive-spectrum Laplace transform"
+    )
+    ax.set_title(r"Gamma-mixture test: $B=4$, $\chi=100$")
+    ax.grid(True, which="both", alpha=0.25)
+    ax.legend()
+    fig.tight_layout()
+    fig.savefig("model3_gamma_transform_fit.png", dpi=180)
+    plt.close(fig)
+
+    result = {
+        "A": A,
+        "G0": float(G0),
+        "nu": float(nu),
+        "P_Q_zero": float(w0),
+        "Townsend": town,
+        "representative_case": {
+            "chi": chi_rep,
+            "B": B_rep,
+            "stats": rep_stats,
+            "gamma_fits": {
+                str(K): {
+                    "weights": fits[K]["weights"].tolist(),
+                    "shapes": fits[K]["shapes"].tolist(),
+                    "scaled_rates":
+                        fits[K]["scaled_rates"].tolist(),
+                    "max_abs_transform_error":
+                        fits[K]["max_abs_error"],
+                    "rms_abs_transform_error":
+                        fits[K]["rms_abs_error"],
+                }
+                for K in (1, 2, 3)
+            },
+        },
+    }
+
+    with open(
+        "model3_benchmark_results.json",
+        "w",
+        encoding="utf-8",
+    ) as f:
+        json.dump(result, f, indent=2)
+
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

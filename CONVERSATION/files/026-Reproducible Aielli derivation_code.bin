@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""
+Aielli extension of the stochastic methodology used in Paper 2.
+
+Dimensionless variables
+-----------------------
+A   = alpha_star*g
+x0  = r*N0
+S   = r*Ns
+u   = alpha_star*z
+q   = r*alpha_star*Q/gamma
+nu  = r*lambda*g
+
+Aielli model
+------------
+alpha_eff(N) = alpha_star*(1-N/Ns)
+
+N(z) = N0*exp(u) / [1 + (N0/Ns)(exp(u)-1)]
+
+q(x0,u) = S*log[1 + (x0/S)(exp(u)-1)]
+
+Inverse:
+x0(q,u) = S*(exp(q/S)-1)/(exp(u)-1)
+
+For an active primary x0~Exp(1):
+p(q|u,active) =
+    exp(q/S)/(exp(u)-1)
+    * exp{-S[exp(q/S)-1]/(exp(u)-1)}
+
+Randomizing u uniformly in [0,A] gives the exact closed-form PDF
+p_ab(q|active) =
+    exp(q/S+c)/A * E1[c*G0/(G0-1)],
+where
+    c = S*(exp(q/S)-1), G0=exp(A).
+
+Poisson compounding
+-------------------
+The number of active primaries is K~Poisson(nu), so
+L_event(t) = exp{nu[phi(t)-1]},
+where phi(t)=E[exp(-t*q)] for the active single-primary distribution.
+
+The total zero-charge probability is exp(-nu).
+"""

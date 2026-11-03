@@ -1,0 +1,1785 @@
+{
+  "schema_version": 4,
+  "exported_at": "2026-11-03T07:12:36.384Z",
+  "conversation_count": 1,
+  "embedded_markdown": false,
+  "capabilities": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T06:51:14.981Z"
+    },
+    "file_asset_download": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T07:12:34.628Z"
+    },
+    "sandbox_download": {
+      "status": "available",
+      "detail": "/backend-api/conversation/<id>/interpreter/download",
+      "checked_at": "2026-11-03T07:12:32.763Z"
+    },
+    "conversation_api": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T07:12:36.382Z"
+    }
+  },
+  "files": [
+    {
+      "path": "2026-10-26_thoughts-on-paper-draft.md",
+      "size": 1033604,
+      "sha256": "5b27ba1dae04c4041ddee33bd8149f10ddd8497e7576d273a59011966e0b25b7"
+    },
+    {
+      "path": "2026-10-26_thoughts-on-paper-draft.html",
+      "size": 1168190,
+      "sha256": "3f7dda978f5abdc092a3bdaafd53d546070d1b45546e88427bd8ffe070bc3cc9"
+    },
+    {
+      "path": "images/img-013.png",
+      "size": 24506,
+      "sha256": "630cdf27bd6faf64842b93b455b7361c2f570c6dcb63d6451d4ae637cbe706d0"
+    },
+    {
+      "path": "images/img-014.png",
+      "size": 1441537,
+      "sha256": "29dcc0371fea1cd776e71a582d73f5844ed8495f62303c0e8c8a1649c2c66839"
+    },
+    {
+      "path": "images/img-015.png",
+      "size": 447607,
+      "sha256": "11af2ba586586f9737208f6d4051ffe786de15fa2310f2b1d199332c15a25f40"
+    },
+    {
+      "path": "images/img-030.png",
+      "size": 80696,
+      "sha256": "1e9c5d5887a70e5a995b27a0033544f49b30880a3dd0c94957bfea7017ed1f79"
+    },
+    {
+      "path": "images/img-031.png",
+      "size": 139667,
+      "sha256": "8ca2a7b9c6196210fcdd0e51f425458c7228fc4c16220bbeb01e2d3eac5a7a3f"
+    },
+    {
+      "path": "images/img-032.png",
+      "size": 64062,
+      "sha256": "76d51afa8338e293c77f99af878ae00d12169e673332f6f34649f8684480dbf9"
+    },
+    {
+      "path": "files/001-Olá_paper1_paper2_merged.pdf",
+      "size": 1697618,
+      "sha256": "7b98ffe36779c07f4d5a2fe334af138c008c41a364b489175506febce91c332f"
+    },
+    {
+      "path": "files/002-Relative-variance scan.png",
+      "size": 139144,
+      "sha256": "bc29cc8a5ab2e70f9ff660dd131f5772d538724249eac250923e2d26bb5d8909"
+    },
+    {
+      "path": "files/003-Mean-charge scan.png",
+      "size": 115994,
+      "sha256": "1a12ae42f2a5482219b75c56fc6f4c7354af8c35aed8fa8312664d38f96742bd"
+    },
+    {
+      "path": "files/004-Exact Model-3 transform vs 1-, 2-, and 3-gamma approximations.png",
+      "size": 92406,
+      "sha256": "caa16d2ee8b6a58029f5294863fe7c980d0a1c89963bca88dbee361f80d1f874"
+    },
+    {
+      "path": "files/005-Full reproducible Python calculation.bin",
+      "size": 8669,
+      "sha256": "9c14ec912e9bcb8b3438dd557bb4bc85c3121adb325d4b0c892857f26ccc079d"
+    },
+    {
+      "path": "files/006-Numerical benchmark results.json",
+      "size": 5976,
+      "sha256": "649e6092c62bddbf036bd65c3cbf1f633d8d49493ce36f6190c009bbb133edd6"
+    },
+    {
+      "path": "files/007-Model 3 decomposed 1–5 gamma fits.png",
+      "size": 537701,
+      "sha256": "ec3821df5189fb67217a64402cc9d460324ff671be3338a84af2c5411db9847a"
+    },
+    {
+      "path": "files/008-1–5 gamma component parameters.json",
+      "size": 2655,
+      "sha256": "26d2b49914f19f399bb754390394012ff35edfbd8176552edcf460a4df04f32d"
+    },
+    {
+      "path": "files/009-Physical classes versus single-gamma approximations.png",
+      "size": 263236,
+      "sha256": "452eb6112bef3b3e6de47f586d709e40693e7e6b531d2cbc4e225371c29e3cc9"
+    },
+    {
+      "path": "files/010-Direct physical-regime versus gamma CDF test.png",
+      "size": 256257,
+      "sha256": "681139ebb2c447810c57c32f6b7631793695a29082db124ba18d5ff32af46dff"
+    },
+    {
+      "path": "files/011-Physical-class numerical results.json",
+      "size": 3588,
+      "sha256": "c4ce6ff9c67a2b57795a3cebf025e2f69c3d8e6c5b8536c0889d72b4433f1bc3"
+    },
+    {
+      "path": "files/012-Direct event-regime comparison.json",
+      "size": 783,
+      "sha256": "e8c0dcdaa049433782972ddf6ace12cc4dc41bc0448dbc604a9affdb1f31f6b4"
+    },
+    {
+      "path": "files/013-Continuous-family diagnostics.png",
+      "size": 258464,
+      "sha256": "fed96e0b7af016aa9511d7467241818401224dda4a49ef8beb7f94ca8d1ac613"
+    },
+    {
+      "path": "files/014-12 physical slices and their individual gamma fits.png",
+      "size": 242972,
+      "sha256": "543569c5d1f462b83a28719cae2ec60b426a44ccddd524bcd70cdf3a4b98d9b1"
+    },
+    {
+      "path": "files/015-Three global gammas over the continuous physical family.png",
+      "size": 137941,
+      "sha256": "4cd2e93983e78fa6674bf450429da55975ac325213558967a9ae1179277fc1c6"
+    },
+    {
+      "path": "files/016-Continuous-family numerical results.json",
+      "size": 8351,
+      "sha256": "c6c3cbafab6ca904f4a4b7ab23a1135daf8f1b31e375c16d80467c2703fb31c2"
+    },
+    {
+      "path": "files/017-Primary charge versus terminal saturation level.png",
+      "size": 69795,
+      "sha256": "6f2336b2ecf0c029034e29c6305db9609ed9bef340e75f830aac7f4abd11aa97"
+    },
+    {
+      "path": "files/018-Exact Aielli single-primary spectra.png",
+      "size": 73572,
+      "sha256": "409a3f3d1df5dd5f1cf6342fa02462eeb591d82d8588b9f4f165fea4949238cc"
+    },
+    {
+      "path": "files/019-Aielli vs Fonte _(B=1_) vs Abbrescia.png",
+      "size": 213723,
+      "sha256": "20ed8bbef0d2d58c6b01ba830d590c84f59b41022b6e7d3e04e2bad6a161c1c0"
+    },
+    {
+      "path": "files/020-Decomposed Aielli 1–5 gamma fits.png",
+      "size": 535609,
+      "sha256": "96950e75ec7d07298642384f2710acb25e1546d4f85ba6e2f846071fa3a6b0b5"
+    },
+    {
+      "path": "files/021-Aielli continuous-family diagnostics.png",
+      "size": 133625,
+      "sha256": "48309d358a781cc3b2b67e2fae7f6b2be9ad2ce1e61f70d94f675b70643678b5"
+    },
+    {
+      "path": "files/022-All 12 physical slices and their individual gamma fits.png",
+      "size": 243567,
+      "sha256": "392be50cc9d6e6fff4917c09e73a07be7a0ef2f744f8bb37e4b25c01b8d1460e"
+    },
+    {
+      "path": "files/023-Three global Aielli gammas over the continuous physical family.png",
+      "size": 113769,
+      "sha256": "b2351dfcac5878c6bb3ebd5788d54499e1856cc2d9096f8fdf0017f780f70482"
+    },
+    {
+      "path": "files/024-Aielli numerical results.json",
+      "size": 7091,
+      "sha256": "5a852d694e1f1de89fc0a71b3a93e9bccf16e7c20a4488452840f83641867832"
+    },
+    {
+      "path": "files/025-Benchmark comparison CSV.csv",
+      "size": 891,
+      "sha256": "7532ff3f4d5b72b364a92859f351a8ee17cf6fccb39cc892f376b1333dcf7dc0"
+    },
+    {
+      "path": "files/026-Reproducible Aielli derivation_code.bin",
+      "size": 953,
+      "sha256": "cb68901bdb4c74ee9191ffb632c36045c308b8f3bde5c9fcc8f5e2607af2a2c7"
+    },
+    {
+      "path": "files/027-Three physical factors and their gamma approximations.png",
+      "size": 177013,
+      "sha256": "425937e81b14ac9e039f9c8643eb5596ff4b16fc20c37647fdcdbba7040d94a7"
+    },
+    {
+      "path": "files/028-Seven-term physical decomposition.png",
+      "size": 214574,
+      "sha256": "e482fe172240e8116a96b659a3510f9ee03fa2db698abd518e098562d5ac331d"
+    },
+    {
+      "path": "files/029-Gamma-count test.png",
+      "size": 59601,
+      "sha256": "03660a1d4e3d21b6ea4f55b4ee144e1a11b7e9d0c68843c0331dd4296b0ab174"
+    },
+    {
+      "path": "files/030-Three-step numerical results.json",
+      "size": 5299,
+      "sha256": "b37d48a1dd5755a03c56db764c72ea94c927839108d8cc344654a30cfad8eaa9"
+    },
+    {
+      "path": "files/031-Three physical factors and their gamma approximations.png",
+      "size": 263492,
+      "sha256": "20703637e0b98cd4f0eeb2d2142e9b50286cc7d81e1e4afeb8f7e9051dc94b6d"
+    },
+    {
+      "path": "files/032-Weighted seven gamma terms.png",
+      "size": 163003,
+      "sha256": "56bcb7c76ee3e4555ef8cd47015643dc4bb6774690a7eaa975fc8b2d4ea26f24"
+    },
+    {
+      "path": "files/033-Each of the seven convolution terms versus its gamma approximation.png",
+      "size": 350128,
+      "sha256": "069e23341c73acda04f91be7c543f0eb5e922fbbc745636e632346392966ed06"
+    },
+    {
+      "path": "files/034-Exact spectrum versus the paper-2-style reconstruction.png",
+      "size": 122814,
+      "sha256": "9ce39765a899d3423909b3b4fbaa3e0f7b110c407603cdda1d26d88ea4f2f065"
+    },
+    {
+      "path": "files/035-Full structural results.json",
+      "size": 4888,
+      "sha256": "53696ad99e11c9c881a448333e10987d2cf553dae975e93714d8cc3d8d1be76f"
+    },
+    {
+      "path": "files/036-Analytical_numerical derivation notes.txt",
+      "size": 825,
+      "sha256": "4951709ff924687cd4e44f0c5f82341402ded781e143fa4d2e9da29b060be535"
+    },
+    {
+      "path": "files/037-Higher-cumulant test.png",
+      "size": 83155,
+      "sha256": "f1d0f1641a5771462edd54bf8db6695b1dd60b6f3a1680f3a30c04a7a024d841"
+    },
+    {
+      "path": "files/038-Parameter-free cumulant identities.png",
+      "size": 55148,
+      "sha256": "7bc5390aeda678e74a381d660315946761d45b80a8f03e7f39af6bdaec1cd5f5"
+    },
+    {
+      "path": "files/039-Exact factors versus Paulo's moment-matched gamma.png",
+      "size": 186790,
+      "sha256": "9b22c4d350859d3affaf09c757f238aac4c710cbcce4aa354b3cff9d7783c29d"
+    },
+    {
+      "path": "files/040-Approximation-1 scan versus space-charge strength.png",
+      "size": 150473,
+      "sha256": "d440fddbc6f5a40ef1ef4e7ca5f835f78da42c37d11c57394a4382a144a9a61b"
+    },
+    {
+      "path": "files/041-Approximation-1 diagnostics.json",
+      "size": 3089,
+      "sha256": "5f09d610e096dd3c7c5588b1f5191b927a325076a63a2466fadffc2a09eb24a4"
+    },
+    {
+      "path": "files/042-Full _(_chi_) scan.csv",
+      "size": 5856,
+      "sha256": "3848ecd2f89de1e51dad2176db0435fffc55ff3253f9cd3872ae4d2079ab098c"
+    },
+    {
+      "path": "files/043-Dirac + exponential _(N_0_) mixture.png",
+      "size": 204245,
+      "sha256": "fdd72b708e4dac92a3bad58b546b8461baa3b8351119f9ba02dc1fcca8a34f6a"
+    },
+    {
+      "path": "files/044-How the _(N_0_) mixture is normalized.png",
+      "size": 91933,
+      "sha256": "daa77aa5c27de5478a333150b6a0e591799f42b50304968a394acdfcc116d0cf"
+    },
+    {
+      "path": "files/045-Literal _(M_{Labc}_) and _(M_{Habc}_)_ exact vs Eq. (4.4).png",
+      "size": 184686,
+      "sha256": "69afbb63d5c81b1050877fbaee8d3c4f8e4d4281a3af4ca266bb719b3475e9f5"
+    },
+    {
+      "path": "files/046-Approximation 1 with residuals.png",
+      "size": 225734,
+      "sha256": "ff95c74a62f79ed7a059ae261eb7d541dee32f60706253790e62ed48c1e88a86"
+    },
+    {
+      "path": "files/047-Approximation 1 linear-scale zoom.png",
+      "size": 162325,
+      "sha256": "937bad56a7fe9fdb9212bc97efa9758c5c3f230f06505806efc050197538e3fb"
+    },
+    {
+      "path": "files/048-Compare the four final charge distributions.png",
+      "size": 147153,
+      "sha256": "a2b7c0ed5a23ede300980e02853d2e481926261fa7f1e8836a6874127485c56f"
+    },
+    {
+      "path": "files/049-See the _(G_L_), _(G_H_), and _(G_{LH}_) decomposition.png",
+      "size": 207531,
+      "sha256": "ee9d0c8f52232a9e01d05df8d857b25a527adaf74e9614b24ef3f4a5ebba30f9"
+    },
+    {
+      "path": "files/050-Gamma weights versus space-charge strength.png",
+      "size": 113680,
+      "sha256": "8d04c97876af282adae45b516c2381d2d5fe6c287ee9056c2dc5fe58de2c99bb"
+    },
+    {
+      "path": "files/051-Regime-scan numerical summary.json",
+      "size": 2251,
+      "sha256": "31aeb60eba4d456ee28d4e4458d02fca39266e9484e8c2d8e63fbaee89e14228"
+    },
+    {
+      "path": "files/052-1720 V comparison.png",
+      "size": 160617,
+      "sha256": "e16922990abdacf45b8e3aa0340bb838687745579082f126ad38f5fe741d234f"
+    },
+    {
+      "path": "files/053-1730 V comparison.png",
+      "size": 159403,
+      "sha256": "1fbc4685d41b7e4b0d8c2567c4266bedb5b30f6e0a4e109e21ea379506628a67"
+    },
+    {
+      "path": "files/054-1735 V comparison.png",
+      "size": 149861,
+      "sha256": "266777346f9c34a56b4ae621b6b43d6256b455845e84dc2238695716ab76cc6e"
+    },
+    {
+      "path": "files/055-Profile of goodness of fit versus _(C_).png",
+      "size": 91593,
+      "sha256": "af8ef20be6da4b046488955412c2422cd166dd52733170966cb6981141fc43b0"
+    },
+    {
+      "path": "files/056-Detailed shape diagnostics.csv",
+      "size": 406,
+      "sha256": "f4976fed9685c750fc1585460ca9446334ddbb36e364765052b7700a32726a3a"
+    },
+    {
+      "path": "files/057-Fit comparison data.csv",
+      "size": 734,
+      "sha256": "8f9452c8d95ca66819d3037b08fcebf648055988c9aee71abf2131b9e705813e"
+    },
+    {
+      "path": "files/058-_(C_)-profile data.csv",
+      "size": 227,
+      "sha256": "d2e8db5c2ed16087ef7519cb169c529db233141b65fe65021e17de455461e735"
+    },
+    {
+      "path": "files/059-Deterministic Fonte HV scan vs Garfield mean charge.png",
+      "size": 120710,
+      "sha256": "48d6eddee42b18f08f0c01caf0da900554a49d753056c086490686fa3d79b4d3"
+    },
+    {
+      "path": "files/060-Internal suppression during the Fonte HV scan.png",
+      "size": 141318,
+      "sha256": "01664b71a61b3d68278b8eafb17422e5be286bd9b35a03fdb921542332e2e3b4"
+    },
+    {
+      "path": "files/061-Wide _(_alpha_0^_g_) scan_ Fonte vs Townsend.png",
+      "size": 106209,
+      "sha256": "897c681e2b3c3b470f225c4b33fd73c0ca0aa05ca635d98e53a3522595e51fbf"
+    },
+    {
+      "path": "files/062-Low-_(_alpha_0^__) zoom.png",
+      "size": 65176,
+      "sha256": "777d9a9d717a11a356cccbaf7d1e63c268e564c7d1bb0d4ad3c7a6d931a00d10"
+    },
+    {
+      "path": "files/063-Suppression relative to Townsend.png",
+      "size": 116124,
+      "sha256": "9d353a13450853c4a188d2067b49bba6874f4c3c3dd56ef0bd0145d8c1c10cbf"
+    },
+    {
+      "path": "files/064-Terminal _(N_N_s_) and _(_alpha_{_rm eff}__alpha_0^__).png",
+      "size": 121205,
+      "sha256": "4bc1cc72d889796b2f5087e79d19a066534da6e872d0f86bfe02866bf22a851b"
+    },
+    {
+      "path": "files/065-Full scan values.csv",
+      "size": 1518,
+      "sha256": "a06de2ff5c1d79c75b199440f9bd4767cdc28e31e5dad2622e915f53772f0b98"
+    },
+    {
+      "path": "files/066-Fit quality versus _(C_).png",
+      "size": 90830,
+      "sha256": "57a852c6afb1eab97e697203874fc7f80f78416a04af4d81464e71182d8a74c7"
+    },
+    {
+      "path": "files/067-Garfield mean-charge scan_ Fonte vs optimized Soneira.png",
+      "size": 125764,
+      "sha256": "f370ab37cc6701e76c1de8f310d91252c65cddef97fb9c1db50f7c5eafd524e8"
+    },
+    {
+      "path": "files/068-Compare the two fitted _(_alpha_{_rm eff}(N)_) laws.png",
+      "size": 102545,
+      "sha256": "c51f1d7088f492dc5b080e64e329c02d2ab8623bd6a8efe9249055f9c1c97da1"
+    },
+    {
+      "path": "files/069-Wide _(A=_alpha_0^_g_) scan.png",
+      "size": 124026,
+      "sha256": "ada4b1fe16aa53879bd5cf6f36a8e1831dc5e17185e86ab95f990664ddc7cb07"
+    },
+    {
+      "path": "files/070-Direct Soneira_Fonte charge ratio.png",
+      "size": 77746,
+      "sha256": "3f33c62472607314346f99b810a9e58c7d7a278da123957174ec80b63c5293cc"
+    },
+    {
+      "path": "files/071-Optimization results.csv",
+      "size": 204,
+      "sha256": "f3d4187b63e32b2758fd2410c2e14d987cb882daa05b0e620946dfe11321d59e"
+    },
+    {
+      "path": "files/077-CSV table.csv",
+      "size": 5839,
+      "sha256": "90bf289188cdb0d14c1f5afca931f5f4d820fe10916201050cd54338362603d3"
+    },
+    {
+      "path": "files/078-Test cluster distribution and _(N_0_) parameters.csv",
+      "size": 259,
+      "sha256": "64506f129bf147767ff741f5c31cb3209144e2fc49b3138e9ab971a17b18a68a"
+    },
+    {
+      "path": "files/079-Fixed-length _(P_{_kappa a}_) comparison.png",
+      "size": 124294,
+      "sha256": "dc87fc7f3d017c5aab5cb0db994d2faba50273cf1982cdc549c052589df8c980"
+    },
+    {
+      "path": "files/080-Random-position _(P_{_kappa ab}_) comparison.png",
+      "size": 117228,
+      "sha256": "21d1fd88b33fdee7ee828e805971d8ed8cf05ab74b3589364f7757f2a3499b4e"
+    },
+    {
+      "path": "files/081-Final _(P_{_kappa abc}_) distributions.png",
+      "size": 155895,
+      "sha256": "fba7a36987be93577b0f96333305d0617062faa5d4174e974eb7178a76f2dc63"
+    },
+    {
+      "path": "files/082-Mean clustering effect versus space charge.png",
+      "size": 95664,
+      "sha256": "bb9818f621ca6520b63b616d0636bc95a66ec8efd8ffdf36d3ddcbc24a212c2e"
+    },
+    {
+      "path": "files/083-Stage-by-stage moment table.csv",
+      "size": 1835,
+      "sha256": "e631129bad2c48efac9a96bdf0037561823bb9508f0cea3d1199f13d530e4caf"
+    },
+    {
+      "path": "files/084-Transform check.csv",
+      "size": 1069,
+      "sha256": "855240433566ff95abebfe61e72e1d1257709dbe4fffad07033ba4f7e1dfab62"
+    },
+    {
+      "path": "files/085-Exact Paper-2 hard-cutoff spectra_ _(K=1_) vs clustering.png",
+      "size": 351258,
+      "sha256": "90596a2332762175f0a144d5a8ff53f7e66e90302e9a700d8bddde85b98107c4"
+    },
+    {
+      "path": "files/086-Mean, variance and skewness ratios.png",
+      "size": 101587,
+      "sha256": "c61f0cdb448793a45b83a1fbbd7f4b92287be8cf2ad254917355fb6d31f77e90"
+    },
+    {
+      "path": "files/087-Exact vs gamma approximation at _(_chi=100_).png",
+      "size": 132702,
+      "sha256": "a781d0449cd1db622f2c390c1f4e61fc4fd92eb560436eb57729ce81e2bea4bd"
+    },
+    {
+      "path": "files/088-Gamma-approximation error across _(_chi_).png",
+      "size": 163456,
+      "sha256": "15fa7cc9a5e7a2edc1aba6c911a007e92c5a800934a6f6cc7915cb9efa2f45a6"
+    },
+    {
+      "path": "files/089-Full numerical metrics.csv",
+      "size": 2147,
+      "sha256": "c14cfe21f9698fc314fc2e719b781d5da68875f05d8ecad32b4d946969da9946"
+    },
+    {
+      "path": "files/090-Cluster_original ratios.csv",
+      "size": 398,
+      "sha256": "d45736231c9c90f42f54f6bf1222baf906b7d3ce0cd2fbb0722569b4e66a5213"
+    },
+    {
+      "path": "files/091-Gamma approximation diagnostics.csv",
+      "size": 454,
+      "sha256": "1aed079bd0dd5f36d6d05a74cfe0854a1f5228378c25a9de88af1c813a453916"
+    },
+    {
+      "path": "files/092-Shape-only comparison, all three voltages.png",
+      "size": 182945,
+      "sha256": "985ff555cdd765a458819502e4dd8859aaad97c261653bfd910d2cb0732688f2"
+    },
+    {
+      "path": "files/093-1720 V.png",
+      "size": 124293,
+      "sha256": "680f5978a9fb74eeed23e7a3e0cd1cdb65b819b646e2f1315503c038dd240579"
+    },
+    {
+      "path": "files/094-1730 V.png",
+      "size": 126557,
+      "sha256": "9325380398b8325165096764a33db19d6ed74b9abf3a0978569767a640414e9d"
+    },
+    {
+      "path": "files/095-1735 V.png",
+      "size": 125889,
+      "sha256": "34d387d9138b0cac923802d47461b4b61b62b65db9a234a2009bdfcd07cf25d6"
+    },
+    {
+      "path": "files/096-Comparison metrics.csv",
+      "size": 689,
+      "sha256": "975f2d45e3e1dcf1e8eae5a85f2fd62220cb3365cceec8a69f35a50e9efc1518"
+    },
+    {
+      "path": "files/097-Garfield vs valid Fonte Model 3.png",
+      "size": 178526,
+      "sha256": "68082df18bc0826ba32a4e83d2f3241d8725bfec2470f779c889c218bd38da17"
+    },
+    {
+      "path": "files/098-Valid Fonte comparison metrics.csv",
+      "size": 566,
+      "sha256": "880701a170ac34dbe249036b1d1318541b9368eaf6107705bd33c24155332bd2"
+    },
+    {
+      "path": "files/099-Maximum attainable Fonte skewness.png",
+      "size": 52066,
+      "sha256": "5eaca2c2013bb8a6c455b008776a070ede866188a5ef5f32c3917e38df0964c3"
+    },
+    {
+      "path": "files/100-Maximum-skewness numerical table.csv",
+      "size": 479,
+      "sha256": "f6477063942380c3b907dc614f52fd1fdd3d82152c23622bf44880fd1fe41965"
+    },
+    {
+      "path": "files/101-Garfield vs Soneira spectra.png",
+      "size": 181408,
+      "sha256": "177eb82e359338ce5ac3635666b325696feacd849427ad4c545628d9395c6237"
+    },
+    {
+      "path": "files/102-Full numerical metrics.csv",
+      "size": 802,
+      "sha256": "dac700a98f90df6022d2d020db3728d2081aa1ab4b44d30f014a92aa79bf5f6c"
+    },
+    {
+      "path": "files/103-Skewness comparison.png",
+      "size": 56493,
+      "sha256": "a941fbf3f08ab290100cd6c8bcbb8f25c27580d431291c587183b8d6ac704a5d"
+    },
+    {
+      "path": "files/104-Maximum possible Soneira skewness.png",
+      "size": 51987,
+      "sha256": "b76c090c87440d1cc06885c337a90f792922f002ff174d3760e08b9bc15cc3e4"
+    },
+    {
+      "path": "files/105-Independent-_(B,C_) scan.csv",
+      "size": 520,
+      "sha256": "0491b8332fb192483d7265e12a266e00c427306214fc19c8558eec7b21eb415a"
+    },
+    {
+      "path": "files/106-Plot of Paulo’s _(N_0_) distribution.png",
+      "size": 86059,
+      "sha256": "0199a94149236e10188b3fdf7f96a063514dde356b22c6fdf2319688c71701bb"
+    },
+    {
+      "path": "files/107-Gamma distributions with mean _(100_) electrons.png",
+      "size": 162272,
+      "sha256": "1435b2e1ef34fdc5baeff16b60a3ff26938d825a1430a87fc1de912f72c81489"
+    },
+    {
+      "path": "files/108-Overall model_seed mismatch.png",
+      "size": 52587,
+      "sha256": "822c34cb48277085c889db260295c99daa0d0416cad1fd9fa9521fb333e50acb"
+    },
+    {
+      "path": "files/109-_(k=2_), 1720 V.png",
+      "size": 151633,
+      "sha256": "6aad9b8863e89105c23836d82d57f3b86a3c1217cb02dde509389a642f07d08f"
+    },
+    {
+      "path": "files/110-_(k=2_), 1730 V.png",
+      "size": 147656,
+      "sha256": "3623a71e87b23cebd8d9144c20829f76efcf13c6b9b04c6e05a6d5725985ea8f"
+    },
+    {
+      "path": "files/111-_(k=2_), 1735 V.png",
+      "size": 143491,
+      "sha256": "9eff701918a90832e675d1b82cfd49c5b3996a6a313e46dad12855234ee62650"
+    },
+    {
+      "path": "files/112-_(k=5_), 1720 V.png",
+      "size": 161042,
+      "sha256": "57cff17c7190a5b912c1169a71a674826faaadf3985d419bd233762762016837"
+    },
+    {
+      "path": "files/113-_(k=5_), 1730 V.png",
+      "size": 132601,
+      "sha256": "5909c979d1761a0ed5ffeeaca8653c76a2dfb2655d4d78b57380bcbc81707d7d"
+    },
+    {
+      "path": "files/114-_(k=5_), 1735 V.png",
+      "size": 138044,
+      "sha256": "39abbbc512eeed69b4a212866a6f2d8b0f193065d858c79c1d33da0fec4b0608"
+    },
+    {
+      "path": "files/115-_(k=25_), 1720 V.png",
+      "size": 85051,
+      "sha256": "7c148505b32e68ea11ead4962cf6e6f731d5f6c7b1e63ea368b635eda03bddc7"
+    },
+    {
+      "path": "files/116-_(k=25_), 1730 V.png",
+      "size": 87086,
+      "sha256": "b87f7ab41e441cad8f4242087e09d432c5be56f81ccf52013fcc6aec7e643620"
+    },
+    {
+      "path": "files/117-_(k=25_), 1735 V.png",
+      "size": 86126,
+      "sha256": "d9c52d814ff9fbeaf0773495cffc9fcc3bb28b741d0bef885506e145df0c07cc"
+    },
+    {
+      "path": "files/118-All gamma-seed_model results.csv",
+      "size": 5439,
+      "sha256": "6154a19755e06c25f5d8ab929bb4f8eb8d5cc34163856341280d8bf9f9fcdb6d"
+    },
+    {
+      "path": "files/119-One-figure comparison_ broad _(N_0_) gamma on top, final _(Q_) for Abbrescia_Fonte_Soneira + Garfield below.png",
+      "size": 215966,
+      "sha256": "691c669ddba2b6f2fab8c3fa3bf9d5626a299163e6c4bc248cc1284cc83ef7af"
+    },
+    {
+      "path": "files/120-Best PDF overlays.png",
+      "size": 173021,
+      "sha256": "00333a043ef3b3023baa20a47b7afaf765e543201b5a44d3bc52999d595029f0"
+    },
+    {
+      "path": "files/121-Gamma-shape scan.png",
+      "size": 141970,
+      "sha256": "e0517800c790a69a54f1d72c95ce0843926be58d0c0191dbdf851ef461e9517c"
+    },
+    {
+      "path": "files/122-Quantile comparison.png",
+      "size": 149992,
+      "sha256": "29cdeb2b3b90e9bde4c058816725be03627f963b717e880f4def04713f233b70"
+    },
+    {
+      "path": "files/123-Full ranked brute-force results.csv",
+      "size": 2664,
+      "sha256": "27e7018722ea6ee86ad727803c7913950c5abd889cc10620d73867972dc95aaf"
+    },
+    {
+      "path": "files/124-Best result per model_seed family.csv",
+      "size": 502,
+      "sha256": "3761c2e024ed10bf9fd7483fe3f2cc59d867c85eb90a383f0047dc590cd068fe"
+    },
+    {
+      "path": "files/125-Comparison_ Lippmann 2D MC vs analytical models.png",
+      "size": 179851,
+      "sha256": "3ab4dda7c33fadae3cea425ffc21972b282e52dde00ef040dc28f46802f88313"
+    },
+    {
+      "path": "files/126-__Lippmann + Abbrescia + Aielli + Raether + Fonte + Soneira__.png",
+      "size": 167635,
+      "sha256": "50d83facf61793a28d1f58ae4b2f4d94c722678710bb5e2fcb7c6045599da671"
+    },
+    {
+      "path": "files/127-Fit parameters as CSV.csv",
+      "size": 640,
+      "sha256": "41d1d150c4b6971e5ccfa9a226559440f54b589433fdb72ea89b3fea3ed6c5dc"
+    },
+    {
+      "path": "files/128-Electron-weighted field comparison.png",
+      "size": 61679,
+      "sha256": "d900986519ff0b3e7098b2072b1b646989ea3bccf7df0cb997b9b91141779dd6"
+    },
+    {
+      "path": "files/129-Space-charge field along the gap.png",
+      "size": 144450,
+      "sha256": "2b551321cd599acf6fa010f7ff98a8d81518a0c2f3997510c146dbbba725eb5d"
+    },
+    {
+      "path": "files/130-Python drawing of the fixed geometry at three anode distances.png",
+      "size": 94807,
+      "sha256": "e6025876daefedb3cf6057466da479414fd4491ce8d6cede611bec199280e537"
+    },
+    {
+      "path": "files/131-Electron-weighted space-charge field vs distance to anode.png",
+      "size": 77390,
+      "sha256": "2e72b66e92be824022ae2f229ed9336ad5e9c683049c9330bc4fc1998fd0b8ba"
+    },
+    {
+      "path": "files/132-Full numerical scan.csv",
+      "size": 1182,
+      "sha256": "f6a2409aaf621d0f76b5d5db97e936fa896817d09e6207e16058918dec8b123f"
+    },
+    {
+      "path": "files/133-2D surface _(_alpha__alpha_0(N,d)_).png",
+      "size": 65932,
+      "sha256": "51faaf720ac141de9dbe387fce542286eb6713725806b13b5319955e16ab7098"
+    },
+    {
+      "path": "files/134-Suppression vs _(N_) at several anode distances.png",
+      "size": 142362,
+      "sha256": "cb6a2edaf3c39f8a94833d1ab73dfdf3afc3846716fbf2c3200ac4d9b49175bd"
+    },
+    {
+      "path": "files/135-Anode-distance dependence at several fixed _(N_).png",
+      "size": 86644,
+      "sha256": "a01c8ca22b205c76f4e2398dc058c5f49334714b3ba4827dad09ec972174a5a6"
+    },
+    {
+      "path": "files/136-Full numerical surface.csv",
+      "size": 793683,
+      "sha256": "093e46fa0dcdc1c74f0b2cae366598a4167926b5f8d35c054df4c88628c8a0d2"
+    },
+    {
+      "path": "files/137-Comparison with Lippmann.png",
+      "size": 157619,
+      "sha256": "af79edc55fcf7adaab72a5653324fcc3f6083d7163de9371355f4bc6a5097b00"
+    },
+    {
+      "path": "files/138-Assumed _(d(N)_) trajectory.png",
+      "size": 93158,
+      "sha256": "d8ee5fea3b213e0939a30751379c55525a03b8c1c983854be2332a631b3c6caf"
+    },
+    {
+      "path": "files/139-Numerical comparison summary.csv",
+      "size": 244,
+      "sha256": "fd794cba83339c0a645662563b2bd4007acd4edb2c1486e59d5e4240bd3cac70"
+    },
+    {
+      "path": "files/140-__Comparison with the digitized Lippmann simulation__.png",
+      "size": 145272,
+      "sha256": "9344cded89d71cbac705ead73d35c1c36475982c5cbcefe3d133e88dc4df2f92"
+    },
+    {
+      "path": "files/141-Analytic _(R(d)_) model vs Lippmann.png",
+      "size": 121216,
+      "sha256": "2515c6342416c2872a8105f806f2acce02760035132f73902516509607f82698"
+    },
+    {
+      "path": "files/142-Analytic distance function.png",
+      "size": 53254,
+      "sha256": "c83cbce7f4cb10f6e4fcf858a44207e4bc8cfc5a1b715d0359faa8a2de2c97d8"
+    },
+    {
+      "path": "files/143-Bulk _(F(N)_), anode _(R(d)_), and final coefficient.png",
+      "size": 99719,
+      "sha256": "4097b726ba76a963a2281dbf11e61697dc8fcc18b804a16705aa8400bdafbc69"
+    },
+    {
+      "path": "files/144-Space-charge potential + field arrows.png",
+      "size": 284682,
+      "sha256": "a268aaa8b6c466188cf065af1c2b266fb203c2b5205b18b16d141e086dad3578"
+    },
+    {
+      "path": "files/145-Total potential + total field arrows.png",
+      "size": 226626,
+      "sha256": "93e249e6988680664b72b6173138d432ae829f6bc39351a571595f2866adbd82"
+    },
+    {
+      "path": "files/146-Fit parameters.csv",
+      "size": 397,
+      "sha256": "7b2ad807cc7abd90dbd0a96b2b538c4ed45ee0137ea89337ee55ecde410e75ed"
+    },
+    {
+      "path": "files/147-Four bulk models + recovery vs Lippmann.png",
+      "size": 189579,
+      "sha256": "5522047cdd5e57cc42a81fce724be589bd29680ea8e8cf85b3739f563558f668"
+    },
+    {
+      "path": "files/148-Recovered _(R(d)_) for all four models.png",
+      "size": 145254,
+      "sha256": "138acde2c52bf1da8c63267cfeba37a433739e0e5d1fa248d29d9a9d0986857d"
+    },
+    {
+      "path": "files/149-Fit parameters CSV.csv",
+      "size": 733,
+      "sha256": "3532b06a7e11195933198deb2bc7c16545135f42eca051c52b8a70e87664d938"
+    },
+    {
+      "path": "files/150-Recovery-law envelope for ±10% bulk variations.png",
+      "size": 253276,
+      "sha256": "8b1e9c6cc058eee7775261529a4cc24c8e7f76b78fcfde6ff7da3631eaf5d6f0"
+    },
+    {
+      "path": "files/151-Recovered _(R_0,_lambda_) values.png",
+      "size": 76397,
+      "sha256": "931a39075ed963a044c80806edb7a0f6cdac275d652d43c770dccced285ba8f8"
+    },
+    {
+      "path": "files/152-Full ±10% scan data.csv",
+      "size": 3462,
+      "sha256": "1650612f86eae3b7699441396498695e7cafd832c2de7e699efae827e175f324"
+    },
+    {
+      "path": "files/153-Wider ±20% scan.csv",
+      "size": 6341,
+      "sha256": "84ce3a398b02ec1c1f992e11e46cfa611a3dff9f6614d9d7f2f15acee34bd568"
+    },
+    {
+      "path": "files/154-Mean total charge vs effective _(_alpha_0_).png",
+      "size": 112488,
+      "sha256": "2d395a857320d784f5a28b28c97bba23a79e4598bb4b9c3de41915400210d79d"
+    },
+    {
+      "path": "files/155-Mean induced charge vs effective _(_alpha_0_).png",
+      "size": 125445,
+      "sha256": "3fdf878d81c9c25cabc89d63a20980d6331bc9f1b57008f0b5efc419c220e8fb"
+    },
+    {
+      "path": "files/156-Attempt with physical _(_alpha_0=100_ {_rm mm^{-1}}_).png",
+      "size": 110077,
+      "sha256": "670fd10d644b7d970a9f827bf6598ba3ec9bc76c7cad0ef65f87a2e2d8b73e8f"
+    },
+    {
+      "path": "files/157-Inferred distance from the Lippmann recovery branch.png",
+      "size": 118911,
+      "sha256": "14968dcb5822c159b8b1d33adebe236e19edb5d62a08c11a44e8158f3fc35c2e"
+    },
+    {
+      "path": "files/158-Soneira _(_alpha(N,d)_) surface.png",
+      "size": 111570,
+      "sha256": "2194394b9a81fe19f9c29306e954f30e1ae8995a3dd9f275e55781aadae9939b"
+    },
+    {
+      "path": "files/159-Numbers from this first-pass cross-gap test.csv",
+      "size": 482,
+      "sha256": "7b4747a562f7eca587e396198c4512fe8fe1f0e08bf1cf7b8b0d70b1d9c25246"
+    },
+    {
+      "path": "files/160-Final-_(N_) collection-region ablation.png",
+      "size": 90781,
+      "sha256": "7846d2dd8b4dc6ba135c12a4ac04bd2635c3d8bcb2739d6d28ddf3b26cca60c6"
+    },
+    {
+      "path": "files/161-Final-region _(_int N_,dz_) ablation.png",
+      "size": 90929,
+      "sha256": "86de6fd27d5f526087218d1c45eedf167666002163b4da58eaba95be33843c1d"
+    },
+    {
+      "path": "files/162-Collection-region ablation data.csv",
+      "size": 1605,
+      "sha256": "a9bcbc8cd8c97836483e3661b2c4f165b8674be9f9337ad2de8606285f8d814f"
+    },
+    {
+      "path": "files/167-Space-charge field vs gap, 100 µm–2 mm.png",
+      "size": 91742,
+      "sha256": "ee8f870e579457b23582145a28d3ca34ea4cca55d06484c955d1d9ff6e36e2d7"
+    },
+    {
+      "path": "files/168-Ratio to the 2 mm limit.png",
+      "size": 102885,
+      "sha256": "33720349c6e8a4d7be27ea671f713b78fa82690760d0dd462694995239b53aa9"
+    },
+    {
+      "path": "files/169-Deviation from large-gap limit.png",
+      "size": 117522,
+      "sha256": "542c237c118b1ab958cc929cee1c7536f44e57979125e6e97f6ee3120cb59372"
+    },
+    {
+      "path": "files/170-Complete 100 µm–2 mm numerical scan.csv",
+      "size": 7416,
+      "sha256": "916ced0d062c999d0b0977901a0769c3715b6714d1e88154ac29548192fb8a34"
+    },
+    {
+      "path": "files/171-Threshold table.csv",
+      "size": 228,
+      "sha256": "0d39f7d61726576dd908b70bb4199dd77b82229deec0fd42e24c3809531ba006"
+    },
+    {
+      "path": "files/172-1-s2.0-S0168900203026421-main.pdf",
+      "size": 1326536,
+      "sha256": "dad4f26b6f111da711e2faf1634fa00759d19a6df424bc2c9291114afe2871fb"
+    },
+    {
+      "path": "files/173-Plot_ _(N_e_) versus _(_alpha_0^_g_).png",
+      "size": 105194,
+      "sha256": "344b94cdffc3ba8ce6fb5d26130bacb7f37b4c38ec7e51696e0253aceaab808c"
+    },
+    {
+      "path": "files/174-Plot_ logarithmic gain slope.png",
+      "size": 110637,
+      "sha256": "993cbc17ebcfb7f256045f52a396801c9341755de1431f8fe6493ff4f53abdba"
+    },
+    {
+      "path": "files/175-Plot_ _(Q_{_rm tot}_) versus _(_alpha_0^_g_).png",
+      "size": 99926,
+      "sha256": "7244c2559b34238116dbb2f2e03779a1770de2a455fbaec350b764e3ab8e360f"
+    },
+    {
+      "path": "files/176-Models and Lippmann Fig. 11a side by side.png",
+      "size": 145517,
+      "sha256": "d2624c808e3e90bb0b739fa9736d9c878ec6fd5358df088d2a3f0eeab1e732b4"
+    },
+    {
+      "path": "files/177-Full numerical scan.csv",
+      "size": 79393,
+      "sha256": "012802a9c5277641080eeac0f19b98f546e2514b31138cafc2fa3810db9bb432"
+    },
+    {
+      "path": "files/178-__Fonte vs Fonte+recovery for 0.1, 0.2 and 0.3 mm, beside Lippmann Fig. 11a__.png",
+      "size": 383226,
+      "sha256": "87a2d918e448abd3387e5647e5dd65139cb4e0c1e4a6520911be218cc8e7fa3c"
+    },
+    {
+      "path": "files/179-__Recovery _ Fonte versus _(_alpha_0g_)__.png",
+      "size": 106679,
+      "sha256": "edf61edf1309a0aef85712e38eec47a55c4b916a8bb1459f0010b25e0d2774dd"
+    },
+    {
+      "path": "files/180-__Sensitivity to _(N_0_)__.png",
+      "size": 219966,
+      "sha256": "3ab568ae82bc66ce47c70ccbec32cd3df26e9dc938289bdbbdf1a17061fc72df"
+    },
+    {
+      "path": "files/181-__Sensitivity to _(B_)__.png",
+      "size": 189868,
+      "sha256": "b3c5a45857a1060fa884f1140600a3b692008f6121e13f1dd17b88d38b9b319a"
+    },
+    {
+      "path": "files/182-__Sensitivity to _(R_0_)__.png",
+      "size": 171471,
+      "sha256": "1587e8137e24033803ae7070125ce312a2f17ebbabff6b79a971902cfa97365e"
+    },
+    {
+      "path": "files/183-__Sensitivity to _(_lambda_)__.png",
+      "size": 199053,
+      "sha256": "cda51424e7ce1fd9d029709c0fffb290148f838bbe3cfeb5368932c2e8d65150"
+    },
+    {
+      "path": "files/184-Baseline gap summary CSV.csv",
+      "size": 974,
+      "sha256": "bcc748cbf6817b858893066aab38cba1cb2f310938e5f2a897730b5021a1f26f"
+    },
+    {
+      "path": "files/185-Complete parameter-sensitivity scan.csv",
+      "size": 816781,
+      "sha256": "01d9a86eb7961ad374bdd1a10c7d3a9dceb7295eddb89163233aa72f767bbc94"
+    },
+    {
+      "path": "files/186-__Corrected _(Q_{_rm tot}_) and _(Q_e_), 0.1_0.2_0.3 mm__.png",
+      "size": 335974,
+      "sha256": "477d7cebe1b8bf951693fa017b5834c2b9efb65a2304cda73a4beec181236760"
+    },
+    {
+      "path": "files/187-__Recovery effect on endpoint versus path integral__.png",
+      "size": 124850,
+      "sha256": "85bad0e1d8cdc1fffbcdb4cd989d4380840c6b320a1a84f37bde9cac26440f5f"
+    },
+    {
+      "path": "files/188-___(Q_e_Q_{_rm tot}_) versus _(_alpha_0g_)__.png",
+      "size": 142474,
+      "sha256": "7c115b3763f14e5726fd4543cf423a32e9971062f59857aeb0fbb15dfb18b435"
+    },
+    {
+      "path": "files/189-___(N(z)_)_ Fonte versus recovery in the three gaps__.png",
+      "size": 147358,
+      "sha256": "65e910ffd71aab3a040b3a536d3d0bd608f9d5d4790a996b201d9d2e4f61b80a"
+    },
+    {
+      "path": "files/190-Corrected numerical data.csv",
+      "size": 185529,
+      "sha256": "092c92083b9c36e38c1dab0e6e9b425cc134132350bcb4ef80bb9fa3dbcdb2a0"
+    },
+    {
+      "path": "files/191-Digitized _(_alpha,_eta,_alpha^__).png",
+      "size": 112080,
+      "sha256": "763483fa59e3e6b787bc75633329f4b8be7f6ef038c3608de89e12a32e2724a6"
+    },
+    {
+      "path": "files/192-__Fonte and Fonte+recovery on the actual Lippmann field axis__.png",
+      "size": 145795,
+      "sha256": "b50eed3d794bc730564a540f6bb530c232a708b6fbd3a7bd07b1e65260237c6a"
+    },
+    {
+      "path": "files/193-Recovery_Fonte ratio on physical field axis.png",
+      "size": 108888,
+      "sha256": "1545f28d67bffaa466fb54d045d586ce3eaff55a25d2963fcfd962e3d7303474"
+    },
+    {
+      "path": "files/194-Full physical-field scan data.csv",
+      "size": 202270,
+      "sha256": "0a846b76f6259095c045848ad3ec03ddd6669137d5b536d620c778f294fb2b7d"
+    },
+    {
+      "path": "files/195-Clean Fig. 11(b) digitization.csv",
+      "size": 1993,
+      "sha256": "92442a04bdd9b377e0a8bad3decb962f33e721560696e128546656feb4a09ee5"
+    },
+    {
+      "path": "files/196-Ambiguous_extra points.csv",
+      "size": 317,
+      "sha256": "748d9e39d441f5b3e69b0200b6550d58ec7770c76c3f983d9f8c46e8e036fd27"
+    },
+    {
+      "path": "files/197-Visual check of the cleaned curves.png",
+      "size": 138096,
+      "sha256": "f91f97463c03cd6214f6f02808077458c860e6a67f31ef6a94e6900629de701b"
+    },
+    {
+      "path": "files/198-Transport coefficients, with extrapolated regions marked.png",
+      "size": 137081,
+      "sha256": "1ca39e1c5a22cd06213a8ae2c812aea949fd48166d5ae5b92ea95aeeee86564f"
+    },
+    {
+      "path": "files/199-Raw Fonte _ Fonte+recovery vs Lippmann Fig. 11(a,b).png",
+      "size": 342559,
+      "sha256": "988f780466543d21dff86627726b7dbeec223815bca7b267c91902a502cc11f3"
+    },
+    {
+      "path": "files/200-Shape-only comparison, one-point anchored.png",
+      "size": 393548,
+      "sha256": "35043c1d4492a687d7c47a7895b57930989109157fa431f62b0ec12d4951c166"
+    },
+    {
+      "path": "files/201-_(Q_{_rm ind}_Q_{_rm tot}_)_ models vs Lippmann.png",
+      "size": 167374,
+      "sha256": "9a7364a0b4e8554c5093a437614e6da2fa0b0a1faaa00ae775a38ae928284aa7"
+    },
+    {
+      "path": "files/202-Full calculated comparison data.csv",
+      "size": 116251,
+      "sha256": "68d23e5239484107eab2f6be26ff7e028dfe8edb5354168a8435092db6f77f59"
+    },
+    {
+      "path": "files/203-One-point normalization factors.csv",
+      "size": 720,
+      "sha256": "3d0f3d62b2856d2f87eae5b530c4dd13e0c13aac93bb06f4b4d0628e86a575e8"
+    },
+    {
+      "path": "files/204-Raw comparison — watermarked.png",
+      "size": 315507,
+      "sha256": "071f24be5b98b56636b438bf5e091f4c0c14b712c6dfb2919d6a7d450c2bb4cd"
+    },
+    {
+      "path": "files/205-Shape-only comparison — watermarked.png",
+      "size": 359434,
+      "sha256": "c9cbca62dc942e783225b0c597028d31892055db13338134c7b7acc7eed3cb0e"
+    },
+    {
+      "path": "files/206-_(Q_{_rm ind}_Q_{_rm tot}_) comparison — watermarked.png",
+      "size": 180340,
+      "sha256": "59e9e601d94a49e7081b4d2507a505b19e37d19852b8ba09db9f5acfcf412c23"
+    },
+    {
+      "path": "files/207-Fig. 6(a) cleaned, logarithmic scale.png",
+      "size": 94387,
+      "sha256": "568f0accd99f6c7dc8612eea6ba772dd0d354be60558072fb96999e0b351f11e"
+    },
+    {
+      "path": "files/208-Fig. 6(a) vs 6(b) cross-check.png",
+      "size": 88672,
+      "sha256": "e8eb71d52c8816d363a4b49d3c78a92167b60f129003f87f3ac6b15042dd91d8"
+    },
+    {
+      "path": "files/209-Combined Fig. 6(a,b) dataset.csv",
+      "size": 11672,
+      "sha256": "63c2f7f858d02b04670ff987078191dced5ce0916811bdde54740d18340ec9f7"
+    },
+    {
+      "path": "files/212-Direct Fig. 7 vs reconstructed.png",
+      "size": 109584,
+      "sha256": "94585f5a53b69e8e8a3a97f4928865cb2d92130d4cf252d0ba7621beb6ceed11"
+    },
+    {
+      "path": "files/213-__Fig. 6 and Fig. 7_ same one-electron-at-cathode setup, first closure__.png",
+      "size": 200081,
+      "sha256": "0cd26bd4e4d43afa800ae8eed5e20012be8a26aee548080aede97371fa044901"
+    },
+    {
+      "path": "files/214-Direct Fig. 7 digitization.csv",
+      "size": 1837,
+      "sha256": "2c049667cc499aceee5893702d97aacf6238adc54ce26e34dd1951a8ab77129f"
+    },
+    {
+      "path": "files/215-Predictions with the explicit first closure.csv",
+      "size": 70312,
+      "sha256": "f2eefa2aa73a803a6f2ffb3eb57448b01a9f585ac6e974dd577576ff6e05c812"
+    },
+    {
+      "path": "files/216-Refined Fig. 7 plot.png",
+      "size": 88783,
+      "sha256": "7e63fa2b74944ba7059f7b3b5b6e63cd671a7df8bb2863f0e834d45b6e3f3d98"
+    },
+    {
+      "path": "files/217-Refined Fig. 7 data.csv",
+      "size": 4421,
+      "sha256": "03d93aba3a26fa705fafb66dbf0cb187e61062dbc3117db39ce48342ad695d32"
+    },
+    {
+      "path": "files/220-__Optimized Fonte_recovery vs Lippmann Figs. 6 and 7__.png",
+      "size": 315020,
+      "sha256": "b43c19aad2ab07cf0259e40217573486cbc90ed99e8a9d0bfc647a755354bf5f"
+    },
+    {
+      "path": "files/221-Fit parameters.csv",
+      "size": 149,
+      "sha256": "464df3e41bd404c03f8f88573b556ba0995795b6133eee84805be44dc919c8cf"
+    },
+    {
+      "path": "files/222-Optimized prediction curves.csv",
+      "size": 34825,
+      "sha256": "d29b2b0a144bdbf47099eefc77878db6aa7e69f5e50bc7d14a156bc24e8b5901"
+    },
+    {
+      "path": "files/223-Main _(Q_{_rm ind}_)-only comparison.png",
+      "size": 137744,
+      "sha256": "033106a3de162b13e1c0918a0831d8e27fbe8ca2224931021f865cb476169ece"
+    },
+    {
+      "path": "files/224-Model_data residuals.png",
+      "size": 96573,
+      "sha256": "d7f98ef1d920bb29e3aa1e6194ffdd542255d749230f922a77bb27bf372b3538"
+    },
+    {
+      "path": "files/225-Dependence on allowed recovery length.png",
+      "size": 81998,
+      "sha256": "f254a4a42da34f66bd947f996f241edc01589a42bdbe983233a1c33fcd041f26"
+    },
+    {
+      "path": "files/226-Fit parameters.csv",
+      "size": 357,
+      "sha256": "3f0ee4b1dcce2a07e6fa610c9a772bf98a11829addc6894e6fd4dcd0f8fd1e3c"
+    },
+    {
+      "path": "files/227-Prediction curves.csv",
+      "size": 29453,
+      "sha256": "29c91431c034c22adb617b51137873cf8f05833eb48f290fc4059e31d271b7ec"
+    },
+    {
+      "path": "files/228-Best pure Fonte vs Fonte+recovery vs Lippmann.png",
+      "size": 120658,
+      "sha256": "12f687066192f67ed9665b096137d2bbc70a7bf128c56b5a777ca54cb2df1dee"
+    },
+    {
+      "path": "files/229-Residuals only.png",
+      "size": 121205,
+      "sha256": "19b42fd4df470a788f42b89b1b41aff8f5e822ab4667761b438e5ce5ab568a21"
+    },
+    {
+      "path": "files/230-__Soneira alone vs Soneira+recovery vs Lippmann__.png",
+      "size": 114645,
+      "sha256": "a22630572bf5b8e2837d8269670553ffedf27ce0ed5f7a515cf805c80f32d8ca"
+    },
+    {
+      "path": "files/231-__Residuals__.png",
+      "size": 126538,
+      "sha256": "bb3457454794e91146a3c2ebaee55de1c5d775c3edd398b3af31029df86fa96a"
+    },
+    {
+      "path": "files/232-__Fitted Soneira suppression functions__.png",
+      "size": 91882,
+      "sha256": "04cbb4a62951544caab81c3fc5132f356c87b5a13d8a2de8c83ac9f5f58db89b"
+    },
+    {
+      "path": "files/233-Fit parameters.csv",
+      "size": 221,
+      "sha256": "c86d36d1ecbbcddd8d9c4a764e5fee2b3077be1953ca2184692c62589dc8e43c"
+    },
+    {
+      "path": "files/234-Prediction curves.csv",
+      "size": 25072,
+      "sha256": "4469c8164798404d5557326c538421c20914cb0770458af26ca22ca578d2b3f5"
+    },
+    {
+      "path": "files/235-__Full result_ _(Q_{_rm tot}_), _(Q_{_rm ind}_), and Fig. 7__.png",
+      "size": 319694,
+      "sha256": "d6660949db13a637f3b58ca6f2d01dcbb4e54f0055ae29a5541ff09f4a4eacc8"
+    },
+    {
+      "path": "files/236-__Effective-field diagnostics__.png",
+      "size": 172509,
+      "sha256": "f3994e1c675221ad67c3be6c1528d4944d5bd149cdc627d25b5cb226547b14e8"
+    },
+    {
+      "path": "files/237-Predictions.csv",
+      "size": 102727,
+      "sha256": "5c4d060ac7feac9919e9d6f0c2e961301c47264c57e2b93f5d38ffdced9b7bf0"
+    },
+    {
+      "path": "files/238-Quantitative metrics.csv",
+      "size": 565,
+      "sha256": "a53e9d9238d6b32074d4c62b8448fb13426c5a6adda2b7b0f709658fe813923f"
+    },
+    {
+      "path": "files/239-Selected fields.csv",
+      "size": 1815,
+      "sha256": "5c8995805927efae5abc89c960c3d0c382226b3ff613f0e15fa8768fb02f096a"
+    },
+    {
+      "path": "files/240-__Fitted _(_alpha_{_rm eff}__alpha_0^__) models__.png",
+      "size": 291190,
+      "sha256": "ff61b88420cad0d7adbe7db802d98258de1d3bb4e2da895ea4c23138a818a71e"
+    },
+    {
+      "path": "files/241-Model parameters CSV.csv",
+      "size": 223,
+      "sha256": "c8d952d83b28021310bb4583f5ebc5ccdada5f908d963b04022c9010b818b31a"
+    },
+    {
+      "path": "files/242-__Current fitted models_ _(Q_{_rm ind}_), predicted _(Q_{_rm tot}_), and Fig. 7__.png",
+      "size": 308235,
+      "sha256": "b7e9d308a8e81540403c51710ce1be94862d212268e1cde1b29d0bcee1beabbb"
+    },
+    {
+      "path": "files/243-__Cumulative _(Q_{_rm ind}(z)_) — predicted pulses__.png",
+      "size": 243004,
+      "sha256": "65dd78538dfbbad0fcc0cf18f0be5222dff9246c3064e0514eeb25217860f214"
+    },
+    {
+      "path": "files/244-__Normalized cumulative pulse _(Q_{_rm ind}(z)_Q_{_rm ind}(g)_)__.png",
+      "size": 289907,
+      "sha256": "aee6209a0832fb4f1fbe04a78ac68a676186a431784742fdfcd283bce39eec1d"
+    },
+    {
+      "path": "files/245-___(dQ_{_rm ind}_dz_) versus _(z_)__.png",
+      "size": 302906,
+      "sha256": "ef1214e979b766d71943dba233151c1d976c8ea0c76dddaa99b78d13e9b42a8a"
+    },
+    {
+      "path": "files/246-Pulse evolution data.csv",
+      "size": 532244,
+      "sha256": "caa78a6ca8f71ae1a8fb697850c6e44338d92bf725e7c4eb5e329e20732dd4d0"
+    },
+    {
+      "path": "files/247-Pulse _(z_{10},z_{50},z_{90}_) summary.csv",
+      "size": 1821,
+      "sha256": "adb60aff5ceae3a9a0623067bc650134a57af32c1d759274b696a26e8b405e77"
+    },
+    {
+      "path": "files/248-TNS-00029-2002.pdf",
+      "size": 385735,
+      "sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e"
+    },
+    {
+      "path": "files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+      "size": 1208226,
+      "sha256": "1221d4a4b557f144d438faafcb207a0a9668a4a276a0614003ca01560b81d5f4"
+    },
+    {
+      "path": "files/250-Disentangled Fig. 5(a).png",
+      "size": 164620,
+      "sha256": "d59650616c1db115de1a9ce21a2fd5a110371d1497c20048503ec6f659657189"
+    },
+    {
+      "path": "files/251-Disentangled Fig. 5(a) CSV.csv",
+      "size": 12278,
+      "sha256": "bf16c54fb911bb500ff5e15dcbfdd7d9f5038c6fecde86caf88aa5f88dbb5b21"
+    },
+    {
+      "path": "files/252-Digitized drift velocity.png",
+      "size": 91750,
+      "sha256": "e0d7cc6a00bcfded6696fc8ef6f52c5ab4fcf72d735410547891e912b46fa299"
+    },
+    {
+      "path": "files/253-__Lippmann _(N(t)_) vs fitted Fonte_Soneira models__.png",
+      "size": 396367,
+      "sha256": "c64dc6146a1c550df1409718cf0fec948ee253ead00f902734fd170c7e95e95d"
+    },
+    {
+      "path": "files/254-Normalized rising-branch comparison.png",
+      "size": 456672,
+      "sha256": "a594aeae54190df815f8bc653483c1ebf78bcca9fdd611038e38e8d9b6acba82"
+    },
+    {
+      "path": "files/255-Drift-velocity values.csv",
+      "size": 346,
+      "sha256": "47c3d42f41cf26687997474ef9dcf14f1402e1c97640a121b6f029cfdb8f24e4"
+    },
+    {
+      "path": "files/256-Full model_time comparison table.csv",
+      "size": 2487,
+      "sha256": "a93ef1f05d4f17cb69bb000690b6448dcd6341c953d72cd2d6f2be6408b136a7"
+    },
+    {
+      "path": "files/257-___(Q_{_rm ind}_) after fitting _(Q_{_rm ind}+N_{_max}_)__.png",
+      "size": 118093,
+      "sha256": "bfa334c16c511e416284aa90fb4aabc1487cb6dea62558110fd2c39211cef1fc"
+    },
+    {
+      "path": "files/258-__Fig. 5 _(N_{_max}_) vs HV__.png",
+      "size": 152967,
+      "sha256": "d8ec09e3db4d382b133cecf95d0d74803c5bb5ae9150736831c736771d7f2ea5"
+    },
+    {
+      "path": "files/259-__Refitted models vs complete Fig. 5 rising branches__.png",
+      "size": 366471,
+      "sha256": "29395ae37327bdc107716149a3a19c69f745076667f73512ff8d63b309c42d3c"
+    },
+    {
+      "path": "files/260-__Normalized rising-branch shapes__.png",
+      "size": 352468,
+      "sha256": "a1cc61f7aeed9018285318eeb0578ef8132b6c549373c62e320bb7a24e2fa846"
+    },
+    {
+      "path": "files/261-Fit parameter table.csv",
+      "size": 740,
+      "sha256": "3ca1b9fff0e652fd6ebac2e65fcad77a89af862d28c83f4f8bf278f3b6efc20e"
+    },
+    {
+      "path": "files/262-Predicted peak populations.csv",
+      "size": 579,
+      "sha256": "c7e183833b0ce75eca57c2317e194c6dbdb5430a750bb622b112b66c2b138206"
+    },
+    {
+      "path": "files/263-Absolute cumulative _(Q_{_rm ind}(z)_).png",
+      "size": 244858,
+      "sha256": "f72b7a41ce916467e6c9447a909866ccc4678004f29ab68a80c661a082aadc70"
+    },
+    {
+      "path": "files/264-Normalized _(Q_{_rm ind}(z)_Q_{_rm ind}(g)_).png",
+      "size": 255272,
+      "sha256": "4522b11715e9c2c867f6ac1d8529aea68ddabfd71a220ac5e63d795253fd2418"
+    },
+    {
+      "path": "files/265-Full _(Q_{_rm ind}(z)_) curves.csv",
+      "size": 417298,
+      "sha256": "dd9ffeac4266f268947d5e4dea991e538d5395d5163f9bfd138f432e2a0ae478"
+    },
+    {
+      "path": "files/266-Summary with _(z_{10},z_{50},z_{90}_).csv",
+      "size": 1794,
+      "sha256": "e3bdb87325842959ca0f3536dcb373006696b8a0621c49b4a92a92aef6579995"
+    },
+    {
+      "path": "files/267-__Data-derived _(Q_{_rm ind}(z)_) vs the four models__.png",
+      "size": 306105,
+      "sha256": "dd7757d2f2183cb3481f8aad399751ee59f5a4a59a7f7744ebfe11566fef950d"
+    },
+    {
+      "path": "files/268-__Normalized cumulative _(Q_{_rm ind}(z)_)_ data vs models__.png",
+      "size": 315103,
+      "sha256": "a2eb11ac3ecdc55c8bbe529933753e54a53193c11e84e4decba8e806454e93aa"
+    },
+    {
+      "path": "files/269-Nominal _(v_Dt_) mapping.png",
+      "size": 302394,
+      "sha256": "46dec64aa85c12eeaf1f22616b6637df9dfdfc3004b9768dc3c18a7814c60681"
+    },
+    {
+      "path": "files/270-Derived Fig. 5 _(Q_{_rm ind}(z)_) data.csv",
+      "size": 35466,
+      "sha256": "a1875018aa6b7b9ad9ba5e99d74d7ffb5620cb9d205874f0aef6eb8fd668266f"
+    },
+    {
+      "path": "files/271-Fig. 5 vs Fig. 6 endpoint comparison.csv",
+      "size": 571,
+      "sha256": "8091e4a24feaff1f1486a12031532e91745a3ee8c2dc48220d07509992a8a77f"
+    },
+    {
+      "path": "files/272-Regime-II _(N(z)_) fits.png",
+      "size": 356712,
+      "sha256": "a70a61e07cd02c596f7e9984722b6002bfba575388b889381efc31961ffb7b15"
+    },
+    {
+      "path": "files/273-Residuals.png",
+      "size": 201226,
+      "sha256": "bb63fcc0f53b2a8a750a5e3cc8c3500a042b9dc780f990dc7ca3a1427186368f"
+    },
+    {
+      "path": "files/274-Window-sensitivity test.png",
+      "size": 136323,
+      "sha256": "73b21c4d621f1fcdb8d244d9f4a38bd48504a323f913d44257fda557e1cb655a"
+    },
+    {
+      "path": "files/275-Fitted Regime-II suppression functions.png",
+      "size": 116190,
+      "sha256": "3c8e5a3d125a2cefbbe9ebf00f6b7c5e0037161275d17cc0b9ecf71543798dfe"
+    },
+    {
+      "path": "files/276-Per-HV Regime-II fits.png",
+      "size": 342387,
+      "sha256": "ec7c671548885682f10fbc8f6b1a9d1a563644de85495e8ff96a07172932c37e"
+    },
+    {
+      "path": "files/277-Parameter systematics.png",
+      "size": 141227,
+      "sha256": "857a21e60514f490152da1f44e87aebed00d62f47a4c01abb8fa0a0650c62629"
+    },
+    {
+      "path": "files/278-Global-window fit parameters.csv",
+      "size": 657,
+      "sha256": "ca7f37fc62ebcdc895e27fadbd9b794c189181454564c1933aa623bf5a479af9"
+    },
+    {
+      "path": "files/279-Per-HV fit parameters.csv",
+      "size": 824,
+      "sha256": "63a18b071495828970f694a772bb0c0d8691fcafcba18be8595969dc98a5f92b"
+    },
+    {
+      "path": "files/280-__Direct Regime-II collapse_ _(F_{_rm data}_) vs _(N_)__.png",
+      "size": 150001,
+      "sha256": "dec0f06cfe5d7de3eb4d7e4538a2e1252f0dcecc6be6216cc05a220c99397af0"
+    },
+    {
+      "path": "files/281-__Mean Regime-II curve and cross-HV spread__.png",
+      "size": 106890,
+      "sha256": "2727da0f2ea48b768b8c0c692721abbb03e9d5c17c1372c6abfaff0fcbf0ea5b"
+    },
+    {
+      "path": "files/282-___(F_{_rm data}_) vs _(z_g_)__.png",
+      "size": 160848,
+      "sha256": "47be44f25a997162304d49bb6d78071fe51ad6dee9b264c72a592bd42e3eeedc"
+    },
+    {
+      "path": "files/283-__Derivative_smoothing sensitivity__.png",
+      "size": 349260,
+      "sha256": "2c4339c14f41f7798f5811e62bcc31b7ac1b3864e9d68c83199b018637514f80"
+    },
+    {
+      "path": "files/284-__Direct universal-law fits__.png",
+      "size": 170135,
+      "sha256": "3b53d1abb801458f82f936f8020a63a785f7fcb38e1170fc4c38cd6bbd1766d8"
+    },
+    {
+      "path": "files/285-Extracted _(F_{_rm data}_) curves.csv",
+      "size": 104299,
+      "sha256": "0b47132ad61fc9a52b41614b269de19deedab96a13487c96413043db700d4e05"
+    },
+    {
+      "path": "files/286-Collapse statistics.csv",
+      "size": 7698,
+      "sha256": "973e8bb01eed02091399f9a164003636a9719697872d3cf536a2d543b32e47e1"
+    },
+    {
+      "path": "files/287-Direct Fonte_Soneira fit parameters.csv",
+      "size": 178,
+      "sha256": "9eac98197f238866e39c0f90f6cdc0fe99590266e85c5d8a0f1b8bd5962fd66d"
+    },
+    {
+      "path": "files/288-Homothety scan.png",
+      "size": 100216,
+      "sha256": "510aa69e5f7dc914c52d1eb2d3af9728e460918e6a56b0172d5147c075b02d1e"
+    },
+    {
+      "path": "files/289-Field and homothety scan.png",
+      "size": 151327,
+      "sha256": "64b9a5070536579b2d010c0228e447272ebdfe04d0eada997235617905520700"
+    },
+    {
+      "path": "files/290-Electrostatic similarity collapse.png",
+      "size": 99794,
+      "sha256": "b4a0cc4e3adf5b9de43e2d171f989de87ae2fcc990664653f7cb394917778e50"
+    },
+    {
+      "path": "files/291-__Raw _(N_), _(N_E_0_), and optimized rescaling__.png",
+      "size": 252478,
+      "sha256": "ba565ab1872fca910ba623ac3ff560f0b9b80a89cdf9f46214e1302de5d6907f"
+    },
+    {
+      "path": "files/292-Cone homothety numerical data.csv",
+      "size": 487,
+      "sha256": "14fac20b795f38705f7eb42d6ba967c6175d05761fdf9ec517a803805cde9be5"
+    },
+    {
+      "path": "files/293-Full _(E_0_)-scale scan.csv",
+      "size": 1697,
+      "sha256": "21898d7e4ffc2c48a189c366b91646bec5be0371c9194d1fb898b17c666e7b72"
+    },
+    {
+      "path": "files/294-Similarity-variable data.csv",
+      "size": 6396,
+      "sha256": "ee02c2910772599adff8b6ebf8c920497a0d4ed357ef3ebeb9ba65472795f111"
+    },
+    {
+      "path": "files/295-__Common _(B_), separate _(N_s_) fits__.png",
+      "size": 239457,
+      "sha256": "05082754b9179856acdac8ca15b7b58fada619943ac1cd15bb3102d34e569856"
+    },
+    {
+      "path": "files/296-___(F_{_rm data}_) versus _(N_N_s(E_0)_)__.png",
+      "size": 151177,
+      "sha256": "35fcc451f0554d7dfdda810b734bdb1da243d04c3cbdb97647e8a86d6b901529"
+    },
+    {
+      "path": "files/297-___(N_s_) versus _(E_0_)__.png",
+      "size": 80000,
+      "sha256": "ef3ddfedd7998d653fc23b9ab0c3f4f083d4b7f67885132ab8f7a3f073eb3c4a"
+    },
+    {
+      "path": "files/298-Fit parameters.csv",
+      "size": 453,
+      "sha256": "4fe509577ff1a2bebdbb7f54845ebf0ebddc6ec2cde7e100ba1625493b3431c1"
+    },
+    {
+      "path": "files/299-Collapse statistics.csv",
+      "size": 8000,
+      "sha256": "b0edfa8b583f069204d35245e8b222193c3619dd32fe2ed60a052a4aa32da4ad"
+    },
+    {
+      "path": "files/300-_(N_s(E_0)_) trend diagnostics.csv",
+      "size": 322,
+      "sha256": "23630bfc1fc3ebf6ee7ba9eceb64eccb2b3efb8ba791d9d73a8f570cb18bad61"
+    },
+    {
+      "path": "files/301-Constant-density homothety.png",
+      "size": 97095,
+      "sha256": "0916d4b9d78f38b5a26bd158c1fd28085ce3946b86cf432975dc8baa527859a1"
+    },
+    {
+      "path": "files/302-Field perturbation versus _(N_).png",
+      "size": 96777,
+      "sha256": "abe561166b76fdac97460722f8d3b7160f9c0773a971419b9d22417d1c4ff277"
+    },
+    {
+      "path": "files/303-Constant-density similarity collapse.png",
+      "size": 97262,
+      "sha256": "1408695e2946f1c469d758836300a25f419ef6e00c9f70f8bddfba4dcdab523a"
+    },
+    {
+      "path": "files/304-Relative perturbation versus nominal field.png",
+      "size": 186489,
+      "sha256": "13a5e9ae164fbbe9935eaad43874168e45975b80fac179a96f163809760db4a8"
+    },
+    {
+      "path": "files/305-Constant-density numerical scan.csv",
+      "size": 522,
+      "sha256": "9fe6c37fd4970653acbefab1f4f18c1cfc2506333e24af93c4be9a088560efd0"
+    },
+    {
+      "path": "files/306-_(E_0_) scan.csv",
+      "size": 2525,
+      "sha256": "a0cfdb436def7b2c2c2035a9a7cc9e1b5e240880543cbb0ba73047aceda5e0f9"
+    },
+    {
+      "path": "files/307-Descending branches used in the fit.png",
+      "size": 138205,
+      "sha256": "c0ccdf38ba1e37f342e3645647405fa73a338851117fcb534204716202ebeea3"
+    },
+    {
+      "path": "files/308-Collapsed descending branches.png",
+      "size": 126922,
+      "sha256": "71757d74819c6a4b8d122264cb88c39f35e1be80f6ca81dca3b8a2305f58ef68"
+    },
+    {
+      "path": "files/309-__Fonte and Soneira fits to the collapsed data__.png",
+      "size": 189383,
+      "sha256": "f1408a8cc781fd116d1f839021db25d016f2b3ec7cae86c0200afc3815f2601d"
+    },
+    {
+      "path": "files/310-Fit parameters.csv",
+      "size": 246,
+      "sha256": "688de760452dcb8122dd942559465e20b785aa2941a893f10870002282fd9e16"
+    },
+    {
+      "path": "files/311-Collapse statistics.csv",
+      "size": 238,
+      "sha256": "6d39ec63e462a86faafe5b4f1c555090e9137d92f844d59458023889aa341a64"
+    },
+    {
+      "path": "files/312-__New scaled Fonte_Soneira fit__.png",
+      "size": 172647,
+      "sha256": "dbd9405e6ea9f986bf76ee5031dd60079d22be7b66dee836c3c8dc68420fb325"
+    },
+    {
+      "path": "files/313-Fit parameters CSV.csv",
+      "size": 316,
+      "sha256": "9e38aa27fc53c902b274b598d639e9480a45f8eb0cd49da01cb2fd9c42945f2d"
+    },
+    {
+      "path": "files/314-Predicted _(N(z)_).png",
+      "size": 167073,
+      "sha256": "261edd3919075671e2dec657bc2bb52f216fd03647b7a71e48de5a0769ad153f"
+    },
+    {
+      "path": "files/315-__Forward _(N(z)_) vs Lippmann__.png",
+      "size": 303134,
+      "sha256": "1d092df116be22a4d4f57fbd19279f1bb0c0949e194f064c4c0a88477bed8de5"
+    },
+    {
+      "path": "files/316-Predicted _(Q_{_rm ind}(z)_).png",
+      "size": 140323,
+      "sha256": "b4801b6482201a8d4d78ce86653808cb8b6b6ea834f97d554f5222950ccffc60"
+    },
+    {
+      "path": "files/317-__Forward _(Q_{_rm ind}(z)_) vs Fig. 5-derived data__.png",
+      "size": 220329,
+      "sha256": "9456e0f3d90ce6601148f2a4b4ef4ec358ca5090ac56577b7c72d95624368724"
+    },
+    {
+      "path": "files/318-Normalized _(Q_{_rm ind}(z)_).png",
+      "size": 118525,
+      "sha256": "7f56472461501fed13a52301f13bc5d652b31c61e15d3fcb665fbb87481dd2fc"
+    },
+    {
+      "path": "files/319-__Predicted _(Q_{_rm ind}(E)_) vs Lippmann Fig. 6(a)__.png",
+      "size": 114736,
+      "sha256": "3ebc0abb27d4a866521f54373c27f7730a9e30eeec0a5a81210d1cc5f3db77b9"
+    },
+    {
+      "path": "files/320-Forward curves CSV.csv",
+      "size": 148868,
+      "sha256": "08410e5760e765f71feb2e4e56086cd599e04307bb4144819a23648b82403aa5"
+    },
+    {
+      "path": "files/321-Endpoint summary.csv",
+      "size": 506,
+      "sha256": "abb1de4f97beaa1bb3eab3a075511a1faac305a777e66833b7cc2e99235e88f4"
+    },
+    {
+      "path": "files/322-_(Q_{_rm ind}_) validation table.csv",
+      "size": 1184,
+      "sha256": "45d60042310b4ea81e9c1de53657c5e98145bc750d2c93b2bddf8ff3c561a94c"
+    },
+    {
+      "path": "files/323-__Townsend + Regime-II model versus Lippmann _(N(z)_)__.png",
+      "size": 292152,
+      "sha256": "4af5014ccfe8ecd09b9fedd0f34dcd6cfe66c13349a790407549ae8e67290df3"
+    },
+    {
+      "path": "files/324-__Predicted cumulative _(Q_{_rm ind}(z)_) versus Fig. 5-derived curves__.png",
+      "size": 219332,
+      "sha256": "ed72866c5aa6369869646e4c67227c45b5de96e9305ad1a71e5ea28dde747b62"
+    },
+    {
+      "path": "files/325-__No-refit _(Q_{_rm ind}(E)_) check__.png",
+      "size": 102269,
+      "sha256": "0c6b526a5683add1a86099e16dbd137e139fe2de60bc2311a1db799f3da9ed82"
+    },
+    {
+      "path": "files/326-Forward curves.csv",
+      "size": 141941,
+      "sha256": "ff185470bc5c26e056077e2dc51494d23692fdff918a8bb25940ea7b4d4a61df"
+    },
+    {
+      "path": "files/327-Endpoint summary.csv",
+      "size": 501,
+      "sha256": "cb49962944b60349996b170905fc6b73758631439a65108f7a12fd8c28acfd04"
+    },
+    {
+      "path": "files/328-Model_data comparison.csv",
+      "size": 539,
+      "sha256": "c7c9f753d0e7932a5696e2a6e89e9d49fbe26af4dc0af86acff32612bc6e350e"
+    },
+    {
+      "path": "files/329-Final matched _(_alpha(N)_) used.png",
+      "size": 129396,
+      "sha256": "bf6e7e2b8009036145b99ec0c791c726b9c7f6a328ae270c690f9f5c066f914c"
+    },
+    {
+      "path": "files/330-Continuous law compared with the previous piecewise matching.png",
+      "size": 91717,
+      "sha256": "4d9a442ef9a0ceaff1040e7b2ff7e3a26c15032cb77aeb3f7667154dec042e31"
+    },
+    {
+      "path": "files/331-Continuous _(_alpha(N)_) curves.png",
+      "size": 138447,
+      "sha256": "220173c7dcc80dce662a5951f8a68fea45422df63c6dab575d74380aa0e93a45"
+    },
+    {
+      "path": "files/332-Deep-saturation region selected for the fit.png",
+      "size": 135395,
+      "sha256": "7210ee230629acf8e4e4bab2c1cdcc778bdf1ef78faca2120a4fad81e23fad4a"
+    },
+    {
+      "path": "files/333-__Fonte and Soneira fits to the saturation tail__.png",
+      "size": 174715,
+      "sha256": "760e4142883c78ff1a17385548682848aa115cae6144527fa5aaff06f1d157c2"
+    },
+    {
+      "path": "files/334-Threshold stability.png",
+      "size": 135103,
+      "sha256": "e9ac2e4ee1a97df06fb52914ae2ea74884b5c0445e8780d76f668a0da9444d96"
+    },
+    {
+      "path": "files/335-Fit parameters.csv",
+      "size": 550,
+      "sha256": "b7bfc25e968dc17e486682d970925c047553fff869373d284b2190f486d6cf36"
+    },
+    {
+      "path": "files/336-Tail data used in the main fit.csv",
+      "size": 52071,
+      "sha256": "0e413ec3ced3d97628d0746e6ba501d19d1215cf7bb6306f509f5f9aa4532260"
+    },
+    {
+      "path": "files/337-Original digitized _(N(t)_) used.png",
+      "size": 173850,
+      "sha256": "d88bdcbe9496c390e0c688ea13717740f514f55c4a4c0168d3bce0364f5909b4"
+    },
+    {
+      "path": "files/338-Reconstructed _(N(z)_).png",
+      "size": 168608,
+      "sha256": "d67ab6ca4978231dd3826a6166b98905c955c657919293960f5de1a31e24a2a8"
+    },
+    {
+      "path": "files/339-Extracted _(d_ln N_dz_).png",
+      "size": 168487,
+      "sha256": "f230112ec4437ae577624213eedc288269b69e823c4ed34841cd4e2fe63bb19f"
+    },
+    {
+      "path": "files/340-___(N(t)_rightarrow N(z)_rightarrow d_ln N_dz_)__.png",
+      "size": 439832,
+      "sha256": "9d6d6618efc42b1b49a189a840ae15e30d1a5259f45e0b667c1e976557fd30ca"
+    },
+    {
+      "path": "files/341-Reconstructed _(N(z)_) data.csv",
+      "size": 14919,
+      "sha256": "c87f29a41b0d36d2a697d10bc0cf363d0454b69d1a13c59fac5f9951a29fd283"
+    },
+    {
+      "path": "files/342-_(d_ln N_dz_) data.csv",
+      "size": 83067,
+      "sha256": "c8a85bb5c6c79d69bdcab7e24dfbbe94a378230e7a411d7121e2246e30736c3d"
+    },
+    {
+      "path": "files/343-combined_chain_shared_z_with_fit_window.png",
+      "size": 508356,
+      "sha256": "38a95da73d4363d9c73ed5f10919df86965840d573566793de4844542627d84e"
+    },
+    {
+      "path": "files/344-combined_chain_shared_z_with_used_and_unused_points.png",
+      "size": 668798,
+      "sha256": "e584d040be9d24ca6c3d05ff03674752b28feeca351c2b4dd5115940a116169c"
+    },
+    {
+      "path": "files/345-Updated three-region figure.png",
+      "size": 548594,
+      "sha256": "f0da09c7e665d255332083c36a5b3ae1d6c12120abebe675a11d410025dfe540"
+    },
+    {
+      "path": "files/346-PDF attachment.pdf",
+      "size": 24789,
+      "sha256": "87d6a22520d63b12149c8e045b612793161d9c3fcdba8790a3769e53593fbaec"
+    },
+    {
+      "path": "files/347-Markdown source.bin",
+      "size": 6562,
+      "sha256": "1cc02ebb6ae32d8de6cbefcd48a6f6d2323076e592963bb814666cba976fe518"
+    },
+    {
+      "path": "files/348-PDF.pdf",
+      "size": 744791,
+      "sha256": "20f6fa3079a4208200f6c620938e05da3786ce36167e92479e0efb53f62ef061"
+    },
+    {
+      "path": "files/349-Markdown source.bin",
+      "size": 6489,
+      "sha256": "1b8c4f842b5e3b23d02e9eed9f493cf5afae76872513f1143088757dc4e8b096"
+    },
+    {
+      "path": "files/350-Revised PDF.pdf",
+      "size": 138813,
+      "sha256": "48cb5a28a2878d8c590e15af8c216069c7ee5ea0cd1b7da45ff347f66ee7278f"
+    },
+    {
+      "path": "files/351-Revised Markdown.bin",
+      "size": 6829,
+      "sha256": "00c1d4e0de8ffee96ba592e6c5c95831bce45ca590042ea4effc756bbd110e6c"
+    },
+    {
+      "path": "files/352-letter_to_paulo_nov2.pdf",
+      "size": 138813,
+      "sha256": "48cb5a28a2878d8c590e15af8c216069c7ee5ea0cd1b7da45ff347f66ee7278f"
+    },
+    {
+      "path": "2026-10-26_thoughts-on-paper-draft.json",
+      "size": 16531834,
+      "sha256": "0b88fc023a5fe8f07df692ff008b7668ad5923e4b5e9fa9b409c9426b69cefa8"
+    },
+    {
+      "path": "2026-10-26_thoughts-on-paper-draft.metadata.json",
+      "size": 1093,
+      "sha256": "c615e83b8dc90f0117c3eab09cfb352d43cfaa10147a272ea6d96a8461053366"
+    },
+    {
+      "path": "_diagnostic.log",
+      "size": 64068,
+      "sha256": "33ef5ded6d547614c8d7d4f714c14599fbe3e6ba8efbea56e889a0242d826901"
+    },
+    {
+      "path": "_capabilities.json",
+      "size": 528,
+      "sha256": "831e1b4fce521910fb80a6b453157adb4485578036374263048675c12f971752"
+    }
+  ]
+}

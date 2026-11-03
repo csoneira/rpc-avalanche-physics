@@ -1,0 +1,2299 @@
+{
+  "notice": "Diagnostic log generated locally. Conversation text, authentication tokens, query strings, and raw message content are intentionally omitted.",
+  "schema": 1,
+  "extension_version": "0.6.58",
+  "generated_at": "2026-11-03T07:12:36.383Z",
+  "page": {
+    "origin": "https://chatgpt.com",
+    "path": "/g/<id:41>/c/<id:36>"
+  },
+  "target": {
+    "type": "conversation",
+    "shareRoute": null,
+    "id_length": 36
+  },
+  "busy": true,
+  "capabilities": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T06:51:14.981Z"
+    },
+    "file_asset_download": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T07:12:34.628Z"
+    },
+    "sandbox_download": {
+      "status": "available",
+      "detail": "/backend-api/conversation/<id>/interpreter/download",
+      "checked_at": "2026-11-03T07:12:32.763Z"
+    },
+    "conversation_api": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2026-11-03T07:12:36.382Z"
+    }
+  },
+  "events": [
+    {
+      "at": "2026-11-03T07:07:24.537Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:24.537Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (271/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:24.697Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_Nz_fits_main_window.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:28.973Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:28.973Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (272/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:29.241Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_Nz_fit_residuals.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:32.673Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:32.673Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (273/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:32.862Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_fit_window_sensitivity.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:35.812Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:35.812Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (274/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:35.990Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_fitted_suppression_laws.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:39.350Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:39.350Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (275/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:39.525Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_perHV_fits.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:42.948Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:42.948Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (276/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:43.158Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_perHV_parameter_systematics.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:47.019Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:47.019Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (277/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:47.230Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_fit_parameters_window_sensitivity.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:50.875Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:50.875Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (278/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:51.276Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_perHV_fit_parameters.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:56.890Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:56.890Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (279/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:07:57.086Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_direct_Fdata_vs_N.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:06.898Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:06.899Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (280/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:07.069Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_direct_collapse_spread.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:10.576Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:10.577Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (281/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:10.753Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_direct_Fdata_vs_z.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:14.019Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:14.021Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (282/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:14.195Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_direct_derivative_smoothing_sensitivity.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:18.127Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:18.127Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (283/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:18.314Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_direct_universal_law_fit.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:21.360Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:21.360Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (284/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:21.523Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_direct_Fdata_extraction.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:24.696Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:24.696Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (285/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:24.875Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_direct_collapse_statistics.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:28.069Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:28.069Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (286/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:28.241Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_direct_universal_law_fit_parameters.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:31.497Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:31.497Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (287/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:31.689Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_homothety_field_scaling.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:35.371Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:35.371Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (288/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:35.550Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_relative_field_perturbation_E0_and_scale.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:39.704Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:39.704Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (289/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:40.035Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_similarity_variable_collapse.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:43.544Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:43.544Z",
+      "event": "progress",
+      "details": {
+        "percent": 64,
+        "label": "Processing files (290/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:43.729Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FFdata_population_rescaling_comparison.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:47.784Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:47.784Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (291/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:47.966Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_homothety_scaling.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:51.757Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:51.757Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (292/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:51.921Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_E0_scale_scan.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:55.258Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:55.258Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (293/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:55.447Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_similarity_variable_scan.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:58.458Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:58.458Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (294/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:08:58.634Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_fonte_commonB_separateNs.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:01.824Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:01.824Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (295/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:01.997Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_fonte_commonB_N_over_Ns_collapse.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:05.745Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:05.745Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (296/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:05.934Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_fonte_Ns_vs_E0_commonB.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:08.948Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:08.948Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (297/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:09.117Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_fonte_commonB_separateNs_parameters.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:12.468Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:12.470Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (298/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:12.690Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_fonte_commonB_collapse_statistics.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:16.620Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:16.622Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (299/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:16.805Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_fonte_commonB_Ns_field_trends.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:20.167Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:20.167Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (300/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:20.330Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_constant_density_homothety.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:24.408Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:24.408Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (301/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:24.568Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_constant_density_DeltaE_vs_N.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:28.163Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:28.163Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (302/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:28.337Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_constant_density_similarity_collapse.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:31.722Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:31.723Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (303/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:31.883Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_constant_density_relative_perturbation_vs_E0.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:35.252Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:35.253Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (304/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:35.422Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_constant_density_homothety.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:38.365Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:38.365Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (305/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:38.545Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcone_constant_density_E0_scan.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:42.027Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:42.027Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (306/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:42.259Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_descending_branches_only.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:45.507Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:45.507Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Processing files (307/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:45.666Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_descending_collapsed_X.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:48.748Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:48.748Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (308/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:48.922Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_collapsed_X_fonte_soneira_fits.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:52.153Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:52.153Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (309/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:52.321Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_collapsed_X_fit_parameters.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:55.581Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:55.581Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (310/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:55.743Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_descending_collapse_summary.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:58.645Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:58.645Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (311/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:09:58.833Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_collapsed_X_scaled_fonte_soneira.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:02.130Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:02.130Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (312/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:02.304Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FregimeII_collapsed_X_scaled_fit_parameters.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:05.669Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:05.669Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (313/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:05.836Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcollapsed_alpha_model_predicted_Nz.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:09.369Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:09.369Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (314/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:09.530Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcollapsed_alpha_forward_Nz_vs_lippmann.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:14.067Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:14.067Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (315/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:14.450Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcollapsed_alpha_model_predicted_Qind_z.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:18.027Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:18.029Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (316/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:18.297Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcollapsed_alpha_forward_Qindz_vs_lippmann.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:21.731Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:21.731Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (317/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:21.925Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcollapsed_alpha_model_predicted_Qind_z_normalized.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:25.166Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:25.167Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (318/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:25.328Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcollapsed_alpha_model_Qind_vs_E_validation.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:29.781Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:29.781Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (319/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:29.964Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcollapsed_alpha_model_forward_curves.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:33.144Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:33.144Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (320/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:33.653Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcollapsed_alpha_model_forward_summary.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:36.661Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:36.661Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (321/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:36.841Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcollapsed_alpha_model_Qind_validation.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:39.910Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:39.910Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (322/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:40.092Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Ffinal_try_matched_Nz_vs_lippmann.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:43.589Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:43.589Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (323/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:43.772Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Ffinal_try_matched_Qindz_vs_lippmann.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:47.031Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:47.031Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (324/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:47.204Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Ffinal_try_matched_Qind_vs_E.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:51.899Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:51.899Z",
+      "event": "progress",
+      "details": {
+        "percent": 66,
+        "label": "Processing files (325/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:52.142Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Ffinal_try_matched_forward_curves.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:55.683Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:55.683Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (326/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:55.867Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Ffinal_try_matched_summary.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:59.904Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:10:59.904Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (327/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:00.085Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Ffinal_try_matched_comparison.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:03.654Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:03.654Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (328/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:03.846Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Ffinal_matched_alphaN_used.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:07.866Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:07.866Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (329/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:08.080Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcontinuous_alphaX_extension.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:11.478Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:11.478Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (330/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:11.659Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcontinuous_alphaN_four_HV.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:14.654Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:14.654Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (331/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:14.844Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FalphaN_tail_selection_Fle040.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:18.033Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:18.033Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (332/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:18.371Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FalphaN_tail_fonte_soneira_fit_Fle040.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:21.474Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:21.474Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (333/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:21.666Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FalphaN_tail_threshold_stability.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:25.144Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:25.144Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (334/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:25.340Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FalphaN_tail_fit_parameters.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:29.317Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:29.318Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (335/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:29.489Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2FalphaN_tail_data_Fle040.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:32.228Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:32.229Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (336/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:32.414Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fchain_1_riegler_Nt_used.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:35.538Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:35.538Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (337/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:35.726Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fchain_2_reconstructed_Nz.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:39.229Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:39.229Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (338/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:39.404Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fchain_3_dlnN_dz.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:42.592Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:42.593Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (339/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:42.773Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fchain_Nt_to_Nz_to_dlnNdz.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:46.116Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:46.116Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (340/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:46.301Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fchain_reconstructed_Nz.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:49.675Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:49.675Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (341/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:49.878Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fchain_dlnN_dz.csv&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:53.302Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:53.302Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (342/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:53.503Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcombined_chain_shared_z_with_fit_window.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:56.714Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:56.714Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Processing files (343/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:11:56.894Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcombined_chain_shared_z_with_used_and_unused_points.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:00.433Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:00.433Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Processing files (344/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:00.619Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fcombined_chain_shared_z_three_regions.png&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:03.794Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:03.794Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Processing files (345/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:03.988Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fpaulo_summary.pdf&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:07.087Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:07.087Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Processing files (346/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:07.257Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fpaulo_summary.md&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:10.972Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:10.972Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Processing files (347/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:11.144Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fpaulo_work_summary_exact.pdf&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:14.831Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:14.831Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Processing files (348/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:15.018Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fpaulo_work_summary_exact.md&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:24.456Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:24.457Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Processing files (349/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:24.670Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fpaulo_work_summary_single_plot.pdf&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:28.237Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:28.237Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Processing files (350/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:28.412Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2?sandbox_path=%2Fmnt%2Fdata%2Fpaulo_work_summary_single_plot.md&message_id=<uuid>"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:32.764Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "available",
+        "detail": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:32.765Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Processing files (351/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:34.629Z",
+      "event": "capability",
+      "details": {
+        "name": "file_asset_download",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:35.715Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Processing files (352/352)…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:35.716Z",
+      "event": "progress",
+      "details": {
+        "percent": 70,
+        "label": "Rendering conversation…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:35.769Z",
+      "event": "progress",
+      "details": {
+        "percent": 75,
+        "label": "Localizing embedded images…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:35.804Z",
+      "event": "progress",
+      "details": {
+        "percent": 85,
+        "label": "Finalizing documents…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:36.382Z",
+      "event": "progress",
+      "details": {
+        "percent": 90,
+        "label": "Conversation prepared.",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:36.382Z",
+      "event": "capability",
+      "details": {
+        "name": "conversation_api",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2026-11-03T07:12:36.382Z",
+      "event": "export.partial",
+      "details": {
+        "imageFailures": 46,
+        "fileFailures": 13
+      }
+    }
+  ],
+  "result": {
+    "image_failures": 46,
+    "file_failures": 13
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "benchmark": {
+    "A": 14.0,
+    "B": 4.0,
+    "chi": 100.0,
+    "nu": 2.9411764705882355,
+    "total_zero_probability": 0.05280357033430051,
+    "classification": {
+      "Townsend-like": "f_SC >= 0.9",
+      "Transition": "0.1 < f_SC < 0.9",
+      "Deep space charge": "f_SC <= 0.1"
+    }
+  },
+  "physical_classes": {
+    "Townsend-like": {
+      "primary_probability": 0.6751053179307261,
+      "poisson_mean": 1.9856038762668418,
+      "zero_probability": 0.13729767826858044,
+      "one_gamma_fit": {
+        "shape": 0.32285820663785086,
+        "rate_scaled_to_total_mean": 6.980234327223571,
+        "mean_Q_over_total_mean_Q": 0.0462532046207494,
+        "max_abs_transform_error": 0.00771333975675903,
+        "rms_abs_transform_error": 0.003216263950238936
+      }
+    },
+    "Transition": {
+      "primary_probability": 0.22479990133549513,
+      "poisson_mean": 0.6611761803985151,
+      "zero_probability": 0.5162437814491543,
+      "one_gamma_fit": {
+        "shape": 16.19339120096305,
+        "rate_scaled_to_total_mean": 42.57882686538509,
+        "mean_Q_over_total_mean_Q": 0.3803155791999436,
+        "max_abs_transform_error": 0.2207937034822411,
+        "rms_abs_transform_error": 0.07805015749829963
+      }
+    },
+    "Deep space charge": {
+      "primary_probability": 0.10009478073377878,
+      "poisson_mean": 0.2943964139228788,
+      "zero_probability": 0.7449811120158131,
+      "one_gamma_fit": {
+        "shape": 59.32775982615019,
+        "rate_scaled_to_total_mean": 33.26266024209288,
+        "mean_Q_over_total_mean_Q": 1.783614401083673,
+        "max_abs_transform_error": 0.04390956082242031,
+        "rms_abs_transform_error": 0.015024383113084362
+      }
+    }
+  },
+  "total_three_gamma_fit": {
+    "weights": [
+      0.03528781152880467,
+      0.41493374135146815,
+      0.5497784471197271
+    ],
+    "shapes": [
+      0.49669444653442957,
+      0.32732990089049613,
+      2.5099709714775362
+    ],
+    "rates_scaled_to_total_mean": [
+      229.13625584283795,
+      2.0428318885258876,
+      1.3928145504877207
+    ],
+    "component_means_Q_over_total_mean_Q": [
+      0.0021676816037140226,
+      0.16023340086329774,
+      1.8020855472816693
+    ]
+  },
+  "physical_class_occurrence_subsets": [
+    {
+      "classes_present": "Townsend-like",
+      "unconditional_probability": 0.33178829604093885,
+      "conditional_on_nonzero_probability": 0.35028457207977354
+    },
+    {
+      "classes_present": "Townsend-like + Transition",
+      "unconditional_probability": 0.31090863894115783,
+      "conditional_on_nonzero_probability": 0.3282409320851103
+    },
+    {
+      "classes_present": "Townsend-like + Deep space charge",
+      "unconditional_probability": 0.11357641279465411,
+      "conditional_on_nonzero_probability": 0.11990798237567196
+    },
+    {
+      "classes_present": "Townsend-like + Transition + Deep space charge",
+      "unconditional_probability": 0.10642897395466877,
+      "conditional_on_nonzero_probability": 0.11236209367071989
+    },
+    {
+      "classes_present": "Transition",
+      "unconditional_probability": 0.0494806066994159,
+      "conditional_on_nonzero_probability": 0.052239013101938556
+    },
+    {
+      "classes_present": "Deep space charge",
+      "unconditional_probability": 0.01807550227926085,
+      "conditional_on_nonzero_probability": 0.019083161330792138
+    },
+    {
+      "classes_present": "Transition + Deep space charge",
+      "unconditional_probability": 0.0169379989556032,
+      "conditional_on_nonzero_probability": 0.01788224535599363
+    }
+  ],
+  "monte_carlo_events": 500000
+}

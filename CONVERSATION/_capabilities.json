@@ -1,0 +1,22 @@
+{
+  "bearer_token": {
+    "status": "available",
+    "detail": "",
+    "checked_at": "2026-11-03T06:51:14.981Z"
+  },
+  "file_asset_download": {
+    "status": "available",
+    "detail": "",
+    "checked_at": "2026-11-03T07:12:34.628Z"
+  },
+  "sandbox_download": {
+    "status": "available",
+    "detail": "/backend-api/conversation/<id>/interpreter/download",
+    "checked_at": "2026-11-03T07:12:32.763Z"
+  },
+  "conversation_api": {
+    "status": "available",
+    "detail": "",
+    "checked_at": "2026-11-03T07:12:36.382Z"
+  }
+}

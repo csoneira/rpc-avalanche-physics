@@ -1,0 +1,144 @@
+{
+  "benchmark": {
+    "A": 14.0,
+    "nu": 2.9411764705882355,
+    "chi": 100.0,
+    "S": 12026.042841647768,
+    "a": 0.5,
+    "step_law": {
+      "L": "alpha_eff = alpha* for N < a Ns",
+      "M": "alpha_eff = alpha*/2 for a Ns <= N < Ns",
+      "H": "alpha_eff = 0 for N >= Ns"
+    }
+  },
+  "exact_poisson_factorization_error": 9.992007221626409e-16,
+  "physical_factors": [
+    {
+      "name": "L: full \u03b1*",
+      "primary_probability": 0.6628402195938998,
+      "poisson_mean": 1.9495300576291172,
+      "zero_weight": 0.1423409479138092,
+      "gamma": {
+        "shape": 0.3273882459962066,
+        "rate": 6.360553566292653,
+        "mean_Q_over_total_meanQ": 0.05147165927996891,
+        "max_abs_transform_error": 0.007411479443792501,
+        "rms_abs_transform_error": 0.003135519936020691
+      }
+    },
+    {
+      "name": "M: \u03b1*/2",
+      "primary_probability": 0.09741472818765048,
+      "poisson_mean": 0.28651390643426616,
+      "zero_weight": 0.7508766364418976,
+      "gamma": {
+        "shape": 38.50657535997369,
+        "rate": 134.17366598683634,
+        "mean_Q_over_total_meanQ": 0.28699055866708995,
+        "max_abs_transform_error": 0.08449244918681764,
+        "rms_abs_transform_error": 0.029043563879631452
+      }
+    },
+    {
+      "name": "H: saturated",
+      "primary_probability": 0.23974505221844958,
+      "poisson_mean": 0.7051325065248517,
+      "zero_weight": 0.49404310598365,
+      "gamma": {
+        "shape": 25.355418174195886,
+        "rate": 24.795264321330247,
+        "mean_Q_over_total_meanQ": 1.0225911627965087,
+        "max_abs_transform_error": 0.13696395274603812,
+        "rms_abs_transform_error": 0.04768882316482227
+      }
+    }
+  ],
+  "three_physical_factor_reconstruction": {
+    "max_abs": 0.07492129669352343,
+    "rms_abs": 0.026423262435014302
+  },
+  "seven_terms": [
+    {
+      "label": "L",
+      "conditional_weight": 0.33589849515828685,
+      "gamma_after_convolution_approx": {
+        "shape": 0.3273882459962066,
+        "rate": 6.360553566292653,
+        "mean_Q_over_total_meanQ": 0.05147165927996891,
+        "max_abs_error_against_exact_gamma_convolution": 0.0,
+        "rms_abs_error_against_exact_gamma_convolution": 0.0
+      }
+    },
+    {
+      "label": "M",
+      "conditional_weight": 0.018495628924485925,
+      "gamma_after_convolution_approx": {
+        "shape": 38.50657535997369,
+        "rate": 134.17366598683634,
+        "mean_Q_over_total_meanQ": 0.28699055866708995,
+        "max_abs_error_against_exact_gamma_convolution": 0.0,
+        "rms_abs_error_against_exact_gamma_convolution": 0.0
+      }
+    },
+    {
+      "label": "H",
+      "conditional_weight": 0.057091560070868935,
+      "gamma_after_convolution_approx": {
+        "shape": 25.355418174195886,
+        "rate": 24.795264321330247,
+        "mean_Q_over_total_meanQ": 1.0225911627965087,
+        "max_abs_error_against_exact_gamma_convolution": 0.0,
+        "rms_abs_error_against_exact_gamma_convolution": 0.0
+      }
+    },
+    {
+      "label": "L\u2297M",
+      "conditional_weight": 0.11144329023801301,
+      "gamma_after_convolution_approx": {
+        "shape": 33.77900507828871,
+        "rate": 106.77087583083994,
+        "mean_Q_over_total_meanQ": 0.3163690923712729,
+        "max_abs_error_against_exact_gamma_convolution": 0.017064508033538817,
+        "rms_abs_error_against_exact_gamma_convolution": 0.005827478057284888
+      }
+    },
+    {
+      "label": "L\u2297H",
+      "conditional_weight": 0.34399864557704646,
+      "gamma_after_convolution_approx": {
+        "shape": 25.21912981616679,
+        "rate": 23.61879461933632,
+        "mean_Q_over_total_meanQ": 1.0677568530749788,
+        "max_abs_error_against_exact_gamma_convolution": 0.001679050774296531,
+        "rms_abs_error_against_exact_gamma_convolution": 0.0005700041712485067
+      }
+    },
+    {
+      "label": "M\u2297H",
+      "conditional_weight": 0.01894164871480174,
+      "gamma_after_convolution_approx": {
+        "shape": 43.093477902151704,
+        "rate": 33.12553865961741,
+        "mean_Q_over_total_meanQ": 1.3009140272392303,
+        "max_abs_error_against_exact_gamma_convolution": 0.002076604598789833,
+        "rms_abs_error_against_exact_gamma_convolution": 0.0007028100594349183
+      }
+    },
+    {
+      "label": "L\u2297M\u2297H",
+      "conditional_weight": 0.11413073131649716,
+      "gamma_after_convolution_approx": {
+        "shape": 41.93781796861182,
+        "rate": 31.124294753325735,
+        "mean_Q_over_total_meanQ": 1.3474303048788157,
+        "max_abs_error_against_exact_gamma_convolution": 0.003045848490502434,
+        "rms_abs_error_against_exact_gamma_convolution": 0.0010312001323545708
+      }
+    }
+  ],
+  "seven_exact_convolution_identity_error": 4.440892098500626e-16,
+  "seven_single_gamma_reconstruction": {
+    "max_abs": 0.07694650019721883,
+    "rms_abs": 0.027224281404287932
+  }
+}

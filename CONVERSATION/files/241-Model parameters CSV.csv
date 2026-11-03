@@ -1,0 +1,5 @@
+model,kind,Ns,B,C,R0,lambda_um
+Fonte,fonte,2592000.0,1.0462,,1.0,
+Fonte + recovery,fonte,1608000.0,1.4819,,0.2428,30.0
+Soneira,soneira,962700.0,8.782,0.07471,1.0,
+Soneira + recovery,soneira,1117000.0,3.39,0.234,0.428,23.32

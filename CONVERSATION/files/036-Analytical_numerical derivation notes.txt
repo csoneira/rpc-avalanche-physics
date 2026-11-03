@@ -1,0 +1,38 @@
+Three-step Abbrescia-like model, a=0.5
+
+alpha_eff/alpha* =
+  1     for N < a Ns
+  1/2   for a Ns <= N < Ns
+  0     for N >= Ns
+
+Dimensionless:
+x0=rN0, S=rNs, u=alpha*z, q=r alpha* Q/gamma.
+
+Regime boundaries at fixed u:
+L: x0 < a S exp(-u)
+M: a S exp(-u) <= x0 < (S/a) exp(-u)
+H: x0 >= (S/a) exp(-u)
+
+Charge branches:
+q_L = x0 (exp(u)-1)
+
+q_M = 2 sqrt(a S x0) exp(u/2) - aS - x0
+
+u2 = ln[S/(a x0)]
+q_H = (2-a)S - x0 + S(u-u2)
+
+For a marked Poisson process of active primaries with mean nu:
+L_j(t) = exp{ nu [ E(1_j exp(-tq)) - p_j ] }
+
+and exactly:
+L_total = L_L L_M L_H.
+
+If each factor is approximated by:
+L_j ~= z_j + (1-z_j) G_j
+with G_j gamma, then:
+L_total ~= product_j [z_j+(1-z_j)G_j].
+
+Conditional on nonzero total charge, this expands into 7 continuous terms:
+G_L, G_M, G_H,
+G_L*G_M, G_L*G_H, G_M*G_H,
+G_L*G_M*G_H.
