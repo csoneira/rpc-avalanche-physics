@@ -1,0 +1,11 @@
+# Single-avalanche trajectory and fixed-gap voltage checkpoint analysis
+
+Record creation: 2026-12-11 13:01:45 +02:00 (Europe/Bucharest).
+
+User clarified that N(z), Qe(z), Qtot(z), and their ratio refer to the trajectory within a single simulation, not separate runs at different gaps. Time is an acceptable full-trajectory coordinate. Subsequent HV scans should keep geometry fixed and superimpose curves evaluated at g/4, g/2, 3g/4 and the final outcome.
+
+Reanalyzed five unique archived runs, no new physics integration. Strong free reference: 8 kV/cm, R=25 um, g=6 mm, dx=3.333 um, virtual stop z=4.05 mm. Compare M0 and B=1 M3 calibrated in first 5% growth suppression (Ns=1.9978967e6, 67 samples, Nmax=108556, anchor z=.906795 mm). At last common position 4.042242 mm, hydro N=6.82476e7, Qe=.419591 pC, Qtot=13.32296 pC, ratio=.0314938; M0 N=1.39808e10, Qe=72.4945, Qtot=2653.23, ratio=.027323; weak M3 N=1.38248e7, Qe=.319705, Qtot=4.03751, ratio=.079184. Weak growth fit fails strong charge-ratio extrapolation; no fit of final charges.
+
+Completed example 8.5 kV/cm, R=300 um, g=2.5 mm: peak in-gap N=1.82311e7 at 36 ns; at completed collection 63.6392 ns N=18.23, cumulative collected electrons=2.86982e7, Qe=.474817 pC, eventual Qtot=5.72362 pC, ratio=.0829574. Incomplete example 8 kV/cm, R=100 um, g=3 mm: 1.45857e6 in-gap electrons at 120 ns; provisional charges only.
+
+Fixed-geometry preview R=300 um, g=2.5 mm, E=7.5/8/8.5 kV/cm (all three complete). For each run, interpolate primitive integrated observables at first upward centroid crossing of g/4,g/2,3g/4; calculate ratio after interpolation. Final N in gas is almost zero; distinguish cumulative anode electrons from N(z=g) of a freely propagating point avalanche. Missing crossings must remain missing. All arrays from prior archived results, input/raw hashes verified, charge residual <=4.51e-15 relative and moment identity <=5.74e-14 relative. No new physical or numerical validation, still synthetic gas, frozen ions and ideal uniform weighting. Exact analysis and plots/data companion trajectory archive; summary and code in repository. Next analyze individual trajectories and predict all charge observables, then perform controlled HV scans using identical geometry and checkpoint conventions. Retain Paulo Fonte's scientific attribution.
