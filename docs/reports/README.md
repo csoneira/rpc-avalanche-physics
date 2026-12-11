@@ -12,3 +12,7 @@ This directory contains dated, immutable research-report snapshots, separate fro
 - [SHA-256 checksums](2026-12-11_recent_avalanche_studies/SHA256SUMS)
 
 Consolidates the recent weak-space-charge, modern transport, growth/charge, radius/strong-space-charge, trajectory and synchronized confined/remote HV studies. Controlled synthetic research only; not experimental validation. Scientific foundation and attribution: Paulo Fonte (1996), DOI 10.1109/23.502307. No new transport solve or numerical refit.
+
+### Individual concept reports
+
+[2026-12-11 concept reports](2026-12-11_concept_reports/README.md): nine independent one-page scientific briefs, each in Markdown and Word 97–2003 (.doc), covering field scaling, gas sensitivity, modern transport, geometry-dependent coupling, growth-based charge closure, collection, radius and strong suppression, trajectories and deciles, and synchronized electrode effects. These are concise summaries of prior investigations, not new simulations or fits. Checksums are included.
