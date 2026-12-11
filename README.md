@@ -19,3 +19,7 @@ The original hydrodynamic model is the scientific creation of **Paulo Fonte (199
 ## Chronological research record
 
 The [research development log](docs/research_log/README.md) records the conclusions, decisions, limitations and evidence of each substantive research interaction. See [the generalized gas-sensitivity proposal](fonte1996/docs/GAS_SENSITIVITY.md) for the latest controlled multiplication-law study.
+
+## Consolidated scientific reports
+
+The [dated research reports](docs/reports/README.md) consolidate the recent investigations into Markdown and Word documents, with figures, references and checksums. Individual prompt-response summaries remain in `docs/research_log/`.
