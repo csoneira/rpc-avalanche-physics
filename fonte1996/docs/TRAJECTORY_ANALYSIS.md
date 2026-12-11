@@ -22,3 +22,18 @@ Extract prior archives fonte1996_radius_field_scan.zip and fonte1996_charge_clos
 OPENBLAS_NUM_THREADS=1 python software/analyze_trajectories.py --radius-root /path/to/radius_scan --charge-root /path/to/charge_closure --output /path/to/new_analysis
 ```
 The script verifies the raw and transport hashes, saves complete trajectory CSVs, independent reduced-model curves, checkpoint table, PNG/SVG plots and an analysis manifest. No solver imports. Exact plotted data and figures are also supplied in the companion trajectory archive. No raw NPZ transfer in this commit.
+
+## Default HV checkpoint resolution: deciles (2026-12-11)
+
+Subsequent HV comparisons should use absolute centroid positions z/g=0.1,0.2,...,1.0, plus an explicitly separate completed-collection observable. The dedicated analysis script `software/analyze_hv_checkpoints.py` accepts selected stored experiment IDs, verifies the common simulation configuration excluding E and gas table hash, then samples first upward crossings using the existing checksum-verified loader. Preserve missing observations with an explicit status. Do not equate 1.0g with complete collection. Earlier quarter-gap outputs remain historical evidence.
+
+For the three archived fields (7.5,8,8.5 kV/cm, g=2.5 mm, R=300 um), the seed starts at z/g~0.16 so 0.1g is unavailable; 1.0g is never reached by the in-gap centroid. All 24 crossings at 0.2g–0.9g and three completed collection values are available. The final population plot is cumulative anode electrons, not in-gap N. Ratio values at 0.9g are 8.4300%,6.6811%,5.9553%, respectively; collection values are 8.4858%,7.2468%,8.2957%. Thus the higher-voltage recovery emerges after the 0.9g checkpoint for this three-point scan. Only synthetic transport, not experimental validation. No new transport solve.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python software/analyze_hv_checkpoints.py \
+    --charge-root /path/to/charge_closure \
+    --case E750000_d2.5_m150 --case E800000_d2.5_m150 --case E850000_d2.5_m150 \
+    --output /path/to/new_decile_analysis
+```
+
+The CSV includes all requested stages, with missing values explicit. Four PNG/SVG plots and an analysis manifest are saved independently of simulation. Summary ratio table: `results/trajectory_summary/hv_decile_ratio_pct.csv`.
