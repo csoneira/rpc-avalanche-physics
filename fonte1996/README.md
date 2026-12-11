@@ -1,0 +1,68 @@
+# Fonte (1996) cylindrical hydrodynamic reconstruction
+
+Independent research prototype based on P. Fonte, *A Model of Breakdown in Parallel-Plate Detectors*, IEEE TNS 43(3), 2135–2140 (1996), DOI 10.1109/23.502307. Not the author's original code, and not a validated breakdown simulator.
+
+**Simulation advances physics; analysis never advances physics.** The proposal/fixed-experiment terminology follows [rpc-electroquasistatic-simulation](https://github.com/csoneira/rpc-electroquasistatic-simulation), scaled to this single solver.
+
+## Layout
+
+```text
+fonte1996/
+  configs/shared/       physical and computational defaults
+  configs/proposals/    abstract experiments, fixed values and axes
+  software/
+    fonte_sim.py        preserved original transport solver
+    workflow.py         proposal resolution, hashing, manifests
+    run_proposal.py     simulation and persistence only
+    analyze_proposal.py diagnostics, M3 fits, figures, optional GIF
+    compare_field.py    multi-field analysis of stored diagnostic tables
+  tests/                numerical and workflow regressions
+  results/<proposal>/<run>/
+    run_manifest.json   resolved settings, execution status, provenance
+    raw/<point>/result.npz
+    analysis/<analysis-id>/<point>/...
+  legacy/               original exploratory scripts and scientific notes
+  docs/                 model, evidence and research plan
+```
+
+A proposal defines one or more abstract experiments; each pairs physical and computational setups with fixed values or Cartesian sweep axes. Each resolved point is a fixed experiment. A run records execution of selected points. An analysis consumes a run without integrating the transport equations. Original legacy scripts retain their historical paths and assumptions; the active interface is the new workflow.
+
+## Quick start (Python 3.11+)
+
+```bash
+cd fonte1996
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+export OPENBLAS_NUM_THREADS=1
+pytest -q tests
+
+# Resolve only: no simulation.
+python software/run_proposal.py configs/proposals/reference_reconstruction.json --plan
+
+# Execute only the baseline experiment.
+python software/run_proposal.py configs/proposals/reference_reconstruction.json --point reference-000 --run-id reference_01
+
+# Analyze previously saved numerical results.
+python software/analyze_proposal.py results/reference_reconstruction/reference_01 --analysis-id alpha_fit
+
+# Additional analysis: same raw data, new result directory.
+python software/analyze_proposal.py results/reference_reconstruction/reference_01 --analysis-id movie --gif
+```
+
+A run ID or analysis ID must be new; results are not overwritten. The simulation saves primitive fields and histories in compressed NPZ, with SHA-256 and resolved settings in the manifest. The analysis verifies the raw input checksum and records its own options and source hash. Failed or prematurely stopped points remain visible; the runner exits nonzero and the analyzer requires an explicit `--allow-partial`. A partial run does not imply a converged or physical streamer.
+
+## Field-only proposal
+
+```bash
+python software/run_proposal.py configs/proposals/field_dependence.json --plan
+python software/run_proposal.py configs/proposals/field_dependence.json --run-id field_01
+python software/analyze_proposal.py results/field_dependence/field_01 --analysis-id alpha_fit
+python software/compare_field.py results/field_dependence/field_01/analysis/alpha_fit --output results/field_dependence/field_01/analysis/collapse
+```
+
+The five fields are 7.0, 7.25, 7.5, 7.75 and 8.0 kV/cm, with fixed gas calibration, geometry, photon model, grid and duration. Per-point fits estimate B and Ns. The comparison fits a shared reduced variable X=(N/Ns_ref)(E/Eref)^p on common population support, uses a p=0 null model and tests leave-one-field-out predictive error. This proposal is exploratory and has not been executed as a physical sweep during the migration.
+
+## Evidence and scope
+
+See [scientific and numerical notes](docs/MODEL_AND_EVIDENCE.md) and [field-dependence proposal](docs/FIELD_DEPENDENCE.md). The [archived results](results/reference_reconstruction/archived_chat/README.md) include table exports and vector figures in Git; the original binary arrays and animations are available in the separately supplied checksum-verified archive. No raw physics data were regenerated in the migration.

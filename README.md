@@ -9,3 +9,7 @@ The discussion develops and compares avalanche models, works through analytical 
 `CONVERSATION/` contains the exported ChatGPT conversation in JSON, Markdown, and HTML, along with its metadata, images, and attached files. The attachments include papers, plots, tables, calculation files, and draft documents produced or discussed during the work.
 
 The archive is the starting material for the project; it is not a standalone software package.
+
+## Cylindrical hydrodynamic simulation
+
+[`fonte1996/`](fonte1996/README.md) contains the independent Fonte (1996) reconstruction, proposal-driven execution, persisted-result analysis, archived evidence and the planned electric-field dependence study. The conversation archives are unchanged.
