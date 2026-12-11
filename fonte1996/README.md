@@ -68,3 +68,7 @@ The five fields are 7.0, 7.25, 7.5, 7.75 and 8.0 kV/cm, with fixed gas calibrati
 ## Evidence and scope
 
 See [scientific and numerical notes](docs/MODEL_AND_EVIDENCE.md) and [field-dependence proposal](docs/FIELD_DEPENDENCE.md). The [archived results](results/reference_reconstruction/archived_chat/README.md) include table exports and vector figures in Git; the original binary arrays and animations are available in the separately supplied checksum-verified archive. No raw physics data were regenerated in the migration.
+
+## Modernized transport (experimental)
+
+See [the literature-grounded modernization and verification record](docs/MODERN_TRANSPORT.md). The separate `modern_sim.py` backend uses tabulated flux/temporal transport, attachment and negative ions, longitudinal diffusion and finite neutral seeds. `run_modern.py` and `analyze_modern.py` remain independent. Only synthetic regression inputs have been exercised; realistic gas datasets and full proposal integration are pending. Historical Fonte reconstruction is unchanged.
