@@ -14,6 +14,8 @@ The archive is the starting material for the project; it is not a standalone sof
 
 [`fonte1996/`](fonte1996/README.md) contains the independent Fonte (1996) reconstruction, proposal-driven execution, persisted-result analysis, archived evidence and the planned electric-field dependence study. The conversation archives are unchanged.
 
+The original hydrodynamic model is the scientific creation of **Paulo Fonte (1996)**. The repository builds on his published work. See the [formal attribution notice](fonte1996/NOTICE.md) and [citation](fonte1996/CITATION.bib).
+
 ## Chronological research record
 
 The [research development log](docs/research_log/README.md) records the conclusions, decisions, limitations and evidence of each substantive research interaction. See [the generalized gas-sensitivity proposal](fonte1996/docs/GAS_SENSITIVITY.md) for the latest controlled multiplication-law study.

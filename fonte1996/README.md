@@ -2,6 +2,8 @@
 
 Independent research prototype based on P. Fonte, *A Model of Breakdown in Parallel-Plate Detectors*, IEEE TNS 43(3), 2135–2140 (1996), DOI 10.1109/23.502307. Not the author's original code, and not a validated breakdown simulator.
 
+**Scientific credit:** the original cylindrical hydrodynamic model is Paulo Fonte's creation (1996). This module independently implements and extends his published model; it does not contain his original source code. See [scientific attribution and licensing status](NOTICE.md) and [BibTeX citation](CITATION.bib).
+
 **Simulation advances physics; analysis never advances physics.** The proposal/fixed-experiment terminology follows [rpc-electroquasistatic-simulation](https://github.com/csoneira/rpc-electroquasistatic-simulation), scaled to this single solver.
 
 ## Layout
