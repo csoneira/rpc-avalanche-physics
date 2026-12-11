@@ -22,7 +22,7 @@ M=1e-6; LAMBDA=500e-6
 def minmod(a,b):
     return np.where(a*b>0,np.sign(a)*np.minimum(abs(a),abs(b)),0.)
 
-def simulate(n=400, duration=140., photo='signed', space=True, gain=G0, cfl=.35, Mval=M):
+def simulate(n=400, duration=140., photo='signed', space=True, gain=G0, cfl=.35, Mval=M, law=None):
     dx=D/n; x=(np.arange(n)+.5)*dx
     # Positive driving field = minus physical E_x. Exact integration over each axial cell
     # with radially uniform volumetric density. Includes nearest opposite-sign images.
@@ -39,11 +39,16 @@ def simulate(n=400, duration=140., photo='signed', space=True, gain=G0, cfl=.35,
     omega=.5*(1-rr2/np.hypot(rr2,R))
     P=toeplitz_operator(Mval*dx/(2*LAMBDA)*omega*np.exp(-abs(rr)/LAMBDA))
     a0=np.log(gain)/D
-    # Use same approximate Townsend law across gains, adjust applied field accordingly.
-    Eapp=1/(1/E0-np.log(a0/(np.log(G0)/D))/C)
-    def alpha(field):
-        mag=abs(field)
-        return a0*np.exp(np.clip(C*(1/Eapp-1/np.maximum(mag,1.)), -745, 30))
+    if law is None:
+        Eapp=1/(1/E0-np.log(a0/(np.log(G0)/D))/C)
+        def alpha(field):
+            mag=abs(field)
+            return a0*np.exp(np.clip(C*(1/Eapp-1/np.maximum(mag,1.)), -745, 30))
+    else:
+        from gas_law import coefficient, field_for_log_ratio
+        q,r=law['q'],law['r']; a_ref=np.log(G0)/D
+        Eapp=field_for_log_ratio(np.log(a0/a_ref),E0,q,r)
+        def alpha(field): return coefficient(field,E0,a_ref,q,r)
     def drift(field): return np.sign(field)*VMAX*(-np.expm1(-abs(field)/EV))
     vin=drift(Eapp)
     def inflow(t):

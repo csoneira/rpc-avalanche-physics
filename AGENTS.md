@@ -1,0 +1,5 @@
+# Research collaboration instructions
+
+Preserve the distinction between scientific proposals, resolved fixed experiments, persisted simulation results and independent analysis. Simulation advances physics; analysis consumes saved results only. Do not silently overwrite raw or historical evidence. Report numerical failures, incomplete runs, assumptions and validation limits. Read the relevant module README and continuation before work.
+
+For every substantive user research prompt and corresponding response, create a concise Markdown conclusion record in `docs/research_log/` named `YYYY-MM-DD_HH-MM-SS_short_topic.md`, using Europe/Bucharest local creation time and recording the UTC offset. Summarize the request, conclusions, decisions, validation, limitations, evidence paths and open questions; do not copy the full conversation. Keep records append-only. Commit the record on the active research branch whenever repository access is available. If access or transfer is unavailable, supply the record as an artifact and explicitly disclose the missing commit. Follow `docs/research_log/README.md`.
