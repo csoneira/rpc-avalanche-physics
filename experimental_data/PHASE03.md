@@ -6,3 +6,7 @@
 - Lopes Fig. 1: source raster and overlaps inspected, not digitized; original histograms preferred.
 
 [Manifest](phase03_manifest.json). Source crops/overlays in local evidence archive; SVG reconstructions on GitHub are not source overlays. All datasets remain provisional, no fitting. Phase 01–02 had 512 plotted rows. Phase 03 adds 1634 trace intervals, 13 transport markers and 29 table rows; they are not independent events.
+
+## Reproduction
+
+[PDF-vector verification and overlay script](scripts/reproduce_phase03.py). Run with the directory of exact source PDFs, and an external evidence output directory. Original byte hashes and raw coordinates are checked before rendering. All spectra remain plotted intervals, not a histogram reconstructed on an assumed grid. The directly transcribed tables can be reviewed using the generated source crops.
