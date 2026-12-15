@@ -12,12 +12,32 @@
   "targets": [
     {
       "dataset_id": "fan_et_al_2022-01",
-      "figure": null,
+      "figure": "7, 8a, 8b",
       "observable": "townsend_coefficient_and_drift_velocity",
       "priority": "P1",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "7",
+        "8a",
+        "8b"
+      ],
+      "extraction_note": "28 points; overlapping low-field Fig.7 markers excluded; not all are unsuppressed coefficients."
+    },
+    {
+      "dataset_id": "fan_et_al_2022-02",
+      "figure": "5",
+      "observable": "integrated_signal_charge_vs_drift_length",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "5"
+      ]
     }
   ],
   "source_title_verified": "Precise measurement of gas parameters in a realistic RPC configuration: The currently used R134a gas and a potential alternative eco-gas",

@@ -36,6 +36,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "rigoletti_et_al_2023-02","rigoletti_et_al_2023","experimental","Table 3","avalanche_and_streamer_charges","P2",,"candidate_unverified",
 "ecogas_2024-01","ecogas_2024","experimental","5","charge_spectra","P2",,"candidate_unverified",
 "stocco_et_al_2024-01","stocco_et_al_2024","transport",,"original_swarm_data_preferred","P1",,"extracted","transport"
-"fan_et_al_2022-01","fan_et_al_2022","transport",,"townsend_coefficient_and_drift_velocity","P1",,"candidate_unverified",
+"fan_et_al_2022-01","fan_et_al_2022","transport","7, 8a, 8b","townsend_coefficient_and_drift_velocity","P1",,"extracted","transport"
 "timing_rpc_gas_2014-01","timing_rpc_gas_2014","transport",,"transport_parameters","P2",,"candidate_unverified",
 "proto_et_al_2022-07","proto_et_al_2022","experimental","Tables 4–5","charge_and_streamer_transition_fraction_vs_efficiency","P2",,"extracted","experimental"
+"fan_et_al_2022-02","fan_et_al_2022","transport","5","integrated_signal_charge_vs_drift_length","P1",,"extracted","experimental"

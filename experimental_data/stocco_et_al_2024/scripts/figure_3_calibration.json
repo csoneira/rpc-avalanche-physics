@@ -1,0 +1,35 @@
+{
+  "paper_id": "stocco_et_al_2024",
+  "figure": "3",
+  "pdf_page_1based": 3,
+  "xref": null,
+  "crop_pdf_points": [
+    36,
+    300,
+    288,
+    485
+  ],
+  "coordinate_system": "PyMuPDF points",
+  "axis_x": [
+    83.881,
+    272.919,
+    100,
+    330
+  ],
+  "axis_y": [
+    443.882,
+    331.179,
+    75,
+    175
+  ],
+  "log_y": false,
+  "notes": "Measured Zurich bulk drift velocity, not flux velocity; comparison measurements and Magboltz excluded.",
+  "x_quantity": "reduced_field_Td",
+  "y_quantity": "bulk_drift_velocity_1e3_m_s",
+  "coordinate_bound": 0.5,
+  "source_filename": "1-s2.0-S016890022400367X-main.pdf",
+  "source_sha256": "0bd358bf289a2f6524655971eed3004710477e566289097085e494639306ff5c",
+  "point_count": 13,
+  "status": "extracted_pending_independent_review",
+  "method": "vector error-bar bounding-box midpoint; matched triangle path, errorbar path"
+}

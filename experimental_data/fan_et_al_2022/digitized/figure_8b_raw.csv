@@ -1,0 +1,11 @@
+series_id,point_index,x_source,y_source,error_top_source,error_bottom_source,marker_path,errorbar_path
+timing_rpc,0,168,915,891,939,,
+timing_rpc,1,306,837,809,865,,
+timing_rpc,2,444,766,735,798,,
+timing_rpc,3,499,762,730,794,,
+timing_rpc,4,526,783,752,814,,
+timing_rpc,5,554,759,727,791,,
+timing_rpc,6,581,758,725,790,,
+timing_rpc,7,609,744,712,777,,
+timing_rpc,8,637,733,700,765,,
+timing_rpc,9,719,794,763,824,,

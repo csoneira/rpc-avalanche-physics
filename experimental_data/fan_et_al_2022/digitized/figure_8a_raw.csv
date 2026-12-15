@@ -1,0 +1,5 @@
+series_id,point_index,x_source,y_source,error_top_source,error_bottom_source,marker_path,errorbar_path
+trigger_rpc,0,328,329,298,360,,
+trigger_rpc,1,443,267,230,303,,
+trigger_rpc,2,557,219,177,260,,
+trigger_rpc,3,672,201,158,245,,

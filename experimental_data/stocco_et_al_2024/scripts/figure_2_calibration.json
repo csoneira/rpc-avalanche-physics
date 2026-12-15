@@ -1,0 +1,35 @@
+{
+  "paper_id": "stocco_et_al_2024",
+  "figure": "2",
+  "pdf_page_1based": 3,
+  "xref": null,
+  "crop_pdf_points": [
+    38,
+    48,
+    288,
+    235
+  ],
+  "coordinate_system": "PyMuPDF points",
+  "axis_x": [
+    93.952,
+    273.339,
+    100,
+    330
+  ],
+  "axis_y": [
+    201.151,
+    60.697,
+    -3,
+    0
+  ],
+  "log_y": true,
+  "notes": "Rate coefficient absolute magnitude displayed logarithmically; sign negative at 100,120,140 Td per printed negative branch, positive from 150 Td. Sign convention preserved separately.",
+  "x_quantity": "reduced_field_Td",
+  "y_quantity": "abs_rate_over_density_1e-24_m3_ns_inverse",
+  "coordinate_bound": 0.5,
+  "source_filename": "1-s2.0-S016890022400367X-main.pdf",
+  "source_sha256": "0bd358bf289a2f6524655971eed3004710477e566289097085e494639306ff5c",
+  "point_count": 14,
+  "status": "extracted_pending_independent_review",
+  "method": "vector error-bar bounding-box midpoint; matched triangle path, errorbar path"
+}

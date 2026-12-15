@@ -1,0 +1,30 @@
+{
+  "paper_id": "fan_et_al_2022",
+  "figure": "5",
+  "pdf_page_1based": 4,
+  "xref": 25,
+  "crop_pdf_points": null,
+  "coordinate_system": "native raster pixels (crop in native image coordinates)",
+  "axis_x": [
+    93,
+    777,
+    10,
+    100
+  ],
+  "axis_y": [
+    437,
+    110,
+    6,
+    7
+  ],
+  "log_y": true,
+  "notes": "Measured integrated waveform charge expressed by authors as number of electrons; not direct collection population. Ceramic RPC(II), 0.5 mm gap, 100 kV/cm, R134a/isobutane/SF6 85/5/10; laser initiated, unknown primary multiplicity. Fig. 4 waveforms average 1000 events at each selected drift length; Fig. 5 extends into saturation. Fit line excluded.",
+  "x_quantity": "distance_to_electrode_um",
+  "y_quantity": "signal_charge_equivalent_electrons",
+  "coordinate_bound": 2,
+  "source_filename": "1-s2.0-S0168900221010202-main.pdf",
+  "source_sha256": "f01e34b3021b96675db09917cabb03198f165f00d2a6179819fa93f681da77e6",
+  "point_count": 37,
+  "status": "extracted_pending_independent_review",
+  "method": "manual marker identification in native raster; Fig.5 seed-refined using dark-pixel distance transform"
+}

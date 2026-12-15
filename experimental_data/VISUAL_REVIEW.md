@@ -26,3 +26,15 @@ Original PDF crops are compact 480-pixel monochrome previews. Red circles in the
 | Fonte/Peskov Fig. 3 | [SVG](fonte_peskov_2002/validation/figure_3_reconstructed.svg) | [CSV](fonte_peskov_2002/digitized/figure_3_trace_intervals.csv) | Local archive |
 | Stocco Fig. 5 SST | [SVG](stocco_et_al_2024/validation/figure_5_sst_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_5_sst.csv) | Local archive |
 | Proto Tables 1–2, 4–5 | Not applicable | [1–2](proto_et_al_2022/digitized/tables_1_2.csv), [4–5](proto_et_al_2022/digitized/tables_4_5.csv) | Local archive |
+
+## Phase 04
+
+| Source | Points | Reconstruction | Numerical CSV | Original crop/overlay |
+|---|---:|---|---|---|
+| fan_et_al_2022 Fig. 5 | 37 | [SVG](fan_et_al_2022/validation/figure_5_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_5.csv) | Local archive |
+| fan_et_al_2022 Fig. 7 | 14 | [SVG](fan_et_al_2022/validation/figure_7_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_7.csv) | Local archive |
+| fan_et_al_2022 Fig. 8a | 4 | [SVG](fan_et_al_2022/validation/figure_8a_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_8a.csv) | Local archive |
+| fan_et_al_2022 Fig. 8b | 10 | [SVG](fan_et_al_2022/validation/figure_8b_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_8b.csv) | Local archive |
+| stocco_et_al_2024 Fig. 2 | 14 | [SVG](stocco_et_al_2024/validation/figure_2_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_2.csv) | Local archive |
+| stocco_et_al_2024 Fig. 3 | 13 | [SVG](stocco_et_al_2024/validation/figure_3_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_3.csv) | Local archive |
+| stocco_et_al_2024 Fig. 4 | 11 | [SVG](stocco_et_al_2024/validation/figure_4_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_4.csv) | Local archive |

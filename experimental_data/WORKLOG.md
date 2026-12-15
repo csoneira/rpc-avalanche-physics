@@ -27,3 +27,7 @@ Added nine hash-verified compact source PNGs and SVG overlays, covering all six 
 ## Phase 03
 
 Extracted all 18 distinct Fonte/Peskov Fig. 3 vector traces (1634 horizontal runs) and the 18 condition labels, with per-path checks against locally extracted segment counts and coordinate-grid sums. Extracted 13 SST points from Stocco Fig. 5 and directly transcribed Proto Tables 1–2, 4–5 (29 rows including a repeated reference). Local overlays inspected. Lopes Fig. 1 raster overlap precludes defensible complete histogram recovery in this pass. No fit or acceptance; all modifications isolated under experimental_data/. See PHASE03.md.
+
+## Phase 04
+
+Seven panels, 103 measured points, all source overlays checked locally. Four Fan raster panels and three Stocco vector panels. Original crops, raw coordinates, calibration, physical CSVs and reconstruction kept. Source image previews not transferred in this phase. No model fitting or acceptance. See PHASE04.md.

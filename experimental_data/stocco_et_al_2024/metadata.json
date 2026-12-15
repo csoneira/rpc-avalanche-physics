@@ -20,9 +20,12 @@
       "evidence_kind": "transport",
       "review_status": "pending_independent_review",
       "extracted_panels": [
+        "2",
+        "3",
+        "4",
         "5_sst"
       ],
-      "extraction_note": "13 digitized SST points; original numerical data preferred; remainder pending."
+      "extraction_note": "13 SST points from Phase03; 38 further transport points from Phase04. Original numerical data preferred; remaining targets not claimed."
     }
   ],
   "source_title_verified": "Pulsed Townsend electron and ion swarm parameter measurements of the trigger RPC standard mixture",

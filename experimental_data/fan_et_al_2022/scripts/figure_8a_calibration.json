@@ -1,0 +1,35 @@
+{
+  "paper_id": "fan_et_al_2022",
+  "figure": "8a",
+  "pdf_page_1based": 5,
+  "xref": 42,
+  "crop_pdf_points": [
+    0,
+    0,
+    801,
+    480
+  ],
+  "coordinate_system": "native raster pixels (crop in native image coordinates)",
+  "axis_x": [
+    99,
+    787,
+    48,
+    54
+  ],
+  "axis_y": [
+    356,
+    12,
+    80,
+    180
+  ],
+  "log_y": false,
+  "notes": "Measured drift velocity, trigger gas 94.7/5/0.3 R134a/isobutane/SF6. Magboltz line excluded.",
+  "x_quantity": "field_kV_cm",
+  "y_quantity": "electron_drift_velocity_um_ns",
+  "coordinate_bound": 2,
+  "source_filename": "1-s2.0-S0168900221010202-main.pdf",
+  "source_sha256": "f01e34b3021b96675db09917cabb03198f165f00d2a6179819fa93f681da77e6",
+  "point_count": 4,
+  "status": "extracted_pending_independent_review",
+  "method": "manual marker identification in native raster; Fig.5 seed-refined using dark-pixel distance transform"
+}
