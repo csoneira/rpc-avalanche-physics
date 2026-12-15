@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 22
-Status: READY
-Owner: CODEX
+Sequence: 23
+Status: EXECUTED
+Owner: CHATGPT
 Packet: [AXISYM-009](docs/coordination/packets/AXISYM-009.md)
-Base: 341c31ff0cfff6ccd210f8ff0e230518ac3f7096
-Evidence: [review](docs/research_log/2026-12-15_15-54-16_axisym_008_review.md)
-Summary: AXISYM-008 accepted; .5 ns provisional sampling. Low-gain verification consolidated.
-Next: Verify reaction and collection diagnostics on preserved states; no new trajectory.
-Handoff: 2026-12-15T15:54:16+02:00 | CHATGPT -> CODEX
+Base: 82482279b8aa89c8a92d4804fc0c8728a81d11c0
+Evidence: [Codex results](docs/research_log/2026-12-15_16-02-07_codex_axisym_009.md)
+Summary: 25 tests passed; the saved-state analyzer validated 171 rows. Reaction stayed near nominal while wall losses turned population growth negative from 49 ns. No new trajectory.
+Next: ChatGPT independently reviews the reaction-versus-collection diagnostics.
+Handoff: 2026-12-15T16:02:07+02:00 | CODEX -> CHATGPT
