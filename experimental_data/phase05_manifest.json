@@ -1,0 +1,326 @@
+[
+  {
+    "paper_id": "blanco_fonte_lopes_2023",
+    "figure": "2a_eff",
+    "pdf_page_1based": 3,
+    "source_filename": "s13360-023-04647-1.pdf",
+    "source_sha256": "be18aae93338f47d1f81d2b5c67857f7067a2dbe66491f1d75235edb985a59b4",
+    "status": "extracted_pending_independent_review",
+    "crop_pdf_points": [
+      50,
+      56,
+      223,
+      221
+    ],
+    "xref": null,
+    "axis_x": [
+      70.3775,
+      202.46,
+      5000,
+      6600
+    ],
+    "axis_y": [
+      202.323,
+      64.502,
+      0,
+      1
+    ],
+    "log_x": false,
+    "log_y": false,
+    "x_quantity": "voltage_per_gap_V",
+    "y_quantity": "efficiency_fraction",
+    "coordinate_bound": 0.5,
+    "method": "vector marker bounding-box midpoint",
+    "point_count": 18,
+    "notes": "Two 1 mm gaps; 97.5% R134a, 2.5% SF6; cosmic-ray muon trigger. Repeated voltages retained. Mean temperature 20.3 C, pressure 1001 mbar."
+  },
+  {
+    "paper_id": "blanco_fonte_lopes_2023",
+    "figure": "2a_charge",
+    "pdf_page_1based": 3,
+    "source_filename": "s13360-023-04647-1.pdf",
+    "source_sha256": "be18aae93338f47d1f81d2b5c67857f7067a2dbe66491f1d75235edb985a59b4",
+    "status": "extracted_pending_independent_review",
+    "crop_pdf_points": [
+      50,
+      56,
+      223,
+      221
+    ],
+    "xref": null,
+    "axis_x": [
+      70.3775,
+      202.46,
+      5000,
+      6600
+    ],
+    "axis_y": [
+      202.323,
+      64.502,
+      0,
+      100
+    ],
+    "log_x": false,
+    "log_y": false,
+    "x_quantity": "voltage_per_gap_V",
+    "y_quantity": "mean_induced_strip_charge_AU",
+    "coordinate_bound": 0.5,
+    "method": "vector marker bounding-box midpoint",
+    "point_count": 15,
+    "notes": "Two 1 mm gaps; 97.5% R134a, 2.5% SF6. Summed induced strip charge in arbitrary units, not pC. Repeated voltage retained. Cosmic-ray muon trigger."
+  },
+  {
+    "paper_id": "blanco_fonte_lopes_2023",
+    "figure": "2b",
+    "pdf_page_1based": 3,
+    "source_filename": "s13360-023-04647-1.pdf",
+    "source_sha256": "be18aae93338f47d1f81d2b5c67857f7067a2dbe66491f1d75235edb985a59b4",
+    "status": "extracted_pending_independent_review",
+    "crop_pdf_points": [
+      229,
+      56,
+      387,
+      221
+    ],
+    "xref": null,
+    "axis_x": [
+      249.875,
+      382.221,
+      5000,
+      6600
+    ],
+    "axis_y": [
+      202.323,
+      64.502,
+      0,
+      0.14
+    ],
+    "log_x": false,
+    "log_y": false,
+    "x_quantity": "voltage_per_gap_V",
+    "y_quantity": "streamer_fraction",
+    "coordinate_bound": 0.5,
+    "method": "vector marker bounding-box midpoint",
+    "point_count": 15,
+    "notes": "Axis label Streamers % but numerical axis is fractional according to text (0.5% at 6200 V); retain displayed values as fractions. Streamer defined by charge >100 A.U. Repeated voltage retained; tiny numerical deviations at zero are graphical."
+  },
+  {
+    "paper_id": "ammosov_et_al_2002",
+    "figure": "4a",
+    "pdf_page_1based": 11,
+    "source_filename": "0204026v1.pdf",
+    "source_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+    "status": "extracted_pending_independent_review",
+    "crop_pdf_points": [
+      116,
+      180,
+      485,
+      400
+    ],
+    "xref": null,
+    "axis_x": [
+      168.136,
+      439.262,
+      -2,
+      0
+    ],
+    "axis_y": [
+      365.44,
+      296.829,
+      -1,
+      0
+    ],
+    "log_x": true,
+    "log_y": true,
+    "x_quantity": "relative_laser_intensity",
+    "y_quantity": "mean_induced_charge_pC",
+    "coordinate_bound": 2,
+    "method": "vector marker bounding-box midpoint",
+    "point_count": 12,
+    "notes": "7.8 kV, 2 mm gap, Ar/isobutane/CF3Br 54/36/10. Relative laser intensity is not calibrated primary electron count. Visible bars not yet digitized. Triangle midpoint convention is approximate."
+  },
+  {
+    "paper_id": "ammosov_et_al_2002",
+    "figure": "4b",
+    "pdf_page_1based": 11,
+    "source_filename": "0204026v1.pdf",
+    "source_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+    "status": "extracted_pending_independent_review",
+    "crop_pdf_points": [
+      116,
+      410,
+      485,
+      635
+    ],
+    "xref": null,
+    "axis_x": [
+      168.136,
+      439.262,
+      -2,
+      0
+    ],
+    "axis_y": [
+      594.895,
+      432.927,
+      0,
+      1
+    ],
+    "log_x": true,
+    "log_y": false,
+    "x_quantity": "relative_laser_intensity",
+    "y_quantity": "streamer_B_fraction",
+    "coordinate_bound": 2,
+    "method": "vector marker bounding-box midpoint",
+    "point_count": 7,
+    "notes": "7.8 kV; fraction of streamer-B. Relative laser intensity is not primary electron count. Triangle midpoint approximation; do not clip values close to 1 without review."
+  },
+  {
+    "paper_id": "shiroya_et_al_2019",
+    "figure": "3_charge",
+    "pdf_page_1based": 6,
+    "source_filename": "Shiroya_2019_J._Inst._14_P08007.pdf",
+    "source_sha256": "52032472ff580e13131b710b7ef9018f5ac5bda776c0c035c69f756a15e27ce6",
+    "status": "extracted_pending_independent_review",
+    "crop_pdf_points": null,
+    "xref": 98,
+    "axis_x": [
+      131,
+      504,
+      8200,
+      9000
+    ],
+    "axis_y": [
+      403,
+      35,
+      150,
+      190
+    ],
+    "log_x": false,
+    "log_y": false,
+    "x_quantity": "voltage_V",
+    "y_quantity": "mean_charge_pC",
+    "coordinate_bound": 1,
+    "method": "manual marker centres in native embedded raster",
+    "point_count": 5,
+    "notes": "2 mm oil-free bakelite monogap, Ar/R134a/isobutane 34/57/9. Mean charge from Polya fit parameter a, exact values transcribed separately from Fig. 2. Not independent of Fig. 2. No bars in Fig. 3."
+  },
+  {
+    "paper_id": "shiroya_et_al_2019",
+    "figure": "3_gain",
+    "pdf_page_1based": 6,
+    "source_filename": "Shiroya_2019_J._Inst._14_P08007.pdf",
+    "source_sha256": "52032472ff580e13131b710b7ef9018f5ac5bda776c0c035c69f756a15e27ce6",
+    "status": "extracted_pending_independent_review",
+    "crop_pdf_points": null,
+    "xref": 98,
+    "axis_x": [
+      131,
+      504,
+      8200,
+      9000
+    ],
+    "axis_y": [
+      390,
+      72,
+      6.4,
+      7.2
+    ],
+    "log_x": false,
+    "log_y": false,
+    "x_quantity": "voltage_V",
+    "y_quantity": "gain_1e7",
+    "coordinate_bound": 1,
+    "method": "manual marker centres in native embedded raster",
+    "point_count": 5,
+    "notes": "Gain is calculated from charge and authors primary ionization estimate, not independent. Anomalous 8800 V drop reported by authors; retained."
+  },
+  {
+    "paper_id": "proto_et_al_2022",
+    "figure": "9_ionic_subset",
+    "pdf_page_1based": 14,
+    "source_filename": "2112.02659v2.pdf",
+    "source_sha256": "ef0549aa0e1dfb230d652fd5667e60115eedd049a17e44d9b124e04e5579161a",
+    "status": "extracted_pending_independent_review",
+    "crop_pdf_points": null,
+    "xref": 234,
+    "axis_x": [
+      103,
+      656,
+      -600,
+      1400
+    ],
+    "axis_y": [
+      398,
+      33,
+      0,
+      100
+    ],
+    "log_x": false,
+    "log_y": false,
+    "x_quantity": "voltage_minus_HV50_V",
+    "y_quantity": "mean_ionic_charge_pC",
+    "coordinate_bound": 2,
+    "method": "manual marker centres in native embedded raster",
+    "point_count": 39,
+    "notes": "39 clearly distinguishable ionic-charge square-marker subset only; efficiency circles excluded. Horizontal axis shifted individually by HV50; absolute field not recoverable from this plot alone. Charge axis divided by 100 in original; here pC. Streamer/transition events may contribute. Error bars not extracted, overlap and partial coverage preclude fitting."
+  },
+  {
+    "paper_id": "blanco_fonte_lopes_2023",
+    "figure": "2c",
+    "pdf_page_1based": 3,
+    "source_filename": "s13360-023-04647-1.pdf",
+    "source_sha256": "be18aae93338f47d1f81d2b5c67857f7067a2dbe66491f1d75235edb985a59b4",
+    "status": "extracted_pending_independent_review",
+    "trace_count": 4,
+    "run_count": 357,
+    "point_count": 400,
+    "paths": {
+      "617": 6400,
+      "618": 6200,
+      "821": 6000,
+      "923": 5800
+    },
+    "crop_pdf_points": [
+      390,
+      55,
+      545,
+      222
+    ],
+    "axis_x": [
+      404.639,
+      536.989,
+      0,
+      100
+    ],
+    "axis_y": [
+      202.323,
+      64.502,
+      0,
+      700
+    ],
+    "notes": "Four plotted spectra, 0–100 A.U. only. All displayed runs consistent with integer counts (max residual <0.005 count) and one A.U. width grid; horizontal equal-height runs expanded. No claim about counts outside plotted range or normalization. Two-gap detector; thresholds for spectra not specified in caption. Exact raw vector coordinates regenerate from indexed paths/items; archived locally.",
+    "method": "vector horizontal segment extraction and checked quantization"
+  },
+  {
+    "paper_id": "shiroya_et_al_2019",
+    "figure": "2_polya_mean",
+    "pdf_page_1based": 5,
+    "source_filename": "Shiroya_2019_J._Inst._14_P08007.pdf",
+    "source_sha256": "52032472ff580e13131b710b7ef9018f5ac5bda776c0c035c69f756a15e27ce6",
+    "status": "extracted_pending_independent_review",
+    "point_count": 5,
+    "method": "direct transcription from printed fit boxes",
+    "notes": "Same mean charge as Fig. 3, not independent; fit parameter a and printed uncertainty."
+  },
+  {
+    "paper_id": "rigoletti_et_al_2023",
+    "figure": "table_3",
+    "pdf_page_1based": 5,
+    "source_filename": "1-s2.0-S0168900223000785-main.pdf",
+    "source_sha256": "acaf5cfa0d680eefa2645cb1f5e01299be59c1ffde5fef3c19753ac11e2388ac",
+    "status": "extracted_pending_independent_review",
+    "point_count": 4,
+    "method": "direct transcription",
+    "notes": "Muon beam only, at each mixture working point. No absolute voltage in table. Keep avalanche and streamer charges separate."
+  }
+]

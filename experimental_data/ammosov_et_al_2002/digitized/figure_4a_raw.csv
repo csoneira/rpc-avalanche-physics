@@ -1,0 +1,13 @@
+series_id,point_index,pdf_path_index,x_source,y_source
+avalanche,0,76,262.93152,340.46999
+avalanche,1,79,323.46002,332.59599
+avalanche,2,82,334.965,326.29799
+avalanche,3,85,341.46851,296.82799
+avalanche,4,88,378.98552,291.879
+streamer_B,0,91,334.965,200.77197
+streamer_B,1,94,341.46851,203.24698
+streamer_B,2,97,378.98552,204.59647
+streamer_B,3,98,395.994,199.64746
+streamer_B,4,100,413.0015,203.24698
+streamer_B,5,103,434.26199,205.94598
+streamer_B,6,106,439.26451,207.52097

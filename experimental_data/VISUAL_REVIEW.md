@@ -38,3 +38,19 @@ Original PDF crops are compact 480-pixel monochrome previews. Red circles in the
 | stocco_et_al_2024 Fig. 2 | 14 | [SVG](stocco_et_al_2024/validation/figure_2_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_2.csv) | Local archive |
 | stocco_et_al_2024 Fig. 3 | 13 | [SVG](stocco_et_al_2024/validation/figure_3_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_3.csv) | Local archive |
 | stocco_et_al_2024 Fig. 4 | 11 | [SVG](stocco_et_al_2024/validation/figure_4_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_4.csv) | Local archive |
+
+## Phase 05
+
+| Source | Rows | Reconstruction | Source overlay |
+|---|---:|---|---|
+| blanco_fonte_lopes_2023 Fig. 2a_eff | 18 | [SVG](blanco_fonte_lopes_2023/validation/figure_2a_eff_reconstructed.svg) | Local archive |
+| blanco_fonte_lopes_2023 Fig. 2a_charge | 15 | [SVG](blanco_fonte_lopes_2023/validation/figure_2a_charge_reconstructed.svg) | Local archive |
+| blanco_fonte_lopes_2023 Fig. 2b | 15 | [SVG](blanco_fonte_lopes_2023/validation/figure_2b_reconstructed.svg) | Local archive |
+| ammosov_et_al_2002 Fig. 4a | 12 | [SVG](ammosov_et_al_2002/validation/figure_4a_reconstructed.svg) | Local archive |
+| ammosov_et_al_2002 Fig. 4b | 7 | [SVG](ammosov_et_al_2002/validation/figure_4b_reconstructed.svg) | Local archive |
+| shiroya_et_al_2019 Fig. 3_charge | 5 | [SVG](shiroya_et_al_2019/validation/figure_3_charge_reconstructed.svg) | Local archive |
+| shiroya_et_al_2019 Fig. 3_gain | 5 | [SVG](shiroya_et_al_2019/validation/figure_3_gain_reconstructed.svg) | Local archive |
+| proto_et_al_2022 Fig. 9_ionic_subset | 39 | [SVG](proto_et_al_2022/validation/figure_9_ionic_subset_reconstructed.svg) | Local archive |
+| blanco_fonte_lopes_2023 Fig. 2c | 400 | [SVG](blanco_fonte_lopes_2023/validation/figure_2c_reconstructed.svg) | Local archive |
+
+Printed Shiroya fit boxes and Rigoletti table crops in local evidence archive.

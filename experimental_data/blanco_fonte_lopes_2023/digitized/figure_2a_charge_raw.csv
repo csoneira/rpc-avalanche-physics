@@ -1,0 +1,16 @@
+series_id,point_index,pdf_path_index,x_source,y_source
+threshold_minus30mV,0,328,128.16581,194.93604
+threshold_minus30mV,1,329,136.422,194.21955
+threshold_minus30mV,2,330,144.67676,192.42754
+threshold_minus30mV,3,331,152.93316,188.48605
+threshold_minus30mV,4,332,161.189,182.17355
+threshold_minus30mV,5,333,169.44451,171.98904
+threshold_minus30mV,6,334,177.7,157.36604
+threshold_minus30mV,7,335,185.95551,140.12433
+threshold_minus30mV,8,336,194.21101,121.53223
+threshold_minus40mV,0,338,152.93316,186.391
+threshold_minus40mV,1,339,161.189,179.81699
+threshold_minus40mV,2,340,169.44451,171.14799
+threshold_minus40mV,3,341,169.44451,170.05898
+threshold_minus40mV,4,342,177.7,158.62049
+threshold_minus40mV,5,343,185.95551,142.86723

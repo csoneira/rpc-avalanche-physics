@@ -25,8 +25,13 @@
       "observable": "avalanche_and_streamer_charges",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "Table 3"
+      ],
+      "extraction_note": "4 directly transcribed rows; distinct avalanche and streamer means; working points differ."
     }
   ],
   "source_title_verified": "Performance studies of RPC detectors operated with C2H2F4 and CO2 gas mixtures",

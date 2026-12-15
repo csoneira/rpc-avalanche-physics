@@ -1,0 +1,37 @@
+{
+  "paper_id": "blanco_fonte_lopes_2023",
+  "figure": "2c",
+  "pdf_page_1based": 3,
+  "source_filename": "s13360-023-04647-1.pdf",
+  "source_sha256": "be18aae93338f47d1f81d2b5c67857f7067a2dbe66491f1d75235edb985a59b4",
+  "status": "extracted_pending_independent_review",
+  "trace_count": 4,
+  "run_count": 357,
+  "point_count": 400,
+  "paths": {
+    "617": 6400,
+    "618": 6200,
+    "821": 6000,
+    "923": 5800
+  },
+  "crop_pdf_points": [
+    390,
+    55,
+    545,
+    222
+  ],
+  "axis_x": [
+    404.639,
+    536.989,
+    0,
+    100
+  ],
+  "axis_y": [
+    202.323,
+    64.502,
+    0,
+    700
+  ],
+  "notes": "Four plotted spectra, 0–100 A.U. only. All displayed runs consistent with integer counts (max residual <0.005 count) and one A.U. width grid; horizontal equal-height runs expanded. No claim about counts outside plotted range or normalization. Two-gap detector; thresholds for spectra not specified in caption. Exact raw vector coordinates regenerate from indexed paths/items; archived locally.",
+  "method": "vector horizontal segment extraction and checked quantization"
+}

@@ -12,12 +12,20 @@
   "targets": [
     {
       "dataset_id": "blanco_fonte_lopes_2023-01",
-      "figure": null,
+      "figure": "2(a–c)",
       "observable": "charge_spectra_and_voltage_scan",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "2a_eff",
+        "2a_charge",
+        "2b",
+        "2c"
+      ],
+      "extraction_note": "48 plotted markers; 357 horizontal runs expanded to 400 displayed bins. Charge A.U., two gaps."
     }
   ],
   "source_title_verified": "Sealed (zero gas flow) resistive plate chambers",

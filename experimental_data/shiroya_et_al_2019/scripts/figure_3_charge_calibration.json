@@ -1,0 +1,30 @@
+{
+  "paper_id": "shiroya_et_al_2019",
+  "figure": "3_charge",
+  "pdf_page_1based": 6,
+  "source_filename": "Shiroya_2019_J._Inst._14_P08007.pdf",
+  "source_sha256": "52032472ff580e13131b710b7ef9018f5ac5bda776c0c035c69f756a15e27ce6",
+  "status": "extracted_pending_independent_review",
+  "crop_pdf_points": null,
+  "xref": 98,
+  "axis_x": [
+    131,
+    504,
+    8200,
+    9000
+  ],
+  "axis_y": [
+    403,
+    35,
+    150,
+    190
+  ],
+  "log_x": false,
+  "log_y": false,
+  "x_quantity": "voltage_V",
+  "y_quantity": "mean_charge_pC",
+  "coordinate_bound": 1,
+  "method": "manual marker centres in native embedded raster",
+  "point_count": 5,
+  "notes": "2 mm oil-free bakelite monogap, Ar/R134a/isobutane 34/57/9. Mean charge from Polya fit parameter a, exact values transcribed separately from Fig. 2. Not independent of Fig. 2. No bars in Fig. 3."
+}

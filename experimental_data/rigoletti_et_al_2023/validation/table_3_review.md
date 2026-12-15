@@ -1,0 +1,1 @@
+Four rows transcribed directly from original Table 3, PDF page 5. Muon beam only, working point specific to each mixture. Absolute HV not stated in this table. Mean avalanche and streamer charges kept separate; quoted uncertainties as printed. Figure 8 uses vertically offset traces with no calibrated y scale; full quantitative spectrum extraction deferred.
