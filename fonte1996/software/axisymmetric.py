@@ -179,7 +179,7 @@ class Avalanche:
         self.space, self.cfl = space, cfl
         self.poisson = Poisson(mesh) if space else None
 
-    def rhs(self, y):
+    def rhs(self, y, *, track_charge=False):
         m = self.mesh
         ne = y[0]
         if self.space:
@@ -199,9 +199,18 @@ class Avalanche:
         limit = min(self.cfl/max(float(out.max()), 1.), .1/max(float(ion.max()), 1.))
         losses = np.array([-np.sum(fz[:, :1]*m.area), np.sum(fz[:, -1:]*m.area),
                            np.sum(fr[-1])*2*np.pi*m.radius_m*m.dz])
-        return np.array([-m.divergence(fr, fz)+Ri-Ra, Ri, Ra]), losses, limit
+        rates = np.array([-m.divergence(fr, fz)+Ri-Ra, Ri, Ra])
+        if not track_charge:
+            return rates, losses, limit
+        # Ideal planar weighting w=z/g. Integrate the actual signed axial
+        # flux with half-cell distances at electrode faces. The radial wall
+        # has zero radial weighting gradient, but escaped charge carries w.
+        axial = (np.sum(fz[:, 1:-1]*m.area) +
+                 .5*np.sum((fz[:, :1]+fz[:, -1:])*m.area))*m.dz/m.gap_m
+        side = np.sum(fr[-1]*(m.z/m.gap_m))*2*np.pi*m.radius_m*m.dz
+        return rates, losses, limit, np.array([axial, side])
 
-    def advance(self, initial, duration_s, *, max_steps=100000):
+    def advance(self, initial, duration_s, *, max_steps=100000, track_charge=False):
         """Bounded time integration; return final state, losses and status.
 
         No clipping or extrapolation; invalid stage retries halve dt. Incomplete
@@ -215,10 +224,14 @@ class Avalanche:
             raise ValueError('Invalid integration inputs')
         t, steps, loss, status = 0., 0, np.zeros(3), 'completed'
         initial_charge = m.integral(y[1]-y[2]-y[0])
+        signal = np.zeros(2) if track_charge else None
+        def evaluate(state):
+            return self.rhs(state, track_charge=True) if track_charge else self.rhs(state)
         # Validate even the initial state against transport support.
         while t < duration_s and steps < max_steps:
             try:
-                k, f, limit = self.rhs(y)
+                first = evaluate(y)
+                k, f, limit = first[:3]
             except ValueError as exc:
                 status = 'stopped: '+str(exc)
                 break
@@ -232,7 +245,8 @@ class Avalanche:
                 stage = y+dt*k
                 if np.isfinite(stage).all() and np.min(stage) >= 0:
                     try:
-                        k2, f2, limit2 = self.rhs(stage)
+                        second = evaluate(stage)
+                        k2, f2, limit2 = second[:3]
                     except ValueError:
                         pass
                     else:
@@ -249,6 +263,8 @@ class Avalanche:
                 break
             y = trial
             loss += .5*dt*(f+f2)
+            if track_charge:
+                signal += .5*dt*(first[3]+second[3])
             t += dt
             steps += 1
             if duration_s-t <= 4*np.spacing(duration_s):
@@ -262,7 +278,12 @@ class Avalanche:
                 except ValueError as exc:
                     status = 'stopped: final '+str(exc)
         N = m.integral(y[0])
-        return dict(state=y, time_s=t, steps=steps, status=status, losses_e=loss,
+        result = dict(state=y, time_s=t, steps=steps, status=status, losses_e=loss,
                     N=N, R_rms_m=np.sqrt(m.integral(y[0]*m.r[:, None]**2)/N) if N>0 else np.nan,
                     z_centroid_m=m.integral(y[0]*m.z[None, :])/N if N>0 else np.nan,
                     charge_residual_e=m.integral(y[1]-y[2]-y[0])-initial_charge-loss.sum())
+        if track_charge:
+            # Segment increments, not cumulative across calls to advance.
+            result.update(electron_signal_e=float(signal[0]),
+                          radial_weighted_loss_e=float(signal[1]))
+        return result
