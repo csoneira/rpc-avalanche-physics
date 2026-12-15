@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "lopes_et_al_2007",
+  "citation_candidate": "Lopes et al. (2007), Accurate timing of gamma rays with high-rate Resistive Plate Chambers",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2006.10.245",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "lopes_et_al_2007-01",
+      "figure": null,
+      "observable": "monogap_charge_measurements_if_available",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

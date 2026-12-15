@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "stocco_et_al_2024",
+  "citation_candidate": "Stocco et al. (2024), Pulsed Townsend electron and ion swarm parameter measurements of the trigger RPC standard mixture",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2024.169441",
+  "access_url_candidate": "https://www.lxcat.net/ETHZ",
+  "proposed_source_class": "transport",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "stocco_et_al_2024-01",
+      "figure": null,
+      "observable": "original_swarm_data_preferred",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

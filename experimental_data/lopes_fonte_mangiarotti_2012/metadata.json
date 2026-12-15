@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "lopes_fonte_mangiarotti_2012",
+  "citation_candidate": "Lopes, Fonte & Mangiarotti (2012), Systematic study of gas mixtures for timing RPCs",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2010.08.073",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "lopes_fonte_mangiarotti_2012-01",
+      "figure": null,
+      "observable": "charge_spectra_and_gas_mixture_scan",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

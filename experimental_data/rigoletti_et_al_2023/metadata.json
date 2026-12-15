@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "paper_id": "rigoletti_et_al_2023",
+  "citation_candidate": "Rigoletti et al. (2023), Performance studies of RPC detectors operated with C2H2F4 and CO2 gas mixtures",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2023.168088",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "rigoletti_et_al_2023-01",
+      "figure": 8,
+      "observable": "charge_spectra",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "rigoletti_et_al_2023-02",
+      "figure": "Table 3",
+      "observable": "avalanche_and_streamer_charges",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

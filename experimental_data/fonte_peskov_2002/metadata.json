@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "paper_id": "fonte_peskov_2002",
+  "citation_candidate": "Fonte & Peskov (2002), High-resolution TOF with RPCs",
+  "doi_url_candidate": "https://doi.org/10.1016/S0168-9002(01)01914-3",
+  "access_url_candidate": "https://cds.cern.ch/record/491918/files/0103057.pdf",
+  "proposed_source_class": "experimental",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "fonte_peskov_2002-01",
+      "figure": 5,
+      "observable": "mean_charge_vs_field",
+      "priority": "P1",
+      "initial_order": 1,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "fonte_peskov_2002-02",
+      "figure": 3,
+      "observable": "charge_spectra",
+      "priority": "P1",
+      "initial_order": 9,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "fonte_peskov_2002-03",
+      "figure": 6,
+      "observable": "fast_vs_total_charge",
+      "priority": "P1",
+      "initial_order": 11,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "fonte_peskov_2002-04",
+      "figure": 2,
+      "observable": "multigap_charge_spectrum",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

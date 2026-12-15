@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "lippmann_riegler_2004",
+  "citation_candidate": "Lippmann & Riegler (2004), Space charge effects in Resistive Plate Chambers",
+  "doi_url_candidate": null,
+  "access_url_candidate": "https://www.sciencedirect.com/science/article/pii/S0168900203026421",
+  "proposed_source_class": "numerical",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "lippmann_riegler_2004-01",
+      "figure": 23,
+      "observable": "effective_multiplication_evolution",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

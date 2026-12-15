@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "fan_et_al_2022",
+  "citation_candidate": "Fan et al. (2022), Precise measurement of gas parameters in a realistic RPC configuration",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2021.166124",
+  "access_url_candidate": null,
+  "proposed_source_class": "transport",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "fan_et_al_2022-01",
+      "figure": null,
+      "observable": "townsend_coefficient_and_drift_velocity",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "paper_id": "ammosov_et_al_2002",
+  "citation_candidate": "Ammosov et al. (2002), Study of the avalanche to streamer transition in the glass RPC excited by UV light",
+  "doi_url_candidate": null,
+  "access_url_candidate": "https://arxiv.org/abs/hep-ex/0204026",
+  "proposed_source_class": "experimental",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "ammosov_et_al_2002-01",
+      "figure": "3(a)",
+      "observable": "mean_induced_charge_vs_voltage",
+      "priority": "P1",
+      "initial_order": 8,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "ammosov_et_al_2002-02",
+      "figure": "3(b)",
+      "observable": "streamer_probability_vs_voltage",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "ammosov_et_al_2002-03",
+      "figure": "4(a)",
+      "observable": "mean_charge_vs_laser_intensity",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "ammosov_et_al_2002-04",
+      "figure": 2,
+      "observable": "detection_probability_vs_laser_intensity",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

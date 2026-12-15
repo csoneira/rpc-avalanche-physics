@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "lippmann_vincke_riegler_2009",
+  "citation_candidate": "Lippmann, Vincke & Riegler (2009), Simulation of RPC Performance for 511 keV Photon Detection",
+  "doi_url_candidate": null,
+  "access_url_candidate": "https://web-docs.gsi.de/~lippmann/files/paper/NIMA-2009-602-735.pdf",
+  "proposed_source_class": "numerical",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "lippmann_vincke_riegler_2009-01",
+      "figure": 8,
+      "observable": "effective_townsend_vs_population",
+      "priority": "P1",
+      "initial_order": 2,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

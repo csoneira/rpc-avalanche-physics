@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "paper_id": "lippmann_riegler_2003",
+  "citation_candidate": "Lippmann & Riegler (2003), Simulation of Space Charge Effects in Resistive Plate Chambers",
+  "doi_url_candidate": null,
+  "access_url_candidate": "https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf",
+  "proposed_source_class": "numerical",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "lippmann_riegler_2003-01",
+      "figure": "5(a)",
+      "observable": "electron_population_vs_time",
+      "priority": "P1",
+      "initial_order": 3,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-02",
+      "figure": "6(a,b)",
+      "observable": "total_and_induced_charge_vs_field",
+      "priority": "P1",
+      "initial_order": 4,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-03",
+      "figure": "4(b)",
+      "observable": "charge_spectrum",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-04",
+      "figure": 7,
+      "observable": "normalized_induced_to_total_charge_ratio",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

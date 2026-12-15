@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "paper_id": "aielli_et_al_2003",
+  "citation_candidate": "Aielli et al. (2003), Saturated logistic avalanche model",
+  "doi_url_candidate": "https://doi.org/10.1016/S0168-9002(03)01268-3",
+  "access_url_candidate": "https://www.academia.edu/98886662/Saturated_logistic_avalanche_model",
+  "proposed_source_class": "mixed",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "aielli_et_al_2003-01",
+      "figure": 2,
+      "observable": "total_charge_vs_voltage",
+      "priority": "P1",
+      "initial_order": 5,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "aielli_et_al_2003-02",
+      "figure": 1,
+      "observable": "prompt_charge_vs_voltage",
+      "priority": "P1",
+      "initial_order": 6,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "aielli_et_al_2003-03",
+      "figure": 7,
+      "observable": "charge_ratio_vs_voltage",
+      "priority": "P1",
+      "initial_order": 7,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "aielli_et_al_2003-04",
+      "figure": 6,
+      "observable": "charge_correlations",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

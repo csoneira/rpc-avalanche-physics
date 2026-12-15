@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "lopes_et_al_2013",
+  "citation_candidate": "Study of standalone RPC detectors for cosmic ray experiments in outdoor environment (2013)",
+  "doi_url_candidate": "https://doi.org/10.1088/1748-0221/8/03/T03004",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "lopes_et_al_2013-01",
+      "figure": null,
+      "observable": "charge_spectra_and_voltage_scan",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

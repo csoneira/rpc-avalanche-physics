@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "paper_id": "rcc_2026",
+  "citation_candidate": "A standalone simulation program for resistive cylindrical chamber (RCC) (2026)",
+  "doi_url_candidate": "https://doi.org/10.1140/epjc/s10052-026-15576-5",
+  "access_url_candidate": "https://link.springer.com/article/10.1140/epjc/s10052-026-15576-5",
+  "proposed_source_class": "mixed",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "rcc_2026-01",
+      "figure": 17,
+      "observable": "total_and_induced_charge_vs_field_cross_gap",
+      "priority": "P1",
+      "initial_order": 10,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "rcc_2026-02",
+      "figure": 2,
+      "observable": "electron_and_positive_ion_population_vs_distance",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "rcc_2026-03",
+      "figure": 15,
+      "observable": "charge_spectra",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "rcc_2026-04",
+      "figure": 16,
+      "observable": "charge_ratio_and_correlations",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "rcc_2026-05",
+      "figure": 18,
+      "observable": "charge_ratio_and_efficiency_vs_field",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "blanco_fonte_lopes_2023",
+  "citation_candidate": "Blanco, Fonte & Lopes (2023), Sealed (zero gas flow) resistive plate chambers",
+  "doi_url_candidate": "https://doi.org/10.1140/epjp/s13360-023-04647-1",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "blanco_fonte_lopes_2023-01",
+      "figure": null,
+      "observable": "charge_spectra_and_voltage_scan",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}

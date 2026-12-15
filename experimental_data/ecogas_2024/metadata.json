@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "ecogas_2024",
+  "citation_candidate": "RPC ECOGas@GIF++ (2024), High-rate tests on resistive plate chambers operated with eco-friendly gas mixtures",
+  "doi_url_candidate": "https://doi.org/10.1140/epjc/s10052-024-12545-8",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "awaiting_verification",
+  "source_sha256": null,
+  "source_version": null,
+  "redistribution_status": "unreviewed",
+  "targets": [
+    {
+      "dataset_id": "ecogas_2024-01",
+      "figure": 5,
+      "observable": "charge_spectra",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ]
+}
