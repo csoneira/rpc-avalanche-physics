@@ -61,8 +61,24 @@
       "observable": "tabulated_charge_data",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "Tables 1–2"
+      ],
+      "extraction_note": "8 tabulated rows, one repeated reference."
+    },
+    {
+      "dataset_id": "proto_et_al_2022-07",
+      "figure": "Tables 4–5",
+      "observable": "charge_and_streamer_transition_fraction_vs_efficiency",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extraction_note": "21 rows, efficiency and mixture matched; absolute voltage unavailable."
     }
   ],
   "source_title_verified": "On a new environment-friendly gas mixture for Resistive Plate Chambers",

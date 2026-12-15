@@ -16,8 +16,13 @@
       "observable": "original_swarm_data_preferred",
       "priority": "P1",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "5_sst"
+      ],
+      "extraction_note": "13 digitized SST points; original numerical data preferred; remainder pending."
     }
   ],
   "source_title_verified": "Pulsed Townsend electron and ion swarm parameter measurements of the trigger RPC standard mixture",

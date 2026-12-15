@@ -18,3 +18,11 @@ Original PDF crops are compact 480-pixel monochrome previews. Red circles in the
 | 02 | lippmann_riegler_2003 | 5a | 112 | Local archive | Local archive | [Plot](lippmann_riegler_2003/validation/figure_5a_reconstructed.svg) | [CSV](lippmann_riegler_2003/digitized/figure_5a.csv) |
 
 **Coverage:** 12/12 reconstructions and CSVs, 9/12 compact source previews and overlays. Phase 02 RCC 17a/17b and Lippmann 5a have full-resolution local evidence but no uploaded source previews or overlays yet. Lippmann 5a contains sampled vector-path vertices, some obscured by the legend; those cannot be verified independently by eye. The time axis is in arbitrary units. The earlier Lopes figure 1 crop is also local, not yet digitized.
+
+## Phase 03
+
+| Source | Reconstruction | Numerical data | Actual source/overlay |
+|---|---|---|---|
+| Fonte/Peskov Fig. 3 | [SVG](fonte_peskov_2002/validation/figure_3_reconstructed.svg) | [CSV](fonte_peskov_2002/digitized/figure_3_trace_intervals.csv) | Local archive |
+| Stocco Fig. 5 SST | [SVG](stocco_et_al_2024/validation/figure_5_sst_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_5_sst.csv) | Local archive |
+| Proto Tables 1–2, 4–5 | Not applicable | [1–2](proto_et_al_2022/digitized/tables_1_2.csv), [4–5](proto_et_al_2022/digitized/tables_4_5.csv) | Local archive |

@@ -29,8 +29,13 @@
       "observable": "charge_spectra",
       "priority": "P1",
       "initial_order": 9,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "3"
+      ],
+      "extraction_note": "1634 displayed intervals across 18 vector paths; voltage mapping and bin widths unresolved."
     },
     {
       "dataset_id": "fonte_peskov_2002-03",

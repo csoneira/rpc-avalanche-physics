@@ -12,12 +12,14 @@
   "targets": [
     {
       "dataset_id": "lopes_fonte_mangiarotti_2012-01",
-      "figure": null,
+      "figure": "1",
       "observable": "charge_spectra_and_gas_mixture_scan",
       "priority": "P1",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "source_verified",
+      "evidence_kind": null,
+      "review_status": "raster_overlaps_blocked",
+      "extraction_note": "Source figure confirmed; overlapping grayscale raster. No numerical data."
     }
   ],
   "source_title_verified": "Systematic study of gas mixtures for timing RPCs",

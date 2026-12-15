@@ -23,3 +23,7 @@ Six panels extracted, 251 rows (139 markers, 112 selected numerical trajectory v
 ## Visual review update
 
 Added nine hash-verified compact source PNGs and SVG overlays, covering all six Phase 01 digitized panels and three Phase 02 Aielli panels. All twelve panels have SVG reconstructions and CSVs. Remaining three Phase 02 source crops and overlays and the Lopes figure 1 crop are local evidence. Browser rendering of embedded-raster SVGs has not been tested. Remote row counts verified: 512. See [visual review](VISUAL_REVIEW.md).
+
+## Phase 03
+
+Extracted all 18 distinct Fonte/Peskov Fig. 3 vector traces (1634 horizontal runs) and the 18 condition labels, with per-path checks against locally extracted segment counts and coordinate-grid sums. Extracted 13 SST points from Stocco Fig. 5 and directly transcribed Proto Tables 1–2, 4–5 (29 rows including a repeated reference). Local overlays inspected. Lopes Fig. 1 raster overlap precludes defensible complete histogram recovery in this pass. No fit or acceptance; all modifications isolated under experimental_data/. See PHASE03.md.

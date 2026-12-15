@@ -9,3 +9,5 @@ Current execution record: [Phase 01](PHASE01.md). Read [digitized panel manifest
 Latest phase: [Phase 02](PHASE02.md). Use both manifests and SVG reconstructions for browsing; verify against exact PDFs and source overlays before accepting data.
 
 Visual inspection: [complete visual review index](VISUAL_REVIEW.md).
+
+Latest phase: [Phase 03](PHASE03.md). Review trace intervals, SST measurements and tables before fitting; do not assume one displayed horizontal run is one bin or that log-floor values are exact counts.
