@@ -4,7 +4,34 @@
   "citation_candidate": "Detector Physics of Resistive Plate Chambers",
   "doi_url_candidate": null,
   "proposed_source_class": "numerical",
-  "targets": [],
+  "targets": [
+    {
+      "dataset_id": "lippmann_2003_thesis-6_15",
+      "figure": "6.15",
+      "observable": "mean_total_signal_charge_pC_vs_field_three_gaps",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_15"
+      ],
+      "extraction_note": "45 numerical markers, 13/15/17 by gap. Correlated total and induced observables. Eye guides excluded."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_16",
+      "figure": "6.16",
+      "observable": "mean_induced_charge_pC_vs_field_three_gaps",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_16"
+      ],
+      "extraction_note": "45 numerical markers, 13/15/17 by gap. Correlated total and induced observables. Eye guides excluded."
+    }
+  ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",
   "source_status": "received_online_not_uploaded",
   "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",

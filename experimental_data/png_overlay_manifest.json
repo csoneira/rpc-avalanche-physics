@@ -248,6 +248,40 @@
         1049
       ],
       "source_note": "Grouped source preview from native raster xref 42 in verified Fan PDF. Thresholded grayscale, red circles mark the experimental square centres. Error bars remain visible; simulation line not digitized."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_15_source_preview.png",
+      "source_sha": "5b68ce603b0a9511e407053dbb17a38e55390b2f",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_overlay.png",
+      "overlay_sha": "d0ffc297b5ff9b59ef3a15de80047805d3252741",
+      "w": 320,
+      "h": 304,
+      "circles": 45,
+      "bytes": 24716,
+      "source_crop_pdf_points": [
+        145,
+        104,
+        438,
+        382
+      ],
+      "source_note": "Compact thresholded monochrome render of verified thesis PDF. Red circles mark exact vector marker bounding-box centers; three shape-coded gap series."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_16_source_preview.png",
+      "source_sha": "1cd9f7d6f607d275dc2eef21b1d7806ea7e4eaa7",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_overlay.png",
+      "overlay_sha": "bd19f65fe105c81ddf9c17eb8dd981ca2a1f0275",
+      "w": 320,
+      "h": 304,
+      "circles": 45,
+      "bytes": 24716,
+      "source_crop_pdf_points": [
+        160,
+        100,
+        453,
+        378
+      ],
+      "source_note": "Compact thresholded monochrome render of verified thesis PDF. Red circles mark exact vector marker bounding-box centers; three shape-coded gap series."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 [**Open the side-by-side PNG gallery**](PNG_GALLERY.md). The gallery presents the actual published source crop and the extraction overlay as native PNG images. Reconstructed plots are separate and do not replace source comparison. Compact previews are thresholded monochrome images; full-resolution color review remains desirable when series or axis labels are ambiguous. Source and overlay Git blob hashes are recorded in [the PNG manifest](png_overlay_manifest.json). All numerical data remain provisional. A missing PNG is a pending publication task, not accepted visual evidence.
 
-**Current coverage:** 19 source/overlay PNG pairs (18 distinct source crops) covering 25 of 38 digitized graphical panel/observable records. The remaining 13 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
+**Current coverage:** 21 source/overlay PNG pairs (20 distinct source crops) covering 27 of 40 digitized graphical panel/observable records. The remaining 13 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
 
 | Phase | Paper | Figure | Rows | Source | Overlay | Reconstruction | Data |
 |---|---|---|---:|---|---|---|---|
@@ -104,3 +104,10 @@ Three existing comparison gaps closed (Fonte Fig. 3, Stocco Fig. 5 SST, Blanco F
 |---|---:|---|---|
 | Mangiarotti Fig. 1 experiment | 32 | [Original](mangiarotti_et_al_2006/figures/figure_1_source_preview.png), [overlay](mangiarotti_et_al_2006/validation/figure_1_overlay.png) | [CSV](mangiarotti_et_al_2006/digitized/figure_1.csv) |
 | Mangiarotti Fig. 1 analytical | 128 | [Original](mangiarotti_et_al_2006/figures/figure_1_source_preview.png), [overlay](mangiarotti_et_al_2006/validation/figure_1_models_overlay.png) | [CSV](mangiarotti_et_al_2006/digitized/figure_1_models.csv) |
+
+## Phase 09
+
+| Source | Rows | Source and overlay | CSV |
+|---|---:|---|---|
+| Lippmann thesis Fig. 6.15 | 45 | [Original](lippmann_2003_thesis/figures/figure_6_15_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_15_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_15.csv) |
+| Lippmann thesis Fig. 6.16 | 45 | [Original](lippmann_2003_thesis/figures/figure_6_16_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_16_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_16.csv) |

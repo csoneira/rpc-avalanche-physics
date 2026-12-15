@@ -23,3 +23,5 @@ Online visual evidence is required before dataset acceptance. [Side-by-side orig
 Latest phase: [Phase 07](PHASE07.md). Continue remaining PNG publication and scientifically defensible new extraction.
 
 Latest phase: [Phase 08](PHASE08.md). Fixed-length single-avalanche spectrum tests negative feedback; use separate experimental and analytical series, no fit until acceptance.
+
+Latest phase: [Phase 09](PHASE09.md). Cross-gap total and induced numerical charges; related journal simulations and correlated observables must not be double counted. Continue remaining visual gaps.

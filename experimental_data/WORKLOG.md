@@ -63,3 +63,7 @@ Three additional source/overlay PNG pairs published and gallery updated. 16 pair
 Extracted Mangiarotti Fig. 1: 32 experimental points plus 128 analytical samples; exact vector markers and original PDF calibration, separate experimental and analytical datasets. Published color-preserving source preview and two native PNG overlays; no fitting or acceptance.
 
 Published Fan Fig. 8(a,b) grouped native PNG comparison for 14 previously extracted drift-velocity points. All 19 source/overlay pairs pending final remote hash check.
+
+## Phase 09
+
+90 thesis numerical markers extracted from exact vector objects, 45 each from Figs. 6.15 and 6.16, three gap widths. Both source and overlay PNG pairs published. Fonte Fig. 3 raster reviewed, complete extraction deferred due overlapping traces. No fitting or acceptance.

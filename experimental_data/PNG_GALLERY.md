@@ -153,3 +153,19 @@ Every source is an actual published crop; overlays mark the recorded extraction 
 | [![Original](fan_et_al_2022/figures/figure_8_source_preview.png)](fan_et_al_2022/figures/figure_8_source_preview.png) | [![Overlay](fan_et_al_2022/validation/figure_8_overlay.png)](fan_et_al_2022/validation/figure_8_overlay.png) |
 
 14 experimental marker centers. Compact monochrome source preview (350 × 458 px), both panels. No numerical changes.
+
+## Lippmann (2003) doctoral thesis: Fig. 6.15
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_15_source_preview.png)](lippmann_2003_thesis/figures/figure_6_15_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_15_overlay.png)](lippmann_2003_thesis/validation/figure_6_15_overlay.png) |
+
+45 numerical markers; compact 320 × 304 monochrome preview. [Review](lippmann_2003_thesis/validation/figure_6_15_review.md).
+
+## Lippmann (2003) doctoral thesis: Fig. 6.16
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_16_source_preview.png)](lippmann_2003_thesis/figures/figure_6_16_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_16_overlay.png)](lippmann_2003_thesis/validation/figure_6_16_overlay.png) |
+
+45 numerical markers; compact 320 × 304 monochrome preview. [Review](lippmann_2003_thesis/validation/figure_6_16_review.md).
