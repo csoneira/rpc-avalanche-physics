@@ -110,6 +110,23 @@
       "h": 300,
       "circles": 10,
       "bytes": 30392
+    },
+    {
+      "source": "experimental_data/lippmann_riegler_2004/figures/figure_18_source_preview.png",
+      "source_sha": "f0374d041f1007b474981410f7e40b47a5aa26c9",
+      "overlay": "experimental_data/lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "overlay_sha": "1cdb0c23e839a7d5e251ac8d509e18615da553ea",
+      "w": 420,
+      "h": 402,
+      "circles": 139,
+      "bytes": 42704,
+      "source_crop_pdf_points": [
+        114,
+        305,
+        432,
+        609
+      ],
+      "source_note": "420 px thresholded monochrome render of actual PDF page 14, grouped figure."
     }
   ]
 }

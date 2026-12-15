@@ -1,0 +1,3 @@
+Random avalanches initiated by one cathode electron at 2.8 kV, 0.3 mm timing RPC, R134a/isobutane/SF6 85/5/10; 296.15 K, 1013 mbar. 18a and 18b show the same N(t); 18c/d are associated induced current/charge. 1.5D and 2D different random avalanche histories, not paired controlled stochastic realization. Log-floor values may be clipped. Bounds ±0.5 pt coordinate sensitivity, not physical uncertainty.
+
+Source and extraction inspected against the actual supplied PDF locally. Bounds are coordinate sensitivity allowances, not statistical uncertainty. Numerical simulation, not experimental data. Acceptance pending. [Original full Figure 18 preview](../figures/figure_18_source_preview.png) and [full Figure 18 PNG overlay](figure_18_overlay.png).

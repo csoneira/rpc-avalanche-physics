@@ -18,6 +18,35 @@
       "initial_order": null,
       "status": "candidate_unverified",
       "evidence_kind": null
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase06-18",
+      "figure": "18(a–d)",
+      "observable": "electron_population_current_charge_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "18a",
+        "18b",
+        "18c",
+        "18d"
+      ],
+      "extraction_note": "139 sampled vertices; same N(t) in panels a/b, correlated current and charge."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase06-23",
+      "figure": "23",
+      "observable": "printed_population_at_spatial_townsend_snapshots",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "23_snapshots"
+      ],
+      "extraction_note": "Six printed values only; no spatial surface digitization."
     }
   ],
   "source_title_verified": "Space charge effects in Resistive Plate Chambers",

@@ -41,3 +41,6 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "proto_et_al_2022-07","proto_et_al_2022","experimental","Tables 4–5","charge_and_streamer_transition_fraction_vs_efficiency","P2",,"extracted","experimental"
 "fan_et_al_2022-02","fan_et_al_2022","transport","5","integrated_signal_charge_vs_drift_length","P1",,"extracted","experimental"
 "shiroya_et_al_2019-01","shiroya_et_al_2019","experimental","2(a–e), 3","polya_fit_mean_charge_and_calculated_gain_vs_voltage","P1",,"extracted","experimental"
+"lippmann_riegler_2004-phase06-18","lippmann_riegler_2004","numerical","18(a–d)","electron_population_current_charge_vs_time","P1",,"extracted","numerical"
+"lippmann_riegler_2004-phase06-23","lippmann_riegler_2004","numerical","23","printed_population_at_spatial_townsend_snapshots","P1",,"extracted","numerical"
+"rcc_2026-phase06-2","rcc_2026","numerical","2","electron_front_population_and_positive_ion_profile","P1",,"extracted","numerical"

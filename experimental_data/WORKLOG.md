@@ -39,3 +39,7 @@ Fan Fig. 5 compact source PNG uploaded and Git blob verified; self-contained SVG
 Five papers: 116 plotted markers, four spectra (357 runs, 400 displayed bins), five printed fit means and four table rows; 525 representation rows. Native raster and PDF vector source overlays checked locally. No fit or acceptance. Charge A.U. preserved, voltage shifts/duplicate observables documented. Source PNGs remain local pending compact preview transfer. See PHASE05.md.
 
 Added compact thresholded original Shiroya Fig. 3 PNG (hash checked) and dual-series SVG overlay. Browser rendering of the embedded PNG within SVG not independently tested. Other source crops and overlays are local.
+
+## Phase 06 and PNG review
+
+Published 197 numerical rows and native PNG overlays for all 11 previously uploaded original source previews, plus a hash-verified grouped original Fig. 18 source preview and its 139-point overlay. Full resolution local source crops are not yet all online. No fit or acceptance. See PHASE06.md.
