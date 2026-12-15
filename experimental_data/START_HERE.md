@@ -7,3 +7,5 @@ When a publication is provided, recover exact source identity, retain the origin
 Current execution record: [Phase 01](PHASE01.md). Read [digitized panel manifest](phase01_manifest.json) and [additional extracted figure queue](phase01_additional_figures.json). Continue with independent review and additional extraction; no fitting until acceptance.
 
 Latest phase: [Phase 02](PHASE02.md). Use both manifests and SVG reconstructions for browsing; verify against exact PDFs and source overlays before accepting data.
+
+Visual inspection: [complete visual review index](VISUAL_REVIEW.md).

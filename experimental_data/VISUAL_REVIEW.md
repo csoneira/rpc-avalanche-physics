@@ -1,15 +1,20 @@
-# Visual review
+# Visual review index
 
-Source previews are downsampled and thresholded monochrome crops of the actual supplied PDFs (480 px maximum), not regenerated graphs. Red circles in the SVG overlay use the stored raw coordinates, mapped onto that preview. The full-resolution PNG source crops and red overlays remain in the downloadable evidence archives. Git blob hashes checked against the locally generated previews; actual GitHub browser rendering of embedded SVG images not tested. Reconstructed plots are separately linked in [PHASE02.md](PHASE02.md).
+Original PDF crops are compact 480-pixel monochrome previews. Red circles in the self-contained SVG overlays identify extracted coordinates. Reconstructed plots are separate and do not replace source comparison. The preview PNG blobs were verified against local Git hashes; GitHub's browser rendering of embedded-raster SVGs has not been independently tested. Download and open the SVG if the preview fails. Full-resolution source crops and overlays are retained in the phase evidence archives, not committed. All numerical data remain provisional pending independent review.
 
-| Paper | Figure | Source preview | Overlay |
-|---|---|---|---|
-| ammosov_et_al_2002 | 3a | [PNG](ammosov_et_al_2002/figures/figure_3a_source_preview.png) | [SVG](ammosov_et_al_2002/validation/figure_3a_overlay.svg) |
-| ammosov_et_al_2002 | 3b | [PNG](ammosov_et_al_2002/figures/figure_3b_source_preview.png) | [SVG](ammosov_et_al_2002/validation/figure_3b_overlay.svg) |
-| lippmann_vincke_riegler_2009 | 8a | [PNG](lippmann_vincke_riegler_2009/figures/figure_8a_source_preview.png) | [SVG](lippmann_vincke_riegler_2009/validation/figure_8a_overlay.svg) |
-| fonte_peskov_2002 | 5 | [PNG](fonte_peskov_2002/figures/figure_5_source_preview.png) | [SVG](fonte_peskov_2002/validation/figure_5_overlay.svg) |
-| lippmann_vincke_riegler_2009 | 8b | [PNG](lippmann_vincke_riegler_2009/figures/figure_8b_source_preview.png) | [SVG](lippmann_vincke_riegler_2009/validation/figure_8b_overlay.svg) |
-| lippmann_riegler_2003 | 6a | [PNG](lippmann_riegler_2003/figures/figure_6a_source_preview.png) | [SVG](lippmann_riegler_2003/validation/figure_6a_overlay.svg) |
-| aielli_et_al_2003 | 1 | [PNG](aielli_et_al_2003/figures/figure_1_source_preview.png) | [SVG](aielli_et_al_2003/validation/figure_1_overlay.svg) |
-| aielli_et_al_2003 | 2 | [PNG](aielli_et_al_2003/figures/figure_2_source_preview.png) | [SVG](aielli_et_al_2003/validation/figure_2_overlay.svg) |
-| aielli_et_al_2003 | 7 | [PNG](aielli_et_al_2003/figures/figure_7_source_preview.png) | [SVG](aielli_et_al_2003/validation/figure_7_overlay.svg) |
+| Phase | Paper | Figure | Rows | Source | Overlay | Reconstruction | Data |
+|---|---|---|---:|---|---|---|---|
+| 01 | fonte_peskov_2002 | 5 | 44 | [PNG](fonte_peskov_2002/figures/figure_5_source_preview.png) | [Overlay SVG](fonte_peskov_2002/validation/figure_5_overlay.svg) | [Plot](fonte_peskov_2002/validation/figure_5_reconstructed.svg) | [CSV](fonte_peskov_2002/digitized/figure_5.csv) |
+| 01 | lippmann_vincke_riegler_2009 | 8a | 54 | [PNG](lippmann_vincke_riegler_2009/figures/figure_8a_source_preview.png) | [Overlay SVG](lippmann_vincke_riegler_2009/validation/figure_8a_overlay.svg) | [Plot](lippmann_vincke_riegler_2009/validation/figure_8a_reconstructed.svg) | [CSV](lippmann_vincke_riegler_2009/digitized/figure_8a.csv) |
+| 01 | lippmann_vincke_riegler_2009 | 8b | 113 | [PNG](lippmann_vincke_riegler_2009/figures/figure_8b_source_preview.png) | [Overlay SVG](lippmann_vincke_riegler_2009/validation/figure_8b_overlay.svg) | [Plot](lippmann_vincke_riegler_2009/validation/figure_8b_reconstructed.svg) | [CSV](lippmann_vincke_riegler_2009/digitized/figure_8b.csv) |
+| 01 | ammosov_et_al_2002 | 3a | 12 | [PNG](ammosov_et_al_2002/figures/figure_3a_source_preview.png) | [Overlay SVG](ammosov_et_al_2002/validation/figure_3a_overlay.svg) | [Plot](ammosov_et_al_2002/validation/figure_3a_reconstructed.svg) | [CSV](ammosov_et_al_2002/digitized/figure_3a.csv) |
+| 01 | ammosov_et_al_2002 | 3b | 4 | [PNG](ammosov_et_al_2002/figures/figure_3b_source_preview.png) | [Overlay SVG](ammosov_et_al_2002/validation/figure_3b_overlay.svg) | [Plot](ammosov_et_al_2002/validation/figure_3b_reconstructed.svg) | [CSV](ammosov_et_al_2002/digitized/figure_3b.csv) |
+| 01 | lippmann_riegler_2003 | 6a | 34 | [PNG](lippmann_riegler_2003/figures/figure_6a_source_preview.png) | [Overlay SVG](lippmann_riegler_2003/validation/figure_6a_overlay.svg) | [Plot](lippmann_riegler_2003/validation/figure_6a_reconstructed.svg) | [CSV](lippmann_riegler_2003/digitized/figure_6a.csv) |
+| 02 | aielli_et_al_2003 | 1 | 40 | [PNG](aielli_et_al_2003/figures/figure_1_source_preview.png) | [Overlay SVG](aielli_et_al_2003/validation/figure_1_overlay.svg) | [Plot](aielli_et_al_2003/validation/figure_1_reconstructed.svg) | [CSV](aielli_et_al_2003/digitized/figure_1.csv) |
+| 02 | aielli_et_al_2003 | 2 | 15 | [PNG](aielli_et_al_2003/figures/figure_2_source_preview.png) | [Overlay SVG](aielli_et_al_2003/validation/figure_2_overlay.svg) | [Plot](aielli_et_al_2003/validation/figure_2_reconstructed.svg) | [CSV](aielli_et_al_2003/digitized/figure_2.csv) |
+| 02 | aielli_et_al_2003 | 7 | 7 | [PNG](aielli_et_al_2003/figures/figure_7_source_preview.png) | [Overlay SVG](aielli_et_al_2003/validation/figure_7_overlay.svg) | [Plot](aielli_et_al_2003/validation/figure_7_reconstructed.svg) | [CSV](aielli_et_al_2003/digitized/figure_7.csv) |
+| 02 | rcc_2026 | 17a | 39 | Local archive | Local archive | [Plot](rcc_2026/validation/figure_17a_reconstructed.svg) | [CSV](rcc_2026/digitized/figure_17a.csv) |
+| 02 | rcc_2026 | 17b | 38 | Local archive | Local archive | [Plot](rcc_2026/validation/figure_17b_reconstructed.svg) | [CSV](rcc_2026/digitized/figure_17b.csv) |
+| 02 | lippmann_riegler_2003 | 5a | 112 | Local archive | Local archive | [Plot](lippmann_riegler_2003/validation/figure_5a_reconstructed.svg) | [CSV](lippmann_riegler_2003/digitized/figure_5a.csv) |
+
+**Coverage:** 12/12 reconstructions and CSVs, 9/12 compact source previews and overlays. Phase 02 RCC 17a/17b and Lippmann 5a have full-resolution local evidence but no uploaded source previews or overlays yet. Lippmann 5a contains sampled vector-path vertices, some obscured by the legend; those cannot be verified independently by eye. The time axis is in arbitrary units. The earlier Lopes figure 1 crop is also local, not yet digitized.

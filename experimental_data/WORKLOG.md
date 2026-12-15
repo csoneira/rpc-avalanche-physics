@@ -19,3 +19,7 @@ Eight further panels extracted and visually inspected; page and crop manifest re
 ## Phase 02
 
 Six panels extracted, 251 rows (139 markers, 112 selected numerical trajectory vertices). Original vector calibration and overlays inspected; independent acceptance pending. Added GitHub-viewable SVG reconstructions for all 12 panels; they are not source images. Original high-resolution crops and overlays are local evidence. No fitting; no changes outside experimental_data/.
+
+## Visual review update
+
+Added nine hash-verified compact source PNGs and SVG overlays, covering all six Phase 01 digitized panels and three Phase 02 Aielli panels. All twelve panels have SVG reconstructions and CSVs. Remaining three Phase 02 source crops and overlays and the Lopes figure 1 crop are local evidence. Browser rendering of embedded-raster SVGs has not been tested. Remote row counts verified: 512. See [visual review](VISUAL_REVIEW.md).
