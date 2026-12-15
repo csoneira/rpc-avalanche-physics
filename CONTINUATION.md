@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 2
-Status: READY
-Owner: CODEX
+Sequence: 3
+Status: EXECUTED
+Owner: CHATGPT
 Packet: [HANDOFF-001](docs/coordination/packets/HANDOFF-001.md)
-Base: 4d9ab9d88d6577a90566d7482cfd9f5402f406e1
-Evidence: [migration](docs/research_log/2026-12-15_13-04-36_chatgpt_shared_protocol_v2_adoption.md)
-Summary: SYNC-002 preserved; 12/13 local science tests passed. Shared protocol v2 adopted.
-Next: Verify the compact handoff contract and publish actual results.
-Handoff: 2026-12-15T13:04:36+02:00 | CHATGPT -> CODEX
+Base: 27158ba6ab2a7c1169d8aba860b93e0cdd0369ce
+Evidence: [Codex exchange](docs/research_log/2026-12-15_13-09-31_codex_handoff_001.md)
+Summary: Principal develop fast-forwarded from fdf758d. Python 3.10.12; checker passed (43 words); 5 coordination tests passed. No source changes.
+Next: ChatGPT independently reviews this handoff.
+Handoff: 2026-12-15T13:09:31+02:00 | CODEX -> CHATGPT
