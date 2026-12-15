@@ -231,6 +231,23 @@
         228
       ],
       "source_note": "Same source crop; orange circles mark analytical curve sample positions."
+    },
+    {
+      "source": "experimental_data/fan_et_al_2022/figures/figure_8_source_preview.png",
+      "source_sha": "83fba54dc8a4aaab37f8ebf661f10f37160b2163",
+      "overlay": "experimental_data/fan_et_al_2022/validation/figure_8_overlay.png",
+      "overlay_sha": "2c783d72c09064a655144414fcbaeb869754b6dd",
+      "w": 350,
+      "h": 458,
+      "circles": 14,
+      "bytes": 40854,
+      "source_native_px": [
+        0,
+        0,
+        801,
+        1049
+      ],
+      "source_note": "Grouped source preview from native raster xref 42 in verified Fan PDF. Thresholded grayscale, red circles mark the experimental square centres. Error bars remain visible; simulation line not digitized."
     }
   ]
 }

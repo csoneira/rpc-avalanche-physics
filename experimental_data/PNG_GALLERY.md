@@ -145,3 +145,11 @@ Every source is an actual published crop; overlays mark the recorded extraction 
 | [![Original](mangiarotti_et_al_2006/figures/figure_1_source_preview.png)](mangiarotti_et_al_2006/figures/figure_1_source_preview.png) | [![Experiment](mangiarotti_et_al_2006/validation/figure_1_overlay.png)](mangiarotti_et_al_2006/validation/figure_1_overlay.png) | [![Analytical](mangiarotti_et_al_2006/validation/figure_1_models_overlay.png)](mangiarotti_et_al_2006/validation/figure_1_models_overlay.png) |
 
 32 measured points, 128 analytical samples. Color-preserving compact source crop (360 × 237 px). Orange annotations. [Scientific review](mangiarotti_et_al_2006/validation/figure_1_review.md).
+
+## Fan et al. (2022): Figure 8(a,b)
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](fan_et_al_2022/figures/figure_8_source_preview.png)](fan_et_al_2022/figures/figure_8_source_preview.png) | [![Overlay](fan_et_al_2022/validation/figure_8_overlay.png)](fan_et_al_2022/validation/figure_8_overlay.png) |
+
+14 experimental marker centers. Compact monochrome source preview (350 × 458 px), both panels. No numerical changes.

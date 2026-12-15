@@ -2,7 +2,7 @@
 
 [**Open the side-by-side PNG gallery**](PNG_GALLERY.md). The gallery presents the actual published source crop and the extraction overlay as native PNG images. Reconstructed plots are separate and do not replace source comparison. Compact previews are thresholded monochrome images; full-resolution color review remains desirable when series or axis labels are ambiguous. Source and overlay Git blob hashes are recorded in [the PNG manifest](png_overlay_manifest.json). All numerical data remain provisional. A missing PNG is a pending publication task, not accepted visual evidence.
 
-**Current coverage:** 18 source/overlay PNG pairs (17 distinct source crops) covering 23 of 38 digitized graphical panel/observable records. The remaining 15 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
+**Current coverage:** 19 source/overlay PNG pairs (18 distinct source crops) covering 25 of 38 digitized graphical panel/observable records. The remaining 13 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
 
 | Phase | Paper | Figure | Rows | Source | Overlay | Reconstruction | Data |
 |---|---|---|---:|---|---|---|---|
@@ -35,8 +35,8 @@
 |---|---:|---|---|---|
 | fan_et_al_2022 Fig. 5 | 37 | [SVG](fan_et_al_2022/validation/figure_5_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_5.csv) | [PNG](fan_et_al_2022/figures/figure_5_source_preview.png), [overlay PNG](fan_et_al_2022/validation/figure_5_overlay.png) |
 | fan_et_al_2022 Fig. 7 | 14 | [SVG](fan_et_al_2022/validation/figure_7_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_7.csv) | PNG upload pending |
-| fan_et_al_2022 Fig. 8a | 4 | [SVG](fan_et_al_2022/validation/figure_8a_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_8a.csv) | PNG upload pending |
-| fan_et_al_2022 Fig. 8b | 10 | [SVG](fan_et_al_2022/validation/figure_8b_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_8b.csv) | PNG upload pending |
+| fan_et_al_2022 Fig. 8a | 4 | [SVG](fan_et_al_2022/validation/figure_8a_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_8a.csv) | [PNG](fan_et_al_2022/figures/figure_8_source_preview.png), [overlay PNG](fan_et_al_2022/validation/figure_8_overlay.png) |
+| fan_et_al_2022 Fig. 8b | 10 | [SVG](fan_et_al_2022/validation/figure_8b_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_8b.csv) | [PNG](fan_et_al_2022/figures/figure_8_source_preview.png), [overlay PNG](fan_et_al_2022/validation/figure_8_overlay.png) |
 | stocco_et_al_2024 Fig. 2 | 14 | [SVG](stocco_et_al_2024/validation/figure_2_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_2.csv) | PNG upload pending |
 | stocco_et_al_2024 Fig. 3 | 13 | [SVG](stocco_et_al_2024/validation/figure_3_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_3.csv) | PNG upload pending |
 | stocco_et_al_2024 Fig. 4 | 11 | [SVG](stocco_et_al_2024/validation/figure_4_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_4.csv) | PNG upload pending |
