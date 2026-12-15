@@ -82,6 +82,6 @@ The following pairs are native PNGs of actual source crops and marked extraction
 | lippmann_riegler_2004 18b | [CSV](lippmann_riegler_2004/digitized/figure_18b.csv) | [Original PNG](lippmann_riegler_2004/figures/figure_18_source_preview.png), [overlay PNG](lippmann_riegler_2004/validation/figure_18_overlay.png) |
 | lippmann_riegler_2004 18c | [CSV](lippmann_riegler_2004/digitized/figure_18c.csv) | [Original PNG](lippmann_riegler_2004/figures/figure_18_source_preview.png), [overlay PNG](lippmann_riegler_2004/validation/figure_18_overlay.png) |
 | lippmann_riegler_2004 18d | [CSV](lippmann_riegler_2004/digitized/figure_18d.csv) | [Original PNG](lippmann_riegler_2004/figures/figure_18_source_preview.png), [overlay PNG](lippmann_riegler_2004/validation/figure_18_overlay.png) |
-| rcc_2026 2_electron | [CSV](rcc_2026/digitized/figure_2_electron.csv) | Online source PNG pending |
-| rcc_2026 2_ion | [CSV](rcc_2026/digitized/figure_2_ion.csv) | Online source PNG pending |
+| rcc_2026 2_electron | [CSV](rcc_2026/digitized/figure_2_electron.csv) | [Original PNG](rcc_2026/figures/figure_2_source_preview.png), [overlay PNG](rcc_2026/validation/figure_2_overlay.png) |
+| rcc_2026 2_ion | [CSV](rcc_2026/digitized/figure_2_ion.csv) | [Original PNG](rcc_2026/figures/figure_2_source_preview.png), [overlay PNG](rcc_2026/validation/figure_2_overlay.png) |
 | lippmann_riegler_2004 23_snapshots | [CSV](lippmann_riegler_2004/digitized/figure_23_snapshots.csv) | Online source PNG pending |

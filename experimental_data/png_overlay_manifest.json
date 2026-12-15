@@ -127,6 +127,23 @@
         609
       ],
       "source_note": "420 px thresholded monochrome render of actual PDF page 14, grouped figure."
+    },
+    {
+      "source": "experimental_data/rcc_2026/figures/figure_2_source_preview.png",
+      "source_sha": "04df39ff5b2a216691d04252de05afc3a8f12e2f",
+      "overlay": "experimental_data/rcc_2026/validation/figure_2_overlay.png",
+      "overlay_sha": "e480af25278c1d2d7e88be343ee9f1aecad32bc8",
+      "w": 420,
+      "h": 669,
+      "circles": 52,
+      "bytes": 71011,
+      "source_native_px": [
+        0,
+        0,
+        969,
+        1544
+      ],
+      "source_note": "420 px thresholded monochrome render of native image xref 87, grouped figure."
     }
   ]
 }

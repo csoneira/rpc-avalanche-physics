@@ -4,4 +4,4 @@
 
 [Manifest](phase06_manifest.json) · [Reproduction script](scripts/reproduce_phase06.py) · [Visual review](VISUAL_REVIEW.md)
 
-Original Fig. 18 grouped source PNG and 139-point overlay PNG published. Other new source PNGs pending online transfer. Original 11 source previews now have native PNG overlays. No fitting or independent acceptance.
+Original Fig. 18 grouped source PNG and 139-point overlay PNG published. RCC Figure 2 also has a grouped source PNG and 52-point overlay PNG. Figure 23 source PNG pending online transfer. Original 11 source previews now have native PNG overlays. No fitting or independent acceptance.

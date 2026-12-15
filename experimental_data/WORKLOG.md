@@ -43,3 +43,5 @@ Added compact thresholded original Shiroya Fig. 3 PNG (hash checked) and dual-se
 ## Phase 06 and PNG review
 
 Published 197 numerical rows and native PNG overlays for all 11 previously uploaded original source previews, plus a hash-verified grouped original Fig. 18 source preview and its 139-point overlay. Full resolution local source crops are not yet all online. No fit or acceptance. See PHASE06.md.
+
+Published hash-verified RCC Figure 2 grouped source preview and 52-point PNG overlay. All six digitized Phase 06 panels now have actual original-source comparison PNGs grouped into two figures; the six printed Figure 23 values still lack a published source crop.
