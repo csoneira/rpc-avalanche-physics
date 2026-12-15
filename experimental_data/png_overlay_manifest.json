@@ -70,6 +70,46 @@
       "h": 380,
       "circles": 34,
       "bytes": 46072
+    },
+    {
+      "source": "experimental_data/fan_et_al_2022/figures/figure_5_source_preview.png",
+      "source_sha": "6b1dfce97bc99561922e8a3b18248581edec597c",
+      "overlay": "experimental_data/fan_et_al_2022/validation/figure_5_overlay.png",
+      "overlay_sha": "489e6b09a03a0f11e28f4a7b258e1d1f8d1b4ed7",
+      "w": 480,
+      "h": 361,
+      "circles": 37,
+      "bytes": 43773
+    },
+    {
+      "source": "experimental_data/lippmann_vincke_riegler_2009/figures/figure_8a_source_preview.png",
+      "source_sha": "7e3f481fabd844a43ba2c93083e600e0f53662d3",
+      "overlay": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png",
+      "overlay_sha": "e43986c185d113c4b7568f4c6365e56e50850285",
+      "w": 480,
+      "h": 317,
+      "circles": 54,
+      "bytes": 38449
+    },
+    {
+      "source": "experimental_data/lippmann_vincke_riegler_2009/figures/figure_8b_source_preview.png",
+      "source_sha": "9b2cb0c0e79c480b7f81c88185755608b3ef6243",
+      "overlay": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png",
+      "overlay_sha": "4c38d73eed3d7ed294f682408fb2d185d55ad411",
+      "w": 480,
+      "h": 346,
+      "circles": 113,
+      "bytes": 41958
+    },
+    {
+      "source": "experimental_data/shiroya_et_al_2019/figures/figure_3_source_preview.png",
+      "source_sha": "beae2129951bc23b02b9ebcb7061a0733977aaf4",
+      "overlay": "experimental_data/shiroya_et_al_2019/validation/figure_3_overlay.png",
+      "overlay_sha": "9c8302f444aadb02b6fa2a856c3c3e4269f96772",
+      "w": 400,
+      "h": 300,
+      "circles": 10,
+      "bytes": 30392
     }
   ]
 }
