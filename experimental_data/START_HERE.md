@@ -17,3 +17,5 @@ Latest phase: [Phase 04](PHASE04.md). Review Fan signal-charge interpretation an
 Latest phase: [Phase 05](PHASE05.md). Inspect partial/duplicate observations and charge units before acceptance. Continue remaining spectra and numerical benchmarks.
 
 Latest phase: [Phase 06](PHASE06.md). Original PNG and overlay PNG required for visual acceptance; see [native PNG review index](VISUAL_REVIEW.md). Close missing source-image gaps and review numerical trajectory duplication before fitting.
+
+Online visual evidence is required before dataset acceptance. [Side-by-side original PNG gallery](PNG_GALLERY.md); [coverage and pending source uploads](VISUAL_REVIEW.md).

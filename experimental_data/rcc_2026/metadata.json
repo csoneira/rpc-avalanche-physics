@@ -26,12 +26,18 @@
     },
     {
       "dataset_id": "rcc_2026-02",
-      "figure": 2,
-      "observable": "electron_and_positive_ion_population_vs_distance",
+      "figure": "2",
+      "observable": "electron_front_population_and_positive_ion_profile",
       "priority": "P1",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "2_electron",
+        "2_ion"
+      ],
+      "extraction_note": "52 selected raster points, late-growth segment only."
     },
     {
       "dataset_id": "rcc_2026-03",
@@ -59,20 +65,6 @@
       "initial_order": null,
       "status": "candidate_unverified",
       "evidence_kind": null
-    },
-    {
-      "dataset_id": "rcc_2026-phase06-2",
-      "figure": "2",
-      "observable": "electron_front_population_and_positive_ion_profile",
-      "priority": "P1",
-      "status": "extracted",
-      "evidence_kind": "numerical",
-      "review_status": "pending_independent_review",
-      "extracted_panels": [
-        "2_electron",
-        "2_ion"
-      ],
-      "extraction_note": "52 selected raster points, late-growth segment only."
     }
   ],
   "source_title_verified": "A standalone simulation program for resistive cylindrical chamber (RCC)",

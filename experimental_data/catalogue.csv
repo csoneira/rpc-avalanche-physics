@@ -16,9 +16,9 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "ammosov_et_al_2002-02","ammosov_et_al_2002","experimental","3(b)","streamer_probability_vs_voltage","P2",,"extracted",
 "ammosov_et_al_2002-03","ammosov_et_al_2002","experimental","4(a,b)","mean_charge_vs_laser_intensity","P2",,"extracted","experimental"
 "ammosov_et_al_2002-04","ammosov_et_al_2002","experimental","2","detection_probability_vs_laser_intensity","P2",,"candidate_unverified",
-"lippmann_riegler_2004-01","lippmann_riegler_2004","numerical","23","effective_multiplication_evolution","P1",,"candidate_unverified",
+"lippmann_riegler_2004-01","lippmann_riegler_2004","numerical","23","effective_multiplication_evolution","P1",,"source_verified","numerical"
 "rcc_2026-01","rcc_2026","mixed","17","total_and_induced_charge_vs_field_cross_gap","P1","10","extracted","numerical"
-"rcc_2026-02","rcc_2026","mixed","2","electron_and_positive_ion_population_vs_distance","P1",,"candidate_unverified",
+"rcc_2026-02","rcc_2026","numerical","2","electron_front_population_and_positive_ion_profile","P1",,"extracted","numerical"
 "rcc_2026-03","rcc_2026","mixed","15","charge_spectra","P2",,"candidate_unverified",
 "rcc_2026-04","rcc_2026","mixed","16","charge_ratio_and_correlations","P2",,"candidate_unverified",
 "rcc_2026-05","rcc_2026","mixed","18","charge_ratio_and_efficiency_vs_field","P2",,"candidate_unverified",
@@ -43,4 +43,3 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "shiroya_et_al_2019-01","shiroya_et_al_2019","experimental","2(a–e), 3","polya_fit_mean_charge_and_calculated_gain_vs_voltage","P1",,"extracted","experimental"
 "lippmann_riegler_2004-phase06-18","lippmann_riegler_2004","numerical","18(a–d)","electron_population_current_charge_vs_time","P1",,"extracted","numerical"
 "lippmann_riegler_2004-phase06-23","lippmann_riegler_2004","numerical","23","printed_population_at_spatial_townsend_snapshots","P1",,"extracted","numerical"
-"rcc_2026-phase06-2","rcc_2026","numerical","2","electron_front_population_and_positive_ion_profile","P1",,"extracted","numerical"

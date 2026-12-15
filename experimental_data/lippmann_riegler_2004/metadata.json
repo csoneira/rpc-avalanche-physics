@@ -16,8 +16,10 @@
       "observable": "effective_multiplication_evolution",
       "priority": "P1",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "source_verified",
+      "evidence_kind": "numerical",
+      "review_status": "surface_not_digitized",
+      "extraction_note": "Spatial effective coefficient surfaces verified in original Fig. 23; only printed electron populations and times extracted separately."
     },
     {
       "dataset_id": "lippmann_riegler_2004-phase06-18",
