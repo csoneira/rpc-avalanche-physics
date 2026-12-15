@@ -31,3 +31,5 @@ Extracted all 18 distinct Fonte/Peskov Fig. 3 vector traces (1634 horizontal run
 ## Phase 04
 
 Seven panels, 103 measured points, all source overlays checked locally. Four Fan raster panels and three Stocco vector panels. Original crops, raw coordinates, calibration, physical CSVs and reconstruction kept. Source image previews not transferred in this phase. No model fitting or acceptance. See PHASE04.md.
+
+Fan Fig. 5 compact source PNG uploaded and Git blob verified; self-contained SVG overlay added. Rendering in GitHub browser not independently tested. Other new source images remain in local archive.

@@ -31,7 +31,7 @@ Original PDF crops are compact 480-pixel monochrome previews. Red circles in the
 
 | Source | Points | Reconstruction | Numerical CSV | Original crop/overlay |
 |---|---:|---|---|---|
-| fan_et_al_2022 Fig. 5 | 37 | [SVG](fan_et_al_2022/validation/figure_5_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_5.csv) | Local archive |
+| fan_et_al_2022 Fig. 5 | 37 | [SVG](fan_et_al_2022/validation/figure_5_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_5.csv) | [PNG](fan_et_al_2022/figures/figure_5_source_preview.png), [overlay SVG](fan_et_al_2022/validation/figure_5_overlay.svg) |
 | fan_et_al_2022 Fig. 7 | 14 | [SVG](fan_et_al_2022/validation/figure_7_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_7.csv) | Local archive |
 | fan_et_al_2022 Fig. 8a | 4 | [SVG](fan_et_al_2022/validation/figure_8a_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_8a.csv) | Local archive |
 | fan_et_al_2022 Fig. 8b | 10 | [SVG](fan_et_al_2022/validation/figure_8b_reconstructed.svg) | [CSV](fan_et_al_2022/digitized/figure_8b.csv) | Local archive |
