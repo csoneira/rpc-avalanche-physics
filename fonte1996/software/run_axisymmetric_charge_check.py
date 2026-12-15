@@ -18,7 +18,7 @@ CASES = (
 )
 
 
-def main(cases=CASES, entrypoint=Path(__file__).name):
+def main(cases=CASES, entrypoint=Path(__file__).name, *, outer_radius_m=.001):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,required=True)
     args=parser.parse_args()
@@ -31,7 +31,7 @@ def main(cases=CASES, entrypoint=Path(__file__).name):
     manifest=dict(schema_version=1,data_kind='synthetic_test',weighting='ideal planar z/g',
                   diffusion='isotropic D_T=D_L',advection='muscl',space=True,
                   python=platform.python_version(),numpy=np.__version__,scipy=scipy.__version__,
-                  gap_m=.0025,outer_radius_m=.001,seed_N=100.,seed_z_m=.0002,
+                  gap_m=.0025,outer_radius_m=outer_radius_m,seed_N=100.,seed_z_m=.0002,
                   seed_sigma_r_m=.00005,seed_sigma_z_m=.00005,max_steps=20000,
                   transport_sha256={f:digest(TABLE/f) for f in ('transport.csv','transport.json')},
                   source_sha256={f:digest(ROOT/'software'/f) for f in
