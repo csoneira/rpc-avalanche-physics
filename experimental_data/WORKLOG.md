@@ -9,3 +9,7 @@ The user explicitly confirmed that all raw data and PDFs for this workstream may
 ## Intake of complete requested corpus (batches 01 and 02)
 
 25 originals received and identified; all SHA-256 and Git blob hashes calculated from actual bytes. Batch 01 has 12 pending binary transfers. Batch 02 has 13 originals, one exact Git blob reused and 12 pending transfers. See intake_batch_01.json and intake_batch_02.json. A verified repository-layout ZIP containing all 25 exact PDFs was prepared outside GitHub. The GitHub connector cannot ingest mounted binary files directly; no pending source is claimed as uploaded. Some IOP cover pages contain download metadata; review before public redistribution. No figure extraction or digitization yet. All changes remain isolated under experimental_data/.
+
+## Phase 01 vector extraction
+
+User elected to retain heavy original PDFs locally. Continue online-only on this branch. Six panels in four publications extracted: Fonte/Peskov Fig. 5 (44 markers), Lippmann/Vincke/Riegler Fig. 8a (54) and 8b (113), Ammosov Fig. 3a (12) and 3b (4), Lippmann/Riegler Fig. 6a (34). 261 plotted observations. Raw PDF coordinates, calibrations, CSVs and regeneration script committed. Visual overlays checked online, stored in downloadable local archive because binary upload is blocked. All extracted targets await independent review; no fits or accepted datasets claimed. Heavy originals remain local, prior source hashes retained. Fig. 6b is a different scale of Fig. 6a, not independent. Remaining figures not digitized in this phase.

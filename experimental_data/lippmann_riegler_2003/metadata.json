@@ -25,8 +25,12 @@
       "observable": "total_and_induced_charge_vs_field",
       "priority": "P1",
       "initial_order": 4,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": null,
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6a"
+      ]
     },
     {
       "dataset_id": "lippmann_riegler_2003-03",

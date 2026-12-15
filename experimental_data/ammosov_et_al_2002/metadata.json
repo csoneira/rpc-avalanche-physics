@@ -16,8 +16,12 @@
       "observable": "mean_induced_charge_vs_voltage",
       "priority": "P1",
       "initial_order": 8,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": null,
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "3a"
+      ]
     },
     {
       "dataset_id": "ammosov_et_al_2002-02",
@@ -25,8 +29,12 @@
       "observable": "streamer_probability_vs_voltage",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": null,
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "3b"
+      ]
     },
     {
       "dataset_id": "ammosov_et_al_2002-03",

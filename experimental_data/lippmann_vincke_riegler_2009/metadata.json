@@ -16,8 +16,13 @@
       "observable": "effective_townsend_vs_population",
       "priority": "P1",
       "initial_order": 2,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": null,
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "8a",
+        "8b"
+      ]
     }
   ],
   "source_title_verified": "Simulation of RPC Performance for 511 keV Photon Detection",

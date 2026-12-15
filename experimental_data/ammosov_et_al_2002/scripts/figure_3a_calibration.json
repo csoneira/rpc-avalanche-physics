@@ -1,0 +1,36 @@
+{
+  "paper_id": "ammosov_et_al_2002",
+  "dataset_id": "ammosov_et_al_2002-01",
+  "figure": "3a",
+  "source_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+  "source_filename": "0204026v1.pdf",
+  "pdf_page_1based": 10,
+  "axis_calibration": [
+    168.13562,
+    480.03,
+    7.4,
+    8.8,
+    365.43979,
+    199.19806,
+    -2,
+    2
+  ],
+  "y_log10": true,
+  "x_quantity": "applied_voltage_kV",
+  "y_quantity": "mean_induced_charge_pC",
+  "coordinate_system": "PyMuPDF points, origin top left",
+  "method": "PDF vector marker bounding-box centers, rounded to 0.001 pt",
+  "crop_pdf_points": [
+    115,
+    175,
+    490,
+    400
+  ],
+  "x_bound_pt": 0.5,
+  "y_bound_pt": 0.5,
+  "status": "extracted_pending_independent_review",
+  "notes": "Experimental. Two charge classes; do not fit streamer_A with avalanche-only model. One-electron mode assumed by authors. 2 mm gap, Ar/isobutane/CF3Br 54/36/10.",
+  "point_count": 12,
+  "validation": "Visual overlay inspected online; independent review not completed; PNG evidence retained in downloadable local archive.",
+  "error_bar_semantics": "Visible plotted endpoints only; statistical interpretation not established."
+}

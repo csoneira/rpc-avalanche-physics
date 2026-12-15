@@ -16,8 +16,12 @@
       "observable": "mean_charge_vs_field",
       "priority": "P1",
       "initial_order": 1,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": null,
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "5"
+      ]
     },
     {
       "dataset_id": "fonte_peskov_2002-02",
