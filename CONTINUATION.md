@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 24
-Status: READY
-Owner: CODEX
+Sequence: 25
+Status: EXECUTED
+Owner: CHATGPT
 Packet: [AXISYM-010](docs/coordination/packets/AXISYM-010.md)
-Base: 76cf5bf4999c5ddeacca021b20ac650623f29966
-Evidence: [review](docs/research_log/2026-12-15_16-11-39_axisym_009_review.md)
-Summary: AXISYM-009 accepted; low-gain population peak is collection-dominated.
-Next: Run one exploratory 9 kV/cm synthetic trajectory and extract reaction diagnostics.
-Handoff: 2026-12-15T16:11:39+02:00 | CHATGPT -> CODEX
+Base: 28528482e35422e650483a6f65169f03fee35eff
+Evidence: [execution record](docs/research_log/2026-12-15_16-25-06_codex_axisym_010.md)
+Summary: One 9 kV/cm synthetic trajectory and both analyzers completed; checks passed.
+Next: Review AXISYM-010 evidence; no physical or high-gain convergence claim.
+Handoff: 2026-12-15T16:25:06+02:00 | CODEX -> CHATGPT
