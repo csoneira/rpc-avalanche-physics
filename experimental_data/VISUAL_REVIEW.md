@@ -7,3 +7,6 @@ Source previews are downsampled and thresholded monochrome crops of the actual s
 | ammosov_et_al_2002 | 3a | [PNG](ammosov_et_al_2002/figures/figure_3a_source_preview.png) | [SVG](ammosov_et_al_2002/validation/figure_3a_overlay.svg) |
 | ammosov_et_al_2002 | 3b | [PNG](ammosov_et_al_2002/figures/figure_3b_source_preview.png) | [SVG](ammosov_et_al_2002/validation/figure_3b_overlay.svg) |
 | lippmann_vincke_riegler_2009 | 8a | [PNG](lippmann_vincke_riegler_2009/figures/figure_8a_source_preview.png) | [SVG](lippmann_vincke_riegler_2009/validation/figure_8a_overlay.svg) |
+| fonte_peskov_2002 | 5 | [PNG](fonte_peskov_2002/figures/figure_5_source_preview.png) | [SVG](fonte_peskov_2002/validation/figure_5_overlay.svg) |
+| lippmann_vincke_riegler_2009 | 8b | [PNG](lippmann_vincke_riegler_2009/figures/figure_8b_source_preview.png) | [SVG](lippmann_vincke_riegler_2009/validation/figure_8b_overlay.svg) |
+| lippmann_riegler_2003 | 6a | [PNG](lippmann_riegler_2003/figures/figure_6a_source_preview.png) | [SVG](lippmann_riegler_2003/validation/figure_6a_overlay.svg) |
