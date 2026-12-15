@@ -18,7 +18,7 @@ CASES = (
 )
 
 
-def main():
+def main(cases=CASES, entrypoint=Path(__file__).name):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,required=True)
     args=parser.parse_args()
@@ -35,13 +35,13 @@ def main():
                   seed_sigma_r_m=.00005,seed_sigma_z_m=.00005,max_steps=20000,
                   transport_sha256={f:digest(TABLE/f) for f in ('transport.csv','transport.json')},
                   source_sha256={f:digest(ROOT/'software'/f) for f in
-                      ('axisymmetric.py','modern_transport.py','run_axisymmetric_smoke.py','run_axisymmetric_charge_check.py')},
-                  planned_cases=list(CASES),cases=[])
+                      ('axisymmetric.py','modern_transport.py','run_axisymmetric_smoke.py','run_axisymmetric_charge_check.py',entrypoint)},
+                  planned_cases=list(cases),cases=[])
     def save():
         tmp=out/'manifest.tmp'; tmp.write_text(json.dumps(manifest,indent=2,allow_nan=False)+'\n')
         tmp.replace(out/'manifest.json')
     save()
-    for spec in CASES:
+    for spec in cases:
         m=Mesh(spec['nr'],spec['nz'],manifest['outer_radius_m'],manifest['gap_m'])
         sim=Avalanche(m,table,spec['Eapp_V_m'],cfl=spec['cfl'],advection='muscl')
         y=neutral_seed(m,manifest['seed_N'],manifest['seed_z_m'],manifest['seed_sigma_r_m'],manifest['seed_sigma_z_m'])

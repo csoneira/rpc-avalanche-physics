@@ -1,0 +1,20 @@
+{
+  "charge_manifest_sha256": "061c749c9d57f89c63e8ef00b9303088ee4711710f80c68d791c94746894a2d8",
+  "transport_manifest_sha256": "6ee08cfb6a5aed9093e61a583f0a27ba4728e3b1edd4bb96bb9a1e7c1641e693",
+  "trajectory_csv_sha256": "3c7a3e2cf6b0344b9aab90c74e559d7fdc3de09366b654f4fbdee75c2870223f",
+  "charge_payload_sha256": "3f9fbd74aa99c6d415c9d4db728b52abd4e8551d29987c0d679f9d021785c3c7",
+  "transport_payload_sha256": {
+    "case_00.npz": "e1d09fa1fb089729eed02c3402f7a2d8a268c66c972bd55d1e15d392c4647b69",
+    "case_01.npz": "537504f594be3be6a3ffb7c80008d959861fd5a910fdd107d49c7444a715fb8b",
+    "case_02.npz": "b069a10959d4e443c8185e5a75b322323ca8f58ed637258c3bce727b918e633e",
+    "case_03.npz": "b537b7b6f79ffa69030444d7259ab3b65561bc21bff61e825bbb550c668aa66b"
+  },
+  "figure_sha256": {
+    "01_electron_cloud.svg": "da25a80c5cc1ff4c4b5ac77456d32acff34e50f422344b826135e29fb75fd727",
+    "02_collection_history.svg": "a39c9d89525674a3f672c503865140d56affc8da246a330255bc455f9818d5d1",
+    "03_transport_comparison.svg": "71140e7a0be081261af9e2b2ab7cb4e0811a9477794b7792185e1046efa5430a"
+  },
+  "plot_source_sha256": "1c94076051ba2483f887feaa47fdb2cc84be25c275a571cecf823b73005a8d01",
+  "matplotlib": "3.10.8",
+  "numpy": "2.3.5"
+}
