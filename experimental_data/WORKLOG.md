@@ -13,3 +13,5 @@ The user explicitly confirmed that all raw data and PDFs for this workstream may
 ## Phase 01 vector extraction
 
 User elected to retain heavy original PDFs locally. Continue online-only on this branch. Six panels in four publications extracted: Fonte/Peskov Fig. 5 (44 markers), Lippmann/Vincke/Riegler Fig. 8a (54) and 8b (113), Ammosov Fig. 3a (12) and 3b (4), Lippmann/Riegler Fig. 6a (34). 261 plotted observations. Raw PDF coordinates, calibrations, CSVs and regeneration script committed. Visual overlays checked online, stored in downloadable local archive because binary upload is blocked. All extracted targets await independent review; no fits or accepted datasets claimed. Heavy originals remain local, prior source hashes retained. Fig. 6b is a different scale of Fig. 6a, not independent. Remaining figures not digitized in this phase.
+
+Eight further panels extracted and visually inspected; page and crop manifest recorded, numerical extraction pending. Local PDF/evidence storage explicitly supersedes earlier plan to upload all originals. No source binary uploads attempted in this phase.

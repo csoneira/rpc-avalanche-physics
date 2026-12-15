@@ -12,7 +12,7 @@ Work only on `research/literature-benchmarks` for this collection. Branched from
 2. Numerical: published effective multiplication vs population, complete trajectories (including recovery and attachment), charge-vs-field and cross-gap predictions.
 3. Independent gas transport: effective ionization, attachment, drift velocity, diffusion when available; prefer original tables/repositories.
 
-[Catalogue](catalogue.csv) preserves the ten initial targets (initial_order 1–10), additional candidate figures, Lopes leads and transport inputs. P1 = early/high-value; P2 = subsequent. Every candidate is **unverified** until its original paper/panel is inspected. No numerical data or completed digitizations are claimed.
+[Catalogue](catalogue.csv) preserves the ten initial targets (initial_order 1–10), additional candidate figures, Lopes leads and transport inputs. P1 = early/high-value; P2 = subsequent. Every candidate is **unverified** until its original paper/panel is inspected. [Phase 01](PHASE01.md) records provisional extracted data and the next figure queue.
 
 ## Layout (one directory per publication)
 
@@ -27,7 +27,7 @@ experimental_data/<paper_id>/
   scripts/
 ```
 
-The user explicitly authorizes redistribution and in-repository storage of the literature PDFs and raw data for this workstream. Store complete authorized original PDFs, raw numerical files, figure extracts, calibration inputs, derived CSVs and validation overlays under each publication directory; preserve source SHA-256, page and panel, extraction versions and raw/converted units. Record user authorization as provenance, not as an assertion of a particular publisher license. Never reconstruct missing source material. For files exceeding GitHub or connector limits, record the blocker and exact artifact identity; do not silently substitute or claim upload.
+The user authorizes redistribution but has chosen to retain heavy original PDFs locally. The repository stores numerical data, raw coordinates, calibration records, scripts, hashes and review notes. Original PDFs, extracted panel images and overlays may be stored locally in the same paper-ID layout. The single existing identical PDF in the branch is retained. The uploaded originals are not guaranteed to remain accessible in future conversations; use the recorded hashes to recover exact source versions. Never substitute missing source material or claim an unverified upload.
 
 ## Workflow
 
