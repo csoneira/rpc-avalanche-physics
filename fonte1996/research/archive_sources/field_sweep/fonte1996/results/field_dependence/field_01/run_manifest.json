@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "proposal_id": "field_dependence",
+  "points": [
+    {
+      "point_id": "field-000",
+      "physical": {
+        "E_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-001",
+      "physical": {
+        "E_V_m": 725000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-002",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-003",
+      "physical": {
+        "E_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-004",
+      "physical": {
+        "E_V_m": 800000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    }
+  ],
+  "run_id": "field_01",
+  "selected_points": [
+    "field-000",
+    "field-001",
+    "field-002",
+    "field-003",
+    "field-004"
+  ],
+  "solver_sha256": "405f489f9da881a44e317d76ce661ce1eb03fcad33edbd340b05e1eb61dd7757",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "executions": [
+    {
+      "point_id": "field-000",
+      "physical": {
+        "E_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "completed",
+      "last_ns": 139.99999999999972,
+      "steps": 6020,
+      "sha256": "33e6b64579376b39b7bfd6315392a5f5719d57827f8f10f51a3866d1b1f95cb8",
+      "raw": "raw/field-000/result.npz"
+    },
+    {
+      "point_id": "field-001",
+      "physical": {
+        "E_V_m": 725000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "completed",
+      "last_ns": 139.99999999999972,
+      "steps": 6020,
+      "sha256": "3d92e88e351c81b9b81bf39cdb4d7e76c1b325358be1aa7c94594e6e538ad71c",
+      "raw": "raw/field-001/result.npz"
+    }
+  ],
+  "state": "incomplete",
+  "termination_reason": "External execution timeout; only listed completed points retained."
+}

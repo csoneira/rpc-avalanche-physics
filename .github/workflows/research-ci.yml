@@ -1,0 +1,28 @@
+name: Research checks
+on:
+  push:
+    branches: [develop, test, main]
+  pull_request:
+    branches: [test, main]
+permissions:
+  contents: read
+jobs:
+  focused-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install research dependencies
+        run: python -m pip install -r fonte1996/requirements.txt
+      - name: Verify preserved evidence
+        run: python tools/verify_evidence.py
+      - name: Focused software and model regressions
+        run: python -m pytest -q -p no:cacheprovider fonte1996/tests

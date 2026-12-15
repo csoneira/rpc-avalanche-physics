@@ -1,0 +1,19 @@
+{
+  "input_manifest_sha256": "04008ccb45c9a7ca9fd423fc99010d3975566fe6bf2b59b87bed8dfaea156574",
+  "analysis_sha256": "c5a2d891507c9f3866f18b035f7ab943ffdb421d58c7e65c6306f57fd536bb27",
+  "paired_position": "confined_centroid_at_identical_time",
+  "weighting_gap_m": 0.0025,
+  "source_data_kind": "synthetic_test",
+  "fractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ]
+}

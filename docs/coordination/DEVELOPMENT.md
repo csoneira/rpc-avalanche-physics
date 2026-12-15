@@ -1,0 +1,31 @@
+# Online ChatGPT and local Codex collaboration
+
+Repository: csoneira/rpc-avalanche-physics. Principal local checkout: `~/REPOSITORIES/rpc-avalanche-physics` on manzanita. Adopted 2026-12-15 at the user's request; informed by the actual development protocols in rpc-electroquasistatic-simulation and mingo-computing. No change to physical or numerical assumptions.
+
+## Permanent branches and releases
+
+| Branch | Responsibility |
+| --- | --- |
+| develop | All routine research, scientific design, implementation, fixes, software tests, proposal definitions, and documentation. Current coordination records live here. |
+| test | Reviewed, frozen coherent candidate; independent software, model, integration and provenance validation. Do not repair the product here. |
+| main | Accepted stable snapshots; explicit user approval before release. Immutable Semantic Versioning tags on verified main releases. |
+
+Initial migration: develop inherits the complete research tip f02d4c2fd4761b377c70af4d611814919f7e9b17; test and main start at the unchanged historical baseline a61ef06934a28258513746d2131ecce25281f83f. Historical research/fonte1996-proposal-workflow is retained for immutable links and provenance but is no longer the active branch. PR #2 is the initial draft develop-to-test candidate. No release or promotion is implied. Old documentation may refer to historical branch names.
+
+Implement on develop. Promote through a reviewed develop-to-test PR only after a coherent batch, exact revision and successful checks have been reviewed. Prefer one merge commit per candidate to retain producing revisions and first-parent clarity. Freeze the test SHA and return failures to develop. Promote test-to-main only after independent acceptance and explicit user approval. Verify post-merge CI and then create an immutable vMAJOR.MINOR.PATCH tag; do not tag untested code or invent an initial release version. Reconcile permanent branches without rewriting history. Policy does not imply server-side branch protection. Never force-push, delete historical refs, reset, clean, rebase or bypass approval.
+
+Software tests check numerical contracts, configuration, interfaces and persistence. Model tests compare independent analytic limits or prior verified references, with explicit inputs, tolerances, units and provenance. Passing software tests is not experimental validation. Preserve Paulo Fonte's scientific attribution and archived source hashes.
+
+## Ownership and handoff
+
+The sole current packet is root CONTINUATION.md on fetched origin/develop. Read AGENTS.md and that file from the same commit, then the active packet linked there if any. ChatGPT owns design, source changes, regression tests, independent review and authorized promotions. Codex on manzanita executes the single bounded local packet, measures actual results, reports remotely, and stops. A user saying continue after completion means read the remote handover, not request pasted transcripts. No concurrent agent writes. READY permits exactly the actions in the packet, EXECUTED/BLOCKED/INTERRUPTED/IDLE return control to ChatGPT. Never reactivate an old packet or broaden it. New scientific work requires the user's next instruction; initial synchronization does not authorize a new scan.
+
+Fetch remote develop, test and main before any action. Pin execution to the exact fetched revision. Preserve dirty changes, untracked data, ignored files, local-only commits and stashes. Use the principal checkout only when safe and desired; otherwise use a separate registered worktree at `$HOME/.local/state/rpc-avalanche-physics/sync-worktree`, never overwrite an existing unknown worktree. Explicitly report whether the principal checkout was synchronized. Target short, bounded local checks; avoid repeated polling, unrequested dependency upgrades and expensive reruns.
+
+Codex always attempts remote handoff, even on failure. Record actual starting/validated SHA, environment, commands, exit codes, test counts, verified hashes, local/remote ref state, preserved differences and blockers. Replace CONTINUATION.md with one concise outcome, status and next actor ChatGPT. Create one new timestamped exchange record in docs/research_log (Bucharest local time with offset); distinguish it from the per-user-prompt ChatGPT records. Commit only these report paths on develop, against the expected remote head, and push without force. Verify changed paths and remote head; if using a detached test worktree use an independent temporary index/report commit based on the exact current develop SHA, not changes to frozen test. On publication failure preserve report and disclose exact blocker; never bypass access controls. When safe, fast-forward the local develop checkout after the report push and confirm local HEAD equals origin/develop. No source fixes or promotions by Codex unless separately authorized.
+
+## Scientific evidence
+
+Active reusable implementation remains fonte1996/software and its focused tests. Historical exact source/configuration/transport/manifests are snapshots under fonte1996/research/archive_sources, not alternative active implementations. Do not overwrite or import into the active package indiscriminately. docs/coordination/archive_source_hashes.json records exact Git blob and SHA-256 identities. docs/coordination/archive_inventory.json identifies the companion ZIPs by exact whole-file SHA-256 and size; internal checksums were verified for nine archives (the two without checksum manifests are identified by their ZIP hash only). The original raw NPZ/GIF payloads are not committed in ordinary Git. Obtain the actual archives from their original downloads, store outside the checkout, verify before extraction, preserve originals; never reconstruct missing evidence or silently regenerate it. Research reports and historical summaries stay append-only. A later data storage/import decision must be explicit, not disguised as synchronization.
+
+The latest scientific baseline is the paired confined/remote 17-field study and the nine concept reports. Existing gas inputs are synthetic, high-field collection is incomplete, and realistic gas/dielectric/temporal convergence validation remains outstanding. Do not proceed to new research until synchronization is reviewed and the user asks.

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "state": "completed",
+  "input_sha256": {
+    "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+    "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+    "experiment.json": "459bef8d2c7d4d7b2610c9024e5a42a20c2579418146aac2e5155c9e029ff9f1"
+  },
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "source_sha256": {
+    "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+    "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+    "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+  },
+  "status": "completed",
+  "last_ns": 64.99999999999994,
+  "result_sha256": "d0185e289bc01ab2cdb38f36ee5bba7e295f0a2b74da5aee2bc29f771076de90"
+}

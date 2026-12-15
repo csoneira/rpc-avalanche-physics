@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "proposal_id": "smoke",
+  "abstract_experiments": {
+    "smoke": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "n": 40,
+        "duration_ns": 2
+      },
+      "axes": {}
+    }
+  }
+}

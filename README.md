@@ -23,3 +23,7 @@ The [research development log](docs/research_log/README.md) records the conclusi
 ## Consolidated scientific reports
 
 The [dated research reports](docs/reports/README.md) consolidate the recent investigations into Markdown and Word documents, with figures, references and checksums. Individual prompt-response summaries remain in `docs/research_log/`.
+
+## Development and coordination
+
+The active research branch is `develop`; `test` holds reviewed validation candidates and `main` accepted releases. See [ChatGPT start](docs/coordination/CHATGPT_START_HERE.md), [current handover](CONTINUATION.md), [branch and agent protocol](docs/coordination/DEVELOPMENT.md), [historical archive sources](fonte1996/research/archive_sources/README.md) and [archive inventory](docs/coordination/archive_inventory.json). The original research branch remains a historical reference. Local synchronization and validation are pending SYNC-001; no new scientific campaign is authorized.

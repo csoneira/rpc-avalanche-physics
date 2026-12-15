@@ -1,0 +1,734 @@
+{
+  "state": "completed",
+  "proposal_id": "modern_hv_synthetic",
+  "run_id": "scan01",
+  "points": [
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 700000,
+      "n": 600
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 725000,
+      "n": 600
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 750000,
+      "n": 600
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 775000,
+      "n": 600
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 800000,
+      "n": 600
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 825000,
+      "n": 600
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 850000,
+      "n": 600
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 700000,
+      "n": 1200
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 725000,
+      "n": 1200
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 750000,
+      "n": 1200
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 775000,
+      "n": 1200
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 800000,
+      "n": 1200
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 825000,
+      "n": 1200
+    },
+    {
+      "gap_m": 0.004,
+      "radius_m": 0.0003,
+      "duration_ns": 65,
+      "seed_N": 100,
+      "seed_center_m": 0.0004,
+      "seed_sigma_m": 7e-05,
+      "space": true,
+      "cfl": 0.4,
+      "save_ns": 0.25,
+      "advection": "muscl",
+      "E_V_m": 850000,
+      "n": 1200
+    }
+  ],
+  "executions": [
+    {
+      "point_id": "n600_E700000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 700000,
+        "n": 600
+      },
+      "returncode": 0,
+      "raw": "raw/n600_E700000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "6b0cf185e661a224dd9b225ad4d24f3f35c22d166459b277021efd01266c31e4"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "73dd345bdd33a3171b586510fa0288ff02c4d75972bf0127274c91a2e086f0d5"
+    },
+    {
+      "point_id": "n600_E725000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 725000,
+        "n": 600
+      },
+      "returncode": 0,
+      "raw": "raw/n600_E725000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "07560baa852a6a096f3cdf563474cd0ac354e4787f2b02ef9a1838abd31aa85c"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "a9a0a80ff7167685a350a418721298006dc37bdfe924b898b84253825483b4e4"
+    },
+    {
+      "point_id": "n600_E750000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 750000,
+        "n": 600
+      },
+      "returncode": 0,
+      "raw": "raw/n600_E750000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "1b8c5a42f22164edada9db97bf1b34b89d68fa247652c5dfee5a5c10c469e0c0"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "5a5892795c85594718572a83feba106c52487a00d6bf59961520c40d8adc087e"
+    },
+    {
+      "point_id": "n600_E775000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 775000,
+        "n": 600
+      },
+      "returncode": 0,
+      "raw": "raw/n600_E775000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "2d7d84aa34cf889553ac7f6189029a50116c4083a649060bdd791992a5547e57"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "008279fd4186c5148f5eeb691f1d77eb3f07abed98c001bc5417a76fef5d78fa"
+    },
+    {
+      "point_id": "n600_E800000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 800000,
+        "n": 600
+      },
+      "returncode": 0,
+      "raw": "raw/n600_E800000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "35df8b4ab502f11265e818ea12168934ce1b8e85c70ada50f21dfa27f151bc56"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "cb9b37d85d6422b63d87b3022561ab0433ed1f5cf3db5c4511bc250f976dcd83"
+    },
+    {
+      "point_id": "n600_E825000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 825000,
+        "n": 600
+      },
+      "returncode": 0,
+      "raw": "raw/n600_E825000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "459bef8d2c7d4d7b2610c9024e5a42a20c2579418146aac2e5155c9e029ff9f1"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "d0185e289bc01ab2cdb38f36ee5bba7e295f0a2b74da5aee2bc29f771076de90"
+    },
+    {
+      "point_id": "n600_E850000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 850000,
+        "n": 600
+      },
+      "returncode": 0,
+      "raw": "raw/n600_E850000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "6fe0b13be37fb6200f1b424383c2e6ce642dc086eff3d8b19e2b26e716318216"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "9cf425270d9385466fc9ddb17b5aad5edf4c04e85e1e2ce2345237861301e6a9"
+    },
+    {
+      "point_id": "n1200_E700000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 700000,
+        "n": 1200
+      },
+      "returncode": 0,
+      "raw": "raw/n1200_E700000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "d6328f6856cee4c7f8672b3c1659c506ae7fa1f99bdf57fa2a9c317e1d01d8dc"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "337fc2ecd339c8a24c1b45d9382423225100c8a27bbbdff5ef177b923865f042"
+    },
+    {
+      "point_id": "n1200_E725000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 725000,
+        "n": 1200
+      },
+      "returncode": 0,
+      "raw": "raw/n1200_E725000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "832b608720419cd31d2e6cd89aec3afd398fd4605941e66a66d7e43ee1a73dbf"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "d688eda5b71ba0cc0c8f4463b7149da40b82f34a7e8a9657ffcd14f07bf1d094"
+    },
+    {
+      "point_id": "n1200_E750000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 750000,
+        "n": 1200
+      },
+      "returncode": 0,
+      "raw": "raw/n1200_E750000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "40beaa68b63225d24a46cf5a63e2d0fdf71c61632fbea7406c9fb86a899a5e32"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "446cabf1b21f3200aa8ad1829a8bd9a1964ccb629dc4e640a36fbf3c88aa9f63"
+    },
+    {
+      "point_id": "n1200_E775000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 775000,
+        "n": 1200
+      },
+      "returncode": 0,
+      "raw": "raw/n1200_E775000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "e28b0d5ec5f9d9943d7c5b4b88588e461beff6eea9903857067f1076220a913b"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "097d0f225d77391b2e563806e4b1fc2fc3414a78c7162ae7fc29f9297ea01b8b"
+    },
+    {
+      "point_id": "n1200_E800000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 800000,
+        "n": 1200
+      },
+      "returncode": 0,
+      "raw": "raw/n1200_E800000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "ef248b4090cdd4680e6c7229523c3692bff0de4193a489cc8fd9c2f35296eef4"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "cd0f3d4426929c63b487769efde543e087a22ea99e75d88fcd9cf16ce8ab1037"
+    },
+    {
+      "point_id": "n1200_E825000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 825000,
+        "n": 1200
+      },
+      "returncode": 0,
+      "raw": "raw/n1200_E825000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "116dff62068c8e6ca296c3bc07a5f3818bc6e9af4c564f39d0ddf9e39772f9e6"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "b2e9c4d6d2c7040caaa3d474682aacaf4b4c6f6a48463e740eb4f0b024234475"
+    },
+    {
+      "point_id": "n1200_E850000",
+      "simulation": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "duration_ns": 65,
+        "seed_N": 100,
+        "seed_center_m": 0.0004,
+        "seed_sigma_m": 7e-05,
+        "space": true,
+        "cfl": 0.4,
+        "save_ns": 0.25,
+        "advection": "muscl",
+        "E_V_m": 850000,
+        "n": 1200
+      },
+      "returncode": 0,
+      "raw": "raw/n1200_E850000",
+      "schema_version": 1,
+      "state": "completed",
+      "input_sha256": {
+        "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+        "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+        "experiment.json": "547dac52e61618f2bbd40166302759fed8f2391f10ac79de50fc793c52218efe"
+      },
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "source_sha256": {
+        "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+        "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+        "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+      },
+      "status": "completed",
+      "last_ns": 64.99999999999994,
+      "result_sha256": "a075bb5152c3e22bc60683e68402a49db34c499bb94b11d6dda5fde722b5c5e0"
+    }
+  ],
+  "input_sha256": {
+    "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+    "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153",
+    "proposal.json": "cefa173fa6b640c35d3316f149a36da9255e32ca7bbe6efc8926a30c682a09a9"
+  },
+  "source_sha256": {
+    "run_modern_hv.py": "ad03cdb020e36d63dafd99aa116699daf6ff02e1394879b78b6256da990b5260",
+    "run_modern.py": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4",
+    "modern_sim.py": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7",
+    "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+  }
+}

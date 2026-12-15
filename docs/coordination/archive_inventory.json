@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "archives": [
+    {
+      "filename": "fonte1996_archived_results.zip",
+      "bytes": 42632025,
+      "sha256": "80585c9913db49d95268d7966bfbe5915e2eefcdf42187cae67ff3521d01126b",
+      "npz_count": 11,
+      "members": 38,
+      "internal_checksums": 37,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_charge_closure.zip",
+      "bytes": 117821878,
+      "sha256": "ee7d75059442d57a0a98d5808040e05df8351adc0a9512623979c8386f2a329f",
+      "npz_count": 28,
+      "members": 133,
+      "internal_checksums": 132,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_field_sweep.zip",
+      "bytes": 59590755,
+      "sha256": "caecbffd55b27b3b707e3cd8ddd3aa03f4120078fd5ffeb1904239d53b7a0181",
+      "npz_count": 16,
+      "members": 129,
+      "internal_checksums": 128,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_gas_sensitivity.zip",
+      "bytes": 52025788,
+      "sha256": "d0c829e34eed7ecb9766aee351b5feb23b47777038f1312a8bd3e5d801f3ee7f",
+      "npz_count": 21,
+      "members": 53,
+      "internal_checksums": 52,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_hv_deciles.zip",
+      "bytes": 504853,
+      "sha256": "859181b815de255b321443d23765d12bf39418d363c2418a76d9dca497bb3c87",
+      "npz_count": 0,
+      "members": 13,
+      "internal_checksums": 12,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_modern_hv_scan.zip",
+      "bytes": 78888256,
+      "sha256": "63b3007c6422d957dc927555c9f91692f00692145500dc698af35b8566acc9ef",
+      "npz_count": 14,
+      "members": 125,
+      "internal_checksums": 124,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_modern_transport_verification.zip",
+      "bytes": 92417,
+      "sha256": "a0d752323ee2dba1bab5cdefbca2bfb9cbbcc80c95d6b96b6ab2563eecadc34d",
+      "npz_count": 1,
+      "members": 15,
+      "internal_checksums": 0,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_paired_electrode_scan.zip",
+      "bytes": 145308220,
+      "sha256": "c8fe1ea96158b21a8ec38d798dee2863a6c900f720e6d912d27d3c03a4040169",
+      "npz_count": 42,
+      "members": 238,
+      "internal_checksums": 237,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_radius_field_scan.zip",
+      "bytes": 140377662,
+      "sha256": "13c6f6673adbb80e4747cc379c03ed791fd21ef8ccbe5cf6107cab70e79a4fbe",
+      "npz_count": 33,
+      "members": 100,
+      "internal_checksums": 99,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_simulator.zip",
+      "bytes": 17018314,
+      "sha256": "cba5230f9483e979a05bd7c99b18293e1a79d3f04d2dbd59d22f30e3390bccca",
+      "npz_count": 9,
+      "members": 18,
+      "internal_checksums": 0,
+      "internal_checksum_errors": []
+    },
+    {
+      "filename": "fonte1996_trajectory_analysis.zip",
+      "bytes": 1683699,
+      "sha256": "ecf337387934aac73ece9616f8a1911b70d859271e72a510f4b51ff3404f2677",
+      "npz_count": 0,
+      "members": 46,
+      "internal_checksums": 45,
+      "internal_checksum_errors": []
+    }
+  ]
+}

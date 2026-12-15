@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "proposal_id": "field_dependence_mesh_check",
+  "points": [
+    {
+      "point_id": "field-000",
+      "physical": {
+        "E_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 2400,
+        "duration_ns": 85,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-001",
+      "physical": {
+        "E_V_m": 725000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 2400,
+        "duration_ns": 85,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-002",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 2400,
+        "duration_ns": 85,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-003",
+      "physical": {
+        "E_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 2400,
+        "duration_ns": 85,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-004",
+      "physical": {
+        "E_V_m": 800000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 2400,
+        "duration_ns": 85,
+        "cfl": 0.35
+      }
+    }
+  ],
+  "run_id": "field_fft_2400",
+  "selected_points": [
+    "field-000",
+    "field-001",
+    "field-002",
+    "field-003",
+    "field-004"
+  ],
+  "solver_backend": "fft_toeplitz_hankel",
+  "solver_sha256": "7d4b77db10567fdf25d61aade01738dda293a47082b02c1b3a4b7d1940819d3e",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "executions": [
+    {
+      "point_id": "field-000",
+      "physical": {
+        "E_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 2400,
+        "duration_ns": 85,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "completed",
+      "last_ns": 84.99999999999996,
+      "steps": 7310,
+      "sha256": "39e385a14da4400738503e689eec07226b27169e84f0ea6386339a285bafba4c",
+      "raw": "raw/field-000/result.npz"
+    },
+    {
+      "point_id": "field-001",
+      "physical": {
+        "E_V_m": 725000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 2400,
+        "duration_ns": 85,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "completed",
+      "last_ns": 84.99999999999996,
+      "steps": 7310,
+      "sha256": "bc901ad84ef37094ae3df4ba762dd69a4b95a2607b03d13b6c1989bc4130f649",
+      "raw": "raw/field-001/result.npz"
+    },
+    {
+      "point_id": "field-002",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 2400,
+        "duration_ns": 85,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "completed",
+      "last_ns": 84.99999999999996,
+      "steps": 7310,
+      "sha256": "95d2ded1fd43b4553216f6cb48bc8cca634968903e1eec05368fbfea874544bc",
+      "raw": "raw/field-002/result.npz"
+    }
+  ],
+  "state": "running"
+}
