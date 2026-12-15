@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "lippmann_2003_thesis",
+  "citation_candidate": "Detector Physics of Resistive Plate Chambers",
+  "doi_url_candidate": null,
+  "proposed_source_class": "numerical",
+  "targets": [],
+  "source_title_verified": "Detector Physics of Resistive Plate Chambers",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_version": "Doctoral dissertation, Frankfurt am Main, 2003",
+  "redistribution_status": "user_authorized",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "Dissertation.pdf",
+    "planned_repo_path": "experimental_data/lippmann_2003_thesis/original_paper.pdf",
+    "bytes": 7040420,
+    "pages": 193,
+    "git_blob_sha1": "45f0b20d4a6adb1e111504d757565ebb3a0c85fb",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

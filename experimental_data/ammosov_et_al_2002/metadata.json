@@ -5,10 +5,10 @@
   "doi_url_candidate": null,
   "access_url_candidate": "https://arxiv.org/abs/hep-ex/0204026",
   "proposed_source_class": "experimental",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+  "source_version": "arXiv:hep-ex/0204026v1",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "ammosov_et_al_2002-01",
@@ -46,5 +46,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "Study of the avalanche to streamer transition in glass RPC excited by UV light",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "0204026v1.pdf",
+    "planned_repo_path": "experimental_data/ammosov_et_al_2002/original_paper.pdf",
+    "bytes": 153096,
+    "pages": 15,
+    "git_blob_sha1": "a8205f4fdbba66fa7439f42dd18489275241fd1e",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }

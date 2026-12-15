@@ -5,10 +5,10 @@
   "doi_url_candidate": "https://doi.org/10.1140/epjc/s10052-026-15576-5",
   "access_url_candidate": "https://link.springer.com/article/10.1140/epjc/s10052-026-15576-5",
   "proposed_source_class": "mixed",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "4542f59c71b7bdb1920117ea7e19389301eae762a175c888741d13c1af7f31cb",
+  "source_version": "Publisher PDF",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "rcc_2026-01",
@@ -55,5 +55,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "A standalone simulation program for resistive cylindrical chamber (RCC)",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "s10052-026-15576-5.pdf",
+    "planned_repo_path": "experimental_data/rcc_2026/original_paper.pdf",
+    "bytes": 2155047,
+    "pages": 22,
+    "git_blob_sha1": "1063d9287b1d5551180e3bcde372833092650d01",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }

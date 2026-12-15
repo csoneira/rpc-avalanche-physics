@@ -5,10 +5,10 @@
   "doi_url_candidate": "https://doi.org/10.1140/epjc/s10052-024-12545-8",
   "access_url_candidate": null,
   "proposed_source_class": "experimental",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "ae08eb0d9eca34ab20f8541abf1a22c0a05d20b97658bddb0125c548011a687c",
+  "source_version": "Publisher PDF",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "ecogas_2024-01",
@@ -19,5 +19,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "High-rate tests on resistive plate chambers operated with eco-friendly gas mixtures",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "s10052-024-12545-8.pdf",
+    "planned_repo_path": "experimental_data/ecogas_2024/original_paper.pdf",
+    "bytes": 2363211,
+    "pages": 15,
+    "git_blob_sha1": "71ed65f213cc4b30683b453efe8cab4a666c226d",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }

@@ -5,10 +5,10 @@
   "doi_url_candidate": null,
   "access_url_candidate": "https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf",
   "proposed_source_class": "numerical",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "source_verified",
+  "source_sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+  "source_version": "Author manuscript dated 2002-11-07, published 2003",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "lippmann_riegler_2003-01",
@@ -46,5 +46,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "Simulation of Space Charge Effects in Resistive Plate Chambers",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "TNS-00029-2002(1).pdf",
+    "planned_repo_path": "experimental_data/lippmann_riegler_2003/original_paper.pdf",
+    "bytes": 385735,
+    "pages": 5,
+    "git_blob_sha1": "78fe262069e3b5b0ede87537f31e1adab8eae143",
+    "remote_pdf_verified": true,
+    "transfer_method": "Reuse identical Git blob already present at CONVERSATION/files/248-TNS-00029-2002.pdf"
+  }
 }

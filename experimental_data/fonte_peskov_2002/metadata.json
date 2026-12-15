@@ -5,10 +5,10 @@
   "doi_url_candidate": "https://doi.org/10.1016/S0168-9002(01)01914-3",
   "access_url_candidate": "https://cds.cern.ch/record/491918/files/0103057.pdf",
   "proposed_source_class": "experimental",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+  "source_version": "arXiv:physics/0103057v1; LIP/00-04 preprint dated 2000, published 2002",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "fonte_peskov_2002-01",
@@ -46,5 +46,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "High-Resolution TOF with RPCs",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "0103057v1.pdf",
+    "planned_repo_path": "experimental_data/fonte_peskov_2002/original_paper.pdf",
+    "bytes": 278177,
+    "pages": 12,
+    "git_blob_sha1": "9079ae0ae8fdd595adb255ff9119d9186d95c73f",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }

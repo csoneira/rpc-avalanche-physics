@@ -5,10 +5,10 @@
   "doi_url_candidate": null,
   "access_url_candidate": "https://web-docs.gsi.de/~lippmann/files/paper/NIMA-2009-602-735.pdf",
   "proposed_source_class": "numerical",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "b444b7e6b7a34d168d1d91bfc41873d66813da45761e7244b24662c352013923",
+  "source_version": "Author preprint dated 2008-04-30, published 2009",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "lippmann_vincke_riegler_2009-01",
@@ -19,5 +19,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "Simulation of RPC Performance for 511 keV Photon Detection",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "NIMA-2009-602-735.pdf",
+    "planned_repo_path": "experimental_data/lippmann_vincke_riegler_2009/original_paper.pdf",
+    "bytes": 1252730,
+    "pages": 5,
+    "git_blob_sha1": "e732fe97ec4e2e3ff9cb6647a99f3e52aa69462e",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }
