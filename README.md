@@ -27,3 +27,5 @@ The [dated research reports](docs/reports/README.md) consolidate the recent inve
 ## Development and coordination
 
 The active research branch is `develop`; `test` holds reviewed validation candidates and `main` accepted releases. See [ChatGPT start](docs/coordination/CHATGPT_START_HERE.md), [current handover](CONTINUATION.md), [branch and agent protocol](docs/coordination/DEVELOPMENT.md), [historical archive sources](fonte1996/research/archive_sources/README.md) and [archive inventory](docs/coordination/archive_inventory.json). The original research branch remains a historical reference. Local synchronization and validation are pending SYNC-001; no new scientific campaign is authorized.
+
+The [reusable ChatGPT–Codex protocol](docs/coordination/REUSABLE_AGENT_PROTOCOL.md) is a versioned, project-neutral reference for adoption by other repositories. Current handover is compact, sequenced and timestamped; its remote owner determines which agent should continue.
