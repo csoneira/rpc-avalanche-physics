@@ -27,6 +27,7 @@ jobs:
         run: |
           python tools/check_handoff.py
           python -m unittest discover -s tools/tests -p "test_*.py"
+          python -m unittest discover -s DOCUMENTATION/COLLABORATION -p "test_check_handoff.py"
       - name: Verify preserved evidence
         run: python tools/verify_evidence.py
       - name: Focused software and model regressions
