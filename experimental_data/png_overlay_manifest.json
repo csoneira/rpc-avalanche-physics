@@ -1,0 +1,35 @@
+{
+  "method": "Rasterized existing source PNG and matching SVG annotation geometry. Compact previews, not full resolution. No numerical data changed.",
+  "records": [
+    {
+      "source": "experimental_data/aielli_et_al_2003/figures/figure_1_source_preview.png",
+      "source_sha": "3f983389032bd96bec4a210a6e979472849bc1aa",
+      "overlay": "experimental_data/aielli_et_al_2003/validation/figure_1_overlay.png",
+      "overlay_sha": "caf57df196cfefa62998f12106e366c80e25353b",
+      "w": 480,
+      "h": 324,
+      "circles": 40,
+      "bytes": 39296
+    },
+    {
+      "source": "experimental_data/aielli_et_al_2003/figures/figure_2_source_preview.png",
+      "source_sha": "5d6f2d1c2df4a30f5ba7e0e9be213cc076569c44",
+      "overlay": "experimental_data/aielli_et_al_2003/validation/figure_2_overlay.png",
+      "overlay_sha": "b8d56272c9e6c21b5134bae077190a7941b6e8a0",
+      "w": 480,
+      "h": 346,
+      "circles": 15,
+      "bytes": 41958
+    },
+    {
+      "source": "experimental_data/aielli_et_al_2003/figures/figure_7_source_preview.png",
+      "source_sha": "c135b17e3ecb511beebd2ce2b16e3907762f9597",
+      "overlay": "experimental_data/aielli_et_al_2003/validation/figure_7_overlay.png",
+      "overlay_sha": "5e234f607596b7375755f0fe80daf20948d83a99",
+      "w": 480,
+      "h": 378,
+      "circles": 7,
+      "bytes": 45830
+    }
+  ]
+}
