@@ -48,8 +48,8 @@ Original PDF crops are compact 480-pixel monochrome previews. Red circles in the
 | blanco_fonte_lopes_2023 Fig. 2b | 15 | [SVG](blanco_fonte_lopes_2023/validation/figure_2b_reconstructed.svg) | Local archive |
 | ammosov_et_al_2002 Fig. 4a | 12 | [SVG](ammosov_et_al_2002/validation/figure_4a_reconstructed.svg) | Local archive |
 | ammosov_et_al_2002 Fig. 4b | 7 | [SVG](ammosov_et_al_2002/validation/figure_4b_reconstructed.svg) | Local archive |
-| shiroya_et_al_2019 Fig. 3_charge | 5 | [SVG](shiroya_et_al_2019/validation/figure_3_charge_reconstructed.svg) | Local archive |
-| shiroya_et_al_2019 Fig. 3_gain | 5 | [SVG](shiroya_et_al_2019/validation/figure_3_gain_reconstructed.svg) | Local archive |
+| shiroya_et_al_2019 Fig. 3_charge | 5 | [SVG](shiroya_et_al_2019/validation/figure_3_charge_reconstructed.svg) | [PNG](shiroya_et_al_2019/figures/figure_3_source_preview.png), [overlay SVG](shiroya_et_al_2019/validation/figure_3_overlay.svg) |
+| shiroya_et_al_2019 Fig. 3_gain | 5 | [SVG](shiroya_et_al_2019/validation/figure_3_gain_reconstructed.svg) | [PNG](shiroya_et_al_2019/figures/figure_3_source_preview.png), [overlay SVG](shiroya_et_al_2019/validation/figure_3_overlay.svg) |
 | proto_et_al_2022 Fig. 9_ionic_subset | 39 | [SVG](proto_et_al_2022/validation/figure_9_ionic_subset_reconstructed.svg) | Local archive |
 | blanco_fonte_lopes_2023 Fig. 2c | 400 | [SVG](blanco_fonte_lopes_2023/validation/figure_2c_reconstructed.svg) | Local archive |
 
