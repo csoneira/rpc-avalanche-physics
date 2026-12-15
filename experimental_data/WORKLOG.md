@@ -49,3 +49,5 @@ Published hash-verified RCC Figure 2 grouped source preview and 52-point PNG ove
 Verified all 13 published source/overlay PNG pairs by remote tree hashes and the two new rendered overlay PNGs by visual inspection of retrieved binary images. Verified 197 new CSV rows remotely. Added a side-by-side gallery and explicit PNG evidence gate. 18/36 digitized graphical panel/observable records have online comparisons; other source PNGs remain pending. Direct transcriptions require source crops. Reconciled RCC Figure 2 with its original stable catalogue ID; Lippmann spatial surfaces are source-verified but not digitized.
 
 Added Blanco Fig. 2c color-preserving compact source and overlay PNG. All 357 calibrated intervals overlaid; 400 existing bins unchanged.
+
+Added Stocco Fig. 5 compact source/overlay PNG, with 13 SST marker positions unchanged.

@@ -162,6 +162,23 @@
         222
       ],
       "source_note": "Color-preserving reduced-resolution palette rendering of original PDF crop, green segments over calibrated histogram intervals. Not full resolution."
+    },
+    {
+      "source": "experimental_data/stocco_et_al_2024/figures/figure_5_sst_source_preview.png",
+      "source_sha": "c35836ea862f9fecffb075d7be6a17c2c6608dde",
+      "overlay": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_overlay.png",
+      "overlay_sha": "359b59e8ba28979930d6f1346615722fc7d9044f",
+      "w": 400,
+      "h": 294,
+      "circles": 13,
+      "bytes": 29786,
+      "source_crop_pdf_points": [
+        306,
+        285,
+        558,
+        470
+      ],
+      "source_note": "Reduced-resolution monochrome preview; original blue SST marker positions identified by vector paths, not by monochrome color."
     }
   ]
 }
