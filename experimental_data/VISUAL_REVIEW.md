@@ -2,7 +2,7 @@
 
 [**Open the side-by-side PNG gallery**](PNG_GALLERY.md). The gallery presents the actual published source crop and the extraction overlay as native PNG images. Reconstructed plots are separate and do not replace source comparison. Compact previews are thresholded monochrome images; full-resolution color review remains desirable when series or axis labels are ambiguous. Source and overlay Git blob hashes are recorded in [the PNG manifest](png_overlay_manifest.json). All numerical data remain provisional. A missing PNG is a pending publication task, not accepted visual evidence.
 
-**Current coverage:** 13 distinct source/overlay PNG pairs covering 18 of 36 digitized graphical panel/observable records. The remaining 18 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
+**Current coverage:** 16 distinct source/overlay PNG pairs covering 21 of 36 digitized graphical panel/observable records. The remaining 15 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
 
 | Phase | Paper | Figure | Rows | Source | Overlay | Reconstruction | Data |
 |---|---|---|---:|---|---|---|---|
@@ -25,8 +25,8 @@
 
 | Source | Reconstruction | Numerical data | Actual source/overlay |
 |---|---|---|---|
-| Fonte/Peskov Fig. 3 | [SVG](fonte_peskov_2002/validation/figure_3_reconstructed.svg) | [CSV](fonte_peskov_2002/digitized/figure_3_trace_intervals.csv) | PNG upload pending |
-| Stocco Fig. 5 SST | [SVG](stocco_et_al_2024/validation/figure_5_sst_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_5_sst.csv) | PNG upload pending |
+| Fonte/Peskov Fig. 3 | [SVG](fonte_peskov_2002/validation/figure_3_reconstructed.svg) | [CSV](fonte_peskov_2002/digitized/figure_3_trace_intervals.csv) | [PNG](fonte_peskov_2002/figures/figure_3_source_preview.png), [overlay PNG](fonte_peskov_2002/validation/figure_3_overlay.png) |
+| Stocco Fig. 5 SST | [SVG](stocco_et_al_2024/validation/figure_5_sst_reconstructed.svg) | [CSV](stocco_et_al_2024/digitized/figure_5_sst.csv) | [PNG](stocco_et_al_2024/figures/figure_5_sst_source_preview.png), [overlay PNG](stocco_et_al_2024/validation/figure_5_sst_overlay.png) |
 | Proto Tables 1–2, 4–5 | Not applicable | [1–2](proto_et_al_2022/digitized/tables_1_2.csv), [4–5](proto_et_al_2022/digitized/tables_4_5.csv) | PNG upload pending |
 
 ## Phase 04
@@ -53,9 +53,9 @@
 | shiroya_et_al_2019 Fig. 3_charge | 5 | [SVG](shiroya_et_al_2019/validation/figure_3_charge_reconstructed.svg) | [PNG](shiroya_et_al_2019/figures/figure_3_source_preview.png), [overlay PNG](shiroya_et_al_2019/validation/figure_3_overlay.png) |
 | shiroya_et_al_2019 Fig. 3_gain | 5 | [SVG](shiroya_et_al_2019/validation/figure_3_gain_reconstructed.svg) | [PNG](shiroya_et_al_2019/figures/figure_3_source_preview.png), [overlay PNG](shiroya_et_al_2019/validation/figure_3_overlay.png) |
 | proto_et_al_2022 Fig. 9_ionic_subset | 39 | [SVG](proto_et_al_2022/validation/figure_9_ionic_subset_reconstructed.svg) | PNG upload pending |
-| blanco_fonte_lopes_2023 Fig. 2c | 400 | [SVG](blanco_fonte_lopes_2023/validation/figure_2c_reconstructed.svg) | PNG upload pending |
+| blanco_fonte_lopes_2023 Fig. 2c | 400 | [SVG](blanco_fonte_lopes_2023/validation/figure_2c_reconstructed.svg) | [PNG](blanco_fonte_lopes_2023/figures/figure_2c_source_preview.png), [overlay PNG](blanco_fonte_lopes_2023/validation/figure_2c_overlay.png) |
 
-Printed Shiroya fit boxes and Rigoletti table source PNGs pending publication.
+[Shiroya printed fit-box montage](shiroya_et_al_2019/figures/figure_2_polya_fit_boxes.png) published; Rigoletti table source PNG pending.
 
 ## Native PNG review gallery
 
@@ -78,6 +78,10 @@ The following pairs are native PNGs of actual source crops and marked extraction
 
 | rcc_2026 2 | [Source](rcc_2026/figures/figure_2_source_preview.png) | [Overlay](rcc_2026/validation/figure_2_overlay.png) |
 
+| blanco_fonte_lopes_2023 2c | [Source](blanco_fonte_lopes_2023/figures/figure_2c_source_preview.png) | [Overlay](blanco_fonte_lopes_2023/validation/figure_2c_overlay.png) |
+| stocco_et_al_2024 5_sst | [Source](stocco_et_al_2024/figures/figure_5_sst_source_preview.png) | [Overlay](stocco_et_al_2024/validation/figure_5_sst_overlay.png) |
+| fonte_peskov_2002 3 | [Source](fonte_peskov_2002/figures/figure_3_source_preview.png) | [Overlay](fonte_peskov_2002/validation/figure_3_overlay.png) |
+
 ## Phase 06
 
 | Source | Data | Source/overlay |
@@ -89,3 +93,7 @@ The following pairs are native PNGs of actual source crops and marked extraction
 | rcc_2026 2_electron | [CSV](rcc_2026/digitized/figure_2_electron.csv) | [Original PNG](rcc_2026/figures/figure_2_source_preview.png), [overlay PNG](rcc_2026/validation/figure_2_overlay.png) |
 | rcc_2026 2_ion | [CSV](rcc_2026/digitized/figure_2_ion.csv) | [Original PNG](rcc_2026/figures/figure_2_source_preview.png), [overlay PNG](rcc_2026/validation/figure_2_overlay.png) |
 | lippmann_riegler_2004 23_snapshots | [CSV](lippmann_riegler_2004/digitized/figure_23_snapshots.csv) | Online source PNG pending |
+
+## Phase 07
+
+Three existing comparison gaps closed (Fonte Fig. 3, Stocco Fig. 5 SST, Blanco Fig. 2c). [Shiroya full printed fit parameters](shiroya_et_al_2019/digitized/figure_2_polya_parameters.csv) and [original fit-box source montage](shiroya_et_al_2019/figures/figure_2_polya_fit_boxes.png). No new independent experimental rows; existing five fit rows enriched. Raster histogram remains unresolved. See [Phase 07](PHASE07.md).

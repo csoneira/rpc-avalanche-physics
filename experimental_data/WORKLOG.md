@@ -53,3 +53,7 @@ Added Blanco Fig. 2c color-preserving compact source and overlay PNG. All 357 ca
 Added Stocco Fig. 5 compact source/overlay PNG, with 13 SST marker positions unchanged.
 
 Added Fonte/Peskov Figure 3 original source and PNG overlay of all 1634 intervals. No voltage assignment or binning inference added.
+
+## Phase 07
+
+Three additional source/overlay PNG pairs published and gallery updated. 16 pairs cover 21/36 digitized graphical records. Full Shiroya fit boxes transcribed and original crop montage published; five existing means enriched, not new independent observations. Raster histogram recovery remains blocked. No model fitting or acceptance. See PHASE07.md.
