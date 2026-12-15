@@ -137,3 +137,11 @@ Every source is an actual published crop; overlays mark the recorded extraction 
 [![Original fit boxes](shiroya_et_al_2019/figures/figure_2_polya_fit_boxes.png)](shiroya_et_al_2019/figures/figure_2_polya_fit_boxes.png)
 
 [Full printed fit parameter CSV](shiroya_et_al_2019/digitized/figure_2_polya_parameters.csv). This is a source crop montage, not a histogram overlay.
+
+## Mangiarotti et al. (2006): Figure 1
+
+| Original published figure | Experimental digitization | Analytical curve sampling |
+|---|---|---|
+| [![Original](mangiarotti_et_al_2006/figures/figure_1_source_preview.png)](mangiarotti_et_al_2006/figures/figure_1_source_preview.png) | [![Experiment](mangiarotti_et_al_2006/validation/figure_1_overlay.png)](mangiarotti_et_al_2006/validation/figure_1_overlay.png) | [![Analytical](mangiarotti_et_al_2006/validation/figure_1_models_overlay.png)](mangiarotti_et_al_2006/validation/figure_1_models_overlay.png) |
+
+32 measured points, 128 analytical samples. Color-preserving compact source crop (360 × 237 px). Orange annotations. [Scientific review](mangiarotti_et_al_2006/validation/figure_1_review.md).

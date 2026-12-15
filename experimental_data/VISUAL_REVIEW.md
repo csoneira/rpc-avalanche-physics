@@ -2,7 +2,7 @@
 
 [**Open the side-by-side PNG gallery**](PNG_GALLERY.md). The gallery presents the actual published source crop and the extraction overlay as native PNG images. Reconstructed plots are separate and do not replace source comparison. Compact previews are thresholded monochrome images; full-resolution color review remains desirable when series or axis labels are ambiguous. Source and overlay Git blob hashes are recorded in [the PNG manifest](png_overlay_manifest.json). All numerical data remain provisional. A missing PNG is a pending publication task, not accepted visual evidence.
 
-**Current coverage:** 16 distinct source/overlay PNG pairs covering 21 of 36 digitized graphical panel/observable records. The remaining 15 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
+**Current coverage:** 18 source/overlay PNG pairs (17 distinct source crops) covering 23 of 38 digitized graphical panel/observable records. The remaining 15 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
 
 | Phase | Paper | Figure | Rows | Source | Overlay | Reconstruction | Data |
 |---|---|---|---:|---|---|---|---|
@@ -97,3 +97,10 @@ The following pairs are native PNGs of actual source crops and marked extraction
 ## Phase 07
 
 Three existing comparison gaps closed (Fonte Fig. 3, Stocco Fig. 5 SST, Blanco Fig. 2c). [Shiroya full printed fit parameters](shiroya_et_al_2019/digitized/figure_2_polya_parameters.csv) and [original fit-box source montage](shiroya_et_al_2019/figures/figure_2_polya_fit_boxes.png). No new independent experimental rows; existing five fit rows enriched. Raster histogram remains unresolved. See [Phase 07](PHASE07.md).
+
+## Phase 08
+
+| Source | Rows | Source and overlay | CSV |
+|---|---:|---|---|
+| Mangiarotti Fig. 1 experiment | 32 | [Original](mangiarotti_et_al_2006/figures/figure_1_source_preview.png), [overlay](mangiarotti_et_al_2006/validation/figure_1_overlay.png) | [CSV](mangiarotti_et_al_2006/digitized/figure_1.csv) |
+| Mangiarotti Fig. 1 analytical | 128 | [Original](mangiarotti_et_al_2006/figures/figure_1_source_preview.png), [overlay](mangiarotti_et_al_2006/validation/figure_1_models_overlay.png) | [CSV](mangiarotti_et_al_2006/digitized/figure_1_models.csv) |

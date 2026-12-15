@@ -197,6 +197,40 @@
         450
       ],
       "source_note": "Compact thresholded monochrome original six-panel PDF crop; red lines mark all source-vector horizontal intervals, not separate histogram bins."
+    },
+    {
+      "source": "experimental_data/mangiarotti_et_al_2006/figures/figure_1_source_preview.png",
+      "source_sha": "a9a34adfd4b07697f11cf36a068eb32b57ecbe81",
+      "overlay": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_overlay.png",
+      "overlay_sha": "c694516a682cf5e05717e7af9a1c40184b895d87",
+      "w": 360,
+      "h": 237,
+      "circles": 32,
+      "bytes": 43025,
+      "source_crop_pdf_points": [
+        43,
+        90,
+        253,
+        228
+      ],
+      "source_note": "Reduced-resolution color-preserving indexed source preview; orange circles mark experimental markers."
+    },
+    {
+      "source": "experimental_data/mangiarotti_et_al_2006/figures/figure_1_source_preview.png",
+      "source_sha": "a9a34adfd4b07697f11cf36a068eb32b57ecbe81",
+      "overlay": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_models_overlay.png",
+      "overlay_sha": "a9461304192bc31a8203d3f1284ea45a01519181",
+      "w": 360,
+      "h": 237,
+      "circles": 128,
+      "bytes": 43025,
+      "source_crop_pdf_points": [
+        43,
+        90,
+        253,
+        228
+      ],
+      "source_note": "Same source crop; orange circles mark analytical curve sample positions."
     }
   ]
 }

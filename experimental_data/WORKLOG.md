@@ -57,3 +57,7 @@ Added Fonte/Peskov Figure 3 original source and PNG overlay of all 1634 interval
 ## Phase 07
 
 Three additional source/overlay PNG pairs published and gallery updated. 16 pairs cover 21/36 digitized graphical records. Full Shiroya fit boxes transcribed and original crop montage published; five existing means enriched, not new independent observations. Raster histogram recovery remains blocked. No model fitting or acceptance. See PHASE07.md.
+
+## Phase 08
+
+Extracted Mangiarotti Fig. 1: 32 experimental points plus 128 analytical samples; exact vector markers and original PDF calibration, separate experimental and analytical datasets. Published color-preserving source preview and two native PNG overlays; no fitting or acceptance.

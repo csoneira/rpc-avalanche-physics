@@ -21,3 +21,5 @@ Latest phase: [Phase 06](PHASE06.md). Original PNG and overlay PNG required for 
 Online visual evidence is required before dataset acceptance. [Side-by-side original PNG gallery](PNG_GALLERY.md); [coverage and pending source uploads](VISUAL_REVIEW.md).
 
 Latest phase: [Phase 07](PHASE07.md). Continue remaining PNG publication and scientifically defensible new extraction.
+
+Latest phase: [Phase 08](PHASE08.md). Fixed-length single-avalanche spectrum tests negative feedback; use separate experimental and analytical series, no fit until acceptance.

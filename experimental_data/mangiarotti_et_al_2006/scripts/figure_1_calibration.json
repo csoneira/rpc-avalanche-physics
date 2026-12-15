@@ -1,0 +1,112 @@
+{
+  "paper_id": "mangiarotti_et_al_2006",
+  "figure": "1",
+  "pdf_page_1based": 4,
+  "printed_page": 121,
+  "citation": "A. Mangiarotti et al., Nuclear Physics B (Proc. Suppl.) 158 (2006) 118–122",
+  "doi": "10.1016/j.nuclphysbps.2006.07.024",
+  "source_sha256": "4b58c30eab52803ee17d1f1ac947a761d6872d912b62ea98b67f71ac71e549a2",
+  "source_filename": "1-s2.0-S0920563206004361-main.pdf",
+  "crop_pdf_points": [
+    43,
+    90,
+    253,
+    228
+  ],
+  "axis_x": [
+    107.90098571777344,
+    213.99310302734375,
+    0.5,
+    2
+  ],
+  "axis_y": [
+    195.770751953125,
+    108.34478759765625,
+    1,
+    13
+  ],
+  "x_display_scale": 10000000,
+  "y_display_scale": 1e-8,
+  "x_quantity": "multiplication_electrons",
+  "y_quantity": "probability_density_per_electron",
+  "coordinate_bound_pt": 0.5,
+  "experiment": {
+    "dataset_id": "mangiarotti_et_al_2006-01",
+    "evidence_kind": "experimental",
+    "paths": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "point_count": 32
+  },
+  "models": {
+    "dataset_id": "mangiarotti_et_al_2006-02",
+    "evidence_kind": "analytical",
+    "paths": {
+      "exponential_average_space_charge": [
+        15
+      ],
+      "aielli_fully_stochastic": [
+        16,
+        17,
+        18
+      ],
+      "fonte_fully_stochastic": [
+        19
+      ],
+      "raether_fully_stochastic": [
+        20,
+        21,
+        22
+      ]
+    },
+    "point_count": 128,
+    "sampling": "linear interpolation of vector path; cubic segments subdivided into 1000 steps; sample only at experimental marker x positions"
+  },
+  "physical_context": {
+    "gap_mm": 0.3,
+    "nominal_bias_kV": 2.6,
+    "nominal_field_kV_cm": 86.6666666667,
+    "gas": "standard timing RPC mixture as stated; composition not explicitly enumerated",
+    "initial_photoelectrons": 1,
+    "pressure": null,
+    "temperature": null,
+    "streamer_selection": null,
+    "charge_definition": "total produced charge calibrated to electron multiplication",
+    "normalization": "published normalized density"
+  },
+  "displayed_trapezoid_integral": 1.0006123911322764,
+  "method": "PyMuPDF marker bounding boxes and vector line/cubic sampling",
+  "status": "extracted_pending_independent_review",
+  "notes": "Figure 1, PDF page 4 (printed page 121). UV-induced single cathode photoelectron avalanches of fixed 0.3 mm length, standard timing-RPC mixture (composition not explicitly enumerated in this article), bias 2.6 kV, nominal V/d 86.67 kV/cm. Total produced charge calibrated to multiplication, not prompt induced charge. Normalized density plotted in units 1e-8 per electron; no original bin edges, event count, uncertainty bars, pressure, temperature or streamer selection specified. Preserve plotted density without renormalization. Green filled circles are experimental; continuous blue Fonte, magenta Raether, red Aielli, green dashed exponential average-space-charge model are analytical predictions. Model curves sampled at experimental x using original vector paths; not independent observations. Several green points overlap legend text but their distinct vector objects identify them. Coordinate bounds +/-0.5 PDF point are graphical sensitivity only. No fit performed. Authors report m_sat=6–7e6 from a separate voltage-dependence fit, not a fit to these spectra; do not infer a statistical model ranking from the curves without experimental errors. User authorized redistribution; source is publisher PDF, copyright Elsevier 2006."
+}
