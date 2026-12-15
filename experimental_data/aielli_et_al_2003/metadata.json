@@ -5,10 +5,10 @@
   "doi_url_candidate": "https://doi.org/10.1016/S0168-9002(03)01268-3",
   "access_url_candidate": "https://www.academia.edu/98886662/Saturated_logistic_avalanche_model",
   "proposed_source_class": "mixed",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "462c5ecd8e4ff46048ed277a1fde14465233b9fc49ad587bf74206c07db16cec",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "aielli_et_al_2003-01",
@@ -46,5 +46,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "Saturated logistic avalanche model",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900203012683-main.pdf",
+    "planned_repo_path": "experimental_data/aielli_et_al_2003/original_paper.pdf",
+    "bytes": 284779,
+    "pages": 8,
+    "git_blob_sha1": "ad7bbd58df3a77596f629f5e558d85cec493f763",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }

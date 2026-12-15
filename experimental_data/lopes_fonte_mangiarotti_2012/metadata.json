@@ -5,10 +5,10 @@
   "doi_url_candidate": "https://doi.org/10.1016/j.nima.2010.08.073",
   "access_url_candidate": null,
   "proposed_source_class": "experimental",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "b094435d1dabbab7ff960c8ac613ea1a8415dcac6df3d47320d00c9c088c884f",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "lopes_fonte_mangiarotti_2012-01",
@@ -19,5 +19,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "Systematic study of gas mixtures for timing RPCs",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900210018474-main.pdf",
+    "planned_repo_path": "experimental_data/lopes_fonte_mangiarotti_2012/original_paper.pdf",
+    "bytes": 556876,
+    "pages": 4,
+    "git_blob_sha1": "2d521f188ae9a9e7c034d814db92abf49936cdcf",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }

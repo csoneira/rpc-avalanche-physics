@@ -5,10 +5,10 @@
   "doi_url_candidate": "https://doi.org/10.1016/j.nima.2023.168088",
   "access_url_candidate": null,
   "proposed_source_class": "experimental",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "acaf5cfa0d680eefa2645cb1f5e01299be59c1ffde5fef3c19753ac11e2388ac",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "rigoletti_et_al_2023-01",
@@ -28,5 +28,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "Performance studies of RPC detectors operated with C2H2F4 and CO2 gas mixtures",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900223000785-main.pdf",
+    "planned_repo_path": "experimental_data/rigoletti_et_al_2023/original_paper.pdf",
+    "bytes": 550034,
+    "pages": 7,
+    "git_blob_sha1": "8bcd172b2526bf8df9d73cc04df62d9c32c0b863",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }

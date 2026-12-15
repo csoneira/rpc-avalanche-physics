@@ -5,10 +5,10 @@
   "doi_url_candidate": "https://doi.org/10.1016/j.nima.2024.169441",
   "access_url_candidate": "https://www.lxcat.net/ETHZ",
   "proposed_source_class": "transport",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "0bd358bf289a2f6524655971eed3004710477e566289097085e494639306ff5c",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "stocco_et_al_2024-01",
@@ -19,5 +19,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "Pulsed Townsend electron and ion swarm parameter measurements of the trigger RPC standard mixture",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S016890022400367X-main.pdf",
+    "planned_repo_path": "experimental_data/stocco_et_al_2024/original_paper.pdf",
+    "bytes": 1169962,
+    "pages": 5,
+    "git_blob_sha1": "f75b7ca340ba7dd3378613b63aeb000df494e4aa",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }

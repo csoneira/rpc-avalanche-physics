@@ -5,10 +5,10 @@
   "doi_url_candidate": null,
   "access_url_candidate": "https://www.sciencedirect.com/science/article/pii/S0168900203026421",
   "proposed_source_class": "numerical",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "64beec75fa8b1faa16903187a430401c7d7ff459d2c18593c768ea2545fe98e7",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "lippmann_riegler_2004-01",
@@ -19,5 +19,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "Space charge effects in Resistive Plate Chambers",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900203026421-main(1).pdf",
+    "planned_repo_path": "experimental_data/lippmann_riegler_2004/original_paper.pdf",
+    "bytes": 1326254,
+    "pages": 23,
+    "git_blob_sha1": "17bb03c24f4cb580eb719cf2d00549d36be3b7b1",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }

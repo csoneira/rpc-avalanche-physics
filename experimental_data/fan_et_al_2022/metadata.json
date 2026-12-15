@@ -5,10 +5,10 @@
   "doi_url_candidate": "https://doi.org/10.1016/j.nima.2021.166124",
   "access_url_candidate": null,
   "proposed_source_class": "transport",
-  "source_status": "awaiting_verification",
-  "source_sha256": null,
-  "source_version": null,
-  "redistribution_status": "unreviewed",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "f01e34b3021b96675db09917cabb03198f165f00d2a6179819fa93f681da77e6",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
   "targets": [
     {
       "dataset_id": "fan_et_al_2022-01",
@@ -19,5 +19,16 @@
       "status": "candidate_unverified",
       "evidence_kind": null
     }
-  ]
+  ],
+  "source_title_verified": "Precise measurement of gas parameters in a realistic RPC configuration: The currently used R134a gas and a potential alternative eco-gas",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900221010202-main.pdf",
+    "planned_repo_path": "experimental_data/fan_et_al_2022/original_paper.pdf",
+    "bytes": 1531364,
+    "pages": 7,
+    "git_blob_sha1": "6d2082e6b0c739d45e1d90b891d61fcc39f860ee",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
 }
