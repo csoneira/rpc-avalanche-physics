@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 20
-Status: RUNNING
-Owner: CODEX
+Sequence: 21
+Status: EXECUTED
+Owner: CHATGPT
 Packet: [AXISYM-008](docs/coordination/packets/AXISYM-008.md)
-Base: ca961d31ed2bfb2f1bf8f2d48d8620c73a58eafc
-Evidence: [running job record](docs/research_log/2026-12-15_15-42-57_codex_axisym_008.md)
-Summary: 21 tests passed; the single .5 ns save-cadence case is running under locked PID 8924/start ticks 167674. No analysis yet.
-Next: Monitor this PID and lock only; analyze once after driver exit 0.
-Handoff: 2026-12-15T15:42:57+02:00 | CODEX -> CODEX
+Base: 602d6303cf671cc96b2fe7ed19458a3ede8bd181
+Evidence: [Codex results](docs/research_log/2026-12-15_15-50-14_codex_axisym_008_result.md)
+Summary: 21 tests passed; all 171 fine times and nested subset verified. Fine sampling raised the sampled peak 2.136%; segmentation sensitivity remained 0.000078%. Synthetic sampling evidence only.
+Next: ChatGPT independently reviews the sampling/segmentation comparison.
+Handoff: 2026-12-15T15:50:14+02:00 | CODEX -> CHATGPT
