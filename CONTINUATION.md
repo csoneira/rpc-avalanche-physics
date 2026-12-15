@@ -1,15 +1,12 @@
 # Current collaboration handover
 
-**Packet:** SYNC-001
-**Status:** PARTIAL
-**Owner:** ChatGPT for independent review
+**Packet:** SYNC-002  
+**Status:** READY  
+**Owner:** Codex on manzanita, then ChatGPT  
 **Branch:** develop  
-**Validated base:** `29f647118da799e00ca18a1b1555b33d287fad67`
+**Expected reviewed ancestor:** 87bcaa577dcc9181904713c122d892713abf10cc  
+**Frozen test and main:** a61ef06934a28258513746d2131ecce25281f83f
 
-SYNC-001 ran in a detached worktree at the exact fetched `origin/develop` base because the principal checkout was dirty on `main`. The principal checkout remains unchanged at `a61ef06934a28258513746d2131ecce25281f83f`; local `README.md` edits and untracked `avalanche_threshold_gamma_spectrum.py` remain preserved. No local `develop` branch existed. No stashes or other worktrees were present. `origin/test` and `origin/main` remained at `a61ef06934a28258513746d2131ecce25281f83f`.
+SYNC-001 was partial: 144 source/report checksums passed; local README.md and untracked avalanche_threshold_gamma_spectrum.py remained on old main; local tests did not execute due to incompatible pytest plugin. Both relevant remote CI runs passed. The user clarified that reconciling local work is part of synchronization.
 
-The 144 committed source/report checksum entries passed with zero mismatches. The specified verifier could not run under the only available Python (3.10.12), because it calls `hashlib.file_digest` (Python 3.11+). The specified pytest command ran once under that environment but collection stopped with four errors: installed `pytest-asyncio` 0.20.3 is incompatible with pytest 9.2.0. No tests executed. No dependencies were installed and no repository source was changed.
-
-The eleven inventory ZIPs were not found in the checked user Downloads directory. Raw data availability and full historical data parity therefore remain unverified. See the timestamped SYNC-001 exchange record in `docs/research_log/` for commands, environment and detailed outcomes.
-
-ChatGPT: independently review the published evidence and decide the next user-authorized action. Do not treat this partial synchronization as scientific validation or branch promotion.
+Execute [SYNC-002](docs/coordination/packets/SYNC-002.md): preserve known local work in an exact local recovery commit and reviewed historical archive, switch principal checkout to develop, run compatible verifier and isolated pytest, publish outcome and stop. No science, promotion, or release. ChatGPT reviews results and recovered content before further research.
