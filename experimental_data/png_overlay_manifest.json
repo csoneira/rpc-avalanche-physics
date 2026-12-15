@@ -30,6 +30,46 @@
       "h": 378,
       "circles": 7,
       "bytes": 45830
+    },
+    {
+      "source": "experimental_data/ammosov_et_al_2002/figures/figure_3a_source_preview.png",
+      "source_sha": "a984c8dbe862710fa7f90c5f00825c5a21c8f704",
+      "overlay": "experimental_data/ammosov_et_al_2002/validation/figure_3a_overlay.png",
+      "overlay_sha": "89d08bcbfc011f0ebe8404b949b53390d5265835",
+      "w": 480,
+      "h": 288,
+      "circles": 12,
+      "bytes": 34940
+    },
+    {
+      "source": "experimental_data/ammosov_et_al_2002/figures/figure_3b_source_preview.png",
+      "source_sha": "5f5ff0a47a68904b52c28ed76dbdeff097e12b70",
+      "overlay": "experimental_data/ammosov_et_al_2002/validation/figure_3b_overlay.png",
+      "overlay_sha": "e582371bf7d7470dcbdce5bb0e484d7a77e8c1c8",
+      "w": 480,
+      "h": 294,
+      "circles": 4,
+      "bytes": 35666
+    },
+    {
+      "source": "experimental_data/fonte_peskov_2002/figures/figure_5_source_preview.png",
+      "source_sha": "9b5ca32a6be899a834720984b9a9d7915293a1a1",
+      "overlay": "experimental_data/fonte_peskov_2002/validation/figure_5_overlay.png",
+      "overlay_sha": "e7ba71eac27ae587bd9d7ebbb25b9f2ce1b8c2cc",
+      "w": 480,
+      "h": 322,
+      "circles": 44,
+      "bytes": 39054
+    },
+    {
+      "source": "experimental_data/lippmann_riegler_2003/figures/figure_6a_source_preview.png",
+      "source_sha": "1c37ca548823200fa24455b5013afb5abc0423bf",
+      "overlay": "experimental_data/lippmann_riegler_2003/validation/figure_6a_overlay.png",
+      "overlay_sha": "fb230e67190da45cd86b84d067bd0f802fa991c6",
+      "w": 480,
+      "h": 380,
+      "circles": 34,
+      "bytes": 46072
     }
   ]
 }
