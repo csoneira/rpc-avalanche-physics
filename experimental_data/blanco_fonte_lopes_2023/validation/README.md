@@ -1,3 +1,3 @@
 # validation
 
-Store review notes and overlay manifests; original-based overlay images remain external unless redistribution is authorized.
+Store reconstructed plots, original-based overlays, review notes and overlay manifests here.

@@ -4,7 +4,7 @@ Independent research workstream for comparing reduced-order avalanche space-char
 
 ## Coordination and isolation
 
-Work only on `research/literature-benchmarks` for this collection. Branched from develop 5bf8bb84b32b5ac28978b1e8c2d5b837f145acac. This is an explicitly requested isolated staging workstream, NOT a second coordination authority. The inherited root CONTINUATION.md is a historical snapshot on this branch: never execute or update it here. The live handover remains on origin/develop; Codex owns AXISYM-004 at the recorded base. Do not change solver, tests, CI, existing reports, existing refs or active execution packets. No PR/promotion until the user and authoritative owner coordinate integration. Keep substantive branch-local notes here; defer authoritative research_log publication until the active owner releases develop.
+Work only on `research/literature-benchmarks` for this collection. Branched from develop 5bf8bb84b32b5ac28978b1e8c2d5b837f145acac. This is an explicitly requested isolated staging workstream, NOT a second coordination authority. The inherited root CONTINUATION.md is a historical snapshot on this branch: never execute or update it here. The live handover remains on origin/develop; Codex owns AXISYM-004 at the recorded base. Do not change solver, tests, CI, existing reports, existing refs or active execution packets. No PR/promotion until the user and authoritative owner coordinate integration. ChatGPT conducts this workstream entirely online: source recovery, PDF/figure extraction, digitization, analysis, verification and GitHub commits. No Codex execution packets, local checkout tasks or agent handoffs for this branch. Keep substantive branch-local notes here; defer authoritative research_log publication until the active owner releases develop.
 
 ## Priority hierarchy
 
@@ -20,13 +20,14 @@ Work only on `research/literature-benchmarks` for this collection. Branched from
 experimental_data/<paper_id>/
   README.md
   metadata.json
+  original_paper.pdf
   figures/
   digitized/
   validation/
   scripts/
 ```
 
-External evidence root (choose an absolute directory outside the checkout): `$RPC_LITERATURE_EVIDENCE/<paper_id>/original_paper.pdf`, plus `figures/`, `digitized/` (raw), `validation/` and source/calibration manifests. The repository is public; do not commit publisher PDFs, restricted original images, raw artifacts, private correspondence or unpublished data without explicit permission. Check terms before publishing derivatives; small reviewed numerical summaries and scripts may be committed when authorized. Preserve source SHA-256, page and panel, extraction versions and raw/converted units. Never reconstruct missing source material.
+The user explicitly authorizes redistribution and in-repository storage of the literature PDFs and raw data for this workstream. Store complete authorized original PDFs, raw numerical files, figure extracts, calibration inputs, derived CSVs and validation overlays under each publication directory; preserve source SHA-256, page and panel, extraction versions and raw/converted units. Record user authorization as provenance, not as an assertion of a particular publisher license. Never reconstruct missing source material. For files exceeding GitHub or connector limits, record the blocker and exact artifact identity; do not silently substitute or claim upload.
 
 ## Workflow
 
@@ -34,7 +35,7 @@ External evidence root (choose an absolute directory outside the checkout): `$RP
 2. Check existing archives before redigitizing. Keep old evidence immutable and distinguish historical data from newly reviewed values.
 3. Prefer original numerical data; otherwise extract vector paths or high-resolution raster panel. Calibrate axes (linear/log), retain calibration references and pixel or vector coordinates. Separate markers, fit curves, simulations and experimental observations; preserve each series.
 4. Save raw extraction, script/configuration, reconstructed overlay, residual calibration and digitization uncertainty. Preserve experimental uncertainty separately. For spectra retain bin edges and normalization; avoid treating densely overlapping scatter as exact event data. Keep unknown fields null, not zero.
-5. Verify independently against source and document reviewer, date, limits and exclusions. Mark accepted only after source, units, calibration and overlay checks; if source rights block publication, track hashes and external location without copying restricted content.
+5. Verify independently against source and document reviewer, date, limits and exclusions. Mark accepted only after source, units, calibration and overlay checks; record any actual publication blocker and source hashes; do not claim a missing artifact has been committed.
 6. Only accepted series may enter fits. Identify calibration vs holdout splits before fitting; do not treat simulated predictions as experimental data. Avoid duplicate data across publications. Fit common physical inputs and compare observables with matching weighting field, charge definition, rate, threshold and geometry.
 
 See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).

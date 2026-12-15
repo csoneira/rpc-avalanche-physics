@@ -1,3 +1,3 @@
 # digitized
 
-Store reviewed small CSV derivatives only after rights/provenance checks; no empty or invented data files. Raw extraction remains external.
+Store raw extraction, original numerical data and reviewed CSV derivatives here, with manifests and provenance. No empty or invented data files.
