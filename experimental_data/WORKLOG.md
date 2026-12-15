@@ -67,3 +67,5 @@ Published Fan Fig. 8(a,b) grouped native PNG comparison for 14 previously extrac
 ## Phase 09
 
 90 thesis numerical markers extracted from exact vector objects, 45 each from Figs. 6.15 and 6.16, three gap widths. Both source and overlay PNG pairs published. Fonte Fig. 3 raster reviewed, complete extraction deferred due overlapping traces. No fitting or acceptance.
+
+Published Stocco Fig. 3 reduced-resolution hue-class source and overlay PNG for 13 existing Zurich markers. No numerical changes. Final review requires original full-resolution figure.

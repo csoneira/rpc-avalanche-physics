@@ -169,3 +169,11 @@ Every source is an actual published crop; overlays mark the recorded extraction 
 | [![Original](lippmann_2003_thesis/figures/figure_6_16_source_preview.png)](lippmann_2003_thesis/figures/figure_6_16_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_16_overlay.png)](lippmann_2003_thesis/validation/figure_6_16_overlay.png) |
 
 45 numerical markers; compact 320 × 304 monochrome preview. [Review](lippmann_2003_thesis/validation/figure_6_16_review.md).
+
+## Stocco et al. (2024): Figure 3
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](stocco_et_al_2024/figures/figure_3_source_preview.png)](stocco_et_al_2024/figures/figure_3_source_preview.png) | [![Overlay](stocco_et_al_2024/validation/figure_3_overlay.png)](stocco_et_al_2024/validation/figure_3_overlay.png) |
+
+13 previously recorded Zurich bulk drift velocity centers. Compact thresholded hue-class preview, 320 × 235 px. Pale shading omitted, source colors approximated; original full-resolution render preferred for independent review.

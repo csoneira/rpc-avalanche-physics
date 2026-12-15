@@ -282,6 +282,23 @@
         378
       ],
       "source_note": "Compact thresholded monochrome render of verified thesis PDF. Red circles mark exact vector marker bounding-box centers; three shape-coded gap series."
+    },
+    {
+      "source": "experimental_data/stocco_et_al_2024/figures/figure_3_source_preview.png",
+      "source_sha": "7174ee33541ef0993c4d419df1b0954903019a09",
+      "overlay": "experimental_data/stocco_et_al_2024/validation/figure_3_overlay.png",
+      "overlay_sha": "27f7ff6fd8d8327273b3ec349e17b8a63e9a7bcb",
+      "w": 320,
+      "h": 235,
+      "circles": 13,
+      "bytes": 37963,
+      "source_crop_pdf_points": [
+        36,
+        300,
+        288,
+        485
+      ],
+      "source_note": "Reduced-resolution thresholded palette render of original PDF crop; retains blue Zurich, green Fan, cyan Chiodini hue classes, omits pale background shading. Orange circles identify Zurich experimental marker centers. Full resolution required for final review."
     }
   ]
 }
