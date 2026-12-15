@@ -5,3 +5,5 @@ Branch: `research/literature-benchmarks`. Owner: ChatGPT, online only. Read the 
 When a publication is provided, recover exact source identity, retain the original PDF locally and store raw numerical data and calibration in its repository publication directory, inspect panels, extract and validate numerical data, update metadata/catalogue and append the worklog. Report actual upload/extraction limits. User authorization covers redistribution of PDFs and raw data; record source-specific attribution and license where known. No invented datasets or unverified figure assignments treated as facts.
 
 Current execution record: [Phase 01](PHASE01.md). Read [digitized panel manifest](phase01_manifest.json) and [additional extracted figure queue](phase01_additional_figures.json). Continue with independent review and additional extraction; no fitting until acceptance.
+
+Latest phase: [Phase 02](PHASE02.md). Use both manifests and SVG reconstructions for browsing; verify against exact PDFs and source overlays before accepting data.

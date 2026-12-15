@@ -1,0 +1,34 @@
+{
+  "paper_id": "lippmann_riegler_2003",
+  "source_filename": "TNS-00029-2002(1).pdf",
+  "source_sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+  "pdf_page_1based": 4,
+  "figure": "5a",
+  "dataset_id": "lippmann_riegler_2003-01",
+  "axis_calibration": [
+    94.541,
+    267.565,
+    0,
+    600,
+    217.116,
+    68.263,
+    0,
+    8
+  ],
+  "y_log10": true,
+  "crop_pdf_points": [
+    45,
+    48,
+    290,
+    245
+  ],
+  "x_quantity": "time_au",
+  "y_quantity": "electron_population",
+  "evidence_kind": "numerical",
+  "notes": "Selected polyline vertices (every 20th and peak/end), not independent observations. Original time units retained; caption estimates 100 steps ~0.5 ns. Voltage mapping from legend line styles provisional. Endpoint below N=1 is a plotted termination, not a physical fractional electron observation.",
+  "point_count": 112,
+  "x_bound_pt": 0.5,
+  "y_bound_pt": 0.5,
+  "status": "extracted_pending_independent_review",
+  "method": "PDF vector marker centres or explicitly selected curve vertices; see raw path indices and reproduction script"
+}

@@ -16,8 +16,12 @@
       "observable": "electron_population_vs_time",
       "priority": "P1",
       "initial_order": 3,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "5a"
+      ]
     },
     {
       "dataset_id": "lippmann_riegler_2003-02",
