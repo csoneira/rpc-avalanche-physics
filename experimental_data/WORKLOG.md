@@ -51,3 +51,5 @@ Verified all 13 published source/overlay PNG pairs by remote tree hashes and the
 Added Blanco Fig. 2c color-preserving compact source and overlay PNG. All 357 calibrated intervals overlaid; 400 existing bins unchanged.
 
 Added Stocco Fig. 5 compact source/overlay PNG, with 13 SST marker positions unchanged.
+
+Added Fonte/Peskov Figure 3 original source and PNG overlay of all 1634 intervals. No voltage assignment or binning inference added.

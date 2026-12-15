@@ -179,6 +179,24 @@
         470
       ],
       "source_note": "Reduced-resolution monochrome preview; original blue SST marker positions identified by vector paths, not by monochrome color."
+    },
+    {
+      "source": "experimental_data/fonte_peskov_2002/figures/figure_3_source_preview.png",
+      "source_sha": "920eeb2466e09279081c851c0f0a9046e2995d8b",
+      "overlay": "experimental_data/fonte_peskov_2002/validation/figure_3_overlay.png",
+      "overlay_sha": "50aeecd2403998c39972b9d199e936ce80f5ccac",
+      "w": 520,
+      "h": 418,
+      "circles": 0,
+      "segments": 1634,
+      "bytes": 54850,
+      "source_crop_pdf_points": [
+        80,
+        80,
+        540,
+        450
+      ],
+      "source_note": "Compact thresholded monochrome original six-panel PDF crop; red lines mark all source-vector horizontal intervals, not separate histogram bins."
     }
   ]
 }
