@@ -10,3 +10,6 @@ Source previews are downsampled and thresholded monochrome crops of the actual s
 | fonte_peskov_2002 | 5 | [PNG](fonte_peskov_2002/figures/figure_5_source_preview.png) | [SVG](fonte_peskov_2002/validation/figure_5_overlay.svg) |
 | lippmann_vincke_riegler_2009 | 8b | [PNG](lippmann_vincke_riegler_2009/figures/figure_8b_source_preview.png) | [SVG](lippmann_vincke_riegler_2009/validation/figure_8b_overlay.svg) |
 | lippmann_riegler_2003 | 6a | [PNG](lippmann_riegler_2003/figures/figure_6a_source_preview.png) | [SVG](lippmann_riegler_2003/validation/figure_6a_overlay.svg) |
+| aielli_et_al_2003 | 1 | [PNG](aielli_et_al_2003/figures/figure_1_source_preview.png) | [SVG](aielli_et_al_2003/validation/figure_1_overlay.svg) |
+| aielli_et_al_2003 | 2 | [PNG](aielli_et_al_2003/figures/figure_2_source_preview.png) | [SVG](aielli_et_al_2003/validation/figure_2_overlay.svg) |
+| aielli_et_al_2003 | 7 | [PNG](aielli_et_al_2003/figures/figure_7_source_preview.png) | [SVG](aielli_et_al_2003/validation/figure_7_overlay.svg) |
