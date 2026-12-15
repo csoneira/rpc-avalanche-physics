@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 16
-Status: READY
+Sequence: 17
+Status: RUNNING
 Owner: CODEX
 Packet: [AXISYM-007](docs/coordination/packets/AXISYM-007.md)
-Base: 30927d85fecf37db648657f8c0c97b2ddf8e74d1
-Evidence: [review](docs/research_log/2026-12-15_15-11-45_axisym_006_review.md)
-Summary: AXISYM-006 accepted as sensitivity evidence; integrated charges stable, collection transient still sensitive.
-Next: Execute one fixed-mesh CFL refinement and compare verified baseline.
-Handoff: 2026-12-15T15:11:45+02:00 | CHATGPT -> CODEX
+Base: 2a1fa4a15388801b38bdf15e5d42fba53b4030b5
+Evidence: [running job record](docs/research_log/2026-12-15_15-24-00_codex_axisym_007.md)
+Summary: 20 tests passed; the single CFL 0.2 trajectory is running under locked PID 6632/start ticks 53073. No analysis yet.
+Next: Monitor this PID and lock only; analyze once after driver exit 0.
+Handoff: 2026-12-15T15:24:00+02:00 | CODEX -> CODEX
