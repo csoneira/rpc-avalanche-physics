@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "data_kind": "synthetic_test",
+  "diffusion": "isotropic D_T=D_L",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "transport_sha256": {
+    "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+    "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153"
+  },
+  "source_sha256": {
+    "axisymmetric.py": "f28b8080c4e0299def87d66974ecefef63920babe8de2c56c107653070d596d8",
+    "run_axisymmetric_smoke.py": "add630412a5d5dab28a6d45ec6da4c64dc4f656ac2a0084e1e9c30f279da4a64",
+    "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+  },
+  "Eapp_V_m": 750000.0,
+  "gap_m": 0.0025,
+  "outer_radius_m": 0.001,
+  "seed_N": 100.0,
+  "seed_z_m": 0.0002,
+  "seed_sigma_r_m": 5e-05,
+  "seed_sigma_z_m": 5e-05,
+  "cfl": 0.4,
+  "space": true,
+  "cases": [
+    {
+      "file": "case_00.npz",
+      "sha256": "1fd78def95bae16d1a70b8ed041188a7b4bbdf38d019f4aa7993dee217ce4f33",
+      "nr": 50,
+      "nz": 375,
+      "duration_s": 2e-09,
+      "save_interval_s": 2e-09,
+      "actual_s": 2e-09,
+      "steps": 112,
+      "status": "completed",
+      "setup_s": 0.000794443999438954,
+      "integration_s": 0.9689577520002786,
+      "ms_per_step": 8.651408500002487,
+      "N": 146.2331661936774,
+      "R_rms_m": 7.223927890181424e-05,
+      "z_centroid_m": 0.00029999938205397755,
+      "losses_e": [
+        1.2782100216253525e-08,
+        0.0,
+        5.929916406772815e-79
+      ],
+      "charge_residual_e": -2.893256855176587e-14,
+      "relative_charge_residual": 1.833591320801758e-16
+    },
+    {
+      "file": "case_01.npz",
+      "sha256": "903b14a8d8ea82fe17dcd05044d202f5674f97debd02bbcf08086a43b30944b6",
+      "nr": 100,
+      "nz": 375,
+      "duration_s": 2e-09,
+      "save_interval_s": 2e-09,
+      "actual_s": 2e-09,
+      "steps": 124,
+      "status": "completed",
+      "setup_s": 0.0008887050007615471,
+      "integration_s": 2.0325759929992273,
+      "ms_per_step": 16.391741879026025,
+      "N": 146.23318181085116,
+      "R_rms_m": 7.170111987649873e-05,
+      "z_centroid_m": 0.00029999950614991144,
+      "losses_e": [
+        1.278239188350765e-08,
+        0.0,
+        3.388688467691196e-133
+      ],
+      "charge_residual_e": -1.7909023700810373e-14,
+      "relative_charge_residual": 1.1349779057027078e-16
+    },
+    {
+      "file": "case_02.npz",
+      "sha256": "12f7d821e4816b5b31af590c8c5f699385e5b06fb05bb30e910721ba944180d5",
+      "nr": 200,
+      "nz": 750,
+      "duration_s": 2e-09,
+      "save_interval_s": 2e-09,
+      "actual_s": 2e-09,
+      "steps": 345,
+      "status": "completed",
+      "setup_s": 0.0016204849998757709,
+      "integration_s": 23.97236637199967,
+      "ms_per_step": 69.48511991883962,
+      "N": 146.23320180347028,
+      "R_rms_m": 7.173374829819709e-05,
+      "z_centroid_m": 0.0002999999174557283,
+      "losses_e": [
+        5.776451891540139e-12,
+        0.0,
+        6.814877421110956e-212
+      ],
+      "charge_residual_e": 1.1048135245188624e-14,
+      "relative_charge_residual": 7.001714189630737e-17
+    }
+  ]
+}

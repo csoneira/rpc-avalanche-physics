@@ -72,3 +72,7 @@ See [scientific and numerical notes](docs/MODEL_AND_EVIDENCE.md) and [field-depe
 ## Modernized transport (experimental)
 
 See [the literature-grounded modernization and verification record](docs/MODERN_TRANSPORT.md). The separate `modern_sim.py` backend uses tabulated flux/temporal transport, attachment and negative ions, longitudinal diffusion and finite neutral seeds. `run_modern.py` and `analyze_modern.py` remain independent. Only synthetic regression inputs have been exercised; realistic gas datasets and full proposal integration are pending. Historical Fonte reconstruction is unchanged.
+
+## Axisymmetric 2D backend (experimental)
+
+See [initial axisymmetric model, tests and runtime](docs/AXISYMMETRIC_INITIAL.md). A separate structured cylindrical finite-volume and separable Poisson solver evolves radial density self-consistently. The first six numerical tests and three short synthetic smoke benchmarks passed online; local verification pending. Existing 1.5D reconstruction and archives are unchanged. No claim of realistic gas transport, anisotropic diffusion, converged strong-space-charge dynamics or induced charge validation.
