@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 19
-Status: READY
+Sequence: 20
+Status: RUNNING
 Owner: CODEX
 Packet: [AXISYM-008](docs/coordination/packets/AXISYM-008.md)
-Base: 437925426889c44fce6356c6bf66c5492b00d042
-Evidence: [review](docs/research_log/2026-12-15_15-37-46_axisym_007_review.md)
-Summary: AXISYM-007 accepted for low-gain temporal sensitivity; retain CFL .4.
-Next: Execute one finer save-cadence control; separate sampling and segmentation effects.
-Handoff: 2026-12-15T15:37:46+02:00 | CHATGPT -> CODEX
+Base: ca961d31ed2bfb2f1bf8f2d48d8620c73a58eafc
+Evidence: [running job record](docs/research_log/2026-12-15_15-42-57_codex_axisym_008.md)
+Summary: 21 tests passed; the single .5 ns save-cadence case is running under locked PID 8924/start ticks 167674. No analysis yet.
+Next: Monitor this PID and lock only; analyze once after driver exit 0.
+Handoff: 2026-12-15T15:42:57+02:00 | CODEX -> CODEX
