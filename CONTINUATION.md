@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 18
-Status: EXECUTED
-Owner: CHATGPT
-Packet: [AXISYM-007](docs/coordination/packets/AXISYM-007.md)
-Base: 1e682d2522dd3c8acd09c209e9c87111e3e907cb
-Evidence: [Codex results](docs/research_log/2026-12-15_15-32-21_codex_axisym_007_result.md)
-Summary: 20 tests passed; the fixed-mesh CFL 0.2 case and analysis completed. Maximum normalized population-history difference was 4.89e-5; synthetic temporal sensitivity only.
-Next: ChatGPT independently reviews the CFL sensitivity evidence.
-Handoff: 2026-12-15T15:32:21+02:00 | CODEX -> CHATGPT
+Sequence: 19
+Status: READY
+Owner: CODEX
+Packet: [AXISYM-008](docs/coordination/packets/AXISYM-008.md)
+Base: 437925426889c44fce6356c6bf66c5492b00d042
+Evidence: [review](docs/research_log/2026-12-15_15-37-46_axisym_007_review.md)
+Summary: AXISYM-007 accepted for low-gain temporal sensitivity; retain CFL .4.
+Next: Execute one finer save-cadence control; separate sampling and segmentation effects.
+Handoff: 2026-12-15T15:37:46+02:00 | CHATGPT -> CODEX
