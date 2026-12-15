@@ -144,6 +144,24 @@
         1544
       ],
       "source_note": "420 px thresholded monochrome render of native image xref 87, grouped figure."
+    },
+    {
+      "source": "experimental_data/blanco_fonte_lopes_2023/figures/figure_2c_source_preview.png",
+      "source_sha": "08d6c6dfa54e70fbe6217b1ce8a3e7b65e146de6",
+      "overlay": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_overlay.png",
+      "overlay_sha": "dd04c064078d7beb236978812522b3b05b67632d",
+      "w": 360,
+      "h": 388,
+      "circles": 0,
+      "segments": 357,
+      "bytes": 70361,
+      "source_crop_pdf_points": [
+        390,
+        55,
+        545,
+        222
+      ],
+      "source_note": "Color-preserving reduced-resolution palette rendering of original PDF crop, green segments over calibrated histogram intervals. Not full resolution."
     }
   ]
 }
