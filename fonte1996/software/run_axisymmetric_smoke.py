@@ -1,4 +1,4 @@
-"""Bounded synthetic 2D numerical smoke run; persists data, never fits or plots."""
+"""Bounded synthetic 2D simulation driver; persists data, never fits or plots."""
 import argparse
 import hashlib
 import json
@@ -12,9 +12,10 @@ from modern_transport import TransportTable
 
 ROOT = Path(__file__).resolve().parents[1]
 TABLE = ROOT/'research/archive_sources/paired_electrode_scan/paired_electrodes'
-# Explicit fixed experiments: three performance sizes.
-CASES = ((50, 375, 2e-9, 2e-9), (100, 375, 2e-9, 2e-9),
-         (200, 750, 2e-9, 2e-9))
+# Baseline three-mesh smoke cases; original donor-cell control.
+CASES = ((50, 375, 'upwind', 2e-9, 2e-9),
+         (100, 375, 'upwind', 2e-9, 2e-9),
+         (200, 750, 'upwind', 2e-9, 2e-9))
 
 
 def digest(path):
@@ -25,7 +26,7 @@ def digest(path):
     return h.hexdigest()
 
 
-def main():
+def main(cases=CASES, entrypoint=Path(__file__).name):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--output', type=Path, required=True, help='new external result directory')
     args = p.parse_args()
@@ -39,7 +40,7 @@ def main():
                     python=platform.python_version(), numpy=np.__version__, scipy=scipy.__version__,
                     transport_sha256={f: digest(TABLE/f) for f in ('transport.csv', 'transport.json')},
                     source_sha256={f: digest(ROOT/'software'/f) for f in
-                        ('axisymmetric.py', 'run_axisymmetric_smoke.py', 'modern_transport.py')},
+                        ('axisymmetric.py', 'run_axisymmetric_smoke.py', 'modern_transport.py', entrypoint)},
                     Eapp_V_m=750000., gap_m=.0025, outer_radius_m=.001,
                     seed_N=100., seed_z_m=.0002, seed_sigma_r_m=.00005, seed_sigma_z_m=.00005,
                     cfl=.4, space=True, cases=[])
@@ -48,10 +49,10 @@ def main():
         tmp.write_text(json.dumps(manifest, indent=2, allow_nan=False)+'\n')
         tmp.replace(out/'manifest.json')
     save_manifest()
-    for i, (nr,nz,duration,interval) in enumerate(CASES):
+    for i, (nr,nz,scheme,duration,interval) in enumerate(cases):
         mesh = Mesh(nr,nz,manifest['outer_radius_m'],manifest['gap_m'])
         start = time.perf_counter()
-        sim = Avalanche(mesh, table, manifest['Eapp_V_m'], cfl=manifest['cfl'])
+        sim = Avalanche(mesh, table, manifest['Eapp_V_m'], cfl=manifest['cfl'], advection=scheme)
         setup_s = time.perf_counter()-start
         y = neutral_seed(mesh,manifest['seed_N'],manifest['seed_z_m'],
                          manifest['seed_sigma_r_m'],manifest['seed_sigma_z_m'])
@@ -73,11 +74,12 @@ def main():
         np.savez_compressed(out/file, r_m=mesh.r, z_m=mesh.z, times_s=times,
                             densities=np.asarray(states), losses_e=losses)
         N = mesh.integral(y[0]); total = mesh.integral(y[1])
-        case = dict(file=file,sha256=digest(out/file),nr=nr,nz=nz,duration_s=duration,
+        case = dict(file=file,sha256=digest(out/file),nr=nr,nz=nz,advection=scheme,duration_s=duration,
                     save_interval_s=interval,actual_s=t,steps=steps,status=status,
                     setup_s=setup_s,integration_s=runtime,ms_per_step=1000*runtime/max(steps,1),
                     N=N,R_rms_m=result['R_rms_m'] if N>0 else None,
                     z_centroid_m=result['z_centroid_m'] if N>0 else None,
+                    sigma_z_m=float(np.sqrt(mesh.integral(y[0]*(mesh.z[None,:]-result['z_centroid_m'])**2)/N)) if N>0 else None,
                     losses_e=losses[-1].tolist(),charge_residual_e=residual,
                     relative_charge_residual=abs(residual)/max(total,1))
         manifest['cases'].append(case)

@@ -76,3 +76,5 @@ See [the literature-grounded modernization and verification record](docs/MODERN_
 ## Axisymmetric 2D backend (experimental)
 
 See [initial axisymmetric model, tests and runtime](docs/AXISYMMETRIC_INITIAL.md). A separate structured cylindrical finite-volume and separable Poisson solver evolves radial density self-consistently. The first six numerical tests and three short synthetic smoke benchmarks passed online; local verification pending. Existing 1.5D reconstruction and archives are unchanged. No claim of realistic gas transport, anisotropic diffusion, converged strong-space-charge dynamics or induced charge validation.
+
+[Axisymmetric transport refinement](docs/AXISYMMETRIC_TRANSPORT.md): optional conservative minmod MUSCL significantly reduces numerical spreading in analytical and short synthetic coupled controls. Donor-cell remains the default reference; nine focused tests passed online. See the exact-source manifest and bounded local verification packet before interpreting physical trajectories.

@@ -129,10 +129,12 @@ def neutral_seed(mesh, count, z0, sigma_r, sigma_z):
     return np.array([ne, ne, np.zeros_like(ne)])
 
 
-def _face_flux(n, v, D, h, axis, symmetric_low=False):
-    """Donor-cell advection and two-point diffusion; zero exterior density.
+def _face_flux(n, v, D, h, axis, symmetric_low=False, advection="upwind"):
+    """Donor-cell or minmod MUSCL advection, centred two-point diffusion.
 
-    Return flux and per-cell outgoing coefficient contributions from faces.
+    Zero exterior density; zero slopes in the two end cells. Interior
+    reconstructed donor densities lie in [0, 1.5*n] for nonnegative n.
+    Return flux and conservative upper bounds on outgoing coefficients.
     """
     n, v, D = (np.moveaxis(a, axis, 0) for a in (n, v, D))
     vf = np.concatenate((v[:1], .5*(v[:-1]+v[1:]), v[-1:]), axis=0)
@@ -144,6 +146,19 @@ def _face_flux(n, v, D, h, axis, symmetric_low=False):
         vf[0] = df[0] = 0
     a, b = np.maximum(vf, 0)+df, np.maximum(-vf, 0)+df
     flux = a*left-b*right
+    if advection == "muscl":
+        # Reconstruct advection only, never the diffusive gradient. The
+        # half-slope is bounded by half the donor density, so the existing
+        # positivity CFL can be extended with a factor 1.5 on advection.
+        slope = np.zeros_like(n)
+        dl, dr = n[1:-1]-n[:-2], n[2:]-n[1:-1]
+        slope[1:-1] = np.where((np.sign(dl) == np.sign(dr)),
+                               np.sign(dl)*np.minimum(abs(dl), abs(dr)), 0.)
+        left_delta = np.concatenate((zero, .5*slope), axis=0)
+        right_delta = np.concatenate((-.5*slope, zero), axis=0)
+        flux += np.maximum(vf, 0)*left_delta + np.minimum(vf, 0)*right_delta
+        a += .5*np.maximum(vf, 0)
+        b += .5*np.maximum(-vf, 0)
     return tuple(np.moveaxis(x, 0, axis) for x in (flux, a[1:], b[:-1]))
 
 
@@ -153,9 +168,12 @@ class Avalanche:
     Table uses flux speed, isotropic diffusion and temporal reaction rates.
     No anisotropic diffusion claim. Electron losses tracked on three walls.
     """
-    def __init__(self, mesh, table, Eapp, *, space=True, cfl=.4):
+    def __init__(self, mesh, table, Eapp, *, space=True, cfl=.4, advection="upwind"):
         if not np.isfinite([Eapp, cfl]).all() or Eapp < 0 or not 0 < cfl <= .5:
             raise ValueError('Invalid field or CFL')
+        if advection not in ("upwind", "muscl"):
+            raise ValueError("Unknown advection scheme")
+        self.advection = advection
         table.evaluate(Eapp)
         self.mesh, self.table, self.Eapp = mesh, table, Eapp
         self.space, self.cfl = space, cfl
@@ -173,8 +191,8 @@ class Avalanche:
         mag = np.hypot(Er, Ez)
         speed, D, ion, attach = self.table.evaluate(mag)
         mobility = np.divide(speed, mag, out=np.zeros_like(speed), where=mag>0)
-        fr, ar, br = _face_flux(ne, -mobility*Er, D, m.dr, 0, True)
-        fz, az, bz = _face_flux(ne, -mobility*Ez, D, m.dz, 1)
+        fr, ar, br = _face_flux(ne, -mobility*Er, D, m.dr, 0, True, self.advection)
+        fz, az, bz = _face_flux(ne, -mobility*Ez, D, m.dz, 1, advection=self.advection)
         Ri, Ra = ion*ne, attach*ne
         out = ((ar*m.r_faces[1:, None]+br*m.r_faces[:-1, None]) /
                (m.r[:, None]*m.dr) + (az+bz)/m.dz + attach)
@@ -207,7 +225,9 @@ class Avalanche:
             dt = min(limit, duration_s-t)
             accepted = False
             for _ in range(24):
-                if dt < 1e-18 or t+dt == t:
+                # A round-off-sized final remainder is not a failed
+                # stability retry: permit that exact final step.
+                if (dt < 1e-18 and dt != duration_s-t) or t+dt == t:
                     break
                 stage = y+dt*k
                 if np.isfinite(stage).all() and np.min(stage) >= 0:

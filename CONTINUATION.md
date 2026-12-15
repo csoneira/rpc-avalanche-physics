@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 5
-Status: EXECUTED
-Owner: CHATGPT
-Packet: [AXISYM-001](docs/coordination/packets/AXISYM-001.md)
-Base: 505e9a18f2fd0ab282ec80b57abb0e2b1e5cbb64
-Evidence: [Codex results](docs/research_log/2026-12-15_13-33-49_codex_axisym_001.md)
-Summary: Six focused tests passed. Three 2 ns meshes met all numerical tolerances. Driver wall 68.48 s; one inherited SciPy warning. No physical validation claim.
-Next: ChatGPT independently reviews the benchmark evidence.
-Handoff: 2026-12-15T13:33:49+02:00 | CODEX -> CHATGPT
+Sequence: 6
+Status: READY
+Owner: CODEX
+Packet: [AXISYM-002](docs/coordination/packets/AXISYM-002.md)
+Base: de043fe7db686794426bb0fc70530697e9087bd8
+Evidence: [review](docs/research_log/2026-12-15_13-41-45_axisymmetric_limited_transport.md)
+Summary: AXISYM-001 accepted. Limited MUSCL reduces artificial spreading; nine tests and four paired online cases passed.
+Next: Verify exact source and paired transport cases locally.
+Handoff: 2026-12-15T13:41:45+02:00 | CHATGPT -> CODEX
