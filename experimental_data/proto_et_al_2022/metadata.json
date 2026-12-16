@@ -34,9 +34,10 @@
       "evidence_kind": "experimental",
       "review_status": "partial_raster_extraction_pending_independent_review",
       "extracted_panels": [
-        "10a_partial"
+        "10a_partial",
+        "10b_partial"
       ],
-      "extraction_note": "Phase 48: 18 selected nominal avalanche spans and one visible streamer span, 0% Cl-HFO only; no original binning or integer counts inferred. Native colour JPEG and validated reproduction comparison archived. Other trace regions and panels pending."
+      "extraction_note": "Phase 48: 18 selected nominal avalanche spans and one visible streamer span, 0% Cl-HFO only; no original binning or integer counts inferred. Native colour JPEG and validated reproduction comparison archived. Other trace regions and panels pending. Phase 49: six separated red avalanche spans, crop-based display comparison; full original transfer pending."
     },
     {
       "dataset_id": "proto_et_al_2022-03",

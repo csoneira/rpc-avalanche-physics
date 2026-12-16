@@ -1,0 +1,7 @@
+series,span_index,left_px,right_px,top_px,ratio_left,ratio_right,displayed_entries,edge_status
+avalanche,0,326,346,429.5,10.586666667,11.653333333,101.941747573,visible_step_edges
+avalanche,1,346,366,485.5,11.653333333,12.720000000,63.883495146,visible_step_edges
+avalanche,2,366,386,508.5,12.720000000,13.786666667,48.252427184,visible_step_edges
+avalanche,3,386,406,525.5,13.786666667,14.853333333,36.699029126,visible_step_edges
+avalanche,4,406,426,536.5,14.853333333,15.920000000,29.223300971,visible_step_edges
+avalanche,5,426,445.5,548.5,15.920000000,16.960000000,21.067961165,visible_step_edges

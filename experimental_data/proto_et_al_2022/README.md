@@ -21,3 +21,7 @@ See [workflow](../README.md) and [metadata](metadata.json). Original PDF and ext
 ## Phase 48: Figure 10(a), partial
 
 [CSV](digitized/figure_10a_partial.csv) · [full native source JPEG](figures/figure_10a_source.jpg) · [comparison SVG](figures/figure_10a_comparison.svg) · [metadata](figure_10a_metadata.json). 19 selected spans; nominal red grid not verified binning. Other regions/panels unresolved.
+
+## Phase 49: Figure 10(b), partial
+
+[CSV](digitized/figure_10b_partial.csv) · [comparison SVG](figures/figure_10b_comparison.svg) · [display crop](figures/figure_10b_crop_display.jpg). Six separated avalanche spans. Full native JPEG and full comparison are reproducible from the original PDF; remote crop is a re-encoded display derivative. Panels c-d and remaining traces pending.
