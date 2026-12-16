@@ -1,13 +1,16 @@
 name: Research checks
 on:
   push:
-    branches: [develop, test, main]
+    branches: [test, main]
   pull_request:
     branches: [test, main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   focused-regression:
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:

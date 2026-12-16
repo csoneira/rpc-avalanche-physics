@@ -16,6 +16,10 @@ Implement on develop. Promote through a reviewed develop-to-test PR only after a
 
 Software tests check numerical contracts, configuration, interfaces and persistence. Model tests compare independent analytic limits or prior verified references, with explicit inputs, tolerances, units and provenance. Passing software tests is not experimental validation. Preserve Paulo Fonte's scientific attribution and archived source hashes.
 
+## Local-first verification (2026-12-16)
+
+Routine develop tests are executed locally by Codex using bounded ChatGPT-prepared packets, the actual authorized revision and the existing verified environment. Reuse accepted exact-source evidence, run focused tests for incremental changes and full regressions at coherent milestones. Hosted scientific regression checks run on test/main pushes, non-draft PRs targeting test/main and manual dispatch. The existing draft promotion PR may remain open during development: skipped checks are not acceptance evidence, and marking ready for review triggers validation. No promotion without independently reviewed exact-candidate successful gates. Do not dispatch hosted tests for routine coordination. Preserve evidence verification, compact handover checks, all scientific/resource/provenance checks and dependency policy. This does not authorize actual historical import, high-gain trajectories, host changes or releases. Trigger changes propagate to test/main only through authorized promotion.
+
 ## Project adapter and ownership
 
 Follow the normative [shared protocol v2.0.1](../../DOCUMENTATION/COLLABORATION/README.md) and [project adapter](../../DOCUMENTATION/COLLABORATION/PROJECT.md). The sole live handover is root CONTINUATION.md on fetched origin/develop; AGENTS.md is the bootstrap. Use the principal checkout `~/REPOSITORIES/rpc-avalanche-physics` on manzanita tracking origin/develop. A separate registered worktree at `$HOME/.local/state/rpc-avalanche-physics/sync-worktree` is a safety fallback only. Preserve existing work and report whether the principal checkout is synchronized. Branch promotion and release authorization follow the preceding project policy.
