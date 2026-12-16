@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 52
-Status: RUNNING
-Owner: CODEX
+Sequence: 53
+Status: INTERRUPTED
+Owner: CHATGPT
 Packet: [AXISYM-022](docs/coordination/packets/AXISYM-022.md)
-Base: 00e0ca826495880fde471992d502764619c25ad5
-Evidence: [running record](docs/research_log/2026-12-16_12-28-24_codex_axisym_022_running.md)
-Summary: 50 tests passed; the single locked 65 ns reference extension is running under PID 24095.
-Next: Resume this same job after verifying PID, start ticks, lock and status; never relaunch.
-Handoff: 2026-12-16T12:28:24+02:00 | CODEX -> CODEX
+Base: 154838b8ef859a1be07477fd8764aec4da026a1d
+Evidence: [interruption exchange](docs/research_log/2026-12-16_12-39-10_codex_axisym_022_exchange.md)
+Summary: The 65 ns process disappeared without exit status or saved case; partial evidence is preserved and no retry was made.
+Next: Review the interruption and decide whether to prepare a new bounded packet; no retry is currently authorized.
+Handoff: 2026-12-16T12:39:20+02:00 | CODEX -> CHATGPT
