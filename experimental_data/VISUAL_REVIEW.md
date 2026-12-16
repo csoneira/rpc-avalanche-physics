@@ -2,7 +2,7 @@
 
 [Side-by-side PNG gallery](PNG_GALLERY.md) · [Benchmark catalogue](catalogue.csv) · [PNG provenance](png_overlay_manifest.json).
 
-**Current coverage:** 36 source/overlay PNG pairs (35 distinct source crops) covering 56 of 70 graphical records. 14 graphical records await source/overlay publication.
+**Current coverage:** 36 source/overlay PNG pairs (35 distinct source crops) covering 56 of 77 graphical records. 21 graphical records await source/overlay publication.
 
 Organized by publication and original figure number. PNG previews are reduced-resolution; their palette and extraction limitations are documented in the provenance manifest. Reconstructed plots are not original-source evidence. All datasets remain provisional. Graphical records may share a crop, and rows are not independent observations.
 
@@ -139,6 +139,13 @@ Organized by publication and original figure number. PNG previews are reduced-re
 
 | Figure / observable | Data | Original PNG | Overlay PNG | Reconstruction | Review |
 |---|---|---|---|---|---|
+| 3a | [CSV](lippmann_riegler_2003/digitized/figure_3a_profiles.csv) | Pending | Pending | — | [Notes](lippmann_riegler_2003/validation/phase21_review.md) |
+| 3b | [CSV](lippmann_riegler_2003/digitized/figure_3b_profiles.csv) | Pending | Pending | — | [Notes](lippmann_riegler_2003/validation/phase21_review.md) |
+| 3c | [CSV](lippmann_riegler_2003/digitized/figure_3c_profiles.csv) | Pending | Pending | — | [Notes](lippmann_riegler_2003/validation/phase21_review.md) |
+| 3d | [CSV](lippmann_riegler_2003/digitized/figure_3d_profiles.csv) | Pending | Pending | — | [Notes](lippmann_riegler_2003/validation/phase21_review.md) |
+| 3e | [CSV](lippmann_riegler_2003/digitized/figure_3e_profiles.csv) | Pending | Pending | — | [Notes](lippmann_riegler_2003/validation/phase21_review.md) |
+| 3f | [CSV](lippmann_riegler_2003/digitized/figure_3f_profiles.csv) | Pending | Pending | — | [Notes](lippmann_riegler_2003/validation/phase21_review.md) |
+| 4a | [CSV](lippmann_riegler_2003/digitized/figure_4a_intervals.csv) | Pending | Pending | — | [Notes](lippmann_riegler_2003/validation/phase21_review.md) |
 | 4b | [CSV](lippmann_riegler_2003/digitized/figure_4b_intervals.csv) | Pending | Pending | — | [Notes](lippmann_riegler_2003/validation/phase20_review.md) |
 | 5a | [CSV](lippmann_riegler_2003/digitized/figure_5a.csv) · [Full CSV](lippmann_riegler_2003/digitized/figure_5a_full.csv) | Pending | Pending | [SVG](lippmann_riegler_2003/validation/figure_5a_reconstructed.svg) | [Notes](lippmann_riegler_2003/validation/figure_5a_review.md) |
 | 5b | [CSV](lippmann_riegler_2003/digitized/figure_5b_full.csv) | Pending | Pending | — | [Notes](lippmann_riegler_2003/validation/phase20_review.md) |

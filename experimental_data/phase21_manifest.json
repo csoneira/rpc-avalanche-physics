@@ -1,0 +1,590 @@
+{
+  "source_commit": "e65dd6b0aaf4ad7398bc22906e182657044f7140",
+  "source_path": "lippmann_riegler_2003/original_paper.pdf",
+  "source_git_blob_sha1": "78fe262069e3b5b0ede87537f31e1adab8eae143",
+  "source_pdf_sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+  "source_version": "Author manuscript dated 2002-11-07",
+  "figure3": {
+    "page_1based": 2,
+    "form": 46,
+    "gap_mm": 0.3,
+    "voltage_kV": 3,
+    "pressure_mbar": 1013,
+    "temperature_K": 296.15,
+    "grid_steps": 500,
+    "nominal_step_mm": 0.0006,
+    "nominal_field_kV_mm": 10,
+    "axis_units": {
+      "x": "mm",
+      "charge": "charges/step",
+      "field": "kV/mm"
+    },
+    "species_assignment": "Candidate roles from stroke styles and printed labels: solid electron, short dash positive ion, other grey/dashed negative ion. Exact identity pending visual review. Missing traces not zero, not exhaustive extraction of all species. Negative graphical levels and out-of-gap vertices retained without clipping. Separate subpaths; never connect m to previous subpath.",
+    "specs": [
+      {
+        "panel": "a",
+        "time_ns": 0.34,
+        "x": [
+          123.12354,
+          283.7168,
+          0,
+          0.3
+        ],
+        "charge": [
+          556.30469,
+          689.98975,
+          0,
+          250
+        ],
+        "field": [
+          556.30469,
+          697.53613,
+          0,
+          10
+        ],
+        "traces": [
+          [
+            "field",
+            297,
+            25,
+            1
+          ],
+          [
+            "positive_ion_candidate",
+            5381,
+            234,
+            5
+          ],
+          [
+            "electron_candidate",
+            20503,
+            50,
+            1
+          ],
+          [
+            "negative_ion_candidate",
+            32443,
+            71,
+            49
+          ]
+        ]
+      },
+      {
+        "panel": "b",
+        "time_ns": 0.61,
+        "x": [
+          320.23145,
+          481.51563,
+          0,
+          0.3
+        ],
+        "charge": [
+          556.95947,
+          693.83398,
+          0,
+          30000
+        ],
+        "field": [
+          556.95947,
+          709.18262,
+          0,
+          12
+        ],
+        "traces": [
+          [
+            "field",
+            71173,
+            398,
+            1
+          ],
+          [
+            "positive_ion_candidate",
+            56949,
+            317,
+            1
+          ],
+          [
+            "electron_candidate",
+            64120,
+            179,
+            1
+          ]
+        ]
+      },
+      {
+        "panel": "c",
+        "time_ns": 0.91,
+        "x": [
+          122.74805,
+          285.30469,
+          0,
+          0.3
+        ],
+        "charge": [
+          346.57324,
+          500.48193,
+          0,
+          500000
+        ],
+        "field": [
+          346.57324,
+          491.15967,
+          0,
+          25
+        ],
+        "traces": [
+          [
+            "field",
+            128372,
+            424,
+            1
+          ],
+          [
+            "positive_ion_candidate",
+            95999,
+            355,
+            1
+          ],
+          [
+            "electron_candidate",
+            111274,
+            253,
+            1
+          ]
+        ]
+      },
+      {
+        "panel": "d",
+        "time_ns": 0.98,
+        "x": [
+          321.06445,
+          481.75586,
+          0,
+          0.3
+        ],
+        "charge": [
+          348.52734,
+          492.31201,
+          0,
+          1000000
+        ],
+        "field": [
+          348.52734,
+          492.12598,
+          0,
+          16
+        ],
+        "traces": [
+          [
+            "field",
+            188296,
+            459,
+            1
+          ],
+          [
+            "positive_ion_candidate",
+            153316,
+            343,
+            1
+          ],
+          [
+            "electron_candidate",
+            168895,
+            250,
+            1
+          ]
+        ]
+      },
+      {
+        "panel": "e",
+        "time_ns": 1.04,
+        "x": [
+          123.14355,
+          285.21777,
+          0,
+          0.3
+        ],
+        "charge": [
+          152.39453,
+          303.36816,
+          0,
+          350000
+        ],
+        "field": [
+          152.39453,
+          298.41699,
+          0,
+          18
+        ],
+        "traces": [
+          [
+            "field",
+            237772,
+            482,
+            1
+          ],
+          [
+            "positive_ion_candidate",
+            212447,
+            362,
+            1
+          ],
+          [
+            "electron_candidate",
+            223315,
+            237,
+            1
+          ]
+        ]
+      },
+      {
+        "panel": "f",
+        "time_ns": 1.58,
+        "x": [
+          322.31641,
+          483.06445,
+          0,
+          0.3
+        ],
+        "charge": [
+          152.81934,
+          295.95801,
+          0,
+          200000
+        ],
+        "field": [
+          152.81934,
+          307.71387,
+          0,
+          24
+        ],
+        "traces": [
+          [
+            "field",
+            282478,
+            472,
+            1
+          ],
+          [
+            "positive_ion_candidate",
+            259055,
+            353,
+            5
+          ],
+          [
+            "negative_ion_candidate",
+            273880,
+            47,
+            13
+          ]
+        ]
+      }
+    ],
+    "diagnostics": [
+      {
+        "panel": "a",
+        "time_ns": 0.34,
+        "vertices": 25,
+        "min": 9.974554532616816,
+        "max": 10.0190842775518,
+        "peak_z_mm": 0.08153118630258827,
+        "traces": [
+          {
+            "role": "field",
+            "vertices": 25,
+            "subpaths": 1,
+            "min": 9.974554532616816,
+            "max": 10.0190842775518,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          },
+          {
+            "role": "positive_ion_candidate",
+            "vertices": 234,
+            "subpaths": 5,
+            "min": -1.2464182609485628,
+            "max": 149.79435622798835,
+            "outside_calibrated_gap": 1,
+            "negative_ordinate": 84,
+            "backward_segments": 0
+          },
+          {
+            "role": "electron_candidate",
+            "vertices": 50,
+            "subpaths": 1,
+            "min": -0.6236672968543981,
+            "max": 252.39966979107479,
+            "outside_calibrated_gap": 1,
+            "negative_ordinate": 8,
+            "backward_segments": 0
+          },
+          {
+            "role": "negative_ion_candidate",
+            "vertices": 71,
+            "subpaths": 49,
+            "min": 0,
+            "max": 1.0089945727667011,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          }
+        ]
+      },
+      {
+        "panel": "b",
+        "time_ns": 0.61,
+        "vertices": 398,
+        "min": 7.1947340466939425,
+        "max": 11.13781760527226,
+        "peak_z_mm": 0.15179193644410752,
+        "traces": [
+          {
+            "role": "field",
+            "vertices": 398,
+            "subpaths": 1,
+            "min": 7.1947340466939425,
+            "max": 11.13781760527226,
+            "outside_calibrated_gap": 2,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          },
+          {
+            "role": "positive_ion_candidate",
+            "vertices": 317,
+            "subpaths": 1,
+            "min": -200.77003380688527,
+            "max": 21171.523463353413,
+            "outside_calibrated_gap": 1,
+            "negative_ordinate": 71,
+            "backward_segments": 0
+          },
+          {
+            "role": "electron_candidate",
+            "vertices": 179,
+            "subpaths": 1,
+            "min": -200.77003380688527,
+            "max": 29601.34870985108,
+            "outside_calibrated_gap": 1,
+            "negative_ordinate": 17,
+            "backward_segments": 0
+          }
+        ]
+      },
+      {
+        "panel": "c",
+        "time_ns": 0.91,
+        "vertices": 424,
+        "min": 4.53931430494549,
+        "max": 25.90455238434202,
+        "peak_z_mm": 0.27717802853208584,
+        "traces": [
+          {
+            "role": "field",
+            "vertices": 424,
+            "subpaths": 1,
+            "min": 4.53931430494549,
+            "max": 25.90455238434202,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          },
+          {
+            "role": "positive_ion_candidate",
+            "vertices": 355,
+            "subpaths": 1,
+            "min": 0,
+            "max": 351049.31371971266,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          },
+          {
+            "role": "electron_candidate",
+            "vertices": 253,
+            "subpaths": 1,
+            "min": 0,
+            "max": 465387.62691047526,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          }
+        ]
+      },
+      {
+        "panel": "d",
+        "time_ns": 0.98,
+        "vertices": 459,
+        "min": 4.7003843490439765,
+        "max": 16.34242552714984,
+        "peak_z_mm": 0.11576621923972162,
+        "traces": [
+          {
+            "role": "field",
+            "vertices": 459,
+            "subpaths": 1,
+            "min": 4.7003843490439765,
+            "max": 16.34242552714984,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          },
+          {
+            "role": "positive_ion_candidate",
+            "vertices": 343,
+            "subpaths": 1,
+            "min": 0,
+            "max": 703366.3602663623,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          },
+          {
+            "role": "electron_candidate",
+            "vertices": 250,
+            "subpaths": 1,
+            "min": 0,
+            "max": 658679.4684022991,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          }
+        ]
+      },
+      {
+        "panel": "e",
+        "time_ns": 1.04,
+        "vertices": 482,
+        "min": 2.230513990792923,
+        "max": 17.478515428379986,
+        "peak_z_mm": 0.11824462274135888,
+        "traces": [
+          {
+            "role": "field",
+            "vertices": 482,
+            "subpaths": 1,
+            "min": 2.230513990792923,
+            "max": 17.478515428379986,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          },
+          {
+            "role": "positive_ion_candidate",
+            "vertices": 362,
+            "subpaths": 1,
+            "min": 0,
+            "max": 314311.0820081627,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          },
+          {
+            "role": "electron_candidate",
+            "vertices": 237,
+            "subpaths": 1,
+            "min": 0,
+            "max": 274866.2630685902,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          }
+        ]
+      },
+      {
+        "panel": "f",
+        "time_ns": 1.58,
+        "vertices": 472,
+        "min": 1.7671797706478085,
+        "max": 21.62030589459809,
+        "peak_z_mm": 0.16257001329534088,
+        "traces": [
+          {
+            "role": "field",
+            "vertices": 472,
+            "subpaths": 1,
+            "min": 1.7671797706478085,
+            "max": 21.62030589459809,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 0,
+            "backward_segments": 0
+          },
+          {
+            "role": "positive_ion_candidate",
+            "vertices": 353,
+            "subpaths": 5,
+            "min": -2683.970725730535,
+            "max": 187588.52516933403,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 45,
+            "backward_segments": 0
+          },
+          {
+            "role": "negative_ion_candidate",
+            "vertices": 47,
+            "subpaths": 13,
+            "min": -2683.970725730535,
+            "max": 69457.06565528378,
+            "outside_calibrated_gap": 0,
+            "negative_ordinate": 20,
+            "backward_segments": 0
+          }
+        ]
+      }
+    ]
+  },
+  "figure4a": {
+    "page_1based": 3,
+    "gap_mm": 0.3,
+    "voltage_kV": 3,
+    "pressure_mbar": 1013,
+    "temperature_K": 296.15,
+    "space_charge": false,
+    "form": 63,
+    "offset": 14201,
+    "path_vertices": 160,
+    "intervals": 80,
+    "baseline_intervals": 11,
+    "x": [
+      161.47412,
+      505.10059,
+      0,
+      500000000
+    ],
+    "y": [
+      479.44873,
+      612.02734,
+      0,
+      40
+    ],
+    "printed_mean_pC": 87000000,
+    "visible_width_weighted_mean_pC": 83243419.4231829,
+    "relative_mean_difference": -0.04317908708985163,
+    "interpretation": "Visible width-weighted diagnostic only; not event mean. Printed mean as reported, no inferred normalization, tails or missing counts."
+  },
+  "evidence": {
+    "pdf_git_blob_sha1": {
+      "lippmann_riegler_2003/figures/figure_3_source_form.pdf": "5a911f1ca109961ea8b8dc991c9cb7e94e8971da",
+      "lippmann_riegler_2003/validation/figure_3_source_overlay.pdf": "31334418ace8b7aa38c29e129f7a3b53db1f7543",
+      "lippmann_riegler_2003/figures/figure_4a_source_form.pdf": "614cf1f560c6d6270c20078551b5f1a6a7bba088",
+      "lippmann_riegler_2003/validation/figure_4a_source_overlay.pdf": "19a8e7f8c39f92cac5db8d16033a7d0e15e1f258"
+    },
+    "marks": {
+      "figure3": 539,
+      "figure4a": 80
+    },
+    "method": "Original PDF form and resource objects copied as in Phase 20. Cropped standalone source and overlay PDFs retain embedded fonts and vector geometry; sparse purple crosses mark selected vertices, all histogram runs. No raster render or visual inspection in this session."
+  },
+  "counts": {
+    "prior": 15346,
+    "field_vertices": 2260,
+    "carrier_candidate_vertices": 3051,
+    "histogram_intervals": 80,
+    "new_representation_rows": 5391,
+    "current": 20737,
+    "graphical_records": 77,
+    "covered_png_records": 56,
+    "derived_phase17": 45
+  },
+  "status": "extracted_pending_visual_and_independent_review"
+}

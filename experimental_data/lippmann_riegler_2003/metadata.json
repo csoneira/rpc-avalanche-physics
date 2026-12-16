@@ -62,6 +62,37 @@
         "7"
       ],
       "extraction_note": "16 exact square-marker centres from original PDF form 105; historical archive cross-reference; related Fig.6."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-05",
+      "figure": "3",
+      "observable": "spatial_field_and_charge_per_step_snapshots",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extracted_panels": [
+        "3a",
+        "3b",
+        "3c",
+        "3d",
+        "3e",
+        "3f"
+      ],
+      "extraction_note": "5311 source vertices on selected paths, carrier identities provisional, not exhaustive; phase21_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-06",
+      "figure": "4(a)",
+      "observable": "unsuppressed_charge_spectrum",
+      "priority": "P2",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extracted_panels": [
+        "4a"
+      ],
+      "extraction_note": "80 graphical horizontal runs, not recovered original event bins."
     }
   ],
   "source_title_verified": "Simulation of Space Charge Effects in Resistive Plate Chambers",
