@@ -16,10 +16,10 @@
       "observable": "effective_multiplication_evolution",
       "priority": "P1",
       "initial_order": null,
-      "status": "source_verified",
+      "status": "extracted",
       "evidence_kind": "numerical",
-      "review_status": "surface_not_digitized",
-      "extraction_note": "Spatial effective coefficient surfaces verified in original Fig. 23; only printed electron populations and times extracted separately."
+      "review_status": "partial_plotting_lattice_inversion_pending_visual_and_independent_review",
+      "extraction_note": "Phase29: 4406 provisional plotting nodes; 9364 raw projected segments separate; occupancy unknown. Figure 23 populations not counted again."
     },
     {
       "dataset_id": "lippmann_riegler_2004-phase06-18",

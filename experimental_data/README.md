@@ -43,3 +43,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Current extraction checkpoint
 
 [Phase 28](PHASE28.md): calibrated Fig.20 contour geometry (903 segments) and two printed populations; density levels unknown. 33993 primary representation rows, 210 alternate-source rows, 107 derived rows, 93 graphical records and 56 existing PNG comparisons; no accepted datasets. See [projection inversion specification](lippmann_riegler_2004/projection_inversion.md).
+
+## Phase 29 checkpoint
+
+[Phase 29](PHASE29.md): 4406 provisional Figure 23 plotting nodes with local effective Townsend coefficients, plus 9364 raw projected segments excluded from primary count. Partial inversion only, occupancy unknown. Cumulative 38399 primary representations, 210 alternate-source rows, 107 derived rows, 99 graphical records, 56 existing PNG comparisons; no accepted datasets.

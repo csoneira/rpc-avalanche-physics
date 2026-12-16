@@ -16,7 +16,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "ammosov_et_al_2002-02","ammosov_et_al_2002","experimental","3(b)","streamer_probability_vs_voltage","P2",,"extracted",
 "ammosov_et_al_2002-03","ammosov_et_al_2002","experimental","4(a,b)","mean_charge_vs_laser_intensity","P2",,"extracted","experimental"
 "ammosov_et_al_2002-04","ammosov_et_al_2002","experimental","2","detection_probability_vs_laser_intensity","P2",,"candidate_unverified",
-"lippmann_riegler_2004-01","lippmann_riegler_2004","numerical","23","effective_multiplication_evolution","P1",,"source_verified","numerical"
+"lippmann_riegler_2004-01","lippmann_riegler_2004","numerical","23","effective_multiplication_evolution","P1",,"extracted","numerical"
 "rcc_2026-01","rcc_2026","mixed","17","total_and_induced_charge_vs_field_cross_gap","P1","10","extracted","numerical"
 "rcc_2026-02","rcc_2026","numerical","2","electron_front_population_and_positive_ion_profile","P1",,"extracted","numerical"
 "rcc_2026-03","rcc_2026","mixed","15","charge_spectra","P2",,"candidate_unverified",
@@ -107,3 +107,9 @@ lippmann_riegler_2004-phase27-13a,lippmann_riegler_2004,numerical,13a,induced_ch
 lippmann_riegler_2004-phase27-13b,lippmann_riegler_2004,numerical,13b,induced_charge_vs_time_shifted_to_common_20fC_threshold,P1,,extracted,numerical
 lippmann_riegler_2004-phase28-20a,lippmann_riegler_2004,numerical,20a,electron_density_contour_geometry_unknown_levels,P1,,extracted,numerical
 lippmann_riegler_2004-phase28-20b,lippmann_riegler_2004,numerical,20b,electron_density_contour_geometry_unknown_levels,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23a,lippmann_riegler_2004,numerical,23a,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23b,lippmann_riegler_2004,numerical,23b,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23c,lippmann_riegler_2004,numerical,23c,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23d,lippmann_riegler_2004,numerical,23d,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23e,lippmann_riegler_2004,numerical,23e,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23f,lippmann_riegler_2004,numerical,23f,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical

@@ -1,0 +1,1355 @@
+{
+  "phase": 29,
+  "status": "provisional_partial_wireframe_inversion_pending_independent_review",
+  "source_path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+  "source_git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+  "source_bytes": 1208226,
+  "source_version": "same archived re-rendered PDF as Phase 28",
+  "printed_page": 73,
+  "content_object": 111,
+  "observable": "effective Townsend coefficient alpha minus eta at rendered lattice nodes",
+  "source_class": "numerical",
+  "spec_columns": [
+    "panel",
+    "time_ns",
+    "population_as_printed",
+    "mesh_start_offset",
+    "mesh_end_offset_exclusive",
+    "base_corner_r_min_z_min_top_origin_pt",
+    "base_corner_r_max_z_min_top_origin_pt",
+    "base_corner_r_min_z_max_top_origin_pt",
+    "coefficient_major_ticks_cm_inv_and_top_origin_y_pt",
+    "q_axis_top_y_pt",
+    "z_axis_group_offset",
+    "r_axis_group_offset",
+    "q_axis_group_offset"
+  ],
+  "specs": [
+    [
+      "a",
+      0.95,
+      19690147,
+      4607,
+      67890,
+      [
+        205.812,
+        248.723
+      ],
+      [
+        159.316,
+        214.836
+      ],
+      [
+        286.332,
+        229.188
+      ],
+      [
+        [
+          0,
+          210.984
+        ],
+        [
+          500,
+          198.098
+        ],
+        [
+          1000,
+          185.215
+        ],
+        [
+          1500,
+          172.332
+        ],
+        [
+          2000,
+          159.379
+        ]
+      ],
+      147.055,
+      68596,
+      69854,
+      70535
+    ],
+    [
+      "b",
+      1,
+      30202750,
+      71359,
+      136003,
+      [
+        377.062,
+        247.324
+      ],
+      [
+        330.75,
+        213.566
+      ],
+      [
+        457.277,
+        227.867
+      ],
+      [
+        [
+          0,
+          209.453
+        ],
+        [
+          500,
+          199.34
+        ],
+        [
+          1000,
+          189.293
+        ],
+        [
+          1500,
+          179.18
+        ],
+        [
+          2000,
+          169.137
+        ],
+        [
+          2500,
+          159.023
+        ],
+        [
+          3000,
+          148.98
+        ]
+      ],
+      146.051,
+      136936,
+      138204,
+      138884
+    ],
+    [
+      "c",
+      1.1,
+      60820147,
+      139838,
+      204342,
+      [
+        205.652,
+        413.32
+      ],
+      [
+        159.055,
+        379.355
+      ],
+      [
+        286.355,
+        393.742
+      ],
+      [
+        [
+          -1000,
+          370.723
+        ],
+        [
+          -500,
+          361.109
+        ],
+        [
+          0,
+          351.492
+        ],
+        [
+          500,
+          341.879
+        ],
+        [
+          1000,
+          332.266
+        ],
+        [
+          1500,
+          322.719
+        ],
+        [
+          2000,
+          313.105
+        ]
+      ],
+      311.422,
+      205288,
+      206555,
+      207231
+    ],
+    [
+      "d",
+      1.24,
+      23044640,
+      208241,
+      275508,
+      [
+        377.016,
+        413.695
+      ],
+      [
+        330.652,
+        379.902
+      ],
+      [
+        457.312,
+        394.215
+      ],
+      [
+        [
+          -1500,
+          376.344
+        ],
+        [
+          -1000,
+          369.012
+        ],
+        [
+          -500,
+          361.68
+        ],
+        [
+          0,
+          354.348
+        ],
+        [
+          500,
+          347.02
+        ],
+        [
+          1000,
+          339.688
+        ],
+        [
+          1500,
+          332.285
+        ],
+        [
+          2000,
+          324.953
+        ],
+        [
+          2500,
+          317.621
+        ]
+      ],
+      312.316,
+      276575,
+      277839,
+      278525
+    ],
+    [
+      "e",
+      1.31,
+      1858747,
+      279757,
+      346237,
+      [
+        205.793,
+        576.148
+      ],
+      [
+        158.957,
+        542.008
+      ],
+      [
+        286.902,
+        556.469
+      ],
+      [
+        [
+          -6000,
+          539.258
+        ],
+        [
+          -5000,
+          531.148
+        ],
+        [
+          -4000,
+          523.035
+        ],
+        [
+          -3000,
+          514.926
+        ],
+        [
+          -2000,
+          506.812
+        ],
+        [
+          -1000,
+          498.703
+        ],
+        [
+          0,
+          490.594
+        ],
+        [
+          1000,
+          482.48
+        ],
+        [
+          2000,
+          474.371
+        ]
+      ],
+      473.734,
+      347251,
+      348516,
+      349201
+    ],
+    [
+      "f",
+      1.62,
+      15649,
+      350387,
+      418192,
+      [
+        378.098,
+        576.523
+      ],
+      [
+        332.09,
+        542.984
+      ],
+      [
+        457.781,
+        557.191
+      ],
+      [
+        [
+          -2000,
+          542.781
+        ],
+        [
+          -1500,
+          532.453
+        ],
+        [
+          -1000,
+          522.129
+        ],
+        [
+          -500,
+          511.805
+        ],
+        [
+          0,
+          501.48
+        ],
+        [
+          500,
+          491.156
+        ],
+        [
+          1000,
+          480.832
+        ]
+      ],
+      475.914,
+      419071,
+      420376,
+      421057
+    ]
+  ],
+  "summary": [
+    {
+      "panel": "a",
+      "time_ns": 0.95,
+      "population_as_printed": 19690147,
+      "raw_segments": 1501,
+      "dashed_segments": 105,
+      "unique_projected_endpoints": 951,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1314,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 685,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 38,
+              "span": [
+                11,
+                8
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1317,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 688,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 38,
+              "span": [
+                11,
+                8
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1319,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 690,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 38,
+              "span": [
+                11,
+                8
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        }
+      ],
+      "nodes": 710,
+      "secondary_nodes": 31,
+      "unresolved_grid_cells": 190,
+      "rejected": {
+        "unstable_assignment": 3,
+        "x_residual": 0,
+        "low_support": 13,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "alpha_range_cm_inv": [
+        -30.32217880328998,
+        2241.625056858125
+      ],
+      "negative_nodes": 3,
+      "baseline_estimate_cm_inv": 946.8273167100882,
+      "baseline_like_nodes": 573,
+      "outer_nodes": 101,
+      "q_axis_range_cm_inv": [
+        -148.8338915767265,
+        2478.825517925816
+      ],
+      "q_tick_fit_max_residual_pt": 0.027999999999977376,
+      "axis_tick_source_residuals_pt": {
+        "r": 0.0032015621187250535,
+        "z": 0.058155204219198973,
+        "q": 0
+      },
+      "alpha_coordinate_allowance_cm_inv": 19.383451184716527,
+      "maximum_abs_x_residual_pt": 0.0478000000000236,
+      "dr": [
+        -1.549866666666667,
+        -1.1295666666666666
+      ],
+      "dz": [
+        2.6839999999999993,
+        -0.6511666666666674
+      ],
+      "q_scale_cm_inv_per_pt": 38.766902369433055,
+      "q_zero_y_at_r_max_z0": 210.99680000000004
+    },
+    {
+      "panel": "b",
+      "time_ns": 1,
+      "population_as_printed": 30202750,
+      "raw_segments": 1522,
+      "dashed_segments": 121,
+      "unique_projected_endpoints": 968,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1322,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 697,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 26,
+              "span": [
+                9,
+                7
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1322,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 697,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 26,
+              "span": [
+                9,
+                7
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1324,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 699,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 26,
+              "span": [
+                9,
+                7
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        }
+      ],
+      "nodes": 716,
+      "secondary_nodes": 22,
+      "unresolved_grid_cells": 184,
+      "rejected": {
+        "unstable_assignment": 0,
+        "x_residual": 1,
+        "low_support": 6,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "alpha_range_cm_inv": [
+        12.624685959695464,
+        2843.815281109626
+      ],
+      "negative_nodes": 0,
+      "baseline_estimate_cm_inv": 947.0874422856818,
+      "baseline_like_nodes": 568,
+      "outer_nodes": 98,
+      "q_axis_range_cm_inv": [
+        -204.80742995439627,
+        3144.518778635692
+      ],
+      "q_tick_fit_max_residual_pt": 0.020857142857121147,
+      "axis_tick_source_residuals_pt": {
+        "r": 0.0024999999999977263,
+        "z": 0.05687461843584884,
+        "q": 0
+      },
+      "alpha_coordinate_allowance_cm_inv": 24.804311698067742,
+      "maximum_abs_x_residual_pt": 0.05084999999996853,
+      "dr": [
+        -1.5437333333333336,
+        -1.125266666666667
+      ],
+      "dz": [
+        2.6738333333333326,
+        -0.6485666666666674
+      ],
+      "q_scale_cm_inv_per_pt": 49.608623396135485,
+      "q_zero_y_at_r_max_z0": 209.4375357142857
+    },
+    {
+      "panel": "c",
+      "time_ns": 1.1,
+      "population_as_printed": 60820147,
+      "raw_segments": 1521,
+      "dashed_segments": 97,
+      "unique_projected_endpoints": 989,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1300,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 605,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 78,
+              "span": [
+                12,
+                9
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 2,
+              "nodes": 25,
+              "span": [
+                10,
+                4
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 3,
+              "nodes": 11,
+              "span": [
+                3,
+                7
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 4,
+              "nodes": 7,
+              "span": [
+                4,
+                3
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 5,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            },
+            {
+              "component": 6,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1301,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 605,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 78,
+              "span": [
+                12,
+                9
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 2,
+              "nodes": 25,
+              "span": [
+                10,
+                4
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 3,
+              "nodes": 11,
+              "span": [
+                3,
+                7
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 4,
+              "nodes": 8,
+              "span": [
+                4,
+                3
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 5,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            },
+            {
+              "component": 6,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1303,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 605,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 78,
+              "span": [
+                12,
+                9
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 2,
+              "nodes": 26,
+              "span": [
+                10,
+                4
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 3,
+              "nodes": 11,
+              "span": [
+                3,
+                7
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 4,
+              "nodes": 9,
+              "span": [
+                4,
+                3
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 5,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            },
+            {
+              "component": 6,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            }
+          ]
+        }
+      ],
+      "nodes": 706,
+      "secondary_nodes": 107,
+      "unresolved_grid_cells": 194,
+      "rejected": {
+        "unstable_assignment": 1,
+        "x_residual": 1,
+        "low_support": 19,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "alpha_range_cm_inv": [
+        -1287.4803491284213,
+        1768.823551290634
+      ],
+      "negative_nodes": 22,
+      "baseline_estimate_cm_inv": 946.2588955838228,
+      "baseline_like_nodes": 549,
+      "outer_nodes": 106,
+      "q_axis_range_cm_inv": [
+        -1450.397976642121,
+        2086.989511269804
+      ],
+      "q_tick_fit_max_residual_pt": 0.0308571428571085,
+      "axis_tick_source_residuals_pt": {
+        "r": 0.0028504385627502377,
+        "z": 0.060210048995138245,
+        "q": 0
+      },
+      "alpha_coordinate_allowance_cm_inv": 26.035855091869383,
+      "maximum_abs_x_residual_pt": 0.052300000000002456,
+      "dr": [
+        -1.5532333333333326,
+        -1.1321666666666659
+      ],
+      "dz": [
+        2.690100000000001,
+        -0.6525999999999992
+      ],
+      "q_scale_cm_inv_per_pt": 52.071710183738766,
+      "q_zero_y_at_r_max_z0": 351.50114285714284
+    },
+    {
+      "panel": "d",
+      "time_ns": 1.24,
+      "population_as_printed": 23044640,
+      "raw_segments": 1539,
+      "dashed_segments": 155,
+      "unique_projected_endpoints": 1003,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1306,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 695,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 16,
+              "span": [
+                4,
+                6
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 2
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1308,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 696,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 17,
+              "span": [
+                4,
+                6
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1308,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 696,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 17,
+              "span": [
+                4,
+                6
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        }
+      ],
+      "nodes": 687,
+      "secondary_nodes": 0,
+      "unresolved_grid_cells": 213,
+      "rejected": {
+        "unstable_assignment": 18,
+        "x_residual": 0,
+        "low_support": 8,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "alpha_range_cm_inv": [
+        -1504.6804640284163,
+        2448.8606999168433
+      ],
+      "negative_nodes": 47,
+      "baseline_estimate_cm_inv": 945.7427867280826,
+      "baseline_like_nodes": 569,
+      "outer_nodes": 83,
+      "q_axis_range_cm_inv": [
+        -1741.0459783422093,
+        2861.661282865593
+      ],
+      "q_tick_fit_max_residual_pt": 0.03542777777773587,
+      "axis_tick_source_residuals_pt": {
+        "r": 0.0032015621187206147,
+        "z": 0.058735754774199046,
+        "q": 0
+      },
+      "alpha_coordinate_allowance_cm_inv": 34.050744689786356,
+      "maximum_abs_x_residual_pt": 0.049999999999954525,
+      "dr": [
+        -1.5454666666666677,
+        -1.1264333333333336
+      ],
+      "dz": [
+        2.676533333333333,
+        -0.649333333333334
+      ],
+      "q_scale_cm_inv_per_pt": 68.10148937957271,
+      "q_zero_y_at_r_max_z0": 354.3365388888889
+    },
+    {
+      "panel": "e",
+      "time_ns": 1.31,
+      "population_as_printed": 1858747,
+      "raw_segments": 1595,
+      "dashed_segments": 103,
+      "unique_projected_endpoints": 976,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1431,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 769,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            },
+            {
+              "component": 2,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1434,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 771,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 3,
+              "span": [
+                3,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            },
+            {
+              "component": 2,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1434,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 771,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 3,
+              "span": [
+                3,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            },
+            {
+              "component": 2,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            }
+          ]
+        }
+      ],
+      "nodes": 762,
+      "secondary_nodes": 0,
+      "unresolved_grid_cells": 138,
+      "rejected": {
+        "unstable_assignment": 2,
+        "x_residual": 0,
+        "low_support": 7,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "alpha_range_cm_inv": [
+        -5956.779278492521,
+        1317.3419198052372
+      ],
+      "negative_nodes": 56,
+      "baseline_estimate_cm_inv": 946.0413939728696,
+      "baseline_like_nodes": 650,
+      "outer_nodes": 99,
+      "q_axis_range_cm_inv": [
+        -6339.058789523909,
+        2078.450873339259
+      ],
+      "q_tick_fit_max_residual_pt": 0.0021111111110556635,
+      "axis_tick_source_residuals_pt": {
+        "r": 0.0020000000000095497,
+        "z": 0.05643334317785011,
+        "q": 0
+      },
+      "alpha_coordinate_allowance_cm_inv": 61.645060073111,
+      "maximum_abs_x_residual_pt": 0.04925000000000068,
+      "dr": [
+        -1.5612000000000004,
+        -1.1379999999999995
+      ],
+      "dz": [
+        2.703633333333333,
+        -0.6559666666666658
+      ],
+      "q_scale_cm_inv_per_pt": 123.290120146222,
+      "q_zero_y_at_r_max_z0": 490.59221111111106
+    },
+    {
+      "panel": "f",
+      "time_ns": 1.62,
+      "population_as_printed": 15649,
+      "raw_segments": 1686,
+      "dashed_segments": 77,
+      "unique_projected_endpoints": 989,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1561,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 787,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 30,
+              "span": [
+                9,
+                7
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 2,
+              "nodes": 18,
+              "span": [
+                5,
+                5
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1561,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 787,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 30,
+              "span": [
+                9,
+                7
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 2,
+              "nodes": 18,
+              "span": [
+                5,
+                5
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1561,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 787,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 30,
+              "span": [
+                9,
+                7
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 2,
+              "nodes": 18,
+              "span": [
+                5,
+                5
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        }
+      ],
+      "nodes": 825,
+      "secondary_nodes": 43,
+      "unresolved_grid_cells": 75,
+      "rejected": {
+        "unstable_assignment": 0,
+        "x_residual": 0,
+        "low_support": 10,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "alpha_range_cm_inv": [
+        -1862.6786352577615,
+        947.7882320384682
+      ],
+      "negative_nodes": 39,
+      "baseline_estimate_cm_inv": 944.3280639247293,
+      "baseline_like_nodes": 750,
+      "outer_nodes": 102,
+      "q_axis_range_cm_inv": [
+        -2009.924245044801,
+        1238.129994119477
+      ],
+      "q_tick_fit_max_residual_pt": 0.001928571428592818,
+      "axis_tick_source_residuals_pt": {
+        "r": 0.003400367627182858,
+        "z": 0.05820008591060016,
+        "q": 0
+      },
+      "alpha_coordinate_allowance_cm_inv": 24.21391262236675,
+      "maximum_abs_x_residual_pt": 0.05064999999996189,
+      "dr": [
+        -1.5336000000000012,
+        -1.1179666666666663
+      ],
+      "dz": [
+        2.6561,
+        -0.6443999999999998
+      ],
+      "q_scale_cm_inv_per_pt": 48.4278252447335,
+      "q_zero_y_at_r_max_z0": 501.48049999999995
+    }
+  ],
+  "counts": {
+    "prior_primary_representation_rows": 33993,
+    "new_primary_representation_rows": 4406,
+    "current_primary_representation_rows": 38399,
+    "new_raw_projected_segments_excluded_from_primary": 9364,
+    "alternate_rows_excluded": 210,
+    "derived_rows_excluded": 107,
+    "graphical_records": 99,
+    "existing_png_comparisons": 56,
+    "accepted_datasets": 0
+  },
+  "limitations": [
+    "30x30 cell-centred rendering lattice inferred from axis and edge geometry, not claimed to be the native simulation grid.",
+    "Only stable, uniquely placed graph nodes with at least two solid neighbors, within x and q tolerances, retained. Disconnected components require exactly one feasible translation; conflicting grid assignments excluded rather than averaged.",
+    "Dashed hidden-line segments archived but not used to infer nodes. Clipped and unresolved points not filled; coefficient range is for recovered graphical nodes only, not the physical extrema.",
+    "Occupancy unavailable at all nodes. Exterior plateau near 945–947 cm^-1 is not an electron occupancy indicator; baseline_like is a diagnostic only. Do not equate plateau, zero or unknown with physical masked values. No density-weighted averages.",
+    "Figures 23a,b,c,f can still omit important negative regions. Published text and matching dissertation figure give physical interpretation, but do not infer unrecovered coefficient values.",
+    "Signed radial coordinates are mirrored plotting coordinates. Do not count as independent radial observations.",
+    "Source-vector reconstruction SVGs are not original-source PNG overlays or independent review. No fits or scientific acceptance."
+  ]
+}

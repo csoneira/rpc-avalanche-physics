@@ -155,3 +155,7 @@ Extracted all selected Fig.13a/b stochastic signal paths: 3760 vertices, ten sha
 ## Phase 28
 
 Recovered 903 planar Fig.20 contour segments and two printed populations from the archived 2004 PDF. Physical z and signed r calibrated; density levels unreported and left blank. Exact endpoint topology diagnostic, SVG reconstructions only; no new PNG comparisons or experimental measurements. Cumulative 33993 primary representations; 210 alternate and 107 derived rows separate. Wireframe inversion specification recorded; actual inversion pending. No fitting or acceptance. See [PHASE28.md](PHASE28.md).
+
+## Phase 29
+
+Inverted all six Fig.23 wireframes conditionally on calibrated affine projection and inferred 30x30 cell-centred plotting lattice. 4406 retained nodes, 9364 separately archived raw segments, no occupancy recovery. No added population observations, no full-grid claim. Cumulative 38399 primary representations; no fit or acceptance. [Report](PHASE29.md).
