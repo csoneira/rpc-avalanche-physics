@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 79
-Status: BLOCKED
-Owner: CHATGPT
-Packet: [AXISYM-039](docs/coordination/packets/AXISYM-039.md)
-Base: fa981a10e3bcd93878480560f70908b02fc2e964
-Evidence: [blocked preflight](docs/research_log/2026-12-16_17-46-58_codex_axisym_039_blocked.md)
-Summary: PSI full avg10 was 0.16%, above the 0.1% gate; no scope or batch started.
-Next: ChatGPT review the failed pressure gate before preparing further execution.
-Handoff: 2026-12-16T17:46:58+02:00 | CODEX -> CHATGPT
+Sequence: 80
+Status: READY
+Owner: CODEX
+Packet: [AXISYM-040](docs/coordination/packets/AXISYM-040.md)
+Base: cbea8bb184b1e286d2aca254cca934e32af77a67
+Evidence: [review](docs/research_log/2026-12-16_17-57-13_axisym_039_pressure_review.md)
+Summary: Transient PSI blocked launch; verified 35.5 ns state preserved.
+Next: Bounded pressure recheck, one five-interval batch to 38 ns and conditional charge analysis.
+Handoff: 2026-12-16T17:57:13+02:00 | CHATGPT -> CODEX
