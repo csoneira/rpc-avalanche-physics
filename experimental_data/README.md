@@ -140,3 +140,7 @@ Six selected 1% Cl-HFO avalanche spans, native coordinates and calibrated charge
 ## Phase 51: visual validation campaign
 
 Extraction paused at user direction. [Visual review gallery](validation_review/README.md) provides all 210 existing graphical files across publication pages and links 256 digitized CSV files; 50 direct comparison files identifiable by naming (36 PNG overlays, 14 SVG comparisons), not the historical 70 count. 28 figure-number groups with digitized CSV lack a direct comparison by filename. This is an inventory discrepancy and review queue, not a scientific acceptance decision. [Checklist](validation_review/CHECKLIST.md) · [inventory](validation_review/inventory.json). No new numerical representations or acceptance; existing evidence unmodified.
+
+### Phase 51 — overlay-only human review (2026-12-16)
+
+User requested only source-overlaid digitization figures in the validation report. Gallery and publication review pages now display 36 existing PNG overlays, 14 overlay-only SVG views extracted from the right-hand comparison panel without changing source pixels or overlay geometry, and one additional field-extrema SVG overlay. All original artifacts are preserved. Eight approved views remain approved; 51 views total. The additional view does not resolve the historical comparison count. No new extraction or scientific acceptance. [Overlay gallery](validation_review/README.md).

@@ -1,285 +1,265 @@
-# Literature benchmark visual validation review
+# Overlay-only graphical validation gallery
 
-**Extraction campaign paused at Phase 50 by user direction. Validation campaign begins at Phase 51.**
+**Only original-source figures with the digitized values superimposed are displayed.** Click any image for its full-size overlay. Original source images, CSVs, reconstructions and full comparison panels remain in their existing directories and are not displayed separately.
 
-Pinned evidence commit: `b1e6b5c1655b8840171dc0666339204655871047`. All images below refer to existing files, not new digitization or synthetic replacements. The paper-specific pages show every inventoried graphical file (originals, previews, overlays, reconstructions and provisional grids) and link all digitized CSVs, grouped by figure number. Click an image for full size. Grouping by filename is not a validated dataset-to-panel mapping.
+Progress: **8/51 overlay views approved by the user**. Formal scientific acceptance remains separate. The earlier 50 comparison files are retained; one additional field-extrema SVG overlay was identified, giving 51 review views. This does not resolve the historical 70-comparison count.
 
-Inventory: 210 graphical files, 256 digitized CSV files (includes raw, alternate and auxiliary data), 36 PNG overlays, 14 SVG comparisons, 28 figure-number groups with digitized CSV but no direct comparison by filename. The historical 70-comparison count is not reconciled with these 50 direct files. No scientific acceptance is implied.
+| Publication | Overlays | Approved |
+|---|---:|---:|
+| [aielli et al 2003](aielli_et_al_2003.md) | 3 | 3 |
+| [ammosov et al 2002](ammosov_et_al_2002.md) | 5 | 5 |
+| [blanco fonte lopes 2023](blanco_fonte_lopes_2023.md) | 1 | 0 |
+| [fan et al 2022](fan_et_al_2022.md) | 2 | 0 |
+| [fonte peskov 2002](fonte_peskov_2002.md) | 9 | 0 |
+| [lippmann 2003 thesis](lippmann_2003_thesis.md) | 16 | 0 |
+| [lippmann riegler 2003](lippmann_riegler_2003.md) | 2 | 0 |
+| [lippmann riegler 2004](lippmann_riegler_2004.md) | 1 | 0 |
+| [lippmann vincke riegler 2009](lippmann_vincke_riegler_2009.md) | 2 | 0 |
+| [lopes fonte mangiarotti 2012](lopes_fonte_mangiarotti_2012.md) | 1 | 0 |
+| [mangiarotti et al 2006](mangiarotti_et_al_2006.md) | 2 | 0 |
+| [naumann et al 2014](naumann_et_al_2014.md) | 1 | 0 |
+| [proto et al 2022](proto_et_al_2022.md) | 2 | 0 |
+| [rcc 2026](rcc_2026.md) | 1 | 0 |
+| [shiroya et al 2019](shiroya_et_al_2019.md) | 1 | 0 |
+| [stocco et al 2024](stocco_et_al_2024.md) | 2 | 0 |
 
-## Recorded review decisions
+[Decision register](decisions.json) · [Evidence inventory](inventory.json) · [Overlay view manifest](overlay_views.json) · [Checklist](CHECKLIST.md)
 
-**Aielli et al. (2003): graphically validated by user**, Figures 1, 2 and 7. **Ammosov et al. (2002): graphically validated by user**, Figures 2, 3(a,b), 5 and 6; Figure 4(a,b) pending source comparison. Eight datasets approved visually across two publications; zero scientifically accepted. [Decision register](decisions.json).
-
-## Publication review pages
-
-| Publication | Graphical files | Digitized CSV files | Direct comparisons | Figure groups without direct comparison |
-|---|---:|---:|---:|---:|
-| [aielli et al 2003 — validated visually](aielli_et_al_2003.md) | 12 | 6 | 3 | 0 |
-| [aielli et al 2016](aielli_et_al_2016.md) | 0 | 1 | 0 | 0 |
-| [ammosov et al 2002 — five comparisons validated](ammosov_et_al_2002.md) | 16 | 11 | 5 | 1 |
-| [ammosov et al 2004 dhcal](ammosov_et_al_2004_dhcal.md) | 0 | 1 | 0 | 0 |
-| [atlas 2021](atlas_2021.md) | 0 | 1 | 0 | 0 |
-| [blanco fonte lopes 2023](blanco_fonte_lopes_2023.md) | 7 | 8 | 1 | 0 |
-| [camarri et al 1998](camarri_et_al_1998.md) | 0 | 2 | 0 | 0 |
-| [cardarelli et al 2013](cardarelli_et_al_2013.md) | 0 | 1 | 0 | 0 |
-| [chiodini et al 2009](chiodini_et_al_2009.md) | 0 | 1 | 0 | 0 |
-| [ecogas 2024](ecogas_2024.md) | 0 | 1 | 0 | 0 |
-| [fan et al 2022](fan_et_al_2022.md) | 10 | 8 | 2 | 1 |
-| [fonte peskov 2002](fonte_peskov_2002.md) | 22 | 13 | 9 | 0 |
-| [golovatyuk et al 2003](golovatyuk_et_al_2003.md) | 0 | 1 | 0 | 0 |
-| [ikram et al 2025](ikram_et_al_2025.md) | 0 | 1 | 0 | 0 |
-| [lee et al 2012](lee_et_al_2012.md) | 0 | 1 | 0 | 0 |
-| [lippmann 2003 thesis](lippmann_2003_thesis.md) | 52 | 78 | 15 | 3 |
-| [lippmann riegler 2003](lippmann_riegler_2003.md) | 8 | 19 | 2 | 3 |
-| [lippmann riegler 2004](lippmann_riegler_2004.md) | 35 | 56 | 1 | 15 |
-| [lippmann vincke riegler 2009](lippmann_vincke_riegler_2009.md) | 8 | 4 | 2 | 0 |
-| [lopes fonte mangiarotti 2012](lopes_fonte_mangiarotti_2012.md) | 2 | 1 | 1 | 0 |
-| [mangiarotti et al 2006](mangiarotti_et_al_2006.md) | 6 | 4 | 2 | 0 |
-| [naumann et al 2014](naumann_et_al_2014.md) | 2 | 1 | 1 | 0 |
-| [park et al 2016](park_et_al_2016.md) | 0 | 2 | 0 | 0 |
-| [proto et al 2022](proto_et_al_2022.md) | 5 | 6 | 2 | 1 |
-| [rcc 2026](rcc_2026.md) | 8 | 9 | 1 | 1 |
-| [rigoletti et al 2023](rigoletti_et_al_2023.md) | 1 | 2 | 0 | 0 |
-| [shiroya et al 2019](shiroya_et_al_2019.md) | 6 | 6 | 1 | 1 |
-| [stocco et al 2024](stocco_et_al_2024.md) | 10 | 8 | 2 | 2 |
-| [stocco et al 2025](stocco_et_al_2025.md) | 0 | 1 | 0 | 0 |
-| [timing rpc gas 2014](timing_rpc_gas_2014.md) | 0 | 2 | 0 | 0 |
-
-[Machine-readable inventory](inventory.json) · [Review checklist](CHECKLIST.md)
-
-## All existing direct comparisons
-
-The following are the 50 files matching the direct-comparison filename convention. Some use derivative sources, and some show only selected spans or aggregated panels. The images must be inspected, not automatically accepted.
+## Overlay figures
 
 ### aielli et al 2003
 
-**figure_1_overlay.png** · PNG overlay (inspect content) · [Open full size](../aielli_et_al_2003/validation/figure_1_overlay.png)
+**figure 1** · **Validated by user**
 
-[![figure_1_overlay.png](../aielli_et_al_2003/validation/figure_1_overlay.png)](../aielli_et_al_2003/validation/figure_1_overlay.png)
+[![figure 1](../aielli_et_al_2003/validation/figure_1_overlay.png)](../aielli_et_al_2003/validation/figure_1_overlay.png)
 
-**figure_2_overlay.png** · PNG overlay (inspect content) · [Open full size](../aielli_et_al_2003/validation/figure_2_overlay.png)
+**figure 2** · **Validated by user**
 
-[![figure_2_overlay.png](../aielli_et_al_2003/validation/figure_2_overlay.png)](../aielli_et_al_2003/validation/figure_2_overlay.png)
+[![figure 2](../aielli_et_al_2003/validation/figure_2_overlay.png)](../aielli_et_al_2003/validation/figure_2_overlay.png)
 
-**figure_7_overlay.png** · PNG overlay (inspect content) · [Open full size](../aielli_et_al_2003/validation/figure_7_overlay.png)
+**figure 7** · **Validated by user**
 
-[![figure_7_overlay.png](../aielli_et_al_2003/validation/figure_7_overlay.png)](../aielli_et_al_2003/validation/figure_7_overlay.png)
+[![figure 7](../aielli_et_al_2003/validation/figure_7_overlay.png)](../aielli_et_al_2003/validation/figure_7_overlay.png)
 
 ### ammosov et al 2002
 
-**figure_2_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../ammosov_et_al_2002/figures/figure_2_comparison.svg)
+**figure 2** · **Validated by user**
 
-[![figure_2_comparison.svg](../ammosov_et_al_2002/figures/figure_2_comparison.svg)](../ammosov_et_al_2002/figures/figure_2_comparison.svg)
+[![figure 2](../validation_review/overlay_views/ammosov_et_al_2002/figure_2_overlay_only.svg)](../validation_review/overlay_views/ammosov_et_al_2002/figure_2_overlay_only.svg)
 
-**figure_5_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../ammosov_et_al_2002/figures/figure_5_comparison.svg)
+**figure 3a** · **Validated by user**
 
-[![figure_5_comparison.svg](../ammosov_et_al_2002/figures/figure_5_comparison.svg)](../ammosov_et_al_2002/figures/figure_5_comparison.svg)
+[![figure 3a](../ammosov_et_al_2002/validation/figure_3a_overlay.png)](../ammosov_et_al_2002/validation/figure_3a_overlay.png)
 
-**figure_6_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../ammosov_et_al_2002/figures/figure_6_comparison.svg)
+**figure 3b** · **Validated by user**
 
-[![figure_6_comparison.svg](../ammosov_et_al_2002/figures/figure_6_comparison.svg)](../ammosov_et_al_2002/figures/figure_6_comparison.svg)
+[![figure 3b](../ammosov_et_al_2002/validation/figure_3b_overlay.png)](../ammosov_et_al_2002/validation/figure_3b_overlay.png)
 
-**figure_3a_overlay.png** · PNG overlay (inspect content) · [Open full size](../ammosov_et_al_2002/validation/figure_3a_overlay.png)
+**figure 5** · **Validated by user**
 
-[![figure_3a_overlay.png](../ammosov_et_al_2002/validation/figure_3a_overlay.png)](../ammosov_et_al_2002/validation/figure_3a_overlay.png)
+[![figure 5](../validation_review/overlay_views/ammosov_et_al_2002/figure_5_overlay_only.svg)](../validation_review/overlay_views/ammosov_et_al_2002/figure_5_overlay_only.svg)
 
-**figure_3b_overlay.png** · PNG overlay (inspect content) · [Open full size](../ammosov_et_al_2002/validation/figure_3b_overlay.png)
+**figure 6** · **Validated by user**
 
-[![figure_3b_overlay.png](../ammosov_et_al_2002/validation/figure_3b_overlay.png)](../ammosov_et_al_2002/validation/figure_3b_overlay.png)
+[![figure 6](../validation_review/overlay_views/ammosov_et_al_2002/figure_6_overlay_only.svg)](../validation_review/overlay_views/ammosov_et_al_2002/figure_6_overlay_only.svg)
 
 ### blanco fonte lopes 2023
 
-**figure_2c_overlay.png** · PNG overlay (inspect content) · [Open full size](../blanco_fonte_lopes_2023/validation/figure_2c_overlay.png)
+**figure 2c** · Pending review
 
-[![figure_2c_overlay.png](../blanco_fonte_lopes_2023/validation/figure_2c_overlay.png)](../blanco_fonte_lopes_2023/validation/figure_2c_overlay.png)
+[![figure 2c](../blanco_fonte_lopes_2023/validation/figure_2c_overlay.png)](../blanco_fonte_lopes_2023/validation/figure_2c_overlay.png)
 
 ### fan et al 2022
 
-**figure_5_overlay.png** · PNG overlay (inspect content) · [Open full size](../fan_et_al_2022/validation/figure_5_overlay.png)
+**figure 5** · Pending review
 
-[![figure_5_overlay.png](../fan_et_al_2022/validation/figure_5_overlay.png)](../fan_et_al_2022/validation/figure_5_overlay.png)
+[![figure 5](../fan_et_al_2022/validation/figure_5_overlay.png)](../fan_et_al_2022/validation/figure_5_overlay.png)
 
-**figure_8_overlay.png** · PNG overlay (inspect content) · [Open full size](../fan_et_al_2022/validation/figure_8_overlay.png)
+**figure 8** · Pending review
 
-[![figure_8_overlay.png](../fan_et_al_2022/validation/figure_8_overlay.png)](../fan_et_al_2022/validation/figure_8_overlay.png)
+[![figure 8](../fan_et_al_2022/validation/figure_8_overlay.png)](../fan_et_al_2022/validation/figure_8_overlay.png)
 
 ### fonte peskov 2002
 
-**figure_2_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../fonte_peskov_2002/figures/figure_2_comparison.svg)
+**figure 2** · Pending review
 
-[![figure_2_comparison.svg](../fonte_peskov_2002/figures/figure_2_comparison.svg)](../fonte_peskov_2002/figures/figure_2_comparison.svg)
+[![figure 2](../validation_review/overlay_views/fonte_peskov_2002/figure_2_overlay_only.svg)](../validation_review/overlay_views/fonte_peskov_2002/figure_2_overlay_only.svg)
 
-**figure_6_isobutane01_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../fonte_peskov_2002/figures/figure_6_isobutane01_comparison.svg)
+**figure 3** · Pending review
 
-[![figure_6_isobutane01_comparison.svg](../fonte_peskov_2002/figures/figure_6_isobutane01_comparison.svg)](../fonte_peskov_2002/figures/figure_6_isobutane01_comparison.svg)
+[![figure 3](../fonte_peskov_2002/validation/figure_3_overlay.png)](../fonte_peskov_2002/validation/figure_3_overlay.png)
 
-**figure_6_isobutane03_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../fonte_peskov_2002/figures/figure_6_isobutane03_comparison.svg)
+**figure 5** · Pending review
 
-[![figure_6_isobutane03_comparison.svg](../fonte_peskov_2002/figures/figure_6_isobutane03_comparison.svg)](../fonte_peskov_2002/figures/figure_6_isobutane03_comparison.svg)
+[![figure 5](../fonte_peskov_2002/validation/figure_5_overlay.png)](../fonte_peskov_2002/validation/figure_5_overlay.png)
 
-**figure_6_methane01_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../fonte_peskov_2002/figures/figure_6_methane01_comparison.svg)
+**figure 6 isobutane01** · Pending review
 
-[![figure_6_methane01_comparison.svg](../fonte_peskov_2002/figures/figure_6_methane01_comparison.svg)](../fonte_peskov_2002/figures/figure_6_methane01_comparison.svg)
+[![figure 6 isobutane01](../validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane01_overlay_only.svg)](../validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane01_overlay_only.svg)
 
-**figure_6_methane03_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../fonte_peskov_2002/figures/figure_6_methane03_comparison.svg)
+**figure 6 isobutane03** · Pending review
 
-[![figure_6_methane03_comparison.svg](../fonte_peskov_2002/figures/figure_6_methane03_comparison.svg)](../fonte_peskov_2002/figures/figure_6_methane03_comparison.svg)
+[![figure 6 isobutane03](../validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane03_overlay_only.svg)](../validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane03_overlay_only.svg)
 
-**figure_6_standard01_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../fonte_peskov_2002/figures/figure_6_standard01_comparison.svg)
+**figure 6 methane01** · Pending review
 
-[![figure_6_standard01_comparison.svg](../fonte_peskov_2002/figures/figure_6_standard01_comparison.svg)](../fonte_peskov_2002/figures/figure_6_standard01_comparison.svg)
+[![figure 6 methane01](../validation_review/overlay_views/fonte_peskov_2002/figure_6_methane01_overlay_only.svg)](../validation_review/overlay_views/fonte_peskov_2002/figure_6_methane01_overlay_only.svg)
 
-**figure_6_standard03_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../fonte_peskov_2002/figures/figure_6_standard03_comparison.svg)
+**figure 6 methane03** · Pending review
 
-[![figure_6_standard03_comparison.svg](../fonte_peskov_2002/figures/figure_6_standard03_comparison.svg)](../fonte_peskov_2002/figures/figure_6_standard03_comparison.svg)
+[![figure 6 methane03](../validation_review/overlay_views/fonte_peskov_2002/figure_6_methane03_overlay_only.svg)](../validation_review/overlay_views/fonte_peskov_2002/figure_6_methane03_overlay_only.svg)
 
-**figure_3_overlay.png** · PNG overlay (inspect content) · [Open full size](../fonte_peskov_2002/validation/figure_3_overlay.png)
+**figure 6 standard01** · Pending review
 
-[![figure_3_overlay.png](../fonte_peskov_2002/validation/figure_3_overlay.png)](../fonte_peskov_2002/validation/figure_3_overlay.png)
+[![figure 6 standard01](../validation_review/overlay_views/fonte_peskov_2002/figure_6_standard01_overlay_only.svg)](../validation_review/overlay_views/fonte_peskov_2002/figure_6_standard01_overlay_only.svg)
 
-**figure_5_overlay.png** · PNG overlay (inspect content) · [Open full size](../fonte_peskov_2002/validation/figure_5_overlay.png)
+**figure 6 standard03** · Pending review
 
-[![figure_5_overlay.png](../fonte_peskov_2002/validation/figure_5_overlay.png)](../fonte_peskov_2002/validation/figure_5_overlay.png)
+[![figure 6 standard03](../validation_review/overlay_views/fonte_peskov_2002/figure_6_standard03_overlay_only.svg)](../validation_review/overlay_views/fonte_peskov_2002/figure_6_standard03_overlay_only.svg)
 
 ### lippmann 2003 thesis
 
-**figure_6_10_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_10_overlay.png)
+**figure 6 1** · Pending review
 
-[![figure_6_10_overlay.png](../lippmann_2003_thesis/validation/figure_6_10_overlay.png)](../lippmann_2003_thesis/validation/figure_6_10_overlay.png)
+[![figure 6 1](../lippmann_2003_thesis/validation/figure_6_1_overlay.png)](../lippmann_2003_thesis/validation/figure_6_1_overlay.png)
 
-**figure_6_11_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_11_overlay.png)
+**figure 6 2** · Pending review
 
-[![figure_6_11_overlay.png](../lippmann_2003_thesis/validation/figure_6_11_overlay.png)](../lippmann_2003_thesis/validation/figure_6_11_overlay.png)
+[![figure 6 2](../lippmann_2003_thesis/validation/figure_6_2_overlay.png)](../lippmann_2003_thesis/validation/figure_6_2_overlay.png)
 
-**figure_6_12_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_12_overlay.png)
+**figure 6 3** · Pending review
 
-[![figure_6_12_overlay.png](../lippmann_2003_thesis/validation/figure_6_12_overlay.png)](../lippmann_2003_thesis/validation/figure_6_12_overlay.png)
+[![figure 6 3](../lippmann_2003_thesis/validation/figure_6_3_overlay.png)](../lippmann_2003_thesis/validation/figure_6_3_overlay.png)
 
-**figure_6_13_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_13_overlay.png)
+**figure 6 4** · Pending review
 
-[![figure_6_13_overlay.png](../lippmann_2003_thesis/validation/figure_6_13_overlay.png)](../lippmann_2003_thesis/validation/figure_6_13_overlay.png)
+[![figure 6 4](../lippmann_2003_thesis/validation/figure_6_4_overlay.png)](../lippmann_2003_thesis/validation/figure_6_4_overlay.png)
 
-**figure_6_14_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_14_overlay.png)
+**figure 6 5** · Pending review
 
-[![figure_6_14_overlay.png](../lippmann_2003_thesis/validation/figure_6_14_overlay.png)](../lippmann_2003_thesis/validation/figure_6_14_overlay.png)
+[![figure 6 5](../lippmann_2003_thesis/validation/figure_6_5_overlay.png)](../lippmann_2003_thesis/validation/figure_6_5_overlay.png)
 
-**figure_6_15_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_15_overlay.png)
+**figure 6 8** · Pending review
 
-[![figure_6_15_overlay.png](../lippmann_2003_thesis/validation/figure_6_15_overlay.png)](../lippmann_2003_thesis/validation/figure_6_15_overlay.png)
+[![figure 6 8](../lippmann_2003_thesis/validation/figure_6_8_overlay.png)](../lippmann_2003_thesis/validation/figure_6_8_overlay.png)
 
-**figure_6_16_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_16_overlay.png)
+**figure 6 9** · Pending review
 
-[![figure_6_16_overlay.png](../lippmann_2003_thesis/validation/figure_6_16_overlay.png)](../lippmann_2003_thesis/validation/figure_6_16_overlay.png)
+[![figure 6 9](../lippmann_2003_thesis/validation/figure_6_9_overlay.png)](../lippmann_2003_thesis/validation/figure_6_9_overlay.png)
 
-**figure_6_1_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_1_overlay.png)
+**figure 6 10** · Pending review
 
-[![figure_6_1_overlay.png](../lippmann_2003_thesis/validation/figure_6_1_overlay.png)](../lippmann_2003_thesis/validation/figure_6_1_overlay.png)
+[![figure 6 10](../lippmann_2003_thesis/validation/figure_6_10_overlay.png)](../lippmann_2003_thesis/validation/figure_6_10_overlay.png)
 
-**figure_6_22_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_22_overlay.png)
+**figure 6 11** · Pending review
 
-[![figure_6_22_overlay.png](../lippmann_2003_thesis/validation/figure_6_22_overlay.png)](../lippmann_2003_thesis/validation/figure_6_22_overlay.png)
+[![figure 6 11](../lippmann_2003_thesis/validation/figure_6_11_overlay.png)](../lippmann_2003_thesis/validation/figure_6_11_overlay.png)
 
-**figure_6_2_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_2_overlay.png)
+**figure 6 12 field extrema** · Pending review
 
-[![figure_6_2_overlay.png](../lippmann_2003_thesis/validation/figure_6_2_overlay.png)](../lippmann_2003_thesis/validation/figure_6_2_overlay.png)
+[![figure 6 12 field extrema](../lippmann_2003_thesis/validation/figure_6_12_field_extrema_overlay.svg)](../lippmann_2003_thesis/validation/figure_6_12_field_extrema_overlay.svg)
 
-**figure_6_3_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_3_overlay.png)
+**figure 6 12** · Pending review
 
-[![figure_6_3_overlay.png](../lippmann_2003_thesis/validation/figure_6_3_overlay.png)](../lippmann_2003_thesis/validation/figure_6_3_overlay.png)
+[![figure 6 12](../lippmann_2003_thesis/validation/figure_6_12_overlay.png)](../lippmann_2003_thesis/validation/figure_6_12_overlay.png)
 
-**figure_6_4_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_4_overlay.png)
+**figure 6 13** · Pending review
 
-[![figure_6_4_overlay.png](../lippmann_2003_thesis/validation/figure_6_4_overlay.png)](../lippmann_2003_thesis/validation/figure_6_4_overlay.png)
+[![figure 6 13](../lippmann_2003_thesis/validation/figure_6_13_overlay.png)](../lippmann_2003_thesis/validation/figure_6_13_overlay.png)
 
-**figure_6_5_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_5_overlay.png)
+**figure 6 14** · Pending review
 
-[![figure_6_5_overlay.png](../lippmann_2003_thesis/validation/figure_6_5_overlay.png)](../lippmann_2003_thesis/validation/figure_6_5_overlay.png)
+[![figure 6 14](../lippmann_2003_thesis/validation/figure_6_14_overlay.png)](../lippmann_2003_thesis/validation/figure_6_14_overlay.png)
 
-**figure_6_8_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_8_overlay.png)
+**figure 6 15** · Pending review
 
-[![figure_6_8_overlay.png](../lippmann_2003_thesis/validation/figure_6_8_overlay.png)](../lippmann_2003_thesis/validation/figure_6_8_overlay.png)
+[![figure 6 15](../lippmann_2003_thesis/validation/figure_6_15_overlay.png)](../lippmann_2003_thesis/validation/figure_6_15_overlay.png)
 
-**figure_6_9_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_2003_thesis/validation/figure_6_9_overlay.png)
+**figure 6 16** · Pending review
 
-[![figure_6_9_overlay.png](../lippmann_2003_thesis/validation/figure_6_9_overlay.png)](../lippmann_2003_thesis/validation/figure_6_9_overlay.png)
+[![figure 6 16](../lippmann_2003_thesis/validation/figure_6_16_overlay.png)](../lippmann_2003_thesis/validation/figure_6_16_overlay.png)
+
+**figure 6 22** · Pending review
+
+[![figure 6 22](../lippmann_2003_thesis/validation/figure_6_22_overlay.png)](../lippmann_2003_thesis/validation/figure_6_22_overlay.png)
 
 ### lippmann riegler 2003
 
-**figure_6a_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_riegler_2003/validation/figure_6a_overlay.png)
+**figure 6a** · Pending review
 
-[![figure_6a_overlay.png](../lippmann_riegler_2003/validation/figure_6a_overlay.png)](../lippmann_riegler_2003/validation/figure_6a_overlay.png)
+[![figure 6a](../lippmann_riegler_2003/validation/figure_6a_overlay.png)](../lippmann_riegler_2003/validation/figure_6a_overlay.png)
 
-**figure_7_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_riegler_2003/validation/figure_7_overlay.png)
+**figure 7** · Pending review
 
-[![figure_7_overlay.png](../lippmann_riegler_2003/validation/figure_7_overlay.png)](../lippmann_riegler_2003/validation/figure_7_overlay.png)
+[![figure 7](../lippmann_riegler_2003/validation/figure_7_overlay.png)](../lippmann_riegler_2003/validation/figure_7_overlay.png)
 
 ### lippmann riegler 2004
 
-**figure_18_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_riegler_2004/validation/figure_18_overlay.png)
+**figure 18** · Pending review
 
-[![figure_18_overlay.png](../lippmann_riegler_2004/validation/figure_18_overlay.png)](../lippmann_riegler_2004/validation/figure_18_overlay.png)
+[![figure 18](../lippmann_riegler_2004/validation/figure_18_overlay.png)](../lippmann_riegler_2004/validation/figure_18_overlay.png)
 
 ### lippmann vincke riegler 2009
 
-**figure_8a_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png)
+**figure 8a** · Pending review
 
-[![figure_8a_overlay.png](../lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png)](../lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png)
+[![figure 8a](../lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png)](../lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png)
 
-**figure_8b_overlay.png** · PNG overlay (inspect content) · [Open full size](../lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png)
+**figure 8b** · Pending review
 
-[![figure_8b_overlay.png](../lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png)](../lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png)
+[![figure 8b](../lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png)](../lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png)
 
 ### lopes fonte mangiarotti 2012
 
-**figure_1_total_isobutane_partial_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../lopes_fonte_mangiarotti_2012/figures/figure_1_total_isobutane_partial_comparison.svg)
+**figure 1 total isobutane partial** · Pending review · partial crop
 
-[![figure_1_total_isobutane_partial_comparison.svg](../lopes_fonte_mangiarotti_2012/figures/figure_1_total_isobutane_partial_comparison.svg)](../lopes_fonte_mangiarotti_2012/figures/figure_1_total_isobutane_partial_comparison.svg)
+[![figure 1 total isobutane partial](../validation_review/overlay_views/lopes_fonte_mangiarotti_2012/figure_1_total_isobutane_partial_overlay_only.svg)](../validation_review/overlay_views/lopes_fonte_mangiarotti_2012/figure_1_total_isobutane_partial_overlay_only.svg)
 
 ### mangiarotti et al 2006
 
-**figure_1_models_overlay.png** · PNG overlay (inspect content) · [Open full size](../mangiarotti_et_al_2006/validation/figure_1_models_overlay.png)
+**figure 1 models** · Pending review
 
-[![figure_1_models_overlay.png](../mangiarotti_et_al_2006/validation/figure_1_models_overlay.png)](../mangiarotti_et_al_2006/validation/figure_1_models_overlay.png)
+[![figure 1 models](../mangiarotti_et_al_2006/validation/figure_1_models_overlay.png)](../mangiarotti_et_al_2006/validation/figure_1_models_overlay.png)
 
-**figure_1_overlay.png** · PNG overlay (inspect content) · [Open full size](../mangiarotti_et_al_2006/validation/figure_1_overlay.png)
+**figure 1** · Pending review
 
-[![figure_1_overlay.png](../mangiarotti_et_al_2006/validation/figure_1_overlay.png)](../mangiarotti_et_al_2006/validation/figure_1_overlay.png)
+[![figure 1](../mangiarotti_et_al_2006/validation/figure_1_overlay.png)](../mangiarotti_et_al_2006/validation/figure_1_overlay.png)
 
 ### naumann et al 2014
 
-**figure_7_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../naumann_et_al_2014/figures/figure_7_comparison.svg)
+**figure 7** · Pending review · thresholded source
 
-[![figure_7_comparison.svg](../naumann_et_al_2014/figures/figure_7_comparison.svg)](../naumann_et_al_2014/figures/figure_7_comparison.svg)
+[![figure 7](../validation_review/overlay_views/naumann_et_al_2014/figure_7_overlay_only.svg)](../validation_review/overlay_views/naumann_et_al_2014/figure_7_overlay_only.svg)
 
 ### proto et al 2022
 
-**figure_10a_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../proto_et_al_2022/figures/figure_10a_comparison.svg)
+**figure 10a** · Pending review
 
-[![figure_10a_comparison.svg](../proto_et_al_2022/figures/figure_10a_comparison.svg)](../proto_et_al_2022/figures/figure_10a_comparison.svg)
+[![figure 10a](../validation_review/overlay_views/proto_et_al_2022/figure_10a_overlay_only.svg)](../validation_review/overlay_views/proto_et_al_2022/figure_10a_overlay_only.svg)
 
-**figure_10b_comparison.svg** · three-panel comparison (inspect content) · [Open full size](../proto_et_al_2022/figures/figure_10b_comparison.svg)
+**figure 10b** · Pending review · partial re-encoded crop
 
-[![figure_10b_comparison.svg](../proto_et_al_2022/figures/figure_10b_comparison.svg)](../proto_et_al_2022/figures/figure_10b_comparison.svg)
+[![figure 10b](../validation_review/overlay_views/proto_et_al_2022/figure_10b_overlay_only.svg)](../validation_review/overlay_views/proto_et_al_2022/figure_10b_overlay_only.svg)
 
 ### rcc 2026
 
-**figure_2_overlay.png** · PNG overlay (inspect content) · [Open full size](../rcc_2026/validation/figure_2_overlay.png)
+**figure 2** · Pending review
 
-[![figure_2_overlay.png](../rcc_2026/validation/figure_2_overlay.png)](../rcc_2026/validation/figure_2_overlay.png)
+[![figure 2](../rcc_2026/validation/figure_2_overlay.png)](../rcc_2026/validation/figure_2_overlay.png)
 
 ### shiroya et al 2019
 
-**figure_3_overlay.png** · PNG overlay (inspect content) · [Open full size](../shiroya_et_al_2019/validation/figure_3_overlay.png)
+**figure 3** · Pending review
 
-[![figure_3_overlay.png](../shiroya_et_al_2019/validation/figure_3_overlay.png)](../shiroya_et_al_2019/validation/figure_3_overlay.png)
+[![figure 3](../shiroya_et_al_2019/validation/figure_3_overlay.png)](../shiroya_et_al_2019/validation/figure_3_overlay.png)
 
 ### stocco et al 2024
 
-**figure_3_overlay.png** · PNG overlay (inspect content) · [Open full size](../stocco_et_al_2024/validation/figure_3_overlay.png)
+**figure 3** · Pending review
 
-[![figure_3_overlay.png](../stocco_et_al_2024/validation/figure_3_overlay.png)](../stocco_et_al_2024/validation/figure_3_overlay.png)
+[![figure 3](../stocco_et_al_2024/validation/figure_3_overlay.png)](../stocco_et_al_2024/validation/figure_3_overlay.png)
 
-**figure_5_sst_overlay.png** · PNG overlay (inspect content) · [Open full size](../stocco_et_al_2024/validation/figure_5_sst_overlay.png)
+**figure 5 sst** · Pending review
 
-[![figure_5_sst_overlay.png](../stocco_et_al_2024/validation/figure_5_sst_overlay.png)](../stocco_et_al_2024/validation/figure_5_sst_overlay.png)
+[![figure 5 sst](../stocco_et_al_2024/validation/figure_5_sst_overlay.png)](../stocco_et_al_2024/validation/figure_5_sst_overlay.png)
 

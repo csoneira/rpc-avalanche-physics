@@ -260,3 +260,7 @@ Aielli et al. (2003), Figures 1, 2 and 7: user approved the graphical comparison
 ### Phase 51 — Ammosov 2002 user graphical approval (2026-12-16)
 
 User assessment: excellent. Five source comparisons (2, 3a, 3b, 5, 6) approved; Figure 4(a,b) pending source overlay. Cumulative eight graphically validated datasets and eight direct comparisons, zero scientifically accepted. No numerical changes. [Decision register](validation_review/decisions.json).
+
+### Phase 51 — overlay-only human review (2026-12-16)
+
+User requested only source-overlaid digitization figures in the validation report. Gallery and publication review pages now display 36 existing PNG overlays, 14 overlay-only SVG views extracted from the right-hand comparison panel without changing source pixels or overlay geometry, and one additional field-extrema SVG overlay. All original artifacts are preserved. Eight approved views remain approved; 51 views total. The additional view does not resolve the historical comparison count. No new extraction or scientific acceptance. [Overlay gallery](validation_review/README.md).

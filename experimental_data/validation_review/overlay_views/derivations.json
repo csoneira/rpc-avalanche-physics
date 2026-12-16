@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "base_commit": "d29be03fa5eec2ba10a3ec3208d48f4647cb7e2c",
+  "evidence_commit": "b1e6b5c1655b8840171dc0666339204655871047",
+  "views": [
+    {
+      "paper": "ammosov_et_al_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_2_overlay_only.svg",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_2_comparison.svg",
+      "source_sha": "7970914db4a3fd6e74910736e941b6efa7c72e67",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        376,
+        279
+      ],
+      "display_dimensions": [
+        376,
+        279
+      ],
+      "original_transform": "translate(796 64)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_6_overlay_only.svg",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_6_comparison.svg",
+      "source_sha": "20c2a93a08a92c9deac832ad0f5d1f6c45d9362a",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        376,
+        197
+      ],
+      "display_dimensions": [
+        376,
+        197
+      ],
+      "original_transform": "translate(796 58)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_5_overlay_only.svg",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_5_comparison.svg",
+      "source_sha": "aade0012a760380ad2250d7f7021368548fa4a1e",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        376,
+        197
+      ],
+      "display_dimensions": [
+        376,
+        197
+      ],
+      "original_transform": "translate(796 58)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_2_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_2_comparison.svg",
+      "source_sha": "46aebb2bbc5dae8ca9cbef654f62474ffbe5d062",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        390,
+        243
+      ],
+      "display_dimensions": [
+        390,
+        243
+      ],
+      "original_transform": "translate(828 64)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane01_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane01_comparison.svg",
+      "source_sha": "90a38d7bdd6202341a2071c7083a6c6b1404f5a5",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        129,
+        159
+      ],
+      "display_dimensions": [
+        387,
+        477
+      ],
+      "original_transform": "translate(318 32)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_methane01_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane01_comparison.svg",
+      "source_sha": "6ca583e056a6debd60a7d389e434abb338fd4777",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        143,
+        159
+      ],
+      "display_dimensions": [
+        429,
+        477
+      ],
+      "original_transform": "translate(301 24)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_methane03_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane03_comparison.svg",
+      "source_sha": "9a5e33106cfa10485f1201900f214d87acb91bfe",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        140,
+        168
+      ],
+      "display_dimensions": [
+        420,
+        504
+      ],
+      "original_transform": "translate(340 32)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane03_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane03_comparison.svg",
+      "source_sha": "f5c5e0372aaf9aab6a97ef477ff25da283ff4301",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        129,
+        168
+      ],
+      "display_dimensions": [
+        387,
+        504
+      ],
+      "original_transform": "translate(318 32)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_standard01_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard01_comparison.svg",
+      "source_sha": "ef98edd030738d1bb1d2a6da48fbbbacb383af49",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        133,
+        169
+      ],
+      "display_dimensions": [
+        399,
+        507
+      ],
+      "original_transform": "translate(281 24)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "lopes_fonte_mangiarotti_2012",
+      "display_path": "experimental_data/validation_review/overlay_views/lopes_fonte_mangiarotti_2012/figure_1_total_isobutane_partial_overlay_only.svg",
+      "source_path": "experimental_data/lopes_fonte_mangiarotti_2012/figures/figure_1_total_isobutane_partial_comparison.svg",
+      "source_sha": "a9545937885b201cc697de0245c8d1725b8010df",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        140,
+        70
+      ],
+      "display_dimensions": [
+        420,
+        210
+      ],
+      "original_transform": "translate(349 30)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "naumann_et_al_2014",
+      "display_path": "experimental_data/validation_review/overlay_views/naumann_et_al_2014/figure_7_overlay_only.svg",
+      "source_path": "experimental_data/naumann_et_al_2014/figures/figure_7_comparison.svg",
+      "source_sha": "dde137674935af0201a05cf42ff3f5c523960c93",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        626,
+        460
+      ],
+      "display_dimensions": [
+        626,
+        460
+      ],
+      "original_transform": "translate(1300 64)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_standard03_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard03_comparison.svg",
+      "source_sha": "dd23079b7e3286e44515db18d98c9ac168b6c500",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        132,
+        170
+      ],
+      "display_dimensions": [
+        396,
+        510
+      ],
+      "original_transform": "translate(324 32)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "display_path": "experimental_data/validation_review/overlay_views/proto_et_al_2022/figure_10b_overlay_only.svg",
+      "source_path": "experimental_data/proto_et_al_2022/figures/figure_10b_comparison.svg",
+      "source_sha": "8d157ba2351100c41d053b1897feabe5f29d64d6",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        136,
+        144
+      ],
+      "display_dimensions": [
+        272,
+        288
+      ],
+      "original_transform": "translate(574,32) scale(2)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "display_path": "experimental_data/validation_review/overlay_views/proto_et_al_2022/figure_10a_overlay_only.svg",
+      "source_path": "experimental_data/proto_et_al_2022/figures/figure_10a_comparison.svg",
+      "source_sha": "969c4cea61575917400406728cf30c1acbaa8706",
+      "kind": "overlay-only view from three-panel SVG",
+      "source_dimensions": [
+        995,
+        675
+      ],
+      "display_dimensions": [
+        995,
+        675
+      ],
+      "original_transform": "translate(2050 92)",
+      "method": "exact embedded source and third-panel SVG group retained; root canvas and translation adjusted only; outside-canvas title clipped"
+    }
+  ]
+}

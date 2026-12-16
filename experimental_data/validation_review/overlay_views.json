@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "base_commit": "d29be03fa5eec2ba10a3ec3208d48f4647cb7e2c",
+  "evidence_commit": "b1e6b5c1655b8840171dc0666339204655871047",
+  "overlay_view_count": 51,
+  "approved_count_at_publication": 8,
+  "existing_png": 36,
+  "comparison_derived_svg": 14,
+  "additional_svg": 1,
+  "derivation_manifest": "overlay_views/derivations.json",
+  "views": [
+    {
+      "paper": "aielli_et_al_2003",
+      "display_path": "experimental_data/aielli_et_al_2003/validation/figure_1_overlay.png",
+      "source_path": "experimental_data/aielli_et_al_2003/validation/figure_1_overlay.png",
+      "source_sha": "caf57df196cfefa62998f12106e366c80e25353b",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": true
+    },
+    {
+      "paper": "aielli_et_al_2003",
+      "display_path": "experimental_data/aielli_et_al_2003/validation/figure_2_overlay.png",
+      "source_path": "experimental_data/aielli_et_al_2003/validation/figure_2_overlay.png",
+      "source_sha": "b8d56272c9e6c21b5134bae077190a7941b6e8a0",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": true
+    },
+    {
+      "paper": "aielli_et_al_2003",
+      "display_path": "experimental_data/aielli_et_al_2003/validation/figure_7_overlay.png",
+      "source_path": "experimental_data/aielli_et_al_2003/validation/figure_7_overlay.png",
+      "source_sha": "5e234f607596b7375755f0fe80daf20948d83a99",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": true
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_2_overlay_only.svg",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_2_comparison.svg",
+      "source_sha": "7970914db4a3fd6e74910736e941b6efa7c72e67",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": true
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "display_path": "experimental_data/ammosov_et_al_2002/validation/figure_3a_overlay.png",
+      "source_path": "experimental_data/ammosov_et_al_2002/validation/figure_3a_overlay.png",
+      "source_sha": "89d08bcbfc011f0ebe8404b949b53390d5265835",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": true
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "display_path": "experimental_data/ammosov_et_al_2002/validation/figure_3b_overlay.png",
+      "source_path": "experimental_data/ammosov_et_al_2002/validation/figure_3b_overlay.png",
+      "source_sha": "e582371bf7d7470dcbdce5bb0e484d7a77e8c1c8",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": true
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_5_overlay_only.svg",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_5_comparison.svg",
+      "source_sha": "aade0012a760380ad2250d7f7021368548fa4a1e",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": true
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_6_overlay_only.svg",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_6_comparison.svg",
+      "source_sha": "20c2a93a08a92c9deac832ad0f5d1f6c45d9362a",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": true
+    },
+    {
+      "paper": "blanco_fonte_lopes_2023",
+      "display_path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_overlay.png",
+      "source_path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_overlay.png",
+      "source_sha": "dd04c064078d7beb236978812522b3b05b67632d",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fan_et_al_2022",
+      "display_path": "experimental_data/fan_et_al_2022/validation/figure_5_overlay.png",
+      "source_path": "experimental_data/fan_et_al_2022/validation/figure_5_overlay.png",
+      "source_sha": "489e6b09a03a0f11e28f4a7b258e1d1f8d1b4ed7",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fan_et_al_2022",
+      "display_path": "experimental_data/fan_et_al_2022/validation/figure_8_overlay.png",
+      "source_path": "experimental_data/fan_et_al_2022/validation/figure_8_overlay.png",
+      "source_sha": "2c783d72c09064a655144414fcbaeb869754b6dd",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_2_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_2_comparison.svg",
+      "source_sha": "46aebb2bbc5dae8ca9cbef654f62474ffbe5d062",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/fonte_peskov_2002/validation/figure_3_overlay.png",
+      "source_path": "experimental_data/fonte_peskov_2002/validation/figure_3_overlay.png",
+      "source_sha": "50aeecd2403998c39972b9d199e936ce80f5ccac",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/fonte_peskov_2002/validation/figure_5_overlay.png",
+      "source_path": "experimental_data/fonte_peskov_2002/validation/figure_5_overlay.png",
+      "source_sha": "e7ba71eac27ae587bd9d7ebbb25b9f2ce1b8c2cc",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane01_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane01_comparison.svg",
+      "source_sha": "90a38d7bdd6202341a2071c7083a6c6b1404f5a5",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane03_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane03_comparison.svg",
+      "source_sha": "f5c5e0372aaf9aab6a97ef477ff25da283ff4301",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_methane01_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane01_comparison.svg",
+      "source_sha": "6ca583e056a6debd60a7d389e434abb338fd4777",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_methane03_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane03_comparison.svg",
+      "source_sha": "9a5e33106cfa10485f1201900f214d87acb91bfe",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_standard01_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard01_comparison.svg",
+      "source_sha": "ef98edd030738d1bb1d2a6da48fbbbacb383af49",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_standard03_overlay_only.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard03_comparison.svg",
+      "source_sha": "dd23079b7e3286e44515db18d98c9ac168b6c500",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "source_sha": "196fd14d954bba90e7f9bebc9b1138852491a0a8",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "source_sha": "15c40a1eb59da8ae7e48db742748d2d5e8b4de76",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_3_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_3_overlay.png",
+      "source_sha": "07bd80285aca43f2f3ff3d836604b7db77b76f79",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_4_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_4_overlay.png",
+      "source_sha": "cf28421cff71cda5a16a98c584490c1afd59dc4c",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_5_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_5_overlay.png",
+      "source_sha": "c2d99bd2d7ad27d57d4e604ea7d47cc46b1c057a",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_8_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_8_overlay.png",
+      "source_sha": "0d42e0f9a54f54745166cdb4c0f054c92199a577",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_9_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_9_overlay.png",
+      "source_sha": "6e71f434311c8e0c7252b814bfe62ef2c7919d3c",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_10_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_10_overlay.png",
+      "source_sha": "569a701ad2491e77b38409ee6465186c1f51bd81",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_11_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_11_overlay.png",
+      "source_sha": "3f468b119bebb95d868de3d33293e3875a2280d1",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_field_extrema_overlay.svg",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_field_extrema_overlay.svg",
+      "source_sha": "523584d37bd41432604053f0b9015c153be2aa99",
+      "kind": "additional SVG overlay (field extrema)",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "source_sha": "2ae072e4a3428f1ca0d832248addc40f7f4f5bce",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_13_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_13_overlay.png",
+      "source_sha": "d192faa64573f24d5c71df0ac75c05b68c260231",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_14_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_14_overlay.png",
+      "source_sha": "29526a226d976d27797008c9e4b6b23fe41b1672",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_overlay.png",
+      "source_sha": "d0ffc297b5ff9b59ef3a15de80047805d3252741",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_overlay.png",
+      "source_sha": "bd19f65fe105c81ddf9c17eb8dd981ca2a1f0275",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "display_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22_overlay.png",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22_overlay.png",
+      "source_sha": "08e13d37382c8e38550115ac2241e67f11fcc659",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "display_path": "experimental_data/lippmann_riegler_2003/validation/figure_6a_overlay.png",
+      "source_path": "experimental_data/lippmann_riegler_2003/validation/figure_6a_overlay.png",
+      "source_sha": "fb230e67190da45cd86b84d067bd0f802fa991c6",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "display_path": "experimental_data/lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "source_path": "experimental_data/lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "source_sha": "dc95ce5883077072268e99c080a738bc70763cc0",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "display_path": "experimental_data/lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "source_path": "experimental_data/lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "source_sha": "1cdb0c23e839a7d5e251ac8d509e18615da553ea",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_vincke_riegler_2009",
+      "display_path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png",
+      "source_path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png",
+      "source_sha": "e43986c185d113c4b7568f4c6365e56e50850285",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lippmann_vincke_riegler_2009",
+      "display_path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png",
+      "source_path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png",
+      "source_sha": "4c38d73eed3d7ed294f682408fb2d185d55ad411",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "lopes_fonte_mangiarotti_2012",
+      "display_path": "experimental_data/validation_review/overlay_views/lopes_fonte_mangiarotti_2012/figure_1_total_isobutane_partial_overlay_only.svg",
+      "source_path": "experimental_data/lopes_fonte_mangiarotti_2012/figures/figure_1_total_isobutane_partial_comparison.svg",
+      "source_sha": "a9545937885b201cc697de0245c8d1725b8010df",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "mangiarotti_et_al_2006",
+      "display_path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_models_overlay.png",
+      "source_path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_models_overlay.png",
+      "source_sha": "a9461304192bc31a8203d3f1284ea45a01519181",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "mangiarotti_et_al_2006",
+      "display_path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_overlay.png",
+      "source_path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_overlay.png",
+      "source_sha": "c694516a682cf5e05717e7af9a1c40184b895d87",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "naumann_et_al_2014",
+      "display_path": "experimental_data/validation_review/overlay_views/naumann_et_al_2014/figure_7_overlay_only.svg",
+      "source_path": "experimental_data/naumann_et_al_2014/figures/figure_7_comparison.svg",
+      "source_sha": "dde137674935af0201a05cf42ff3f5c523960c93",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "display_path": "experimental_data/validation_review/overlay_views/proto_et_al_2022/figure_10a_overlay_only.svg",
+      "source_path": "experimental_data/proto_et_al_2022/figures/figure_10a_comparison.svg",
+      "source_sha": "969c4cea61575917400406728cf30c1acbaa8706",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "display_path": "experimental_data/validation_review/overlay_views/proto_et_al_2022/figure_10b_overlay_only.svg",
+      "source_path": "experimental_data/proto_et_al_2022/figures/figure_10b_comparison.svg",
+      "source_sha": "8d157ba2351100c41d053b1897feabe5f29d64d6",
+      "kind": "overlay-only view from three-panel SVG",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "rcc_2026",
+      "display_path": "experimental_data/rcc_2026/validation/figure_2_overlay.png",
+      "source_path": "experimental_data/rcc_2026/validation/figure_2_overlay.png",
+      "source_sha": "e480af25278c1d2d7e88be343ee9f1aecad32bc8",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "shiroya_et_al_2019",
+      "display_path": "experimental_data/shiroya_et_al_2019/validation/figure_3_overlay.png",
+      "source_path": "experimental_data/shiroya_et_al_2019/validation/figure_3_overlay.png",
+      "source_sha": "9c8302f444aadb02b6fa2a856c3c3e4269f96772",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "display_path": "experimental_data/stocco_et_al_2024/validation/figure_3_overlay.png",
+      "source_path": "experimental_data/stocco_et_al_2024/validation/figure_3_overlay.png",
+      "source_sha": "27f7ff6fd8d8327273b3ec349e17b8a63e9a7bcb",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "display_path": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_overlay.png",
+      "source_path": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_overlay.png",
+      "source_sha": "359b59e8ba28979930d6f1346615722fc7d9044f",
+      "kind": "existing PNG overlay",
+      "approved_at_publication": false
+    }
+  ]
+}
