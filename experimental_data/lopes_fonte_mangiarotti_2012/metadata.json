@@ -16,10 +16,10 @@
       "observable": "charge_spectra_and_gas_mixture_scan",
       "priority": "P1",
       "initial_order": null,
-      "status": "source_verified",
-      "evidence_kind": null,
-      "review_status": "raster_overlaps_blocked",
-      "extraction_note": "Source figure confirmed; overlapping grayscale raster. No numerical data."
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "partial_raster_extraction_pending_independent_review",
+      "extraction_note": "Phase 47: 20 intervals from unambiguous pure-isobutane total-charge trace (24.28–34.85 pC), all above streamer boundary. Other traces and portions remain unresolved; no prompt spectrum extracted."
     }
   ],
   "source_title_verified": "Systematic study of gas mixtures for timing RPCs",

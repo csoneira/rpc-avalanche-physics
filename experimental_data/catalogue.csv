@@ -28,7 +28,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "proto_et_al_2022-04","proto_et_al_2022","experimental","7","efficiency_and_streamer_probability","P2",,"candidate_unverified",
 "proto_et_al_2022-05","proto_et_al_2022","experimental","13","ionic_charge_vs_efficiency","P2",,"candidate_unverified",
 "proto_et_al_2022-06","proto_et_al_2022","experimental","Tables 1–2","tabulated_charge_data","P2",,"extracted","experimental"
-"lopes_fonte_mangiarotti_2012-01","lopes_fonte_mangiarotti_2012","experimental","1","charge_spectra_and_gas_mixture_scan","P1",,"source_verified",
+"lopes_fonte_mangiarotti_2012-01","lopes_fonte_mangiarotti_2012","experimental","1","charge_spectra_and_gas_mixture_scan","P1",,"extracted","experimental"
 "lopes_et_al_2007-01","lopes_et_al_2007","experimental",,"monogap_charge_measurements_if_available","P2",,"candidate_unverified",
 "lopes_et_al_2013-01","lopes_et_al_2013","experimental",,"charge_spectra_and_voltage_scan","P2",,"candidate_unverified",
 "blanco_fonte_lopes_2023-01","blanco_fonte_lopes_2023","experimental","2(a–c)","charge_spectra_and_voltage_scan","P2",,"extracted","experimental"

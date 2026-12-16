@@ -11,3 +11,7 @@ Candidate source; bibliographic details, figure numbers and descriptions are pre
 | TBD | charge_spectra_and_gas_mixture_scan | P1 | later |
 
 See [workflow](../README.md) and [metadata](metadata.json). Original PDF and extracted figures/overlays go in the external evidence directory with the same paper ID, unless redistribution and storage are explicitly authorized. Keep numerical derivatives traceable to exact source and calibration. No data are present yet.
+
+## Phase 47: partial pure-isobutane total-charge spectrum
+
+[CSV](digitized/figure_1_total_isobutane_partial.csv) · [source crop](figures/figure_1_total_isobutane_source_crop.png) · [comparison](figures/figure_1_total_isobutane_partial_comparison.svg) · [metadata](figure_1_partial_metadata.json). Only 20 selected intervals; all above streamer threshold. Other spectra unresolved.

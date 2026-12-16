@@ -119,3 +119,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 46 checkpoint
 
 [Phase 46](PHASE46.md): Fonte–Peskov Figure 2: 68 observed four-gap spectrum intervals and 236 published fourfold convolution intervals. Exact CSV hashes, original unthresholded PNG crop and CSV-based comparison SVG published. Primary numerical representation total 56450 (includes published prediction representations, not independent observations), alternate 210, derived 125, graphical records 130, 56 PNG and 11 additional SVG comparisons, zero scientifically accepted.
+
+## Phase 47 checkpoint
+
+[Phase 47](PHASE47.md): Lopes et al. Figure 1 partial: 20 manually traced native-raster intervals for pure-isobutane total charge, 24.28–34.85 pC, above streamer boundary; original selected crop, calibrated CSV, raw coordinates and three-panel comparison published. Other spectra unresolved. Cumulative 56470 primary representations, 210 alternate, 125 derived, 131 graphical records, 56 PNG and 12 additional SVG comparisons, zero accepted.
