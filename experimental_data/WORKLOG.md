@@ -209,3 +209,7 @@ Fourteen original PDF hashes inventoried; Naumann 2014 Figure 7 eight laser-indu
 Inventoried 11 additional original PDFs, established mandatory graphical validation and transferred a native-resolution thresholded Fig. 7 source derivative. No new numerical representations or acceptance. Full original transfer remains pending.
 
 11 additional original PDFs hashed and inventoried (25 total). Mandatory graphical validation standard recorded. Naumann Figure 7 thresholded source PNG and CSV-based three-panel SVG comparison committed; full RGB source not transferred; independent review pending. No new numerical representations or acceptance; one additional SVG comparison. [Report](PHASE41.md).
+
+## Phase 42
+
+Nine vector-extracted laser-trigger probability points from Ammosov 2002 Figure 2 at 7.8 kV, with raw marker bounds, log-log calibration, unthresholded source crop, three-panel SVG comparison and reproduction scripts. Same campaign as Fig.4; no N0 calibration. Cumulative 53851 primary, 210 alternate, 125 derived, 121 graphical records, 56 PNG comparisons, two additional SVG comparisons, zero accepted. [Report](PHASE42.md).

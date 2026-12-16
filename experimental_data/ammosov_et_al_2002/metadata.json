@@ -57,8 +57,13 @@
       "observable": "detection_probability_vs_laser_intensity",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "2"
+      ],
+      "extraction_note": "Nine vector markers, source crop and CSV comparison; no event counts or uncertainty bars; Phase 42."
     }
   ],
   "source_title_verified": "Study of the avalanche to streamer transition in glass RPC excited by UV light",

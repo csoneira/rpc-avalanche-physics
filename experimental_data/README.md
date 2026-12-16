@@ -99,3 +99,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 41 checkpoint
 
 [Phase 41](PHASE41.md): 11 additional original PDFs hashed and inventoried (25 total). Mandatory graphical validation standard recorded. Naumann Figure 7 thresholded source PNG and CSV-based three-panel SVG comparison committed; full RGB source not transferred; independent review pending. No new numerical representations or acceptance; one additional SVG comparison.
+
+## Phase 42 checkpoint
+
+[Phase 42](PHASE42.md): Nine vector-extracted laser-trigger probability points from Ammosov 2002 Figure 2 at 7.8 kV, with raw marker bounds, log-log calibration, unthresholded source crop, three-panel SVG comparison and reproduction scripts. Same campaign as Fig.4; no N0 calibration. Cumulative 53851 primary, 210 alternate, 125 derived, 121 graphical records, 56 PNG comparisons, two additional SVG comparisons, zero accepted.

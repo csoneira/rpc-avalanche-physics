@@ -15,7 +15,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "ammosov_et_al_2002-01","ammosov_et_al_2002","experimental","3(a)","mean_induced_charge_vs_voltage","P1","8","extracted",
 "ammosov_et_al_2002-02","ammosov_et_al_2002","experimental","3(b)","streamer_probability_vs_voltage","P2",,"extracted",
 "ammosov_et_al_2002-03","ammosov_et_al_2002","experimental","4(a,b)","mean_charge_vs_laser_intensity","P2",,"extracted","experimental"
-"ammosov_et_al_2002-04","ammosov_et_al_2002","experimental","2","detection_probability_vs_laser_intensity","P2",,"candidate_unverified",
+"ammosov_et_al_2002-04","ammosov_et_al_2002","experimental","2","detection_probability_vs_laser_intensity","P2",,"extracted","experimental"
 "lippmann_riegler_2004-01","lippmann_riegler_2004","numerical","23","effective_multiplication_evolution","P1",,"extracted","numerical"
 "rcc_2026-01","rcc_2026","mixed","17","total_and_induced_charge_vs_field_cross_gap","P1","10","extracted","numerical"
 "rcc_2026-02","rcc_2026","numerical","2","electron_front_population_and_positive_ion_profile","P1",,"extracted","numerical"

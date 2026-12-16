@@ -1,10 +1,10 @@
 # Ammosov et al. (2002), Study of the avalanche to streamer transition in the glass RPC excited by UV light
 
-Candidate source; bibliographic details, figure numbers and descriptions are preliminary leads from the literature discussion, not verified against the original document. Do not fit or cite data from this entry until the source and panel are checked.
+Provisional extracted experimental source. See individual metadata and validation records; scientific acceptance pending.
 
 - Source: https://arxiv.org/abs/hep-ex/0204026
 - Proposed class: experimental; classify each series independently.
-- Status: awaiting original source or prior verified digitization.
+- Status: original supplied and hashed; partial extractions published.
 
 | Candidate figure/table | Observable | Priority | Initial order |
 |---|---|---|---|
@@ -13,4 +13,8 @@ Candidate source; bibliographic details, figure numbers and descriptions are pre
 | 4(a) | mean_charge_vs_laser_intensity | P2 | later |
 | 2 | detection_probability_vs_laser_intensity | P2 | later |
 
-See [workflow](../README.md) and [metadata](metadata.json). Original PDF and extracted figures/overlays go in the external evidence directory with the same paper ID, unless redistribution and storage are explicitly authorized. Keep numerical derivatives traceable to exact source and calibration. No data are present yet.
+See [workflow](../README.md) and [metadata](metadata.json). Original PDF and extracted figures/overlays go in the external evidence directory with the same paper ID, unless redistribution and storage are explicitly authorized. Keep numerical derivatives traceable to exact source and calibration. See previous phase reports for Figures 3 and 4.
+
+## Phase 42: Figure 2
+
+[Data](digitized/figure_2_detection_probability.csv), [source crop](figures/figure_2_source.png), [three-panel comparison](figures/figure_2_comparison.svg), [raw bounds](raw/figure_2_marker_bounds.csv), [calibration](figure_2_calibration.json), [metadata](figure_2_metadata.json). Nine markers, provisional. No independent review.
