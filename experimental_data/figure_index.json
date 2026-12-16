@@ -209,6 +209,50 @@
     },
     {
       "paper": "lippmann_2003_thesis",
+      "figure": "6.1a",
+      "group": "6_1",
+      "data": "lippmann_2003_thesis/digitized/figure_6_1a.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_1_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_1_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.1b",
+      "group": "6_1",
+      "data": "lippmann_2003_thesis/digitized/figure_6_1b.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_1_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_1_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.2a",
+      "group": "6_2",
+      "data": "lippmann_2003_thesis/digitized/figure_6_2a.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_2_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_2_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.2b",
+      "group": "6_2",
+      "data": "lippmann_2003_thesis/digitized/figure_6_2b.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_2_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_2_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
       "figure": "6.3a",
       "group": "6_3",
       "data": "lippmann_2003_thesis/digitized/figure_6_3a.csv",
@@ -589,6 +633,20 @@
       "description": "Printed operating conditions",
       "data": "fonte_peskov_2002/digitized/figure_3_conditions.csv",
       "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.1b",
+      "description": "Printed timing entries, mean and RMS",
+      "data": "lippmann_2003_thesis/digitized/figure_6_1_timing_statistics.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_1_source_preview.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.2b",
+      "description": "Printed timing entries, mean and RMS",
+      "data": "lippmann_2003_thesis/digitized/figure_6_2_timing_statistics.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_2_source_preview.png"
     },
     {
       "paper": "lippmann_2003_thesis",

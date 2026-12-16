@@ -102,6 +102,22 @@ Original published crops are shown beside extraction overlays, grouped by public
 
 ## Lippmann (2003), doctoral dissertation
 
+### Figure 6.1
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_1_source_preview.png)](lippmann_2003_thesis/figures/figure_6_1_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_1_overlay.png)](lippmann_2003_thesis/validation/figure_6_1_overlay.png) |
+
+475 graphical annotations. Preview: 400 × 199 px. Compact thresholded red/black hue-class preview of original PDF; blue marks 230 signal vertices and 245 timing histogram interval midpoints. Dense annotations can overlap. Full-resolution verification via reproduction script.
+
+### Figure 6.2
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_2_source_preview.png)](lippmann_2003_thesis/figures/figure_6_2_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_2_overlay.png)](lippmann_2003_thesis/validation/figure_6_2_overlay.png) |
+
+462 graphical annotations. Preview: 400 × 201 px. Compact thresholded red/black hue-class preview of original PDF; blue marks 250 signal vertices and 212 timing histogram interval midpoints. Dense annotations can overlap. Full-resolution verification via reproduction script.
+
 ### Figure 6.3
 
 | Original published figure | Extraction overlay |

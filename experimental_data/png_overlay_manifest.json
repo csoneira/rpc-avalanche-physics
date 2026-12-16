@@ -404,6 +404,42 @@
         690
       ],
       "source_note": "Compact thresholded monochrome original crop. Red midpoint ticks identify extracted horizontal graphical intervals; overlapping markers can merge. Full-resolution original and comparison available by reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_1_source_preview.png",
+      "source_sha": "8f3ff3c822e19f4655c1a11f19003ffbaf32af32",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "overlay_sha": "196fd14d954bba90e7f9bebc9b1138852491a0a8",
+      "w": 400,
+      "h": 199,
+      "circles": 230,
+      "segments": 245,
+      "bytes": 40127,
+      "source_crop_pdf_points": [
+        98,
+        104,
+        500,
+        304
+      ],
+      "source_note": "Compact thresholded red/black hue-class preview of original PDF; blue marks 230 signal vertices and 245 timing histogram interval midpoints. Dense annotations can overlap. Full-resolution verification via reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_2_source_preview.png",
+      "source_sha": "8f31f7cbbc346f491aef0b8a189f0c3ae99a63ea",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "overlay_sha": "15c40a1eb59da8ae7e48db742748d2d5e8b4de76",
+      "w": 400,
+      "h": 201,
+      "circles": 250,
+      "segments": 212,
+      "bytes": 40529,
+      "source_crop_pdf_points": [
+        98,
+        436,
+        500,
+        638
+      ],
+      "source_note": "Compact thresholded red/black hue-class preview of original PDF; blue marks 250 signal vertices and 212 timing histogram interval midpoints. Dense annotations can overlap. Full-resolution verification via reproduction script."
     }
   ]
 }

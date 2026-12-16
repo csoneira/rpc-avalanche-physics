@@ -2,7 +2,7 @@
 
 [Side-by-side PNG gallery](PNG_GALLERY.md) · [Benchmark catalogue](catalogue.csv) · [PNG provenance](png_overlay_manifest.json).
 
-**Current coverage:** 28 source/overlay PNG pairs (27 distinct source crops) covering 39 of 51 graphical records. 12 graphical records await source/overlay publication.
+**Current coverage:** 30 source/overlay PNG pairs (29 distinct source crops) covering 43 of 55 graphical records. 12 graphical records await source/overlay publication.
 
 Organized by publication and original figure number. PNG previews are reduced-resolution; their palette and extraction limitations are documented in the provenance manifest. Reconstructed plots are not original-source evidence. All datasets remain provisional. Graphical records may share a crop, and rows are not independent observations.
 
@@ -88,6 +88,10 @@ Organized by publication and original figure number. PNG previews are reduced-re
 
 | Figure / observable | Data | Original PNG | Overlay PNG | Reconstruction | Review |
 |---|---|---|---|---|---|
+| 6.1a | [CSV](lippmann_2003_thesis/digitized/figure_6_1a.csv) | [Original](lippmann_2003_thesis/figures/figure_6_1_source_preview.png) | [Overlay](lippmann_2003_thesis/validation/figure_6_1_overlay.png) | — | [Notes](lippmann_2003_thesis/validation/figure_6_1_review.md) |
+| 6.1b | [CSV](lippmann_2003_thesis/digitized/figure_6_1b.csv) | [Original](lippmann_2003_thesis/figures/figure_6_1_source_preview.png) | [Overlay](lippmann_2003_thesis/validation/figure_6_1_overlay.png) | — | [Notes](lippmann_2003_thesis/validation/figure_6_1_review.md) |
+| 6.2a | [CSV](lippmann_2003_thesis/digitized/figure_6_2a.csv) | [Original](lippmann_2003_thesis/figures/figure_6_2_source_preview.png) | [Overlay](lippmann_2003_thesis/validation/figure_6_2_overlay.png) | — | [Notes](lippmann_2003_thesis/validation/figure_6_2_review.md) |
+| 6.2b | [CSV](lippmann_2003_thesis/digitized/figure_6_2b.csv) | [Original](lippmann_2003_thesis/figures/figure_6_2_source_preview.png) | [Overlay](lippmann_2003_thesis/validation/figure_6_2_overlay.png) | — | [Notes](lippmann_2003_thesis/validation/figure_6_2_review.md) |
 | 6.3a | [CSV](lippmann_2003_thesis/digitized/figure_6_3a.csv) | [Original](lippmann_2003_thesis/figures/figure_6_3_source_preview.png) | [Overlay](lippmann_2003_thesis/validation/figure_6_3_overlay.png) | — | [Notes](lippmann_2003_thesis/validation/figure_6_3_review.md) |
 | 6.3b | [CSV](lippmann_2003_thesis/digitized/figure_6_3b.csv) | [Original](lippmann_2003_thesis/figures/figure_6_3_source_preview.png) | [Overlay](lippmann_2003_thesis/validation/figure_6_3_overlay.png) | — | [Notes](lippmann_2003_thesis/validation/figure_6_3_review.md) |
 | 6.4_measurement | [CSV](lippmann_2003_thesis/digitized/figure_6_4_measurement.csv) | [Original](lippmann_2003_thesis/figures/figure_6_4_source_preview.png) | [Overlay](lippmann_2003_thesis/validation/figure_6_4_overlay.png) | — | [Notes](lippmann_2003_thesis/validation/figure_6_4_review.md) |
@@ -106,6 +110,8 @@ Organized by publication and original figure number. PNG previews are reduced-re
 
 | Figure / table | Description | Data | Source crop |
 |---|---|---|---|
+| 6.1b | Printed timing entries, mean and RMS | [CSV](lippmann_2003_thesis/digitized/figure_6_1_timing_statistics.csv) | [Original](lippmann_2003_thesis/figures/figure_6_1_source_preview.png) |
+| 6.2b | Printed timing entries, mean and RMS | [CSV](lippmann_2003_thesis/digitized/figure_6_2_timing_statistics.csv) | [Original](lippmann_2003_thesis/figures/figure_6_2_source_preview.png) |
 | 6.7 | Printed means | [CSV](lippmann_2003_thesis/digitized/figure_6_7_means.csv) | [Original](lippmann_2003_thesis/figures/figure_6_7_means_source.png) |
 | 6.8–6.10 | Printed means | [CSV](lippmann_2003_thesis/digitized/phase12_printed_means.csv) | [Original](lippmann_2003_thesis/figures/figure_6_8_source_preview.png) |
 

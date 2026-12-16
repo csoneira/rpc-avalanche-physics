@@ -87,3 +87,7 @@ Extracted 1350 graphical intervals from five thesis panels and nine printed mean
 ## Publication-oriented index
 
 Replaced work-batch organization in public figure index and gallery with publication and natural figure ordering. Added explicit machine-readable inventory and generator. Historical phases retained in worklog and extraction manifests only; no numerical values changed. Grouped source previews remain shared. Recomputed coverage directly from inventory rather than historical counters.
+
+## Phase 13
+
+Digitized Figures 6.1–6.2: 480 average signal vertices, 457 timing histogram intervals and four directly printed timing-statistics rows. Both grouped source and overlay PNGs published. Cumulative 5848 representation rows. Updated publication-oriented index (43/55 graphical comparisons). No model fitting or acceptance.

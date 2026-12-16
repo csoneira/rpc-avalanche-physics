@@ -50,7 +50,7 @@ for paper in papers:
         s=a['source'].removeprefix('experimental_data/');o=a['overlay'].removeprefix('experimental_data/')
         f=o.split('/')[-1].removeprefix('figure_').removesuffix('_overlay.png')
         if paper=='lippmann_2003_thesis': f=f.replace('6_','6.',1)
-        n=a.get('segments') or a.get('circles',0)
+        n=(a.get('segments') or 0)+(a.get('circles') or 0)
         gallery.extend([f'### Figure {f}','','| Original published figure | Extraction overlay |','|---|---|',f'| [![Original]({s})]({s}) | [![Overlay]({o})]({o}) |','',f'{n} graphical annotations. Preview: {a["w"]} × {a["h"]} px. '+a.get('source_note',''),''])
     seen=set()
     for a in dd:

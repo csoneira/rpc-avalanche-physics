@@ -193,6 +193,84 @@
       "evidence_kind": "numerical",
       "review_status": "pending_independent_review",
       "extraction_note": "Nine printed means; derived graphical means are consistency checks only. Correlated with plotted spectra."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_1a",
+      "figure": "6.1a",
+      "observable": "average_induced_signal_charge_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_1a"
+      ],
+      "extraction_note": "230 vertices, space charge enabled/disabled."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_1b",
+      "figure": "6.1b",
+      "observable": "threshold_crossing_time_histogram_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_1b"
+      ],
+      "extraction_note": "245 displayed intervals, space charge enabled/disabled."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_2a",
+      "figure": "6.2a",
+      "observable": "average_induced_signal_charge_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_2a"
+      ],
+      "extraction_note": "250 vertices, space charge enabled/disabled."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_2b",
+      "figure": "6.2b",
+      "observable": "threshold_crossing_time_histogram_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_2b"
+      ],
+      "extraction_note": "212 displayed intervals, space charge enabled/disabled."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_1_timing_statistics",
+      "figure": "6.1b",
+      "observable": "printed_threshold_crossing_time_statistics",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_1b"
+      ],
+      "extraction_note": "Two printed statistics rows; no assumed binning."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_2_timing_statistics",
+      "figure": "6.2b",
+      "observable": "printed_threshold_crossing_time_statistics",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_2b"
+      ],
+      "extraction_note": "Two printed statistics rows; no assumed binning."
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",

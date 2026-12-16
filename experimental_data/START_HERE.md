@@ -33,3 +33,5 @@ Latest phase: [Phase 11](PHASE11.md). Aligned stochastic histories and threshold
 Latest phase: [Phase 12](PHASE12.md). Cross-gap spectra; primary/secondary path crosswalk prevents double-counting Fonte/Peskov data, and separates pedestal traces. Preserve floor ambiguity; nine printed numerical means retained.
 
 **Public index rule:** update `figure_index.json` and regenerate `VISUAL_REVIEW.md` and `PNG_GALLERY.md` with `scripts/build_figure_index.py` when adding records. Organize by publication and figure, not extraction batch. Internal worklog retains batch history.
+
+Latest phase: [Phase 13](PHASE13.md). Timing and trigger RPC space-charge on/off comparison; distinguish average-signal crossing from mean event crossing; printed timing statistics retained separately.
