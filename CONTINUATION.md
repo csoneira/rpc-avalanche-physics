@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 65
-Status: READY
-Owner: CODEX
+Sequence: 66
+Status: BLOCKED
+Owner: CHATGPT
 Packet: [AXISYM-032](docs/coordination/packets/AXISYM-032.md)
-Base: 01772a9a186ff2cd70a3be7a9027832db5181eec
-Evidence: [review](docs/research_log/2026-12-16_15-37-51_axisym_031_review.md)
-Summary: Swap gate previously failed; no historical import attempted.
-Next: After user checks recovered headroom, one conditional preflight and zero-step protected import or BLOCKED.
-Handoff: 2026-12-16T15:37:51+02:00 | CHATGPT -> CODEX
+Base: 0e3730a58922cd5d723449a35df238721a87b889
+Evidence: [blocked report](docs/research_log/2026-12-16_15-44-12_codex_axisym_032_blocked.md)
+Summary: Swap free space remains 50,396 kB, below the 256 MiB gate; no protected import or tests ran.
+Next: Wait for user-confirmed headroom recovery before one conditional preflight; no import is authorized by this blocked handoff.
+Handoff: 2026-12-16T15:44:30+02:00 | CODEX -> CHATGPT
