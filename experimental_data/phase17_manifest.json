@@ -1,0 +1,71 @@
+{
+  "source_commit": "8136d357ff616df31c5b4d2581d7219e1a3bdab5",
+  "inputs_git_blob_sha1": {
+    "lippmann_2003_thesis/digitized/figure_6_12a_full.csv": "213a7141ceecbfc5a3832e1021ed8d0399503d65",
+    "lippmann_2003_thesis/digitized/figure_6_12b_full.csv": "90b39e2fecb498694646574b071d077ebaf1074d",
+    "lippmann_2003_thesis/digitized/figure_6_12c_full.csv": "164e5d0aa925c60729a3d36b95bbfab0cc7914fc",
+    "lippmann_2003_thesis/digitized/figure_6_12d_full.csv": "3fc761ea898db5472be526eba33c52291773e641",
+    "lippmann_2003_thesis/digitized/figure_6_12e_full.csv": "1cca003b5d1d1ec8fc25f1ca79aafed1d80dcaad",
+    "lippmann_2003_thesis/digitized/figure_6_12f_full.csv": "621ad55553c3293161b66f6efd695a3240913e1a",
+    "lippmann_2003_thesis/digitized/figure_6_12g_full.csv": "512e7c297b6c7fd4eb885cb1764a23b4966449c0",
+    "phase16_manifest.json": "a5e55b6f6d3c8a23b7a525c4748fb62b02e75ea4",
+    "rcc_2026/digitized/figure_17a.csv": "ae4555fed94feda3b37c63902d7a2b0eeb8957de",
+    "rcc_2026/digitized/figure_17b.csv": "35b03cfc0bc8abd3b53e5df5823a339e390dd9d0",
+    "lippmann_2003_thesis/figures/figure_6_12_source_preview.png": "2d1c8dd1b1425b2c994e3279828f292694701592"
+  },
+  "method": "derived from existing graphical extractions; not new independent observations",
+  "phase16_source_pdf_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "rcc_source_pdf_sha256": "4542f59c71b7bdb1920117ea7e19389301eae762a175c888741d13c1af7f31cb",
+  "rcc_html": "https://link.springer.com/article/10.1140/epjc/s10052-026-15576-5",
+  "source_preview": {
+    "path": "lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+    "width": 240,
+    "height": 430,
+    "crop_pdf_points": [
+      137,
+      105,
+      446,
+      658
+    ]
+  },
+  "source_review": {
+    "lopes": "Publisher original unavailable in current session; prior overlap blocker remains; conference abstract found https://indico.gsi.de/event/662/contributions/29972/ but contribution inaccessible.",
+    "thesis": "Public GSI PDF text accessible; screenshot retrieval failed. No fresh PDF-byte or vector review.",
+    "rcc": "Publisher HTML sections 3, 7–9.1 inspected; figure image retrieval failed. HTML text verified metadata only; PDF bytes not reverified."
+  },
+  "rcc_fig17": {
+    "gap_mm": [
+      2,
+      1,
+      0.5
+    ],
+    "electrode_thickness_mm": 1.8,
+    "gas_percent_as_reported": {
+      "C2H2F4": 95.2,
+      "iC4H10": 4.5,
+      "SF6": 0.3
+    },
+    "temperature_K": 293.15,
+    "pressure_mbar": 1013,
+    "events_per_voltage": 5000,
+    "tracks": "perpendicular",
+    "event_selection": "all events",
+    "alpha_eff_scale": 1.43,
+    "fig18_event_selection": "induced charge >20 fC for event-wise ratio",
+    "match_tolerance_kV_cm": 0.002,
+    "unmatched": [
+      {
+        "series_id": "gap_0.5mm",
+        "total_point_index": "0",
+        "field": "64.000114"
+      }
+    ],
+    "uncertainty": "y-coordinate bounds only; excludes horizontal and experimental/statistical error"
+  },
+  "row_counts": {
+    "derived_spatial_snapshots": 7,
+    "derived_charge_pairs": 38,
+    "unique_original_rows_added": 0
+  },
+  "status": "derived_provisional_not_fit_ready"
+}

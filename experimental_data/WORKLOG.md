@@ -105,3 +105,7 @@ Extracted thesis Figs. 6.5 and 6.11: 364 intervals and one printed mean. Publish
 Figure 6.12: 29 vector paths, 5398 complete vertices recovered locally, 1022 selected vertices published with source/overlay PNG and full recovery script. Eight graphical records. Preserve charges/step and printed current abscissa; all one numerical event. Cumulative 7640 repository representation rows; 55/67 online graphical comparisons. No fitting or acceptance.
 
 Full Figure 6.12 archives subsequently uploaded for all eight panels. All 5398 full vertices verified byte-for-byte against the local extraction using Git blob hashes. The 1022 overlay subset is no longer counted separately; cumulative unique representation rows 12016. Public figure index links complete data and overlay sample separately.
+
+## Phase 17
+
+Recovered source state; Lopes original and RCC Fig. 17 visual evidence remain blocked, public article text reviewed. Derived 7 spatial snapshot diagnostics and 38 matched-field ratios of mean charges from existing numerical data, with reproducible script and two SVGs (one source-aligned, one derived). No independent original rows added, no PNG coverage change, no fitting or acceptance. See [PHASE17.md](PHASE17.md).
