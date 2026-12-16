@@ -1,0 +1,7 @@
+dataset_id,gap_mm,hv_eff_50_kV,hv_eff_95_kV,reported_voltage_error_kV
+park_et_al_2016-01,1,5.38,5.66,0.01
+park_et_al_2016-01,1.2,6.16,6.5,0.01
+park_et_al_2016-01,1.4,6.94,7.21,0.01
+park_et_al_2016-01,1.6,7.71,7.99,0.01
+park_et_al_2016-01,1.8,8.47,8.78,0.01
+park_et_al_2016-01,2,9.17,9.39,0.01

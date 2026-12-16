@@ -187,3 +187,7 @@ Inverted all six Fig.19 numerical electron-density wireframes; 4903 retained nod
 ## Phase 36
 
 Inverted all six Fig.21 numerical net ionic density wireframes; 4494 retained nodes, 9236 raw segments; 1871/1871 mirror pairs (193 nonbaseline) within coordinate allowances without symmetry filling. Arbitrary units with source multipliers, duplicate b tick excluded, no absolute normalization, no interpolation, no new population rows. Cumulative 53819 primary, 210 alternate, 113 derived. No fitting or acceptance. [Report](PHASE36.md).
+
+## Phase 37
+
+Recovered six Park et al. 2016 Table 1 experimental efficiency working points (journal/preprint agreement) and one ATLAS 2021 Section 6.3 current-per-count mean charge, plus six derived nominal field rows. No plotted values inferred; source PNGs unavailable. Phase-specific inventory and qualitative identifiability matrix. Cumulative 53826 primary, 210 alternate, 119 derived, 119 graphical records, 56 PNG comparisons, no acceptance or fit. [Report](PHASE37.md).

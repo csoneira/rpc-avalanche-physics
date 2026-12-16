@@ -75,3 +75,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 36 checkpoint
 
 [Phase 36](PHASE36.md): 4494 provisional Fig.21 net ionic density plotting nodes, 9236 raw segments excluded from primary count. Source multipliers preserved, arbitrary units, unknown absolute normalization. Mirror-pair diagnostic without symmetry filling; duplicated 21b tick documented. All five spatial wireframe figures now partially inverted. Cumulative 53819 primary, 210 alternate, 113 derived, 119 graphical records, 56 PNG comparisons, zero accepted.
+
+## Phase 37 checkpoint
+
+[Phase 37](PHASE37.md): six CMS double-gap efficiency working points and one ATLAS operational current-per-count charge aggregate; six derived nominal-field rows. Cumulative 53826 primary, 210 alternate, 119 derived, 119 graphical records, 56 PNG comparisons, zero accepted. Experimental figure access blockers persist; [phase inventory](phase37_experimental_inventory.json) and [benchmark matrix](phase37_benchmark_matrix.csv).

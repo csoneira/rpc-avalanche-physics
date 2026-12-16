@@ -1,0 +1,38 @@
+{
+  "paper_id": "atlas_2021",
+  "citation": "ATLAS Collaboration, JINST 16 P07029 (2021)",
+  "doi": "10.1088/1748-0221/16/07/P07029",
+  "source_urls": [
+    "https://cds.cern.ch/record/2753039/files/2103.01029.pdf#page=37"
+  ],
+  "source_version": "arXiv:2103.01029v2, CERN-EP-2020-245",
+  "pdf_sha256": null,
+  "source_class": "experimental",
+  "status": "extracted",
+  "method": "direct transcription of printed section 6.3 summary, no graphical digitization",
+  "source_page_printed": 37,
+  "source_figure": "34a",
+  "gas_percent": {
+    "C2H2F4": 94.7,
+    "C4H10": 5,
+    "SF6": 0.3
+  },
+  "gap_count_per_module": 1,
+  "gap_mm": 2,
+  "electrode": "bakelite",
+  "reference_hv_kV": 9.6,
+  "pressure_reference_mbar": 970,
+  "temperature_reference_C": 24,
+  "primary_ionization": "zero-bias pp collisions; mostly photon/neutron hits; mixed",
+  "campaign": "October 2018",
+  "nominal_FE_threshold_V": 1,
+  "nominal_threshold_channel_fraction_approx": 0.9,
+  "measurement": "module current divided by observed counting rate; average eta/phi rates and parallel doublet module currents/rates",
+  "charge_observable": "mean of module-average current-per-count estimates",
+  "uncertainty": null,
+  "limitations": "below-threshold ionization contributes current but not counts; likely upward bias; no spectrum of photon/neutron events; not a single-muon or event-level charge; no numerical correction applied",
+  "duplicate": "independent collision campaign; paper compares earlier gamma-source reference 46, not same dataset; journal/preprint duplicates excluded",
+  "rights": "CC BY 4.0 as stated in source; only numeric facts archived",
+  "review_date": "2026-12-16",
+  "validation": "source PNG and independent review pending"
+}
