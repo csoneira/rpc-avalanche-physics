@@ -130,3 +130,5 @@ See [initial axisymmetric model, tests and runtime](docs/AXISYMMETRIC_INITIAL.md
 [AXISYM-027 review](../docs/research_log/2026-12-16_13-16-49_axisym_027_review.md): hosted 82-test suite passed; next protected reference driver with separate import/advance/analysis phases, no local execution authorized.
 
 [AXISYM-028 review](../docs/research_log/2026-12-16_13-31-49_axisym_028_review.md): hosted 91-test suite passed; phase integration and scalar-seam validation before advancement, no local execution authorized.
+
+[AXISYM-030 review](../docs/research_log/2026-12-16_13-39-18_axisym_030_review.md): local-first policy retained, 93-test numerical acceptance reused. AXISYM-031 conditional protected historical import only; zero integration steps.
