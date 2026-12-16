@@ -1,0 +1,132 @@
+[
+  {
+    "figure": 19,
+    "page": 16,
+    "page_object": 93,
+    "content": 95,
+    "observable": "electron_density_arbitrary_units",
+    "kind": "projected_wireframe",
+    "panels": 6,
+    "times_ns": [
+      1,
+      1.05,
+      1.19,
+      1.29,
+      1.38,
+      1.52
+    ],
+    "conditions": "0.3 mm; 2.8 kV; standard timing gas; one cathode electron",
+    "caption_offset": 446922,
+    "decoded_stream_length": 449038,
+    "stroke_groups": 854,
+    "fill_operations": 0,
+    "physical_grid_recovered": false
+  },
+  {
+    "figure": 20,
+    "page": 17,
+    "page_object": 97,
+    "content": 99,
+    "observable": "electron_density",
+    "kind": "planar_contour_candidate",
+    "panels": 2,
+    "times_ns": [
+      0.5,
+      0.65
+    ],
+    "conditions": "0.3 mm; 2.8 kV; standard timing gas",
+    "caption_offset": 49783,
+    "decoded_stream_length": 50841,
+    "stroke_groups": 25,
+    "fill_operations": 4,
+    "physical_grid_recovered": false
+  },
+  {
+    "figure": 21,
+    "page": 18,
+    "page_object": 101,
+    "content": 103,
+    "observable": "net_ion_density_arbitrary_units",
+    "kind": "projected_wireframe",
+    "panels": 6,
+    "times_ns": [
+      0.71,
+      0.81,
+      1.05,
+      1.14,
+      1.24,
+      1.95
+    ],
+    "conditions": "2.8 kV; one electron at r=z=0",
+    "caption_offset": 407027,
+    "decoded_stream_length": 409022,
+    "stroke_groups": 779,
+    "fill_operations": 0,
+    "physical_grid_recovered": false
+  },
+  {
+    "figure": 22,
+    "page": 19,
+    "page_object": 105,
+    "content": 107,
+    "observable": "absolute_space_charge_field",
+    "kind": "projected_wireframe",
+    "panels": 4,
+    "times_ns": [
+      0.81,
+      1,
+      1.14,
+      1.48
+    ],
+    "conditions": "Field set to zero at grid points without electrons; not physical field everywhere",
+    "caption_offset": 286217,
+    "decoded_stream_length": 287567,
+    "stroke_groups": 547,
+    "fill_operations": 0,
+    "physical_grid_recovered": false
+  },
+  {
+    "figure": 23,
+    "page": 20,
+    "page_object": 109,
+    "content": 111,
+    "observable": "local_effective_Townsend_coefficient",
+    "kind": "projected_wireframe",
+    "panels": 6,
+    "times_ns": [
+      0.95,
+      1,
+      1.1,
+      1.24,
+      1.31,
+      1.62
+    ],
+    "conditions": "Only positions with electrons; population labels already archived",
+    "caption_offset": 423457,
+    "decoded_stream_length": 425039,
+    "stroke_groups": 1026,
+    "fill_operations": 0,
+    "physical_grid_recovered": false
+  },
+  {
+    "figure": 24,
+    "page": 21,
+    "page_object": 115,
+    "content": 117,
+    "observable": "radial_space_charge_field_component",
+    "kind": "projected_wireframe",
+    "panels": 4,
+    "times_ns": [
+      0.81,
+      1,
+      1.1,
+      1.57
+    ],
+    "conditions": "Field set to zero at grid points without electrons",
+    "caption_offset": 269778,
+    "decoded_stream_length": 271150,
+    "stroke_groups": 357,
+    "fill_operations": 0,
+    "physical_grid_recovered": false
+  }
+]

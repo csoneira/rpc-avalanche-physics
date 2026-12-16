@@ -169,6 +169,26 @@
       "evidence_kind": "numerical",
       "review_status": "pending_visual_and_independent_review",
       "extraction_note": "45 rows; alternate_potential_duplicate. See phase26_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase27-13a",
+      "figure": "13a",
+      "observable": "induced_charge_vs_time_unshifted",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "2661 full path vertices. Same ten histories across panels; thesis threshold crossings correlated. Phase27."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase27-13b",
+      "figure": "13b",
+      "observable": "induced_charge_vs_time_shifted_to_common_20fC_threshold",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "1099 full path vertices. Same ten histories across panels; thesis threshold crossings correlated. Phase27."
     }
   ],
   "source_title_verified": "Space charge effects in Resistive Plate Chambers",
@@ -223,5 +243,6 @@
       "thesis": "6.16",
       "reason": "Same induced charge vs field for three gaps; 45 markers each."
     }
-  ]
+  ],
+  "phase27_spatial_inventory": "lippmann_riegler_2004/surface_extraction_inventory.json"
 }

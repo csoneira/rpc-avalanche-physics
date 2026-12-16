@@ -103,3 +103,5 @@ lippmann_riegler_2004-phase26-6,lippmann_riegler_2004,numerical,6,mean_charge_vs
 lippmann_riegler_2004-phase26-8,lippmann_riegler_2004,numerical,8,induced_charge_spectrum_alternate,P1,,extracted,numerical
 lippmann_riegler_2004-phase26-11a,lippmann_riegler_2004,numerical,11a,mean_total_signal_charge_vs_field_alternate,P1,,extracted,numerical
 lippmann_riegler_2004-phase26-11b,lippmann_riegler_2004,numerical,11b,mean_induced_charge_vs_field_alternate,P1,,extracted,numerical
+lippmann_riegler_2004-phase27-13a,lippmann_riegler_2004,numerical,13a,induced_charge_vs_time_unshifted,P1,,extracted,numerical
+lippmann_riegler_2004-phase27-13b,lippmann_riegler_2004,numerical,13b,induced_charge_vs_time_shifted_to_common_20fC_threshold,P1,,extracted,numerical

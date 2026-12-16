@@ -298,3 +298,10 @@ Organized by publication and original figure number. PNG previews are reduced-re
 | 8 | [CSV](lippmann_riegler_2004/digitized/figure_8_alternate_intervals.csv) | Pending |
 | 11a | [CSV](lippmann_riegler_2004/digitized/figure_11a_alternate_markers.csv) | Pending |
 | 11b | [CSV](lippmann_riegler_2004/digitized/figure_11b_alternate_markers.csv) | Pending |
+
+## Phase 27 extraction (review deferred)
+
+| Figure | Data | Source and overlay |
+|---|---|---|
+| 13a | [CSV](lippmann_riegler_2004/digitized/figure_13a_full.csv) | Pending |
+| 13b | [CSV](lippmann_riegler_2004/digitized/figure_13b_full.csv) | Pending |

@@ -1045,6 +1045,32 @@
       "overlay": null,
       "reconstruction": null,
       "review": "lippmann_riegler_2004/validation/phase26_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "13a",
+      "group": "13",
+      "data": "lippmann_riegler_2004/digitized/figure_13a_full.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/derived/figure_13a_threshold_crossings.csv"
+      ],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase27_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "13b",
+      "group": "13",
+      "data": "lippmann_riegler_2004/digitized/figure_13b_full.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/derived/figure_13b_threshold_crossings.csv"
+      ],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase27_review.md"
     }
   ],
   "transcription_records": [

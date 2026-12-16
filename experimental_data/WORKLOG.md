@@ -147,3 +147,7 @@ Recovered 6389 plotted scatter markers from 2004 Figures 15–17: 1395 charge–
 ## Phase 26
 
 Extracted 20 Fig.6 convergence vertices and 210 alternate-source rows (Fig.8 120 intervals, Fig.11a/b 90 markers). Alternate rows excluded from cumulative primary count because of likely thesis duplicates; Fig.10 counterparts documented, not re-extracted. Cumulative 29328 primary representation rows, 45 prior derived rows separately. Review deferred. See [PHASE26.md](PHASE26.md).
+
+## Phase 27
+
+Extracted all selected Fig.13a/b stochastic signal paths: 3760 vertices, ten shared histories, 62 separate threshold-crossing diagnostics. Inventoried 28 spatial panels of Figures 19–24; physical grid inversion pending, Fig.20 planar candidate first. Cumulative 33088 primary representation rows; Phase26 alternate and earlier derived rows separate. Comprehensive validation deferred. See [PHASE27.md](PHASE27.md).
