@@ -252,3 +252,7 @@ Six selected 1% Cl-HFO avalanche spans, native coordinates and calibrated charge
 ## Phase 51: visual validation campaign
 
 Extraction paused at user direction. [Visual review gallery](validation_review/README.md) provides all 210 existing graphical files across publication pages and links 256 digitized CSV files; 50 direct comparison files identifiable by naming (36 PNG overlays, 14 SVG comparisons), not the historical 70 count. 28 figure-number groups with digitized CSV lack a direct comparison by filename. This is an inventory discrepancy and review queue, not a scientific acceptance decision. [Checklist](validation_review/CHECKLIST.md) · [inventory](validation_review/inventory.json). No new numerical representations or acceptance; existing evidence unmodified.
+
+### Phase 51 — first user validation decision (2026-12-16)
+
+Aielli et al. (2003), Figures 1, 2 and 7: user approved the graphical comparisons. Recorded three graphically validated datasets in the [decision register](validation_review/decisions.json). No scientific acceptance, new extraction or modifications to numerical evidence. Figure 6 remains unextracted.

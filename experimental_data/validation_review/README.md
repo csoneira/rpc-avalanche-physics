@@ -6,11 +6,15 @@ Pinned evidence commit: `b1e6b5c1655b8840171dc0666339204655871047`. All images b
 
 Inventory: 210 graphical files, 256 digitized CSV files (includes raw, alternate and auxiliary data), 36 PNG overlays, 14 SVG comparisons, 28 figure-number groups with digitized CSV but no direct comparison by filename. The historical 70-comparison count is not reconciled with these 50 direct files. No scientific acceptance is implied.
 
+## Recorded review decisions
+
+**Aielli et al. (2003): graphically validated by user**, Figures 1, 2 and 7. Three datasets approved visually; zero scientifically accepted. [Decision register](decisions.json).
+
 ## Publication review pages
 
 | Publication | Graphical files | Digitized CSV files | Direct comparisons | Figure groups without direct comparison |
 |---|---:|---:|---:|---:|
-| [aielli et al 2003](aielli_et_al_2003.md) | 12 | 6 | 3 | 0 |
+| [aielli et al 2003 — validated visually](aielli_et_al_2003.md) | 12 | 6 | 3 | 0 |
 | [aielli et al 2016](aielli_et_al_2016.md) | 0 | 1 | 0 | 0 |
 | [ammosov et al 2002](ammosov_et_al_2002.md) | 16 | 11 | 5 | 1 |
 | [ammosov et al 2004 dhcal](ammosov_et_al_2004_dhcal.md) | 0 | 1 | 0 | 0 |

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "graphically_validated_datasets": 3,
+  "scientifically_accepted_datasets": 0,
+  "decisions": [
+    {
+      "paper_id": "aielli_et_al_2003",
+      "date": "2026-12-16",
+      "reviewer": "user",
+      "statement": "aielli 2003 is excellent; consider validated",
+      "scope": "graphical user approval of displayed comparisons for figures 1, 2 and 7",
+      "evidence_commit": "b1e6b5c1655b8840171dc0666339204655871047",
+      "review_page_commit": "080bbb05bfd9e7d5051ebe73858ad17481ff0235",
+      "scientifically_accepted": false,
+      "limitations": "User-approved visual comparisons; no new exact publisher PDF verification, independent physical-context or uncertainty audit. Figure 6 is not extracted or approved.",
+      "datasets": [
+        {
+          "dataset_id": "aielli_et_al_2003-01",
+          "figure": 2,
+          "observable": "total_charge_vs_voltage",
+          "review_status": "graphically_validated_by_user",
+          "scientifically_accepted": false,
+          "evidence": [
+            {
+              "path": "experimental_data/aielli_et_al_2003/validation/figure_2_overlay.png",
+              "sha": "b8d56272c9e6c21b5134bae077190a7941b6e8a0"
+            }
+          ]
+        },
+        {
+          "dataset_id": "aielli_et_al_2003-02",
+          "figure": 1,
+          "observable": "prompt_charge_vs_voltage",
+          "review_status": "graphically_validated_by_user",
+          "scientifically_accepted": false,
+          "evidence": [
+            {
+              "path": "experimental_data/aielli_et_al_2003/validation/figure_1_overlay.png",
+              "sha": "caf57df196cfefa62998f12106e366c80e25353b"
+            }
+          ]
+        },
+        {
+          "dataset_id": "aielli_et_al_2003-03",
+          "figure": 7,
+          "observable": "charge_ratio_vs_voltage",
+          "review_status": "graphically_validated_by_user",
+          "scientifically_accepted": false,
+          "evidence": [
+            {
+              "path": "experimental_data/aielli_et_al_2003/validation/figure_7_overlay.png",
+              "sha": "5e234f607596b7375755f0fe80daf20948d83a99"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

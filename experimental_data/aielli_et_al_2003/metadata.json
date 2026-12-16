@@ -18,10 +18,16 @@
       "initial_order": 5,
       "status": "extracted",
       "evidence_kind": "experimental",
-      "review_status": "pending_independent_review",
+      "review_status": "graphically_validated_by_user",
       "extracted_panels": [
         "2"
-      ]
+      ],
+      "graphical_review": {
+        "date": "2026-12-16",
+        "reviewer": "user",
+        "evidence_commit": "b1e6b5c1655b8840171dc0666339204655871047",
+        "review_record": "../validation_review/decisions.json"
+      }
     },
     {
       "dataset_id": "aielli_et_al_2003-02",
@@ -31,10 +37,16 @@
       "initial_order": 6,
       "status": "extracted",
       "evidence_kind": "experimental",
-      "review_status": "pending_independent_review",
+      "review_status": "graphically_validated_by_user",
       "extracted_panels": [
         "1"
-      ]
+      ],
+      "graphical_review": {
+        "date": "2026-12-16",
+        "reviewer": "user",
+        "evidence_commit": "b1e6b5c1655b8840171dc0666339204655871047",
+        "review_record": "../validation_review/decisions.json"
+      }
     },
     {
       "dataset_id": "aielli_et_al_2003-03",
@@ -44,10 +56,16 @@
       "initial_order": 7,
       "status": "extracted",
       "evidence_kind": "experimental",
-      "review_status": "pending_independent_review",
+      "review_status": "graphically_validated_by_user",
       "extracted_panels": [
         "7"
-      ]
+      ],
+      "graphical_review": {
+        "date": "2026-12-16",
+        "reviewer": "user",
+        "evidence_commit": "b1e6b5c1655b8840171dc0666339204655871047",
+        "review_record": "../validation_review/decisions.json"
+      }
     },
     {
       "dataset_id": "aielli_et_al_2003-04",
