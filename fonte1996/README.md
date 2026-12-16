@@ -120,3 +120,5 @@ See [initial axisymmetric model, tests and runtime](docs/AXISYMMETRIC_INITIAL.md
 [AXISYM-022 interruption review](../docs/research_log/2026-12-16_12-44-23_axisym_022_review.md): no persisted case, unknown termination cause. Scientific continuation paused for tiny checkpoint/restart and resource-safety validation; old 35 ns evidence remains intact.
 
 [AXISYM-023 hosted checkpoint review](../docs/research_log/2026-12-16_12-51-33_axisym_023_review.md): local memory gate blocked, hosted full suite passed. Next hosted-only streaming NPZ reader validation; no scientific or local execution authorized.
+
+[AXISYM-024 review](../docs/research_log/2026-12-16_12-56-59_axisym_024_review.md): hosted 72-test suite passed. Next hosted validation of provenance-pinned absolute-time restart anchor; original cumulative charge and steps retained. No local run authorized.

@@ -7,6 +7,7 @@ Linux filesystem/locking semantics required. No dependency changes.
 """
 from contextlib import contextmanager
 import fcntl
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -101,18 +102,34 @@ def read_frame(root, record):
     return out
 
 
+def anchor_digest(initial, frame):
+    """Fingerprint original seed, anchor arrays, absolute time and counters."""
+    h=hashlib.sha256()
+    for a in (initial,frame['state'],frame['losses_e']):
+        a=np.ascontiguousarray(a,dtype='<f8')
+        h.update(json.dumps(a.shape).encode()+b'\n')
+        h.update(memoryview(a).cast('B'))
+    h.update(json.dumps([frame[k] for k in
+        ('time_s','steps','electron_signal_e','radial_weighted_loss_e')],
+        allow_nan=False).encode())
+    return h.hexdigest()
+
+
 def run_segments(root, sim, initial, targets, identity, *, max_steps,
-                 max_new_segments, guard):
+                 max_new_segments, guard, anchor=None):
     """Advance at most max_new_segments save intervals, checking guard first.
 
     Returns only latest frame metadata, never a dense history. No automatic
     retry after solver failure; caller must preserve terminal record.
     guard() returns None when safe or a nonempty pause reason.
+    An optional verified anchor uses absolute targets starting at its saved
+    time; initial remains the original seed. Frame zero is the imported
+    endpoint, not a fabricated history. Cumulative step budget is retained.
     """
     targets = np.asarray(targets,dtype=float)
     m=sim.mesh
     y0=np.asarray(initial,dtype=float)
-    if (targets.ndim!=1 or len(targets)<2 or targets[0]!=0
+    if (targets.ndim!=1 or len(targets)<2 or targets[0]<0 or (anchor is None and targets[0]!=0)
             or not np.isfinite(targets).all() or np.any(np.diff(targets)<=0)
             or type(max_steps) is not int or max_steps<1
             or type(max_new_segments) is not int or max_new_segments<0
@@ -123,13 +140,27 @@ def run_segments(root, sim, initial, targets, identity, *, max_steps,
     config=json.loads(json.dumps(dict(schema_version=1,identity=identity,
         targets_s=targets.tolist(),max_steps=max_steps,
         mesh=[m.nr,m.nz,m.radius_m,m.gap_m]),allow_nan=False))
+    seed=dict(state=y0,losses_e=np.zeros(3),electron_signal_e=0.,
+              radial_weighted_loss_e=0.,time_s=0.,steps=0)
+    if anchor is not None:
+        if set(anchor)!=set(seed):
+            raise ValueError('Unexpected anchor fields')
+        seed=dict(state=np.asarray(anchor['state'],dtype=float),
+                  losses_e=np.asarray(anchor['losses_e'],dtype=float),
+                  electron_signal_e=float(anchor['electron_signal_e']),
+                  radial_weighted_loss_e=float(anchor['radial_weighted_loss_e']),
+                  time_s=float(anchor['time_s']),steps=anchor['steps'])
+        if (not np.isfinite(seed['time_s']) or seed['time_s']<=0
+                or abs(seed['time_s']-targets[0])>1e-18
+                or type(seed['steps']) is not int or not 0<seed['steps']<=max_steps):
+            raise ValueError('Invalid restart anchor')
+        validate_frame(m,y0,seed)
+        config['anchor_sha256']=anchor_digest(y0,seed)
     with locked(root) as root:
         cfg=root/'plan.json'
         records=sorted(root.glob('frame-*.json'))
         if (root/'terminal.json').exists():
             raise ValueError('Terminal failure record exists; no automatic retry')
-        seed=dict(state=y0,losses_e=np.zeros(3),electron_signal_e=0.,
-                  radial_weighted_loss_e=0.,time_s=0.,steps=0)
         validate_frame(m,y0,seed)
         if cfg.exists():
             if load_json(cfg)!=config:
@@ -159,9 +190,10 @@ def run_segments(root, sim, initial, targets, identity, *, max_steps,
             frame=read_frame(root,record)
             validate_frame(m,y0,frame)
             if i==0:
-                np.testing.assert_array_equal(frame['state'],y0)
+                np.testing.assert_array_equal(frame['state'],seed['state'])
                 np.testing.assert_array_equal(frame['losses_e'],seed['losses_e'])
-                if frame['time_s']!=0 or frame['steps']!=0 or frame['electron_signal_e']!=0 or frame['radial_weighted_loss_e']!=0:
+                if any(frame[k]!=seed[k] for k in
+                       ('time_s','steps','electron_signal_e','radial_weighted_loss_e')):
                     raise ValueError('Invalid initial checkpoint')
             elif (frame['steps']<=previous['steps']
                     or np.any(frame['losses_e']<previous['losses_e'])
