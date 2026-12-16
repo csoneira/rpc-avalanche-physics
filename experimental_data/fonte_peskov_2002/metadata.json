@@ -43,10 +43,14 @@
       "observable": "fast_vs_total_charge",
       "priority": "P1",
       "initial_order": 11,
-      "status": "source_verified",
-      "evidence_kind": null,
-      "review_status": "source_text_verified_image_retrieval_failed",
-      "extraction_note": "Fig.6 six fast-vs-total correlation panels; fast charge arbitrary units, total pC; no new points extracted."
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase 44: partial 2/6 panels; 570 distinct plotted coordinates, 1860 marker paths with multiplicities; 4 panels outstanding.",
+      "extracted_panels": [
+        "methane_0.1mm",
+        "standard_mixture_0.1mm"
+      ]
     },
     {
       "dataset_id": "fonte_peskov_2002-04",

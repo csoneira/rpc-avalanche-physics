@@ -1,0 +1,22 @@
+{
+  "methane01": {
+    "unique_positions": 183,
+    "marker_paths": 887,
+    "maximum_multiplicity": 97,
+    "roundtrip_pt": 4.704000389210705e-8,
+    "x_tick_residual_pt": 0,
+    "y_tick_residual_pt": 0.3120000000000118,
+    "negative_calibrated_total_positions": 1,
+    "independent_review": false
+  },
+  "standard01": {
+    "unique_positions": 387,
+    "marker_paths": 973,
+    "maximum_multiplicity": 72,
+    "roundtrip_pt": 4.631999672710663e-8,
+    "x_tick_residual_pt": 0.18000000000000682,
+    "y_tick_residual_pt": 0.26400000000001,
+    "negative_calibrated_total_positions": 1,
+    "independent_review": false
+  }
+}

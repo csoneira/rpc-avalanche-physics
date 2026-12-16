@@ -217,3 +217,7 @@ Nine vector-extracted laser-trigger probability points from Ammosov 2002 Figure 
 ## Phase 43
 
 22 PDF vector markers (13 Fig.5 induced charges, 9 Fig.6 streamer probabilities) with visible error endpoints, original unthresholded crops and CSV-based three-panel comparisons; same UV-laser campaign, no independent acceptance. Cumulative 53873 primary, 210 alternate, 125 derived, 123 graphical records, 56 PNG comparisons, four additional SVG comparisons, zero accepted. [Report](PHASE43.md).
+
+## Phase 44
+
+Figure 6 partial: two 0.1 mm correlation panels from exact Fonte–Peskov preprint, 570 unique graphical coordinate rows representing 1860 marker paths; source crops and CSV-based overlays. Four panels pending. Cumulative 54443 primary, 210 alternate, 125 derived, 125 graphical records (panel-based increment 2), 56 PNG comparisons, six additional SVG comparisons, zero accepted. [Report](PHASE44.md).

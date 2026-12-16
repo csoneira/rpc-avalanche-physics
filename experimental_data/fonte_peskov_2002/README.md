@@ -15,3 +15,7 @@ Candidate source; bibliographic details, figure numbers and descriptions are pre
 | 2 | multigap_charge_spectrum | P2 | later |
 
 See [workflow](../README.md) and [metadata](metadata.json). Original PDF and extracted figures/overlays go in the external evidence directory with the same paper ID, unless redistribution and storage are explicitly authorized. Keep numerical derivatives traceable to exact source and calibration. No data are present yet.
+
+## Phase 44: Figure 6 (partial)
+
+[0.1 mm methane CSV](digitized/figure_6_methane01.csv) · [comparison](figures/figure_6_methane01_comparison.svg); [0.1 mm standard mixture CSV](digitized/figure_6_standard01.csv) · [comparison](figures/figure_6_standard01_comparison.svg). 570 unique graphical coordinate pairs, 1860 vector paths; multiplicities retained. Four other panels pending. Fast charge arbitrary units, not electron population.
