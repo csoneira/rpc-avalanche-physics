@@ -1,0 +1,19 @@
+# AXISYM-017 running handoff
+
+Recorded: 2026-12-16T10:00:12+02:00 (Europe/Bucharest).
+
+## Request and preparation
+
+The user requested continuation from remote ownership. Fetched develop/test/main, then fast-forwarded the clean principal checkout from `f9ae16d75f51652971177211f1b27a9c020738d7` to pinned `origin/develop` `85640f8bf6ca9ed9cb4add98e8bb0ec47a85e815`. Remote Sequence 39 was READY, owner CODEX, packet AXISYM-017. `origin/test` remains `a61ef06934a28258513746d2131ecce25281f83f`; `origin/main` remains `821087811e8ba9247712fbac53985287dea85b49`. Exact-source push and pull-request workflows for 85640f8 both completed successfully (run IDs 49743805874 and 49743814083). No competing simulation writer was present; available memory was 1641 MiB and free disk 5051 MiB, above packet thresholds.
+
+The preserved inputs were rehashed and matched published identities and exact one-case inventories. AXISYM-012, `/home/csoneira/.local/state/rpc-avalanche-physics/axisym-evidence/AXISYM-012-20261215T172316/`: manifest `11a178b907811f65e2fee1ff9da1462a1f8322903672197585ffb3cb7f7b642d`; payload `b88dbc0245567033cabf60f49b22c77ecdaeffb03a3d8a9cc1a579b8d131f49f`; charge analysis `6d243d1242cd72d63d2cd8f4f2024b1a3df5d0b9efaf971dd7ff2749d0ca980d`; growth analysis `0c4e9ed29d261a3c8d71c1f35f749ebcf74dd75b0271d2f26e6581b1fdac67d6`; 51 states 0–25 ns. AXISYM-016, `/home/csoneira/.local/state/rpc-avalanche-physics/axisym-evidence/AXISYM-016-20261216T091046/`: manifest `91bda3672823ad70d673c6cab6073fc3d55dec2bd55be1cb1ba3f1d5c8bfe1ba`; payload `69f48b8867ee1e9ed84f05ee813b34d753e7990562a114072319786d50af81b6`; charge analysis `d83de74fefac17d297ac52ad3241f40222d84385dd689cb23d7a9dda8787079c`; growth analysis `cb2f5832722734a82d2bb09f50df14a5a6fead29fe23184a002c588dfbe9bf58`; 71 states 0–35 ns.
+
+Verified the pinned solver and transport hashes (`31eabe568856e7b6faf195ce4fced3d025804651068f14fbec281e3bc1966a83`, `6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2`), existing charge and growth analyzer hashes (`4cb0378df2d25e0829ddaef93fac049f97f55094aac70348975673c76edf5f11`, `67a98fde4c3eaa23355582ef4390851ec45948e682b7f200094d683402c6ceb6`), prior extension launcher hash `d5f91206aa82b0a9a52c60781563a87bb8177d627a09f3d53f69de6ab77a4a1e`, new axial launcher hash `6642c1526a684928b34e3f70f2b48a2aae0ba3088ea1bacace67475c3a444635`, regression hash `77fb31f33cf44a2006288fcf7160b144b0bea1aafa710a5ba3ecb3464b89144e`, and pinned reduced analyzer hash `a76ad02e6b16bd4bd7cf9b00ea43582ab73ce61aba181e1745a3b286006e7f72`.
+
+The packet's 38-test command passed: **38 passed in 5.19 s**, two existing SciPy PCHIP overflow warnings. The relevant module README and model/axisymmetric scientific notes were consulted. No code change was made.
+
+## Durable run
+
+One locked durable invocation is active; do not relaunch or terminate it. Output directory: `/home/csoneira/.local/state/rpc-avalanche-physics/axisym-evidence/AXISYM-017-20261216T095924/`. Driver: `python3 -B fonte1996/software/run_axisymmetric_gain_extension_axial.py --output <directory>/output`, single BLAS/OMP threads, source commit `85640f8bf6ca9ed9cb4add98e8bb0ec47a85e815`. Job identity: PID 15578, `/proc` start ticks 2795227, started `2026-12-16T07:59:59Z`. At handoff its status file says `state=RUNNING`; stdout, stderr, timing and lock files are retained beside the output. Do not run analyzers until successful completion; then each existing analyzer is authorized exactly once.
+
+On continuation, first verify this same PID/start identity and status. Finish AXISYM-017's specified comparisons and direct rate-table correction from stored histories. Keep the prior AXISYM-016 record immutable; the packet requires a correction in this new report. Do not infer formal convergence, physical mechanism or a physical prediction.
