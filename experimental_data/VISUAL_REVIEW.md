@@ -259,3 +259,16 @@ Organized by publication and original figure number. PNG previews are reduced-re
 | 3 | [CSV](stocco_et_al_2024/digitized/figure_3.csv) | [Original](stocco_et_al_2024/figures/figure_3_source_preview.png) | [Overlay](stocco_et_al_2024/validation/figure_3_overlay.png) | [SVG](stocco_et_al_2024/validation/figure_3_reconstructed.svg) | [Notes](stocco_et_al_2024/validation/figure_3_review.md) |
 | 4 | [CSV](stocco_et_al_2024/digitized/figure_4.csv) | Pending | Pending | [SVG](stocco_et_al_2024/validation/figure_4_reconstructed.svg) | [Notes](stocco_et_al_2024/validation/figure_4_review.md) |
 | 5_sst | [CSV](stocco_et_al_2024/digitized/figure_5_sst.csv) | [Original](stocco_et_al_2024/figures/figure_5_sst_source_preview.png) | [Overlay](stocco_et_al_2024/validation/figure_5_sst_overlay.png) | [SVG](stocco_et_al_2024/validation/figure_5_sst_reconstructed.svg) | [Notes](stocco_et_al_2024/validation/figure_5_sst_review.md) |
+
+## Phase 23 extraction supplements (review deferred)
+
+| Figure / table | Description | Data | Full-source review |
+|---|---|---|---|
+| 2004 18a | Complete original path vertices; prior sampled overlay retained | [CSV](lippmann_riegler_2004/digitized/figure_18a_full.csv) | Pending |
+| 2004 18b | Complete original path vertices; prior sampled overlay retained | [CSV](lippmann_riegler_2004/digitized/figure_18b_full.csv) | Pending |
+| 2004 18c | Complete original path vertices; prior sampled overlay retained | [CSV](lippmann_riegler_2004/digitized/figure_18c_full.csv) | Pending |
+| 2004 18d | Complete original path vertices; prior sampled overlay retained | [CSV](lippmann_riegler_2004/digitized/figure_18d_full.csv) | Pending |
+| Table 4.1 | Printed detector and primary-ionization inputs | [CSV](lippmann_2003_thesis/digitized/table_4_1.csv) | Pending |
+| Table 4.2 | Printed gas transport inputs | [CSV](lippmann_2003_thesis/digitized/table_4_2.csv) | Pending |
+| Table 4.3 | Printed analytical unsuppressed expectations | [CSV](lippmann_2003_thesis/digitized/table_4_3.csv) | Pending |
+| Sections 3.1–3.2 | Printed laser drift and effective Townsend estimates | [CSV](timing_rpc_gas_2014/digitized/sections_3_1_3_2_printed_measurements.csv) | Pending |

@@ -37,7 +37,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "ecogas_2024-01","ecogas_2024","experimental","5","charge_spectra","P2",,"candidate_unverified",
 "stocco_et_al_2024-01","stocco_et_al_2024","transport",,"original_swarm_data_preferred","P1",,"extracted","transport"
 "fan_et_al_2022-01","fan_et_al_2022","transport","7, 8a, 8b","townsend_coefficient_and_drift_velocity","P1",,"extracted","transport"
-"timing_rpc_gas_2014-01","timing_rpc_gas_2014","transport",,"transport_parameters","P2",,"candidate_unverified",
+"timing_rpc_gas_2014-01","timing_rpc_gas_2014","transport",,"transport_parameters","P2",,"extracted",experimental
 "proto_et_al_2022-07","proto_et_al_2022","experimental","Tables 4–5","charge_and_streamer_transition_fraction_vs_efficiency","P2",,"extracted","experimental"
 "fan_et_al_2022-02","fan_et_al_2022","transport","5","integrated_signal_charge_vs_drift_length","P1",,"extracted","experimental"
 "shiroya_et_al_2019-01","shiroya_et_al_2019","experimental","2(a–e), 3","polya_fit_mean_charge_and_calculated_gain_vs_voltage","P1",,"extracted","experimental"
@@ -88,3 +88,6 @@ rcc_2026-preprint_v1-15_16_stats,rcc_2026,numerical,15;16,preprint_printed_charg
 lippmann_riegler_2003-01b,lippmann_riegler_2003,numerical,5(b),maximum_electric_field_vs_time,P1,,extracted,numerical
 lippmann_riegler_2003-05,lippmann_riegler_2003,numerical,3,spatial_field_and_charge_per_step_snapshots,P1,,extracted,numerical
 lippmann_riegler_2003-06,lippmann_riegler_2003,numerical,4(a),unsuppressed_charge_spectrum,P2,,extracted,numerical
+lippmann_2003_thesis-table4_1,lippmann_2003_thesis,numerical,Table 4.1,geometry_primary_ionization_threshold,P1,,extracted,numerical
+lippmann_2003_thesis-table4_2,lippmann_2003_thesis,transport,Table 4.2,ionization_attachment_diffusion_input,P1,,extracted,transport
+lippmann_2003_thesis-table4_3,lippmann_2003_thesis,analytical,Table 4.3,analytical_unsuppressed_efficiency_time_charge,P1,,extracted,analytical

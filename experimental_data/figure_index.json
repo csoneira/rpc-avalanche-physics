@@ -587,7 +587,9 @@
       "figure": "18a",
       "group": "18",
       "data": "lippmann_riegler_2004/digitized/figure_18a.csv",
-      "additional_data": [],
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_18a_full.csv"
+      ],
       "source": "lippmann_riegler_2004/figures/figure_18_source_preview.png",
       "overlay": "lippmann_riegler_2004/validation/figure_18_overlay.png",
       "reconstruction": "lippmann_riegler_2004/validation/figure_18a_reconstructed.svg",
@@ -598,7 +600,9 @@
       "figure": "18b",
       "group": "18",
       "data": "lippmann_riegler_2004/digitized/figure_18b.csv",
-      "additional_data": [],
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_18b_full.csv"
+      ],
       "source": "lippmann_riegler_2004/figures/figure_18_source_preview.png",
       "overlay": "lippmann_riegler_2004/validation/figure_18_overlay.png",
       "reconstruction": "lippmann_riegler_2004/validation/figure_18b_reconstructed.svg",
@@ -609,7 +613,9 @@
       "figure": "18c",
       "group": "18",
       "data": "lippmann_riegler_2004/digitized/figure_18c.csv",
-      "additional_data": [],
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_18c_full.csv"
+      ],
       "source": "lippmann_riegler_2004/figures/figure_18_source_preview.png",
       "overlay": "lippmann_riegler_2004/validation/figure_18_overlay.png",
       "reconstruction": "lippmann_riegler_2004/validation/figure_18c_reconstructed.svg",
@@ -620,7 +626,9 @@
       "figure": "18d",
       "group": "18",
       "data": "lippmann_riegler_2004/digitized/figure_18d.csv",
-      "additional_data": [],
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_18d_full.csv"
+      ],
       "source": "lippmann_riegler_2004/figures/figure_18_source_preview.png",
       "overlay": "lippmann_riegler_2004/validation/figure_18_overlay.png",
       "reconstruction": "lippmann_riegler_2004/validation/figure_18d_reconstructed.svg",
@@ -1041,6 +1049,34 @@
       "figure": "15;16 (preprint v1)",
       "description": "Printed distribution statistics",
       "data": "rcc_2026/digitized/preprint_v1_fig15_16_printed_stats.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "Table 4.1",
+      "description": "Printed detector and primary-ionization inputs",
+      "data": "lippmann_2003_thesis/digitized/table_4_1.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "Table 4.2",
+      "description": "Printed gas transport inputs",
+      "data": "lippmann_2003_thesis/digitized/table_4_2.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "Table 4.3",
+      "description": "Printed analytical unsuppressed expectations",
+      "data": "lippmann_2003_thesis/digitized/table_4_3.csv",
+      "source": null
+    },
+    {
+      "paper": "timing_rpc_gas_2014",
+      "figure": "Sections 3.1–3.2",
+      "description": "Printed laser drift and effective Townsend estimates",
+      "data": "timing_rpc_gas_2014/digitized/sections_3_1_3_2_printed_measurements.csv",
       "source": null
     }
   ]

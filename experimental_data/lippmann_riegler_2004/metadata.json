@@ -28,14 +28,14 @@
       "priority": "P1",
       "status": "extracted",
       "evidence_kind": "numerical",
-      "review_status": "pending_independent_review",
+      "review_status": "pending_full_path_visual_and_independent_review",
       "extracted_panels": [
         "18a",
         "18b",
         "18c",
         "18d"
       ],
-      "extraction_note": "139 sampled vertices; same N(t) in panels a/b, correlated current and charge."
+      "extraction_note": "Phase23: 1822 complete original vertices from archived publisher PDF, 139 earlier samples retained but excluded from count. No full-path review yet."
     },
     {
       "dataset_id": "lippmann_riegler_2004-phase06-23",
@@ -61,5 +61,12 @@
     "git_blob_sha1": "17bb03c24f4cb580eb719cf2d00549d36be3b7b1",
     "remote_pdf_verified": false,
     "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  },
+  "archived_alternate_source": {
+    "path": "CONVERSATION/files/172-1-s2.0-S0168900203026421-main.pdf",
+    "git_blob_sha1": "ff64e430a66546e10912e0fba8e80cb8eb6dde5d",
+    "bytes": 1326536,
+    "verified_readable": true,
+    "notes": "Different source blob from Phase06 intake; source path and page geometry pinned in Phase23 manifest."
   }
 }

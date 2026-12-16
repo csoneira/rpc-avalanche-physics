@@ -131,3 +131,7 @@ Recovered 5311 original spatial-profile vertices in Fig.3 (2260 field, 3051 prov
 ## Phase 22
 
 Recovered all 33 visible linear Fig.6b markers and re-extracted 34 log markers. All 25 resolved matches agree within declared graphical coordinate allowances; eight baseline-unresolved, one total point out of linear range. Original 6a remains primary; duplicate representation, zero new independent physical observations. Cumulative 20770 representation rows plus 45 prior derived rows. Source-form PDF pair and numerical crosscheck SVG; PNG review pending. See [PHASE22.md](PHASE22.md).
+
+## Phase 23
+
+Extraction-first; comprehensive validation deferred at user request. Located archived 2004 publisher PDF in CONVERSATION, expanded Fig.18a–d to 1822 original vertices (139 earlier subset excluded). Transcribed dissertation Tables 4.1–4.3 (15 linked rows) and Naumann 2014 laser transport estimates (3 measured rows; cited numerical comparison excluded). Cumulative 22471 representation rows plus 45 prior derived rows; no new PNG comparisons, scientific acceptance or fitting. See [PHASE23.md](PHASE23.md).
