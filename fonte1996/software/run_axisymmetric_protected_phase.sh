@@ -16,7 +16,11 @@ for name in cgroup.txt cgroup-procs-before.txt cgroup-limits.txt memory-events-b
 done
 case "$phase" in
     test) [[ $# -eq 0 ]] || fail 'Test takes no data arguments' ;;
-    import|advance|analyze) [[ $# -eq 4 ]] || fail 'Need historical, prefix, store, report' ;;
+    import|analyze) [[ $# -eq 4 ]] || fail 'Need historical, prefix, store, report' ;;
+    advance)
+        [[ $# -eq 4 || $# -eq 5 ]] || fail 'Need historical, prefix, store, report, optional segments'
+        [[ "${5:-1}" =~ ^[1-5]$ ]] || fail 'Advance segments must be 1 through 5'
+        ;;
     *) fail 'Invalid phase' ;;
 esac
 repo=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd -P) || fail 'Repository path unavailable'
@@ -51,7 +55,7 @@ if gate > "$logs/gate-before.json"; then
         cmd=(python3 -B -m pytest -q -p no:cacheprovider fonte1996/tests/test_axisymmetric_resource_guard.py)
     else
         segments=0
-        [[ "$phase" != advance ]] || segments=1
+        [[ "$phase" != advance ]] || segments="${5:-1}"
         cmd=(python3 -B fonte1996/software/run_axisymmetric_checkpoint_collection.py --phase "$phase" --historical "$1" --prefix "$2" --store "$3" --report "$4" --segments "$segments")
     fi
     printf '%q ' "${cmd[@]}" > "$logs/command.txt" || fail 'Cannot record command'
