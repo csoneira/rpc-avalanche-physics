@@ -18,5 +18,12 @@
     "y_tick_residual_pt": 0.26400000000001,
     "negative_calibrated_total_positions": 1,
     "independent_review": false
+  },
+  "local_regeneration_verification": {
+    "method": "Read original supplied PDF again with PyMuPDF, regroup all markers in the two specified path ranges, reserialize exact packed JSON, compute Git blob SHA-1 and compare to remotely retrieved raw artifact identifier.",
+    "raw_geometry_git_blob_sha1": "7d45eed7d69210ffd49df41b4e3528bb18db4efc",
+    "exact_hash_match": true,
+    "max_grid_quantization_residual_pt": 0.00007446289062158773,
+    "scope": "local independent repeat of geometry serialization, not standalone repository script execution or independent scientific review"
   }
 }

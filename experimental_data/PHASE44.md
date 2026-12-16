@@ -9,3 +9,5 @@ Checks: {"methane01":{"unique_positions":183,"marker_paths":887,"maximum_multipl
 Figure 6 partial: two 0.1 mm correlation panels from exact Fonte–Peskov preprint, 570 unique graphical coordinate rows representing 1860 marker paths; source crops and CSV-based overlays. Four panels pending. Cumulative 54443 primary, 210 alternate, 125 derived, 125 graphical records (panel-based increment 2), 56 PNG comparisons, six additional SVG comparisons, zero accepted.
 
 Calibration allowance clarification: intermediate tick discrepancies reach 0.312 pt (methane vertical axis) and 0.264 pt (standard-mixture vertical axis). The initial 0.24 pt allowance was too small; it is revised to 0.4 pt. No calibrated point values changed. This is a conservative graphical allowance, not a statistical uncertainty.
+
+Local repeat extraction of both vector path ranges independently regenerated the exact packed JSON bytes. Git blob SHA-1 `7d45eed7d69210ffd49df41b4e3528bb18db4efc` matches the remote raw geometry artifact. Maximum observed grid rounding residual 0.000074463 pt. This verifies transfer and geometry serialization, not scientific independence or full standalone script execution.

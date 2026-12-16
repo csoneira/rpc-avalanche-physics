@@ -42,5 +42,7 @@
   ],
   "graphical_allowance_pt": 0.4,
   "max_observed_calibration_tick_residual_pt": 0.312,
-  "followup_parent": "e8173383a87af8483c919323bfc9d12c9344b46b"
+  "followup_parent": "e8173383a87af8483c919323bfc9d12c9344b46b",
+  "raw_geometry_local_regeneration_hash_verified": true,
+  "raw_geometry_git_blob_sha1": "7d45eed7d69210ffd49df41b4e3528bb18db4efc"
 }
