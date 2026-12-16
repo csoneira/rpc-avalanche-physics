@@ -121,3 +121,5 @@ Recovered exact source PDF form 105 of Lippmann & Riegler (2003) Fig. 7, all 16 
 ## Phase 20
 
 Full Fig.5a/b vector trajectories and Fig.4b spectrum from archived original manuscript. 2062 + 1151 vertices and 204 graphical runs; exclude prior 112 samples from count; cumulative 15346. Source and annotated original-form PDFs published with embedded fonts; PNG rendering pending, no independent visual review. See [PHASE20.md](PHASE20.md). No fitting or acceptance.
+
+Phase 20 remote verification: 3213 calibrated trajectory vertices and 204 histogram runs checked; four PDF crops/overlays retain identical original form and resource objects. Graphical mean 2.265648 pC versus printed 1.95 pC, unresolved. No visual acceptance.

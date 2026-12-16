@@ -206,7 +206,15 @@
       159.37061
     ],
     "printed_mean_pC": 1.95,
-    "notes": "Displayed positive-width horizontal runs only, including baseline runs and negative displayed charge coordinate. Counts remain calibrated floating-point graphical levels; no integer rounding, bin reconstruction, or normalization. The first large peak near zero is retained, no pedestal subtraction."
+    "notes": "Displayed positive-width horizontal runs only, including baseline runs and negative displayed charge coordinate. Counts remain calibrated floating-point graphical levels; no integer rounding, bin reconstruction, or normalization. The first large peak near zero is retained, no pedestal subtraction.",
+    "graphical_diagnostic": {
+      "baseline_intervals": 25,
+      "nonbaseline_intervals": 179,
+      "visible_width_weighted_mean_pC": 2.2656476822293348,
+      "printed_mean_pC": 1.95,
+      "relative_difference": 0.16187060627145367,
+      "interpretation": "Unresolved. A width-weighted diagnostic on displayed horizontal segments, not the original event mean or a recovered histogram. No adjustment, rounding, overflow inference or renormalization."
+    }
   },
   "coordinate_sensitivity": {
     "page_pt": 0.5,
@@ -238,5 +246,16 @@
     "covered_png_records": 56,
     "derived_phase17": 45
   },
-  "status": "extracted_pending_visual_and_independent_review"
+  "status": "extracted_pending_visual_and_independent_review",
+  "remote_verification": {
+    "verified_parent": "ee2448204f84ba63043cac2918df9202953ccad3",
+    "trajectory_rows": 3213,
+    "histogram_intervals": 204,
+    "max_relative_calibration_residual": 4.838216352803934e-12,
+    "pdf_pairs": 2,
+    "original_objects_per_pdf": 8,
+    "all_original_pdf_objects_identical": true,
+    "pdf_xref_checked": true,
+    "visual_render_checked": false
+  }
 }
