@@ -129,6 +129,9 @@ Organized by publication and original figure number. PNG previews are reduced-re
 | 6.8–6.10 | Printed means | [CSV](lippmann_2003_thesis/digitized/phase12_printed_means.csv) | [Original](lippmann_2003_thesis/figures/figure_6_8_source_preview.png) |
 | 6.13 | Printed mean charges (distinct event selection) | [CSV](lippmann_2003_thesis/digitized/figure_6_13_printed_means.csv) | [Original](lippmann_2003_thesis/figures/figure_6_13_source_preview.png) |
 | 6.14 | Printed mean charges (distinct event selection) | [CSV](lippmann_2003_thesis/digitized/figure_6_14_printed_means.csv) | [Original](lippmann_2003_thesis/figures/figure_6_14_source_preview.png) |
+| 6.21a | Printed pure-isobutane mean charges | [CSV](lippmann_2003_thesis/digitized/figure_6_21a_printed_means.csv) | Pending |
+| 7.9 | Duplicate population labels and local alpha bounds | [CSV](lippmann_2003_thesis/digitized/figure_7_9_cross_reference.csv) | Pending |
+
 
 ## Lippmann & Riegler (2003)
 
@@ -200,6 +203,13 @@ Organized by publication and original figure number. PNG previews are reduced-re
 | 17a | [CSV](rcc_2026/digitized/figure_17a.csv) | Pending | Pending | [SVG](rcc_2026/validation/figure_17a_reconstructed.svg) | [Notes](rcc_2026/validation/figure_17a_review.md) |
 | 17b | [CSV](rcc_2026/digitized/figure_17b.csv) | Pending | Pending | [SVG](rcc_2026/validation/figure_17b_reconstructed.svg) | [Notes](rcc_2026/validation/figure_17b_review.md) |
 
+### Printed values and supplementary evidence
+
+| Figure / table | Description | Data | Source crop |
+|---|---|---|---|
+| 15;16 (preprint v1) | Printed distribution statistics | [CSV](rcc_2026/digitized/preprint_v1_fig15_16_printed_stats.csv) | Pending |
+
+
 ## Rigoletti et al. (2023)
 
 [Publication directory](rigoletti_et_al_2023/README.md)
@@ -209,6 +219,7 @@ Organized by publication and original figure number. PNG previews are reduced-re
 
 | Figure / table | Description | Data | Source crop |
 |---|---|---|---|
+| Table 2 | Printed gas-mixture working-point values (standard reference repeated) | [CSV](rigoletti_et_al_2023/digitized/table_2.csv) | Pending |
 | Table 3 | Tabulated values | [CSV](rigoletti_et_al_2023/digitized/table_3.csv) | Pending |
 
 ## Shiroya et al. (2019)

@@ -1,0 +1,4 @@
+voltage_kV,gap_mm,nominal_field_kV_cm,mean_total_signal_charge_pC
+2.4,0.3,80,0.36
+2.6,0.3,86.66666667,1.51
+2.8,0.3,93.33333333,3.54

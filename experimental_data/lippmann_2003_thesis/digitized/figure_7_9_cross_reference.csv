@@ -1,0 +1,7 @@
+panel,time_ns,electron_population_as_printed,local_alpha_eff_min_or_bound_per_cm,relation,source_prose_summary,duplicate_dataset
+a,0.95,19690147,,,center alpha_eff < 0; tip > 2 alpha0; tail > 1.5 alpha0,lippmann_riegler_2004-phase06-23
+b,1,30202750,,,center alpha_eff < 0; local enhancement reaches 3 alpha0,lippmann_riegler_2004-phase06-23
+c,1.1,60820147,-1000,less_than,near anode alpha_eff < -1000/cm,lippmann_riegler_2004-phase06-23
+d,1.24,23044640,-1500,approximately,local minimum around -1500/cm; enhancement up to 2.5 alpha0 in low-density region,lippmann_riegler_2004-phase06-23
+e,1.31,1858747,-6000,approximately,local minimum reaches -6000/cm,lippmann_riegler_2004-phase06-23
+f,1.62,15649,-2000,approximately,local minimum around -2000/cm,lippmann_riegler_2004-phase06-23

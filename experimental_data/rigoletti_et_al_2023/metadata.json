@@ -32,6 +32,16 @@
         "Table 3"
       ],
       "extraction_note": "4 directly transcribed rows; distinct avalanche and streamer means; working points differ."
+    },
+    {
+      "dataset_id": "rigoletti_et_al_2023-03",
+      "figure": "Table 2",
+      "observable": "mean_avalanche_and_streamer_charge_vs_co2_at_working_point",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase18_manifest.json"
     }
   ],
   "source_title_verified": "Performance studies of RPC detectors operated with C2H2F4 and CO2 gas mixtures",

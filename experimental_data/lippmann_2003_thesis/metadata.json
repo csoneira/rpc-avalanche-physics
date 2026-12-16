@@ -466,6 +466,26 @@
         "6_12h"
       ],
       "extraction_note": "All 273 vector vertices archived; 18 selected overlay vertices retained separately. Same numerical event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_21a_printed_means",
+      "figure": "6.21a",
+      "observable": "mean_total_signal_charge_pure_isobutane",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase18_manifest.json"
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-7_9_crossref",
+      "figure": "7.9",
+      "observable": "duplicate_population_labels_and_local_alpha_bounds",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase18_manifest.json"
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",

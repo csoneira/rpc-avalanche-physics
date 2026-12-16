@@ -65,6 +65,16 @@
       "initial_order": null,
       "status": "candidate_unverified",
       "evidence_kind": null
+    },
+    {
+      "dataset_id": "rcc_2026-preprint_v1-15_16_stats",
+      "figure": "15;16",
+      "observable": "preprint_printed_charge_and_ratio_statistics",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase18_manifest.json"
     }
   ],
   "source_title_verified": "A standalone simulation program for resistive cylindrical chamber (RCC)",

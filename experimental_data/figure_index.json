@@ -888,6 +888,34 @@
       "description": "Printed Polya parameters (includes means)",
       "data": "shiroya_et_al_2019/digitized/figure_2_polya_parameters.csv",
       "source": "shiroya_et_al_2019/figures/figure_2_polya_fit_boxes.png"
+    },
+    {
+      "paper": "rigoletti_et_al_2023",
+      "figure": "Table 2",
+      "description": "Printed gas-mixture working-point values (standard reference repeated)",
+      "data": "rigoletti_et_al_2023/digitized/table_2.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.21a",
+      "description": "Printed pure-isobutane mean charges",
+      "data": "lippmann_2003_thesis/digitized/figure_6_21a_printed_means.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "7.9",
+      "description": "Duplicate population labels and local alpha bounds",
+      "data": "lippmann_2003_thesis/digitized/figure_7_9_cross_reference.csv",
+      "source": null
+    },
+    {
+      "paper": "rcc_2026",
+      "figure": "15;16 (preprint v1)",
+      "description": "Printed distribution statistics",
+      "data": "rcc_2026/digitized/preprint_v1_fig15_16_printed_stats.csv",
+      "source": null
     }
   ]
 }

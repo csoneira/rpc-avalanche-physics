@@ -109,3 +109,7 @@ Full Figure 6.12 archives subsequently uploaded for all eight panels. All 5398 f
 ## Phase 17
 
 Recovered source state; Lopes original and RCC Fig. 17 visual evidence remain blocked, public article text reviewed. Derived 7 spatial snapshot diagnostics and 38 matched-field ratios of mean charges from existing numerical data, with reproducible script and two SVGs (one source-aligned, one derived). No independent original rows added, no PNG coverage change, no fitting or acceptance. See [PHASE17.md](PHASE17.md).
+
+## Phase 18
+
+Transcribed Rigoletti Table 2, Lippmann Fig. 6.21a means and RCC preprint v1 Figs. 15–16 statistics; nine new unique representation rows, one repeated reference excluded. Six Fig. 7.9 labels match existing 2004 Fig. 23 and are cross-referenced with local alpha bounds, not counted again. Total 12025 original representation rows plus 45 Phase 17 derived rows. Two reconstructed SVGs, no new source PNG comparisons or acceptance. See [PHASE18.md](PHASE18.md).
