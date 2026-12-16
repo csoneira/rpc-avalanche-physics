@@ -40,4 +40,4 @@ Latest phase: [Phase 14](PHASE14.md). Trigger RPC charge spectra; 9.5 kV induced
 
 Latest phase: [Phase 15](PHASE15.md). Unsuppressed baseline (visible mean differs from printed) and fourfold-convolution quad-gap spectra, dependent on single-gap Fig. 6.7. Keep derived evidence separate.
 
-Latest phase: [Phase 16](PHASE16.md). Spatial profiles and induced current in one trigger-RPC event; full-resolution vertex recovery script, compact repository sample, current abscissa unit ambiguous.
+Latest phase: [Phase 16](PHASE16.md). Spatial profiles and induced current in one trigger-RPC event; all 5398 vector vertices archived, compact overlay sample separate, current abscissa unit ambiguous.

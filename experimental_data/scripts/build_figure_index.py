@@ -38,7 +38,7 @@ for paper in papers:
     if rr:
         index.extend(['| Figure / observable | Data | Original PNG | Overlay PNG | Reconstruction | Review |','|---|---|---|---|---|---|'])
         for a in rr:
-            data=' · '.join([link('CSV',a['data'])]+[link('Additional CSV',p) for p in a.get('additional_data',[])])
+            data=' · '.join([link(a.get('data_label','CSV'),a['data'])]+[link(a.get('additional_data_label','Additional CSV'),p) for p in a.get('additional_data',[])])
             index.append(f"| {a['figure']} | {data} | {link('Original',a['source'])} | {link('Overlay',a['overlay'])} | {link('SVG',a['reconstruction']) if a['reconstruction'] else '—'} | {link('Notes',a['review']) if a['review'] else '—'} |")
     if dd:
         index.extend(['','### Printed values and supplementary evidence','','| Figure / table | Description | Data | Source crop |','|---|---|---|---|'])

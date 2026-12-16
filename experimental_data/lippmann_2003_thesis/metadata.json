@@ -374,7 +374,7 @@
       "extracted_panels": [
         "6_12a"
       ],
-      "extraction_note": "138 selected of 138 vector vertices; all recoverable using reproduction script; same event."
+      "extraction_note": "All 138 vector vertices archived; 138 selected overlay vertices retained separately. Same numerical event."
     },
     {
       "dataset_id": "lippmann_2003_thesis-6_12b",
@@ -387,7 +387,7 @@
       "extracted_panels": [
         "6_12b"
       ],
-      "extraction_note": "378 selected of 463 vector vertices; all recoverable using reproduction script; same event."
+      "extraction_note": "All 463 vector vertices archived; 378 selected overlay vertices retained separately. Same numerical event."
     },
     {
       "dataset_id": "lippmann_2003_thesis-6_12c",
@@ -400,7 +400,7 @@
       "extracted_panels": [
         "6_12c"
       ],
-      "extraction_note": "104 selected of 813 vector vertices; all recoverable using reproduction script; same event."
+      "extraction_note": "All 813 vector vertices archived; 104 selected overlay vertices retained separately. Same numerical event."
     },
     {
       "dataset_id": "lippmann_2003_thesis-6_12d",
@@ -413,7 +413,7 @@
       "extracted_panels": [
         "6_12d"
       ],
-      "extraction_note": "113 selected of 900 vector vertices; all recoverable using reproduction script; same event."
+      "extraction_note": "All 900 vector vertices archived; 113 selected overlay vertices retained separately. Same numerical event."
     },
     {
       "dataset_id": "lippmann_2003_thesis-6_12e",
@@ -426,7 +426,7 @@
       "extracted_panels": [
         "6_12e"
       ],
-      "extraction_note": "90 selected of 969 vector vertices; all recoverable using reproduction script; same event."
+      "extraction_note": "All 969 vector vertices archived; 90 selected overlay vertices retained separately. Same numerical event."
     },
     {
       "dataset_id": "lippmann_2003_thesis-6_12f",
@@ -439,7 +439,7 @@
       "extracted_panels": [
         "6_12f"
       ],
-      "extraction_note": "86 selected of 994 vector vertices; all recoverable using reproduction script; same event."
+      "extraction_note": "All 994 vector vertices archived; 86 selected overlay vertices retained separately. Same numerical event."
     },
     {
       "dataset_id": "lippmann_2003_thesis-6_12g",
@@ -452,7 +452,7 @@
       "extracted_panels": [
         "6_12g"
       ],
-      "extraction_note": "95 selected of 848 vector vertices; all recoverable using reproduction script; same event."
+      "extraction_note": "All 848 vector vertices archived; 95 selected overlay vertices retained separately. Same numerical event."
     },
     {
       "dataset_id": "lippmann_2003_thesis-6_12h",
@@ -465,7 +465,7 @@
       "extracted_panels": [
         "6_12h"
       ],
-      "extraction_note": "18 selected of 273 vector vertices; all recoverable using reproduction script; same event."
+      "extraction_note": "All 273 vector vertices archived; 18 selected overlay vertices retained separately. Same numerical event."
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",
