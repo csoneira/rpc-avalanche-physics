@@ -248,3 +248,7 @@ Six selected 1% Cl-HFO avalanche spans, native coordinates and calibrated charge
 ## Phase 50 checkpoint
 
 [Phase 50](PHASE50.md): pinned-commit remote audit of Proto Figure 10(a–b), 25 existing spans and 50 SVG segments. Raw/final CSV agreement, inverse calibration, embedded JPEG identity and SVG coordinates verified. Exact full 10(b) source remains unavailable; no new extraction or acceptance. Totals unchanged (56495 primary, 133 graphical records, 70 comparisons). See [manifest](phase50_manifest.json) and [audit script](scripts/audit_proto_fig10.mjs).
+
+## Phase 51: visual validation campaign
+
+Extraction paused at user direction. [Visual review gallery](validation_review/README.md) provides all 210 existing graphical files across publication pages and links 256 digitized CSV files; 50 direct comparison files identifiable by naming (36 PNG overlays, 14 SVG comparisons), not the historical 70 count. 28 figure-number groups with digitized CSV lack a direct comparison by filename. This is an inventory discrepancy and review queue, not a scientific acceptance decision. [Checklist](validation_review/CHECKLIST.md) · [inventory](validation_review/inventory.json). No new numerical representations or acceptance; existing evidence unmodified.
