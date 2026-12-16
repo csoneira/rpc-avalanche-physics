@@ -110,3 +110,5 @@ See [initial axisymmetric model, tests and runtime](docs/AXISYMMETRIC_INITIAL.md
 [AXISYM-017 axial recovery review](../docs/research_log/2026-12-16_11-05-42_axisym_017_review.md): recovery persists under axial refinement (rebound .200834 to .174350), with corrected rate reporting. Next: frozen-density anode-displacement Poisson diagnostic, not new trajectory or physical validation.
 
 [AXISYM-018 frozen-anode review](../docs/research_log/2026-12-16_11-22-57_axisym_018_review.md): moving the anode 1 mm suppresses the sampled rebound on both frozen-state sequences. Next: one self-consistent longer-gap trajectory at fixed Eapp and nominal dr,dz. Driver accepts a backward-compatible gap_m keyword; existing launchers retain 2.5 mm. No physical validation claim.
+
+[AXISYM-019 geometry review](../docs/research_log/2026-12-16_11-50-44_axisym_019_review.md): the self-consistent longer gap removes the pronounced shared-interval rebound; at 60M electrons matched F differs by -.249158. Next: exploratory geometry-aware reduced coefficient fit, held-out longer-gap and fine numerical scores, no trajectory prediction.
