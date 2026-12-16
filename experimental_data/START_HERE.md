@@ -31,3 +31,5 @@ Latest phase: [Phase 10](PHASE10.md). Electron histories and local peak fields; 
 Latest phase: [Phase 11](PHASE11.md). Aligned stochastic histories and threshold-dependent growth rates; do not identify finite-threshold rate with unsuppressed transport coefficient. Measurements in Fig. 6.4 are secondary evidence from reference [102].
 
 Latest phase: [Phase 12](PHASE12.md). Cross-gap spectra; primary/secondary path crosswalk prevents double-counting Fonte/Peskov data, and separates pedestal traces. Preserve floor ambiguity; nine printed numerical means retained.
+
+**Public index rule:** update `figure_index.json` and regenerate `VISUAL_REVIEW.md` and `PNG_GALLERY.md` with `scripts/build_figure_index.py` when adding records. Organize by publication and figure, not extraction batch. Internal worklog retains batch history.

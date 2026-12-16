@@ -83,3 +83,7 @@ Added eight printed Figure 6.7 mean induced charges (conducting vs resistive ano
 ## Phase 12
 
 Extracted 1350 graphical intervals from five thesis panels and nine printed mean charges; 778 numerical intervals, 572 secondary reproductions/pedestals. Verified affine correspondence with primary Fonte/Peskov Fig. 3. Three grouped original/overlay PNG pairs published. Cumulative 4907 representation rows; 39/51 graphical records with online comparisons. No fitting or acceptance.
+
+## Publication-oriented index
+
+Replaced work-batch organization in public figure index and gallery with publication and natural figure ordering. Added explicit machine-readable inventory and generator. Historical phases retained in worklog and extraction manifests only; no numerical values changed. Grouped source previews remain shared. Recomputed coverage directly from inventory rather than historical counters.
