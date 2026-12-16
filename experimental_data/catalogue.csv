@@ -91,3 +91,8 @@ lippmann_riegler_2003-06,lippmann_riegler_2003,numerical,4(a),unsuppressed_charg
 lippmann_2003_thesis-table4_1,lippmann_2003_thesis,numerical,Table 4.1,geometry_primary_ionization_threshold,P1,,extracted,numerical
 lippmann_2003_thesis-table4_2,lippmann_2003_thesis,transport,Table 4.2,ionization_attachment_diffusion_input,P1,,extracted,transport
 lippmann_2003_thesis-table4_3,lippmann_2003_thesis,analytical,Table 4.3,analytical_unsuppressed_efficiency_time_charge,P1,,extracted,analytical
+lippmann_riegler_2004-transport-3a,lippmann_riegler_2004,transport,3a,coefficient_mm_inv,P1,,extracted,transport
+lippmann_riegler_2004-transport-3b,lippmann_riegler_2004,transport,3b,coefficient_mm_inv,P1,,extracted,transport
+lippmann_riegler_2004-transport-4a,lippmann_riegler_2004,transport,4a,drift_velocity_axis_value,P1,,extracted,transport
+lippmann_riegler_2004-transport-4b,lippmann_riegler_2004,transport,4b,diffusion_axis_value,P1,,extracted,transport
+lippmann_riegler_2004-transport-4a-experimental,lippmann_riegler_2004,experimental,4a,secondary_drift_velocity_measurements,P1,,extracted,experimental

@@ -49,6 +49,56 @@
         "23_snapshots"
       ],
       "extraction_note": "Six printed values only; no spatial surface digitization."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-3a",
+      "figure": "3a",
+      "observable": "coefficient_mm_inv",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "29 native vector vertices from archived alternate copy. Units/mixture caveats in phase24_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-3b",
+      "figure": "3b",
+      "observable": "coefficient_mm_inv",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "55 native vector vertices from archived alternate copy. Units/mixture caveats in phase24_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-4a",
+      "figure": "4a",
+      "observable": "drift_velocity_axis_value",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "229 native vector vertices from archived alternate copy. Units/mixture caveats in phase24_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-4b",
+      "figure": "4b",
+      "observable": "diffusion_axis_value",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "124 native vector vertices from archived alternate copy. Units/mixture caveats in phase24_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-4a-experimental",
+      "figure": "4a",
+      "observable": "secondary_drift_velocity_measurements",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_primary_source_and_independent_review",
+      "extraction_note": "11 marker centres, secondary references 26/27, unit typography and filled-circle mixture pending."
     }
   ],
   "source_title_verified": "Space charge effects in Resistive Plate Chambers",
@@ -68,5 +118,13 @@
     "bytes": 1326536,
     "verified_readable": true,
     "notes": "Different source blob from Phase06 intake; source path and page geometry pinned in Phase23 manifest."
+  },
+  "archived_rerendered_source": {
+    "path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+    "git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+    "bytes": 1208226,
+    "page_count": 23,
+    "verified_readable": true,
+    "notes": "Distinct from publisher source; Phase24 uses page 3 embedded vector paths."
   }
 }

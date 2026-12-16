@@ -1,0 +1,492 @@
+{
+  "source_commit": "750d40a366452d80519b5f737bad76b9022b95d8",
+  "source_path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+  "source_git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+  "source_bytes": 1208226,
+  "source_url": "https://web-docs.gsi.de/~lippmann/files/paper/NIMA-2004-517-54.pdf",
+  "source_version": "Archived re-rendered 23-page copy of Lippmann & Riegler (2004), distinct from publisher PDF blob used in Phase23. This extraction uses its original-to-this-copy vector paths, not claimed original numerical simulation samples.",
+  "page_1based": 3,
+  "printed_page": 56,
+  "page_object": 27,
+  "content_object": 29,
+  "temperature_K": 296.15,
+  "pressure_mbar": 1013,
+  "mixture_order": "C2F4H2/i-C4H10/SF6; binary mixtures omit SF6",
+  "coordinate_convention": "Source page top-origin x,y. Selected strokes are inside q 1 0 0 -1 0 0 cm; stored raw negative y and transformed top-origin y. Preserve move-to subpaths, clipping flags, out-of-box vertices, no interpolation or extrapolation.",
+  "digitization_allowance_page_pt": 0.5,
+  "specs": [
+    {
+      "figure": "3a",
+      "x": [
+        120.305,
+        268.273,
+        20,
+        70
+      ],
+      "y": [
+        283.715,
+        120.938,
+        0,
+        30
+      ],
+      "x_scale": "linear",
+      "quantity": "coefficient_mm_inv",
+      "unit": "1/mm",
+      "curves": [
+        [
+          "trigger_alpha",
+          "96.7/3/0.3",
+          "ionization",
+          23366,
+          11,
+          "black solid"
+        ],
+        [
+          "trigger_eta",
+          "96.7/3/0.3",
+          "attachment",
+          25865,
+          12,
+          "blue dashed"
+        ],
+        [
+          "trigger_alpha_eff",
+          "96.7/3/0.3",
+          "effective_Townsend",
+          28993,
+          6,
+          "green dash-dot"
+        ]
+      ],
+      "bounds": [
+        105.5,
+        120.938,
+        268.273,
+        283.715
+      ]
+    },
+    {
+      "figure": "3b",
+      "x": [
+        105.238,
+        257.98,
+        0,
+        140
+      ],
+      "y": [
+        493.277,
+        329.578,
+        0,
+        200
+      ],
+      "x_scale": "linear",
+      "quantity": "coefficient_mm_inv",
+      "unit": "1/mm",
+      "curves": [
+        [
+          "timing_alpha",
+          "85/5/10",
+          "ionization",
+          7467,
+          15,
+          "black solid"
+        ],
+        [
+          "timing_eta",
+          "85/5/10",
+          "attachment",
+          12258,
+          18,
+          "blue dashed"
+        ],
+        [
+          "timing_alpha_eff",
+          "85/5/10",
+          "effective_Townsend",
+          12987,
+          8,
+          "green dash-dot"
+        ],
+        [
+          "isobutane_alpha",
+          "isobutane_100",
+          "ionization_as_plotted",
+          7159,
+          14,
+          "red dashed"
+        ]
+      ],
+      "bounds": [
+        105.238,
+        329.578,
+        268.941,
+        493.277
+      ]
+    },
+    {
+      "figure": "4a",
+      "x": [
+        365.527,
+        526.406,
+        0,
+        120
+      ],
+      "y": [
+        281.836,
+        120.957,
+        0,
+        300
+      ],
+      "x_scale": "linear",
+      "quantity": "drift_velocity_axis_value",
+      "unit": "mm/ns (literal PDF text; scale interpretation pending)",
+      "curves": [
+        [
+          "trigger_drift",
+          "96.7/3/0.3",
+          "drift_velocity",
+          43910,
+          39,
+          "black solid"
+        ],
+        [
+          "timing_drift",
+          "85/5/10",
+          "drift_velocity",
+          44692,
+          38,
+          "black dashed"
+        ],
+        [
+          "isobutane_drift",
+          "isobutane_100",
+          "drift_velocity",
+          45478,
+          73,
+          "red solid"
+        ],
+        [
+          "binary_90_10_drift",
+          "90/10",
+          "drift_velocity",
+          46958,
+          38,
+          "blue dash-dot"
+        ],
+        [
+          "drift_dotted_candidate",
+          "mixture_unresolved",
+          "drift_velocity",
+          47728,
+          41,
+          "blue dotted; legend association unresolved"
+        ]
+      ],
+      "bounds": [
+        365.527,
+        120.957,
+        526.406,
+        281.836
+      ]
+    },
+    {
+      "figure": "4b",
+      "x": [
+        400.262,
+        489.641,
+        1,
+        2
+      ],
+      "y": [
+        480.41,
+        326.375,
+        0.02,
+        0.16
+      ],
+      "x_scale": "log10",
+      "quantity": "diffusion_axis_value",
+      "unit": "literal PDF Diffusion [glyph_0001 m/cm]; unit interpretation pending",
+      "curves": [
+        [
+          "timing_long",
+          "85/5/10",
+          "longitudinal_diffusion",
+          53748,
+          32,
+          "black solid"
+        ],
+        [
+          "timing_trans",
+          "85/5/10",
+          "transverse_diffusion",
+          61253,
+          32,
+          "black dashed"
+        ],
+        [
+          "isobutane_long",
+          "isobutane_100",
+          "longitudinal_diffusion",
+          69123,
+          30,
+          "red solid"
+        ],
+        [
+          "isobutane_trans",
+          "isobutane_100",
+          "transverse_diffusion",
+          72786,
+          30,
+          "red dashed"
+        ]
+      ],
+      "bounds": [
+        364.688,
+        326.375,
+        526.012,
+        480.41
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "figure": "3a",
+      "rows": 29,
+      "series": [
+        {
+          "series_id": "trigger_alpha",
+          "gas_mix": "96.7/3/0.3",
+          "quantity": "ionization",
+          "vertices": 11,
+          "subpaths": 1,
+          "within_nominal_plot_box": 9,
+          "min_field_kV_cm": 14.265989943771626,
+          "max_field_kV_cm": 60.23369917820069,
+          "min_axis_value": 0,
+          "max_axis_value": 30.339851453215132
+        },
+        {
+          "series_id": "trigger_eta",
+          "gas_mix": "96.7/3/0.3",
+          "quantity": "attachment",
+          "vertices": 12,
+          "subpaths": 1,
+          "within_nominal_plot_box": 10,
+          "min_field_kV_cm": 19.93647275086505,
+          "max_field_kV_cm": 70.19024383650518,
+          "min_axis_value": 2.0381872131812178,
+          "max_axis_value": 30.14909968853093
+        },
+        {
+          "series_id": "trigger_alpha_eff",
+          "gas_mix": "96.7/3/0.3",
+          "quantity": "effective_Townsend",
+          "vertices": 6,
+          "subpaths": 1,
+          "within_nominal_plot_box": 4,
+          "min_field_kV_cm": 40.71022112889273,
+          "max_field_kV_cm": 61.572164251730094,
+          "min_axis_value": -0.11518826369818833,
+          "max_axis_value": 30.16071066551171
+        }
+      ]
+    },
+    {
+      "figure": "3b",
+      "rows": 55,
+      "series": [
+        {
+          "series_id": "timing_alpha",
+          "gas_mix": "85/5/10",
+          "quantity": "ionization",
+          "vertices": 15,
+          "subpaths": 1,
+          "within_nominal_plot_box": 14,
+          "min_field_kV_cm": 0,
+          "max_field_kV_cm": 130.9597884013565,
+          "min_axis_value": 0,
+          "max_axis_value": 201.89005430699024
+        },
+        {
+          "series_id": "timing_eta",
+          "gas_mix": "85/5/10",
+          "quantity": "attachment",
+          "vertices": 18,
+          "subpaths": 1,
+          "within_nominal_plot_box": 16,
+          "min_field_kV_cm": 29.341503974021553,
+          "max_field_kV_cm": 150.3903314085189,
+          "min_axis_value": 5.893744005766696,
+          "max_axis_value": 200.8393453839058
+        },
+        {
+          "series_id": "timing_alpha_eff",
+          "gas_mix": "85/5/10",
+          "quantity": "effective_Townsend",
+          "vertices": 8,
+          "subpaths": 1,
+          "within_nominal_plot_box": 6,
+          "min_field_kV_cm": 57.64452475416059,
+          "max_field_kV_cm": 133.06150240274448,
+          "min_axis_value": -0.5876639441902449,
+          "max_axis_value": 200.50091937030766
+        },
+        {
+          "series_id": "isobutane_alpha",
+          "gas_mix": "isobutane_100",
+          "quantity": "ionization_as_plotted",
+          "vertices": 14,
+          "subpaths": 1,
+          "within_nominal_plot_box": 13,
+          "min_field_kV_cm": 0,
+          "max_field_kV_cm": 136.31627188330648,
+          "min_axis_value": 0,
+          "max_axis_value": 200.55345481646188
+        }
+      ]
+    },
+    {
+      "figure": "4a",
+      "rows": 229,
+      "series": [
+        {
+          "series_id": "trigger_drift",
+          "gas_mix": "96.7/3/0.3",
+          "quantity": "drift_velocity",
+          "vertices": 39,
+          "subpaths": 1,
+          "within_nominal_plot_box": 38,
+          "min_field_kV_cm": 0,
+          "max_field_kV_cm": 120.21556573573936,
+          "min_axis_value": 0,
+          "max_axis_value": 243.5762280968927
+        },
+        {
+          "series_id": "timing_drift",
+          "gas_mix": "85/5/10",
+          "quantity": "drift_velocity",
+          "vertices": 38,
+          "subpaths": 1,
+          "within_nominal_plot_box": 37,
+          "min_field_kV_cm": 0,
+          "max_field_kV_cm": 120.11412303656786,
+          "min_axis_value": 0,
+          "max_axis_value": 240.3856314372914
+        },
+        {
+          "series_id": "isobutane_drift",
+          "gas_mix": "isobutane_100",
+          "quantity": "drift_velocity",
+          "vertices": 73,
+          "subpaths": 2,
+          "within_nominal_plot_box": 72,
+          "min_field_kV_cm": 0,
+          "max_field_kV_cm": 120.15738536415567,
+          "min_axis_value": 0,
+          "max_axis_value": 151.31558500487944
+        },
+        {
+          "series_id": "binary_90_10_drift",
+          "gas_mix": "90/10",
+          "quantity": "drift_velocity",
+          "vertices": 38,
+          "subpaths": 1,
+          "within_nominal_plot_box": 37,
+          "min_field_kV_cm": 0,
+          "max_field_kV_cm": 120.38488553509166,
+          "min_axis_value": 0,
+          "max_axis_value": 236.78105905680664
+        },
+        {
+          "series_id": "drift_dotted_candidate",
+          "gas_mix": "mixture_unresolved",
+          "quantity": "drift_velocity",
+          "vertices": 41,
+          "subpaths": 1,
+          "within_nominal_plot_box": 40,
+          "min_field_kV_cm": 0,
+          "max_field_kV_cm": 120.14321322235968,
+          "min_axis_value": 0,
+          "max_axis_value": 242.63639132515743
+        }
+      ]
+    },
+    {
+      "figure": "4b",
+      "rows": 124,
+      "series": [
+        {
+          "series_id": "timing_long",
+          "gas_mix": "85/5/10",
+          "quantity": "longitudinal_diffusion",
+          "vertices": 32,
+          "subpaths": 1,
+          "within_nominal_plot_box": 32,
+          "min_field_kV_cm": 4.994304681315639,
+          "max_field_kV_cm": 255.22901210857395,
+          "min_axis_value": 0.036896159963644655,
+          "max_axis_value": 0.12184503521926836
+        },
+        {
+          "series_id": "timing_trans",
+          "gas_mix": "85/5/10",
+          "quantity": "transverse_diffusion",
+          "vertices": 32,
+          "subpaths": 1,
+          "within_nominal_plot_box": 32,
+          "min_field_kV_cm": 4.994304681315639,
+          "max_field_kV_cm": 255.22901210857395,
+          "min_axis_value": 0.0413369688707112,
+          "max_axis_value": 0.09670802090433994
+        },
+        {
+          "series_id": "isobutane_long",
+          "gas_mix": "isobutane_100",
+          "quantity": "longitudinal_diffusion",
+          "vertices": 30,
+          "subpaths": 2,
+          "within_nominal_plot_box": 30,
+          "min_field_kV_cm": 3.9993281861183934,
+          "max_field_kV_cm": 255.22901210857395,
+          "min_axis_value": 0.05701885935014771,
+          "max_axis_value": 0.08425721426948422
+        },
+        {
+          "series_id": "isobutane_trans",
+          "gas_mix": "isobutane_100",
+          "quantity": "transverse_diffusion",
+          "vertices": 30,
+          "subpaths": 2,
+          "within_nominal_plot_box": 30,
+          "min_field_kV_cm": 3.9993281861183934,
+          "max_field_kV_cm": 255.22901210857395,
+          "min_axis_value": 0.06308293569643267,
+          "max_axis_value": 0.14350829356964329
+        }
+      ]
+    }
+  ],
+  "figure4a_markers": {
+    "count": 11,
+    "method": "Five filled circles and five open circles from Ref.26, one filled square from Ref.27 as caption identifies; exact marker bounding box centres. Filled-circle mixture is a candidate only; open-circle legend 97/3. No statistical errors inferred. Secondary reproduction; primary references not independently verified. Literal drift label mm/ns and numerical scale 0–300 retained; do not convert before typography/source verification."
+  },
+  "diffusion_font_tounicode": "/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (Adobe)\n   /Ordering (UCS)\n   /Supplement 0\n>> def\n/CMapName /Adobe-Identity-UCS def\n/CMapType 2 def\n1 begincodespacerange\n<0000> <ffff>\nendcodespacerange\n4 beginbfchar\n<0001> <fffd>\n<0002> <fffd>\n<0003> <fffd>\n<0004> <fffd>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n",
+  "notes": [
+    "Figures 3a/b IMONTE coefficients, 4a/b MAGBOLTZ transport predictions; mixed experimental markers separate.",
+    "Fourth drift curve 90/10 assigned from legend dash-dot, fifth dotted curve mixture unresolved. Do not equate to 97/3 solely by proximity.",
+    "Diffusion ordinate retains as-plotted numerical values; font glyph mapping preserved and final unit interpretation deferred.",
+    "Curve vertices do not represent independent simulations; some boundary vertices outside plot box flagged. Legend and point-marker geometry excluded from curve paths. Potentially repeated thesis figures and prior printed transport inputs require deduplication at consolidation.",
+    "No new source raster or overlay; source page and offsets retained for later validation."
+  ],
+  "counts": {
+    "prior": 22471,
+    "transport_curve_vertices": 437,
+    "experimental_secondary_markers": 11,
+    "new_representation_rows": 448,
+    "current": 22919,
+    "additional_derived_phase17": 45,
+    "graphical_records": 82,
+    "existing_png_comparisons": 56
+  },
+  "status": "extracted_pending_visual_and_independent_review"
+}

@@ -922,6 +922,52 @@
       "overlay": null,
       "reconstruction": "lippmann_riegler_2003/validation/figure_6ab_crosscheck.svg",
       "review": "lippmann_riegler_2003/validation/phase22_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "3a",
+      "group": "3",
+      "data": "lippmann_riegler_2004/digitized/figure_3a_transport.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase24_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "3b",
+      "group": "3",
+      "data": "lippmann_riegler_2004/digitized/figure_3b_transport.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase24_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "4a",
+      "group": "4",
+      "data": "lippmann_riegler_2004/digitized/figure_4a_transport.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_4a_experimental_markers.csv"
+      ],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase24_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "4b",
+      "group": "4",
+      "data": "lippmann_riegler_2004/digitized/figure_4b_transport.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase24_review.md"
     }
   ],
   "transcription_records": [

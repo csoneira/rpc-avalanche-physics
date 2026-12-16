@@ -1,0 +1,12 @@
+marker_index,marker_shape,gas_mix,content_object,decoded_stream_offset,source_x_pt,source_y_top_pt,field_kV_cm,drift_velocity_axis_value,evidence_kind,assignment_status
+0,filled_circle,binary_mixture_candidate_90_10,29,35156,423.172,233.63049999999998,42.9975323069,89.8914712299,experimental_secondary,mixture_assignment_pending
+1,filled_circle,binary_mixture_candidate_90_10,29,35379,424.5095,228.32999999999998,43.9951764991,99.7756077549,experimental_secondary,mixture_assignment_pending
+2,filled_circle,binary_mixture_candidate_90_10,29,35602,425.8415,219.7985,44.9887182292,115.684769299,experimental_secondary,mixture_assignment_pending
+3,filled_circle,binary_mixture_candidate_90_10,29,35817,427.22249999999997,212.3415,46.0188091671,129.590251058,experimental_secondary,mixture_assignment_pending
+4,filled_circle,binary_mixture_candidate_90_10,29,36032,428.5585,209.67200000000003,47.0153345061,134.568215864,experimental_secondary,mixture_assignment_pending
+5,open_circle,binary_mixture_97_3,29,36336,423.172,234.4495,42.9975323069,88.3642364759,experimental_secondary,caption_or_legend
+6,open_circle,binary_mixture_97_3,29,36570,424.5095,230.82999999999998,43.9951764991,95.1137190062,experimental_secondary,caption_or_legend
+7,open_circle,binary_mixture_97_3,29,36804,425.8415,227.5135,44.9887182292,101.29818062,experimental_secondary,caption_or_legend
+8,open_circle,binary_mixture_97_3,29,37030,427.22249999999997,224.668,46.0188091671,106.604342394,experimental_secondary,caption_or_legend
+9,open_circle,binary_mixture_97_3,29,37260,428.5585,223.6775,47.0153345061,108.451382716,experimental_secondary,caption_or_legend
+10,filled_square,96.9/3/0.1,29,37526,449.56050000000005,221.2385,62.680772506,112.999521379,experimental_secondary,caption_or_legend

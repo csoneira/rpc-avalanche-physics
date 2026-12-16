@@ -135,3 +135,7 @@ Recovered all 33 visible linear Fig.6b markers and re-extracted 34 log markers. 
 ## Phase 23
 
 Extraction-first; comprehensive validation deferred at user request. Located archived 2004 publisher PDF in CONVERSATION, expanded Fig.18a–d to 1822 original vertices (139 earlier subset excluded). Transcribed dissertation Tables 4.1–4.3 (15 linked rows) and Naumann 2014 laser transport estimates (3 measured rows; cited numerical comparison excluded). Cumulative 22471 representation rows plus 45 prior derived rows; no new PNG comparisons, scientific acceptance or fitting. See [PHASE23.md](PHASE23.md).
+
+## Phase 24
+
+Extracted 16 field-dependent transport paths (437 vertices) and 11 secondary experimental drift-velocity markers from Fig.3a/b and Fig.4a/b of archived 2004 re-rendered PDF, page 3. Separate IMONTE/MAGBOLTZ/experimental evidence, original coordinate scales and source offsets; drift/diffusion unit interpretation and some mixture associations pending. Cumulative 22919 representation rows plus 45 prior derived rows. No fitting or comprehensive validation. See [PHASE24.md](PHASE24.md).

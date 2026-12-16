@@ -272,3 +272,12 @@ Organized by publication and original figure number. PNG previews are reduced-re
 | Table 4.2 | Printed gas transport inputs | [CSV](lippmann_2003_thesis/digitized/table_4_2.csv) | Pending |
 | Table 4.3 | Printed analytical unsuppressed expectations | [CSV](lippmann_2003_thesis/digitized/table_4_3.csv) | Pending |
 | Sections 3.1–3.2 | Printed laser drift and effective Townsend estimates | [CSV](timing_rpc_gas_2014/digitized/sections_3_1_3_2_printed_measurements.csv) | Pending |
+
+## Phase 24 transport extraction (review deferred)
+
+| Figure | Data | Source and overlay |
+|---|---|---|
+| 3a | [CSV](lippmann_riegler_2004/digitized/figure_3a_transport.csv) | Pending |
+| 3b | [CSV](lippmann_riegler_2004/digitized/figure_3b_transport.csv) | Pending |
+| 4a | [CSV](lippmann_riegler_2004/digitized/figure_4a_transport.csv) · [Experimental markers](lippmann_riegler_2004/digitized/figure_4a_experimental_markers.csv) | Pending |
+| 4b | [CSV](lippmann_riegler_2004/digitized/figure_4b_transport.csv) | Pending |
