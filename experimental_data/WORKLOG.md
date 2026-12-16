@@ -204,6 +204,8 @@ Six conference-version CMS mean pickup charge working points, six nominal-field 
 
 Fourteen original PDF hashes inventoried; Naumann 2014 Figure 7 eight laser-induced charge measurements digitized from native raster with seven visible error bars and separate graphical allowances. Three auxiliary coefficient rows excluded from primary counts. Local Python reproduction and overlay checked; source and overlay PNGs not yet remote. Cumulative 53842 primary, 210 alternate, 125 derived, 120 graphical records, 56 repository PNG comparisons, zero accepted. [Report](PHASE40.md).
 
-## Phase 41 (in progress)
+## Phase 41
 
-Inventoried 11 additional original PDFs, established mandatory graphical validation and transferred a native-resolution thresholded Fig. 7 source derivative. No new numerical representations or acceptance. Full original and comparison verification remain pending.
+Inventoried 11 additional original PDFs, established mandatory graphical validation and transferred a native-resolution thresholded Fig. 7 source derivative. No new numerical representations or acceptance. Full original transfer remains pending.
+
+11 additional original PDFs hashed and inventoried (25 total). Mandatory graphical validation standard recorded. Naumann Figure 7 thresholded source PNG and CSV-based three-panel SVG comparison committed; full RGB source not transferred; independent review pending. No new numerical representations or acceptance; one additional SVG comparison. [Report](PHASE41.md).

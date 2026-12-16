@@ -95,3 +95,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Graphical validation standard
 
 [Required comparison artifacts](GRAPHICAL_VALIDATION.md). [Additional 11 uploaded original PDFs](phase41_uploaded_sources.json) (25 PDFs inventoried across phases 40–41). Naumann Figure 7 native-resolution thresholded source derivative is archived; full-fidelity original remains local. See Phase 41 comparison follow-up.
+
+## Phase 41 checkpoint
+
+[Phase 41](PHASE41.md): 11 additional original PDFs hashed and inventoried (25 total). Mandatory graphical validation standard recorded. Naumann Figure 7 thresholded source PNG and CSV-based three-panel SVG comparison committed; full RGB source not transferred; independent review pending. No new numerical representations or acceptance; one additional SVG comparison.

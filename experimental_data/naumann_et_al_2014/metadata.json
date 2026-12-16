@@ -28,12 +28,19 @@
   "measurement": "native raster digitization of black square marker centers and error caps",
   "reported_error_definition": null,
   "first_point_error": "not distinguishable from marker; leave missing",
-  "validation": "original native raster and overlay generated and inspected locally; binary images not transferred to GitHub in this session; independent review pending",
+  "validation": "Phase 41: native-resolution thresholded source derivative and CSV reconstruction/overlay committed; full-fidelity source and previous overlay retained locally, independent graphical review pending.",
   "status": "extracted",
   "duplicate": "same HZDR facility as Fan 2022, upgraded later; potential correlation must be reviewed, not assumed same data",
   "limitations": [
     "do not identify focus coordinate with exact avalanche drift length without origin verification",
     "not a direct unsuppressed Townsend coefficient measurement without checking space charge and initial charge",
     "reported fit values not new fits; glass fit derived from same measured series"
-  ]
+  ],
+  "comparison": "figures/figure_7_comparison.svg",
+  "source_derivative": {
+    "path": "figures/figure_7_source_bitonal.png",
+    "sha256": "77461e015effd0a1bf3fdfa02dc0338e34d332729ec93f3c1ad11a5071e585b7",
+    "git_blob": "684ef020b88353cad96965f933eb9f2e728c72d1",
+    "processing": "Pillow grayscale threshold >180; no resize; original retained locally"
+  }
 }
