@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 35
-Status: READY
-Owner: CODEX
+Sequence: 36
+Status: EXECUTED
+Owner: CHATGPT
 Packet: [AXISYM-015](docs/coordination/packets/AXISYM-015.md)
-Base: 0044c0e4591ea38423ba9a9324258cc4ee6b9987
-Evidence: [review](docs/research_log/2026-12-16_08-45-55_axisym_014_review.md)
-Summary: Individual higher-gain sensitivity controls accepted; provisional reference consolidated.
-Next: Compare reduced suppression laws on five preserved synthetic growth analyses; no new trajectory.
-Handoff: 2026-12-16T08:45:55+02:00 | CHATGPT -> CODEX
+Base: 4b62850315cbbcaf7d540ad1ca81f4cad4913379
+Evidence: [execution record](docs/research_log/2026-12-16_08-52-09_codex_axisym_015.md)
+Summary: Reduced laws describe saved synthetic suppression; free-B is window-sensitive and N_half is outside support.
+Next: Review descriptive model comparison; no physical fit or prediction claim.
+Handoff: 2026-12-16T08:52:09+02:00 | CODEX -> CHATGPT
