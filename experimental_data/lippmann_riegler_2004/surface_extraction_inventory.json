@@ -28,7 +28,7 @@
     "page_object": 97,
     "content": 99,
     "observable": "electron_density",
-    "kind": "planar_contour_candidate",
+    "kind": "planar_contours",
     "panels": 2,
     "times_ns": [
       0.5,
@@ -39,7 +39,11 @@
     "decoded_stream_length": 50841,
     "stroke_groups": 25,
     "fill_operations": 4,
-    "physical_grid_recovered": false
+    "physical_grid_recovered": false,
+    "geometry_recovered": true,
+    "density_levels_recovered": false,
+    "phase28_manifest": "phase28_manifest.json",
+    "segment_rows": 903
   },
   {
     "figure": 21,

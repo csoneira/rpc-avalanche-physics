@@ -39,3 +39,7 @@ The user authorizes redistribution but has chosen to retain heavy original PDFs 
 6. Only accepted series may enter fits. Identify calibration vs holdout splits before fitting; do not treat simulated predictions as experimental data. Avoid duplicate data across publications. Fit common physical inputs and compare observables with matching weighting field, charge definition, rate, threshold and geometry.
 
 See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
+
+## Current extraction checkpoint
+
+[Phase 28](PHASE28.md): calibrated Fig.20 contour geometry (903 segments) and two printed populations; density levels unknown. 33993 primary representation rows, 210 alternate-source rows, 107 derived rows, 93 graphical records and 56 existing PNG comparisons; no accepted datasets. See [projection inversion specification](lippmann_riegler_2004/projection_inversion.md).

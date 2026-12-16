@@ -151,3 +151,7 @@ Extracted 20 Fig.6 convergence vertices and 210 alternate-source rows (Fig.8 120
 ## Phase 27
 
 Extracted all selected Fig.13a/b stochastic signal paths: 3760 vertices, ten shared histories, 62 separate threshold-crossing diagnostics. Inventoried 28 spatial panels of Figures 19–24; physical grid inversion pending, Fig.20 planar candidate first. Cumulative 33088 primary representation rows; Phase26 alternate and earlier derived rows separate. Comprehensive validation deferred. See [PHASE27.md](PHASE27.md).
+
+## Phase 28
+
+Recovered 903 planar Fig.20 contour segments and two printed populations from the archived 2004 PDF. Physical z and signed r calibrated; density levels unreported and left blank. Exact endpoint topology diagnostic, SVG reconstructions only; no new PNG comparisons or experimental measurements. Cumulative 33993 primary representations; 210 alternate and 107 derived rows separate. Wireframe inversion specification recorded; actual inversion pending. No fitting or acceptance. See [PHASE28.md](PHASE28.md).
