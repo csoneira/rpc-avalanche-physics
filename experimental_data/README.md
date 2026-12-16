@@ -59,3 +59,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 32 checkpoint
 
 [Phase 32](PHASE32.md): six cross-gap working points from Aielli 2016, matched across journal tables; three derived ratios. Cumulative 38421 primary, 210 alternate, 113 derived, 99 graphical records, 56 PNG comparisons, zero accepted. Preprint duplicates excluded; image retrieval blocked.
+
+## Phase 33 checkpoint
+
+[Phase 33](PHASE33.md): 2973 provisional Fig.22 field plotting nodes, 6292 raw segments excluded from primary count. Signed axis values preserved; caption absolute-value ambiguity and electron-empty zero mask documented. Cumulative 41394 primary, 210 alternate, 113 derived, 103 graphical records, 56 PNG comparisons, zero accepted. Experimental source-image blockers persist.

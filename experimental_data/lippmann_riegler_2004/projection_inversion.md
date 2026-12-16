@@ -9,3 +9,7 @@ For weighted population multiplication, a local effective coefficient surface is
 ## Phase 29 implementation
 
 See [Phase 29](../PHASE29.md) and [manifest](../phase29_manifest.json). Actual Fig.23 paths exhibit two horizontal edge families consistent with a 30-by-30 cell-centred plotting lattice. The graph-based inversion is tested at three edge tolerances, anchored by the full-span principal component. Only uniquely placeable disconnected components and stable nodes are retained; all unresolved cells remain missing. The exterior coefficient plateau is near the unsuppressed coefficient, not zero. The source does not establish the electron occupancy convention, so all occupancy values remain unknown; no inference of physical mask from the plotted coefficient. This supersedes any suggestion above that Fig.23 uses zero for empty cells. Figures 22 and 24 have their separate explicit zero-mask convention. The recovered nodes are conditional on plotting-lattice and affine-projection interpretation, not the native solver grid.
+
+## Phase 33 implementation
+
+[Phase 33](../PHASE33.md) extends the graph inversion to all four Fig.22 panels: 2973 retained nodes, 6292 raw segments. Unlike Fig.23, Fig.22 radial major ticks are interior and define a full box approximately ±0.12 mm. Signed E[kV/cm] values preserved despite caption wording; explicit zero mask at electron-empty points, unknown occupancy. No physical magnitude interpretation or matching by time alone.

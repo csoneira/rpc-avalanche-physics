@@ -128,3 +128,7 @@ chiodini_et_al_2009-03,chiodini_et_al_2009,experimental,6,effective_townsend_coe
 stocco_et_al_2025-01,stocco_et_al_2025,numerical,Table 1 / Section 4,fitted_gamma_charge_model_parameters_auxiliary,P1,,extracted,numerical
 aielli_et_al_2016-01,aielli_et_al_2016,experimental,Tables 2/3,cross_gap_working_point_charges,P1,,extracted,experimental
 aielli_et_al_2016-02,aielli_et_al_2016,experimental,5/6/7/9/10,efficiency_prompt_ionic_and_charge_ratios_vs_field,P1,,source_verified,experimental
+lippmann_riegler_2004-phase33-22a,lippmann_riegler_2004,numerical,22a,signed_field_as_plotted_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase33-22b,lippmann_riegler_2004,numerical,22b,signed_field_as_plotted_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase33-22c,lippmann_riegler_2004,numerical,22c,signed_field_as_plotted_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase33-22d,lippmann_riegler_2004,numerical,22d,signed_field_as_plotted_provisional_nodes,P1,,extracted,numerical

@@ -171,3 +171,7 @@ Transcribed Cardarelli 2013 Table 3 (3 working points); Camarri 1998 Table 1/Sec
 ## Phase 32
 
 Aielli 2016: six matched experimental working points, three derived mean-ratio rows; journal/preprint total-charge values agree, no duplicate counting. 38421 primary, 210 alternate, 113 derived. Source images unavailable, no fit or acceptance. [Report](PHASE32.md).
+
+## Phase 33
+
+Inverted all four Fig.22 numerical field wireframes; 2973 retained nodes, 6292 raw segments, signed plotted field and interior radial tick calibration preserved. No occupancy, no interpolation, no new population rows. Cumulative 41394 primary, 210 alternate, 113 derived. Experimental screenshot retries failed. No fitting or acceptance. [Report](PHASE33.md).

@@ -189,6 +189,46 @@
       "evidence_kind": "numerical",
       "review_status": "pending_visual_and_independent_review",
       "extraction_note": "1099 full path vertices. Same ten histories across panels; thesis threshold crossings correlated. Phase27."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase33-22a",
+      "figure": "22a",
+      "observable": "signed_field_as_plotted_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase33: partial inferred plotting mesh, signed axis preserved despite absolute-value caption; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase33-22b",
+      "figure": "22b",
+      "observable": "signed_field_as_plotted_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase33: partial inferred plotting mesh, signed axis preserved despite absolute-value caption; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase33-22c",
+      "figure": "22c",
+      "observable": "signed_field_as_plotted_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase33: partial inferred plotting mesh, signed axis preserved despite absolute-value caption; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase33-22d",
+      "figure": "22d",
+      "observable": "signed_field_as_plotted_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase33: partial inferred plotting mesh, signed axis preserved despite absolute-value caption; zero mask at empty positions, occupancy unknown."
     }
   ],
   "source_title_verified": "Space charge effects in Resistive Plate Chambers",
