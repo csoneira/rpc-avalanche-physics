@@ -16,8 +16,9 @@
       "observable": "charge_spectra",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "source_verified",
+      "evidence_kind": null,
+      "review_status": "pending_digitization"
     }
   ],
   "source_title_verified": "High-rate tests on resistive plate chambers operated with eco-friendly gas mixtures",
@@ -30,5 +31,13 @@
     "git_blob_sha1": "71ed65f213cc4b30683b453efe8cab4a666c226d",
     "remote_pdf_verified": false,
     "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  },
+  "phase30_source_verification": {
+    "url": "https://doi.org/10.1140/epjc/s10052-024-12545-8",
+    "source_kind": "publisher_HTML",
+    "figure_5": "Three ATLAS induced charge spectra at HV_knee. Figure image unavailable; not digitized.",
+    "gas_compositions": "digitized/table_3_gas_compositions.csv",
+    "charge_rows": 0,
+    "limitation": "Table 4 does not provide ATLAS knee voltage; do not transfer other chambers' voltages."
   }
 }

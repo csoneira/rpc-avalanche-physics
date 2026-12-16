@@ -47,3 +47,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 29 checkpoint
 
 [Phase 29](PHASE29.md): 4406 provisional Figure 23 plotting nodes with local effective Townsend coefficients, plus 9364 raw projected segments excluded from primary count. Partial inversion only, occupancy unknown. Cumulative 38399 primary representations, 210 alternate-source rows, 107 derived rows, 99 graphical records, 56 existing PNG comparisons; no accepted datasets.
+
+## Phase 30 checkpoint
+
+[Phase 30](PHASE30.md): three additional published charge summaries (two avalanche-relevant, one streamer comparator); three auxiliary ECOgas mixture compositions not counted. Cumulative 38402 primary representations, 210 alternate, 107 derived, 99 graphical records and 56 existing PNG comparisons. Remaining experimental figure extraction and source-image access blockers documented; no scientific acceptance or fits.

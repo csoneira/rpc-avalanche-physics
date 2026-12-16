@@ -159,3 +159,7 @@ Recovered 903 planar Fig.20 contour segments and two printed populations from th
 ## Phase 29
 
 Inverted all six Fig.23 wireframes conditionally on calibrated affine projection and inferred 30x30 cell-centred plotting lattice. 4406 retained nodes, 9364 separately archived raw segments, no occupancy recovery. No added population observations, no full-grid claim. Cumulative 38399 primary representations; no fit or acceptance. [Report](PHASE29.md).
+
+## Phase 30
+
+Transcribed two induced-charge summaries from DESY-04-057 Table 1 (avalanche and streamer) and one Gaussian strip-charge mean from Ikram et al. 2025 (possible duplicate of Abhishek et al. 2025; no second count). ECOgas 2024 Table 3 mixture compositions auxiliary; Fig.5 source verified but image unavailable. Naumann figures remain blocked on screenshot access. New experimental literature leads logged. Cumulative 38402 primary representations; no fitting or acceptance. [Report](PHASE30.md).

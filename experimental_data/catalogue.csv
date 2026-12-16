@@ -34,7 +34,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "blanco_fonte_lopes_2023-01","blanco_fonte_lopes_2023","experimental","2(a–c)","charge_spectra_and_voltage_scan","P2",,"extracted","experimental"
 "rigoletti_et_al_2023-01","rigoletti_et_al_2023","experimental","8","charge_spectra","P2",,"candidate_unverified",
 "rigoletti_et_al_2023-02","rigoletti_et_al_2023","experimental","Table 3","avalanche_and_streamer_charges","P2",,"extracted","experimental"
-"ecogas_2024-01","ecogas_2024","experimental","5","charge_spectra","P2",,"candidate_unverified",
+"ecogas_2024-01","ecogas_2024","experimental","5","charge_spectra","P2",,"source_verified",
 "stocco_et_al_2024-01","stocco_et_al_2024","transport",,"original_swarm_data_preferred","P1",,"extracted","transport"
 "fan_et_al_2022-01","fan_et_al_2022","transport","7, 8a, 8b","townsend_coefficient_and_drift_velocity","P1",,"extracted","transport"
 "timing_rpc_gas_2014-01","timing_rpc_gas_2014","transport",,"transport_parameters","P2",,"extracted",experimental
@@ -113,3 +113,5 @@ lippmann_riegler_2004-phase29-23c,lippmann_riegler_2004,numerical,23c,effective_
 lippmann_riegler_2004-phase29-23d,lippmann_riegler_2004,numerical,23d,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
 lippmann_riegler_2004-phase29-23e,lippmann_riegler_2004,numerical,23e,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
 lippmann_riegler_2004-phase29-23f,lippmann_riegler_2004,numerical,23f,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+ammosov_et_al_2004_dhcal-01,ammosov_et_al_2004_dhcal,experimental,Table 1,printed_induced_charge_summary,P1,,extracted,experimental
+ikram_et_al_2025-01,ikram_et_al_2025,experimental,Fig.6 caption,printed_gaussian_mean_strip_induced_charge,P1,,extracted,experimental
