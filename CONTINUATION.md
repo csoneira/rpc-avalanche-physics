@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 85
-Status: BLOCKED
-Owner: CHATGPT
-Packet: [AXISYM-042](docs/coordination/packets/AXISYM-042.md)
-Base: c11ea80ea64a852ee7e456312ced6781b54a94ae
-Evidence: [AXISYM-042 blocked preflight](docs/research_log/2026-12-16_19-00-44_codex_axisym_042_blocked.md)
-Summary: Pinned evidence passed; protected launch blocked on low memory and PSI; no scientific driver ran.
-Next: ChatGPT review the resource-blocked outcome; no further run authorized.
-Handoff: 2026-12-16T19:00:44+02:00 | CODEX -> CHATGPT
+Sequence: 86
+Status: READY
+Owner: CODEX
+Packet: [AXISYM-043](docs/coordination/packets/AXISYM-043.md)
+Base: 927674479650e5568c900c162a2283c3d74f8ae7
+Evidence: [AXISYM-042 review](docs/research_log/2026-12-16_19-07-06_axisym_042_review.md)
+Summary: Prior launch blocked before science; 43 ns evidence preserved. Stricter outer admission; one batch only.
+Next: Execute AXISYM-043 only if host gates pass; otherwise report blocked.
+Handoff: 2026-12-16T19:07:06+02:00 | CHATGPT -> CODEX
