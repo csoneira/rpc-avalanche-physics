@@ -32,11 +32,13 @@
       "priority": "P1",
       "initial_order": 4,
       "status": "extracted",
-      "evidence_kind": null,
+      "evidence_kind": "numerical",
       "review_status": "pending_independent_review",
       "extracted_panels": [
-        "6a"
-      ]
+        "6a",
+        "6b"
+      ],
+      "extraction_note": "34 log markers and 33 duplicate linear markers; 25 resolved cross-scale matches consistent, 8 baseline-unresolved, 1 outside linear range. Log panel primary. Phase 22."
     },
     {
       "dataset_id": "lippmann_riegler_2003-03",

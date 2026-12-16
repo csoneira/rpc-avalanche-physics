@@ -127,3 +127,7 @@ Phase 20 remote verification: 3213 calibrated trajectory vertices and 204 histog
 ## Phase 21
 
 Recovered 5311 original spatial-profile vertices in Fig.3 (2260 field, 3051 provisional carrier-trace candidates, 19 paths) and 80 Fig.4a graphical intervals. Source/overlay PDFs retain original embedded geometry and font resources; PNG/visual review pending. Unsuppressed graphical mean 8.324e7 pC vs printed 8.7e7 pC. Cumulative 20737 representation rows plus 45 prior derived rows. No fit or acceptance. See [PHASE21.md](PHASE21.md).
+
+## Phase 22
+
+Recovered all 33 visible linear Fig.6b markers and re-extracted 34 log markers. All 25 resolved matches agree within declared graphical coordinate allowances; eight baseline-unresolved, one total point out of linear range. Original 6a remains primary; duplicate representation, zero new independent physical observations. Cumulative 20770 representation rows plus 45 prior derived rows. Source-form PDF pair and numerical crosscheck SVG; PNG review pending. See [PHASE22.md](PHASE22.md).

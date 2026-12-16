@@ -900,6 +900,20 @@
       "overlay": null,
       "reconstruction": null,
       "review": "lippmann_riegler_2003/validation/phase21_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "6b",
+      "group": "6b",
+      "data": "lippmann_riegler_2003/digitized/figure_6b.csv",
+      "additional_data": [
+        "lippmann_riegler_2003/validation/figure_6ab_crosscheck.csv",
+        "lippmann_riegler_2003/validation/figure_6a_original_form_audit.csv"
+      ],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "lippmann_riegler_2003/validation/figure_6ab_crosscheck.svg",
+      "review": "lippmann_riegler_2003/validation/phase22_review.md"
     }
   ],
   "transcription_records": [

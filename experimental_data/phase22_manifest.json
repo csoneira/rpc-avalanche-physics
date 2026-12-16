@@ -1,0 +1,92 @@
+{
+  "source_commit": "6d66ab901e53b10876d307b21f4715addd1528ab",
+  "source_path": "lippmann_riegler_2003/original_paper.pdf",
+  "source_git_blob_sha1": "78fe262069e3b5b0ede87537f31e1adab8eae143",
+  "source_pdf_sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+  "previous_log_csv": "lippmann_riegler_2003/digitized/figure_6a.csv",
+  "previous_log_git_blob_sha1": "728925e73b0f5c55d1dad8040a764ece48e01f45",
+  "figure6": {
+    "form": 89,
+    "page_1based": 4,
+    "x": [
+      168.31006,
+      510.09375,
+      60,
+      120
+    ],
+    "y": [
+      116.16895,
+      416.43945,
+      0,
+      6
+    ],
+    "log_x": [
+      167.64844,
+      509.85352,
+      60,
+      120
+    ],
+    "log_y": [
+      473.31738,
+      784.73877,
+      -6,
+      1
+    ],
+    "series": [
+      {
+        "id": "total_charge",
+        "n": 16
+      },
+      {
+        "id": "signal_charge",
+        "n": 17
+      }
+    ],
+    "marker_width_range": [
+      4.89,
+      4.91
+    ],
+    "marker_height_range": [
+      4.5,
+      4.52
+    ],
+    "field_match_tolerance_kV_cm": 0.03,
+    "linear_form_coordinate_allowance_pt": 1,
+    "notes": "Linear axis ticks calibrated using endpoints; +/-1 native form pt is a declared sensitivity allowance, not a statistical uncertainty. Lowest markers overlap baseline; retained signed graphical ordinate, no assertion of zero. Highest total-charge marker not visible in linear panel."
+  },
+  "coordinate_allowances": {
+    "x_kV_cm": 0.17554962906509672,
+    "y_pC": 0.01998198291207428,
+    "log_note": "Existing 6a coordinate bounds from archived CSV used for combined tolerance; arithmetic consistency only."
+  },
+  "audit": {
+    "matched": 33,
+    "unmatched": 1,
+    "baseline": 8,
+    "consistent": 25,
+    "discrepant": 0,
+    "max_field_delta": 0.00045229039821492734,
+    "max_resolved_relative_delta": 0.012080654517822238,
+    "max_log_prior_rel": 0.00006869575101142722
+  },
+  "evidence": {
+    "pdf_git_blob_sha1": {
+      "lippmann_riegler_2003/figures/figure_6b_source_form.pdf": "4c977eb026f57d5af1ee6813c55f02e17e2a0380",
+      "lippmann_riegler_2003/validation/figure_6b_source_overlay.pdf": "c4597e323ae4539f3a604f2c23c59d1dba6decb5"
+    },
+    "marks": 33,
+    "method": "Exact original embedded form and resources with native-coordinate crosses on all 33 linear markers; separate SVG compares both representations numerically. PDF raster render not performed."
+  },
+  "counts": {
+    "prior": 20737,
+    "new_representation_rows": 33,
+    "current": 20770,
+    "additional_derived_rows_from_phase17": 45,
+    "crosscheck_rows": 34,
+    "log_reextraction_audit_rows": 34,
+    "graphical_records": 78,
+    "covered_png_records": 56,
+    "independent_new_physical_observations": 0
+  },
+  "status": "extracted_pending_visual_and_independent_review"
+}
