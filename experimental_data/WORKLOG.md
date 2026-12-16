@@ -227,3 +227,7 @@ Phase 44 calibration follow-up: coordinate allowance revised from 0.24 to 0.4 pt
 ## Phase 45
 
 Phase 45 publishes the four remaining Fonte–Peskov Figure 6 panels: 1703 distinct coordinate rows representing 3821 vector marker paths. All four original PNG crops and final-CSV three-panel SVGs match locally verified Git hashes. All six panels now extracted (2273 distinct positions, 5681 paths). Cumulative 56146 primary, 210 alternate, 125 derived, 129 graphical records, 56 PNG comparisons, ten additional SVG comparisons, zero scientifically accepted. [Report](PHASE45.md).
+
+## Phase 46
+
+Fonte–Peskov Figure 2: 68 observed four-gap spectrum intervals and 236 published fourfold convolution intervals. Exact CSV hashes, original unthresholded PNG crop and CSV-based comparison SVG published. Primary numerical representation total 56450 (includes published prediction representations, not independent observations), alternate 210, derived 125, graphical records 130, 56 PNG and 11 additional SVG comparisons, zero scientifically accepted. [Report](PHASE46.md).

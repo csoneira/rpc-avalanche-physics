@@ -32,3 +32,7 @@ See [workflow](../README.md) and [metadata](metadata.json). Original PDF and ext
 - Standard RPC mixture, 0.3 mm: [CSV](digitized/figure_6_standard03.csv), [source](figures/figure_6_standard03_source.png), [comparison](figures/figure_6_standard03_comparison.svg).
 
 All six panels extracted. Independent review remains pending.
+
+## Phase 46: Figure 2
+
+[Observed spectrum](digitized/figure_2_observed.csv), [published convolution](digitized/figure_2_convolution.csv), [original crop](figures/figure_2_source.png), [CSV comparison](figures/figure_2_comparison.svg), [metadata](figure_2_metadata.json). 304 displayed intervals; not original histogram bins. Provisional.

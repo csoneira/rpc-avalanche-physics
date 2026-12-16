@@ -1,0 +1,36 @@
+{
+  "dataset_id": "fonte_peskov_2002-04",
+  "source": "LIP/00-04, arXiv:physics/0103057v1, Figure 2, printed p.8",
+  "source_pdf_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+  "gas_composition_percent": {
+    "C2H2F4": 85,
+    "iC4H10": 5,
+    "SF6": 10
+  },
+  "gas_provenance": "Section 3.2 states standard mixture also used for timing RPCs",
+  "gap_count": 4,
+  "gap_mm": 0.3,
+  "primary_ionization": "MIP beam-test timing RPC; exact event selection and operating voltage for Fig.2 not reported",
+  "threshold": "typical discriminator equivalent to 0.2 pC total signal charge; exact Fig.2 selection unknown",
+  "observable": "total signal charge spectrum; ADC calibrated with ion-like test current pulse",
+  "series": [
+    {
+      "id": "observed",
+      "source_class": "experimental",
+      "intervals": 68
+    },
+    {
+      "id": "convolution",
+      "source_class": "derived_published_prediction",
+      "intervals": 236,
+      "method": "fourfold self-convolution of charge distribution from single-gap chamber at similar operating conditions"
+    }
+  ],
+  "printed_ordinate": "Events/20 fC",
+  "interval_width_note": "Displayed horizontal intervals vary in width, including merged same-height spans. Observed intervals 0.04435–0.14782 pC; convolution 0.00296–0.80414 pC. Neither interval count nor width establishes original sampling or histogram binning. Do not treat heights as integer events per displayed interval.",
+  "uncertainty": "0.5 pt graphical allowance; statistical errors not reported. Two slight negative convolution baseline intervals retained, not physical negative counts.",
+  "dependency": "Published convolution based on single-gap measurements; potential shared data with Figure 3; not an independent experiment or new convolution computation.",
+  "rights": "User authorized figure archival; independent redistribution license unverified; limited source crop only",
+  "status": "extracted",
+  "independent_review": false
+}

@@ -62,10 +62,13 @@
       "observable": "multigap_charge_spectrum",
       "priority": "P2",
       "initial_order": null,
-      "status": "source_verified",
-      "evidence_kind": null,
-      "review_status": "source_text_verified_image_retrieval_failed",
-      "extraction_note": "Fig.2 four-gap observed histogram compared with fourfold self-convolution; different printed bin scales; no bins extracted."
+      "status": "extracted",
+      "evidence_kind": "experimental_with_published_prediction",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase 46: 68 observed-spectrum displayed intervals and 236 published convolution intervals; separate CSVs, source crop, comparison. Printed ordinate Events/20 fC; original binning not verified.",
+      "extracted_panels": [
+        "2"
+      ]
     }
   ],
   "source_title_verified": "High-Resolution TOF with RPCs",
