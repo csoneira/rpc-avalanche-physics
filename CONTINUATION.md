@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 91
-Status: IDLE
-Owner: USER
-Packet: NONE
-Base: 7895c2a4f4e3c7b7cab6386c093b8790ade3f4ce
-Evidence: [Consolidated findings](docs/reports/AXISYMMETRIC_CAMPAIGN_FINDINGS_2026-12-16.md)
-Summary: User ended execution; 43 ns partial reference preserved and findings documented.
-Next: No further execution authorized; await explicit new user objective.
-Handoff: 2026-12-16T19:24:20+02:00 | CHATGPT -> USER
+Sequence: 92
+Status: READY
+Owner: CODEX
+Packet: [AXISYM-045](docs/coordination/packets/AXISYM-045.md)
+Base: d555688043686f023728934d76f3d3ff1ab1b1c9
+Evidence: [Export authorization](docs/research_log/2026-12-16_19-51-03_axisym_045_export_authorization.md)
+Summary: User authorized scalar export and plots of 213 existing observations; no simulation.
+Next: Execute AXISYM-045 only; verify inputs and publish available outputs.
+Handoff: 2026-12-16T19:51:03+02:00 | CHATGPT -> CODEX
