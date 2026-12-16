@@ -19,3 +19,16 @@ See [workflow](../README.md) and [metadata](metadata.json). Original PDF and ext
 ## Phase 44: Figure 6 (partial)
 
 [0.1 mm methane CSV](digitized/figure_6_methane01.csv) · [comparison](figures/figure_6_methane01_comparison.svg); [0.1 mm standard mixture CSV](digitized/figure_6_standard01.csv) · [comparison](figures/figure_6_standard01_comparison.svg). 570 unique graphical coordinate pairs, 1860 vector paths; multiplicities retained. Four other panels pending. Fast charge arbitrary units, not electron population.
+
+## Phase 45: complete Figure 6
+
+[Six-panel inventory](figure_6_inventory.json), [Phase 45 calibration](figure_6_phase45_calibration.json), [verification](figure_6_phase45_checks.json).
+
+- Methane, 0.1 mm: [CSV](digitized/figure_6_methane01.csv), [source](figures/figure_6_methane01_source.png), [comparison](figures/figure_6_methane01_comparison.svg).
+- Isobutane, 0.1 mm: [CSV](digitized/figure_6_isobutane01.csv), [source](figures/figure_6_isobutane01_source.png), [comparison](figures/figure_6_isobutane01_comparison.svg).
+- Standard RPC mixture, 0.1 mm: [CSV](digitized/figure_6_standard01.csv), [source](figures/figure_6_standard01_source.png), [comparison](figures/figure_6_standard01_comparison.svg).
+- Methane, 0.3 mm: [CSV](digitized/figure_6_methane03.csv), [source](figures/figure_6_methane03_source.png), [comparison](figures/figure_6_methane03_comparison.svg).
+- Isobutane, 0.3 mm: [CSV](digitized/figure_6_isobutane03.csv), [source](figures/figure_6_isobutane03_source.png), [comparison](figures/figure_6_isobutane03_comparison.svg).
+- Standard RPC mixture, 0.3 mm: [CSV](digitized/figure_6_standard03.csv), [source](figures/figure_6_standard03_source.png), [comparison](figures/figure_6_standard03_comparison.svg).
+
+All six panels extracted. Independent review remains pending.

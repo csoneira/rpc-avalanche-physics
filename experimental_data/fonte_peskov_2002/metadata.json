@@ -46,10 +46,14 @@
       "status": "extracted",
       "evidence_kind": "experimental",
       "review_status": "pending_independent_review",
-      "extraction_note": "Phase 44: partial 2/6 panels; 570 distinct plotted coordinates, 1860 marker paths with multiplicities; 4 panels outstanding.",
+      "extraction_note": "Phases 44–45: all 6 panels, 2273 distinct graphical coordinates representing 5681 vector paths; multiplicities retained. Source crops and comparisons archived. See figure_6_inventory.json.",
       "extracted_panels": [
         "methane_0.1mm",
-        "standard_mixture_0.1mm"
+        "isobutane_0.1mm",
+        "standard_mixture_0.1mm",
+        "methane_0.3mm",
+        "isobutane_0.3mm",
+        "standard_mixture_0.3mm"
       ]
     },
     {

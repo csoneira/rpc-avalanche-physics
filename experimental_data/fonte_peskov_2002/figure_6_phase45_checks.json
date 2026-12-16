@@ -1,0 +1,62 @@
+{
+  "isobutane01": {
+    "unique_positions": 449,
+    "marker_paths": 956,
+    "maximum_multiplicity": 58,
+    "roundtrip_pt": 4.679998255596729e-8,
+    "x_tick_residual_pt": 0.18000000000000682,
+    "y_tick_residual_pt": 0.3120000000000118,
+    "coordinate_allowance_pt": 0.43,
+    "negative_total_coordinates": 0,
+    "negative_fast_coordinates": 0,
+    "all_points_inside_crop": true,
+    "independent_review": false,
+    "comparison_git_blob": "90a38d7bdd6202341a2071c7083a6c6b1404f5a5",
+    "local_svg_rendered_and_inspected": true
+  },
+  "isobutane03": {
+    "unique_positions": 439,
+    "marker_paths": 958,
+    "maximum_multiplicity": 64,
+    "roundtrip_pt": 9.199993655784056e-9,
+    "x_tick_residual_pt": 0.2400000000000091,
+    "y_tick_residual_pt": 0.15999999999996817,
+    "coordinate_allowance_pt": 0.4,
+    "negative_total_coordinates": 1,
+    "negative_fast_coordinates": 0,
+    "all_points_inside_crop": true,
+    "independent_review": false,
+    "comparison_git_blob": "f5c5e0372aaf9aab6a97ef477ff25da283ff4301",
+    "local_svg_rendered_and_inspected": true
+  },
+  "standard03": {
+    "unique_positions": 572,
+    "marker_paths": 972,
+    "maximum_multiplicity": 36,
+    "roundtrip_pt": 2.7300018246023683e-8,
+    "x_tick_residual_pt": 0.4000000000000341,
+    "y_tick_residual_pt": 0.3299999999999841,
+    "coordinate_allowance_pt": 0.52,
+    "negative_total_coordinates": 0,
+    "negative_fast_coordinates": 69,
+    "all_points_inside_crop": true,
+    "independent_review": false,
+    "comparison_git_blob": "dd23079b7e3286e44515db18d98c9ac168b6c500",
+    "local_svg_rendered_and_inspected": true
+  },
+  "methane03": {
+    "unique_positions": 243,
+    "marker_paths": 935,
+    "maximum_multiplicity": 131,
+    "roundtrip_pt": 1.7800005025492283e-8,
+    "x_tick_residual_pt": 0.28000000000000114,
+    "y_tick_residual_pt": 0.060000000000002274,
+    "coordinate_allowance_pt": 0.4,
+    "negative_total_coordinates": 1,
+    "negative_fast_coordinates": 0,
+    "all_points_inside_crop": true,
+    "independent_review": false,
+    "comparison_git_blob": "9a5e33106cfa10485f1201900f214d87acb91bfe",
+    "local_svg_rendered_and_inspected": true
+  }
+}

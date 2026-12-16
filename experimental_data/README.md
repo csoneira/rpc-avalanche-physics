@@ -111,3 +111,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 44 checkpoint
 
 [Phase 44](PHASE44.md): Figure 6 partial: two 0.1 mm correlation panels from exact Fonte–Peskov preprint, 570 unique graphical coordinate rows representing 1860 marker paths; source crops and CSV-based overlays. Four panels pending. Cumulative 54443 primary, 210 alternate, 125 derived, 125 graphical records (panel-based increment 2), 56 PNG comparisons, six additional SVG comparisons, zero accepted.
+
+## Phase 45 checkpoint
+
+[Phase 45](PHASE45.md): Phase 45 publishes the four remaining Fonte–Peskov Figure 6 panels: 1703 distinct coordinate rows representing 3821 vector marker paths. All four original PNG crops and final-CSV three-panel SVGs match locally verified Git hashes. All six panels now extracted (2273 distinct positions, 5681 paths). Cumulative 56146 primary, 210 alternate, 125 derived, 129 graphical records, 56 PNG comparisons, ten additional SVG comparisons, zero scientifically accepted.
