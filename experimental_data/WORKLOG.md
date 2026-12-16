@@ -183,3 +183,7 @@ Inverted all four Fig.24 numerical radial-field wireframes; 3028 retained nodes,
 ## Phase 35
 
 Inverted all six Fig.19 numerical electron-density wireframes; 4903 retained nodes, 10115 raw segments; 2228 mirror pairs (177 nonbaseline), all within coordinate allowances without symmetry filling. Arbitrary units with source multipliers, no absolute normalization, no interpolation, no new population rows. Cumulative 49325 primary, 210 alternate, 113 derived. No fitting or acceptance. [Report](PHASE35.md).
+
+## Phase 36
+
+Inverted all six Fig.21 numerical net ionic density wireframes; 4494 retained nodes, 9236 raw segments; 1871/1871 mirror pairs (193 nonbaseline) within coordinate allowances without symmetry filling. Arbitrary units with source multipliers, duplicate b tick excluded, no absolute normalization, no interpolation, no new population rows. Cumulative 53819 primary, 210 alternate, 113 derived. No fitting or acceptance. [Report](PHASE36.md).

@@ -71,3 +71,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 35 checkpoint
 
 [Phase 35](PHASE35.md): 4903 provisional Fig.19 electron-density plotting nodes, 10115 raw segments excluded from primary count. Source multipliers preserved, arbitrary units, unknown absolute normalization. Mirror-pair diagnostic without symmetry filling. Cumulative 49325 primary, 210 alternate, 113 derived, 113 graphical records, 56 PNG comparisons, zero accepted.
+
+## Phase 36 checkpoint
+
+[Phase 36](PHASE36.md): 4494 provisional Fig.21 net ionic density plotting nodes, 9236 raw segments excluded from primary count. Source multipliers preserved, arbitrary units, unknown absolute normalization. Mirror-pair diagnostic without symmetry filling; duplicated 21b tick documented. All five spatial wireframe figures now partially inverted. Cumulative 53819 primary, 210 alternate, 113 derived, 119 graphical records, 56 PNG comparisons, zero accepted.

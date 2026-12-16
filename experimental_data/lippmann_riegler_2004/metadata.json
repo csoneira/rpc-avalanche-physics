@@ -329,6 +329,66 @@
       "evidence_kind": "numerical",
       "review_status": "pending_independent_review",
       "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21a",
+      "figure": "21a",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21b",
+      "figure": "21b",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21c",
+      "figure": "21c",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21d",
+      "figure": "21d",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21e",
+      "figure": "21e",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21f",
+      "figure": "21f",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
     }
   ],
   "source_title_verified": "Space charge effects in Resistive Plate Chambers",

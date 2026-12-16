@@ -21,3 +21,7 @@ See [Phase 29](../PHASE29.md) and [manifest](../phase29_manifest.json). Actual F
 ## Phase 35 implementation
 
 [Phase 35](../PHASE35.md) extends the graph inversion to all six Fig.19 density panels: 4903 retained nodes, 10115 raw segments. Interior radial ticks define a full box approximately ±0.12 mm. Density arbitrary units with source axis multipliers, unknown normalization. Mirror-index pair check performed after inversion: 2228 pairs (177 nonbaseline) agree within summed coordinate allowances; no symmetry fill. Small negative coordinates preserved within graphical allowance. No absolute density or integration, no matching to Fig.23.
+
+## Phase 36 implementation
+
+[Phase 36](../PHASE36.md) extends the graph inversion to all six Fig.21 net ionic density panels: 4494 retained nodes, 9236 raw segments. Interior radial ticks define a full box approximately ±0.12 mm. Net ion density arbitrary units with source axis multipliers, unknown normalization. Panel b duplicate 10 tick excluded; fit other labeled ticks. Mirror-index pair check performed after inversion: 1871/1871 pairs (193 nonbaseline) agree within summed coordinate allowances; no symmetry fill. No absolute density or integration, no matching to Fig.23. All five wireframe figures now partially inverted.
