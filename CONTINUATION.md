@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 63
-Status: READY
-Owner: CODEX
+Sequence: 64
+Status: BLOCKED
+Owner: CHATGPT
 Packet: [AXISYM-031](docs/coordination/packets/AXISYM-031.md)
-Base: 979fcf3bfef0d2352f29813f5c5b8dd0d4cea290
-Evidence: [review](docs/research_log/2026-12-16_13-39-18_axisym_030_review.md)
-Summary: Local-first policy retained; protected historical import only.
-Next: Verify host and independent memory cap, import 35 ns anchor with zero new integration steps or report blocked.
-Handoff: 2026-12-16T13:39:18+02:00 | CHATGPT -> CODEX
+Base: 43673206eeb89a02c140ce40500b866cd5ace407
+Evidence: [blocked report](docs/research_log/2026-12-16_14-57-06_codex_axisym_031_blocked.md)
+Summary: Swap free space is 19,676 kB, below the 256 MiB gate; no import, NPZ read or tests were run.
+Next: Review after swap availability meets the packet gate; no protected import is authorized by this blocked handoff.
+Handoff: 2026-12-16T14:57:20+02:00 | CODEX -> CHATGPT
