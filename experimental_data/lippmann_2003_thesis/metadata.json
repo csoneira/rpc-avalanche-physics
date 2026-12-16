@@ -118,6 +118,81 @@
         "6_4_measurement"
       ],
       "extraction_note": "Six open markers; measurement reported secondarily from workshop talk."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_8a",
+      "figure": "6.8a",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_8a"
+      ],
+      "extraction_note": "321 graphical intervals. Voltage labels matched to printed means."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_8b",
+      "figure": "6.8b",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_8b"
+      ],
+      "extraction_note": "370 graphical intervals. Secondary reproduction, linked to Fonte primary; pedestal segregated."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_9a",
+      "figure": "6.9a",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_9a"
+      ],
+      "extraction_note": "218 graphical intervals. Voltage labels matched to printed means."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_9b",
+      "figure": "6.9b",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_9b"
+      ],
+      "extraction_note": "202 graphical intervals. Secondary reproduction, linked to Fonte primary; pedestal segregated."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_10",
+      "figure": "6.10",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_10"
+      ],
+      "extraction_note": "239 graphical intervals. Voltage labels matched to printed means."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-phase12_printed_means",
+      "figure": "6.8a;6.9a;6.10",
+      "observable": "printed_mean_total_signal_charge",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Nine printed means; derived graphical means are consistency checks only. Correlated with plotted spectra."
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",

@@ -207,3 +207,27 @@ Eight printed numerical mean charges, four voltages for each anode type. This is
 | [![Original](lippmann_2003_thesis/figures/figure_6_4_source_preview.png)](lippmann_2003_thesis/figures/figure_6_4_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_4_overlay.png)](lippmann_2003_thesis/validation/figure_6_4_overlay.png) |
 
 12 annotations. Compact monochrome actual PDF crop, red rings around 12 marker centers; close measurement/simulation pairs overlap.
+
+## Lippmann thesis: Figure 6.8
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_8_source_preview.png)](lippmann_2003_thesis/figures/figure_6_8_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_8_overlay.png)](lippmann_2003_thesis/validation/figure_6_8_overlay.png) |
+
+691 graphical intervals. Red ticks mark interval midpoints. [Review](lippmann_2003_thesis/validation/figure_6_8_review.md).
+
+## Lippmann thesis: Figure 6.9
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_9_source_preview.png)](lippmann_2003_thesis/figures/figure_6_9_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_9_overlay.png)](lippmann_2003_thesis/validation/figure_6_9_overlay.png) |
+
+420 graphical intervals. Red ticks mark interval midpoints. [Review](lippmann_2003_thesis/validation/figure_6_9_review.md).
+
+## Lippmann thesis: Figure 6.10
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_10_source_preview.png)](lippmann_2003_thesis/figures/figure_6_10_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_10_overlay.png)](lippmann_2003_thesis/validation/figure_6_10_overlay.png) |
+
+239 graphical intervals. Red ticks mark interval midpoints. [Review](lippmann_2003_thesis/validation/figure_6_10_review.md).

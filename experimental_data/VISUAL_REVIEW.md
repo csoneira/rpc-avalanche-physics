@@ -2,7 +2,7 @@
 
 [**Open the side-by-side PNG gallery**](PNG_GALLERY.md). The gallery presents the actual published source crop and the extraction overlay as native PNG images. Reconstructed plots are separate and do not replace source comparison. Compact previews are thresholded monochrome images; full-resolution color review remains desirable when series or axis labels are ambiguous. Source and overlay Git blob hashes are recorded in [the PNG manifest](png_overlay_manifest.json). All numerical data remain provisional. A missing PNG is a pending publication task, not accepted visual evidence.
 
-**Current coverage:** 25 source/overlay PNG pairs (24 distinct source crops) covering 34 of 46 digitized graphical panel/observable records. The remaining 12 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
+**Current coverage:** 28 source/overlay PNG pairs (27 distinct source crops) covering 39 of 51 digitized graphical panel/observable records. The remaining 12 graphical records and the directly transcribed source-table/snapshot evidence require PNG publication. The two grouped Phase 06 figures cover all six of its digitized graphical panels.
 
 | Phase | Paper | Figure | Rows | Source | Overlay | Reconstruction | Data |
 |---|---|---|---:|---|---|---|---|
@@ -129,3 +129,15 @@ Directly transcribed Figure 6.7 means: [source legend PNG](lippmann_2003_thesis/
 | Lippmann thesis 6.3b | 64 | [Original](lippmann_2003_thesis/figures/figure_6_3_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_3_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_3b.csv) |
 | Lippmann thesis 6.4 simulation | 6 | [Original](lippmann_2003_thesis/figures/figure_6_4_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_4_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_4_simulation.csv) |
 | Lippmann thesis 6.4 measurement | 6 | [Original](lippmann_2003_thesis/figures/figure_6_4_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_4_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_4_measurement.csv) |
+
+## Phase 12
+
+| Source | Rows | Source and overlay | CSV |
+|---|---:|---|---|
+| Lippmann thesis 6.8a | 321 | [Original](lippmann_2003_thesis/figures/figure_6_8_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_8_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_8a.csv) |
+| Lippmann thesis 6.8b | 370 | [Original](lippmann_2003_thesis/figures/figure_6_8_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_8_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_8b.csv) |
+| Lippmann thesis 6.9a | 218 | [Original](lippmann_2003_thesis/figures/figure_6_9_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_9_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_9a.csv) |
+| Lippmann thesis 6.9b | 202 | [Original](lippmann_2003_thesis/figures/figure_6_9_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_9_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_9b.csv) |
+| Lippmann thesis 6.10 | 239 | [Original](lippmann_2003_thesis/figures/figure_6_10_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_10_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_10.csv) |
+
+Nine printed means are visible in the numerical panels. Measurement panels are verified reproductions of Fonte/Peskov Fig. 3, not independent data.

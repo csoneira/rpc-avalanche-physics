@@ -350,6 +350,60 @@
         344
       ],
       "source_note": "Compact monochrome actual PDF crop, red rings around 12 marker centers; close measurement/simulation pairs overlap."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_8_source_preview.png",
+      "source_sha": "de72a537938a0f2cb2858a530dbba4ebd52baff7",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_8_overlay.png",
+      "overlay_sha": "0d42e0f9a54f54745166cdb4c0f054c92199a577",
+      "w": 340,
+      "h": 198,
+      "circles": 0,
+      "segments": 691,
+      "bytes": 17120,
+      "source_crop_pdf_points": [
+        97,
+        446,
+        499,
+        680
+      ],
+      "source_note": "Compact thresholded monochrome original crop. Red midpoint ticks identify extracted horizontal graphical intervals; overlapping markers can merge. Full-resolution original and comparison available by reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_9_source_preview.png",
+      "source_sha": "8f9013070b90096ce2bfd16e14770315953fcb9b",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_9_overlay.png",
+      "overlay_sha": "6e71f434311c8e0c7252b814bfe62ef2c7919d3c",
+      "w": 340,
+      "h": 189,
+      "circles": 0,
+      "segments": 420,
+      "bytes": 16346,
+      "source_crop_pdf_points": [
+        97,
+        110,
+        497,
+        332
+      ],
+      "source_note": "Compact thresholded monochrome original crop. Red midpoint ticks identify extracted horizontal graphical intervals; overlapping markers can merge. Full-resolution original and comparison available by reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_10_source_preview.png",
+      "source_sha": "7f3f2e0ba7cf84f59ce2b74163288c9e8374bc78",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_10_overlay.png",
+      "overlay_sha": "569a701ad2491e77b38409ee6465186c1f51bd81",
+      "w": 280,
+      "h": 267,
+      "circles": 0,
+      "segments": 239,
+      "bytes": 19049,
+      "source_crop_pdf_points": [
+        169,
+        445,
+        426,
+        690
+      ],
+      "source_note": "Compact thresholded monochrome original crop. Red midpoint ticks identify extracted horizontal graphical intervals; overlapping markers can merge. Full-resolution original and comparison available by reproduction script."
     }
   ]
 }

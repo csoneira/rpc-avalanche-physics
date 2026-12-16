@@ -29,3 +29,5 @@ Latest phase: [Phase 09](PHASE09.md). Cross-gap total and induced numerical char
 Latest phase: [Phase 10](PHASE10.md). Electron histories and local peak fields; retain arbitrary time units and distinguish local maximum from applied field. No streamer-model validation from this numerical source.
 
 Latest phase: [Phase 11](PHASE11.md). Aligned stochastic histories and threshold-dependent growth rates; do not identify finite-threshold rate with unsuppressed transport coefficient. Measurements in Fig. 6.4 are secondary evidence from reference [102].
+
+Latest phase: [Phase 12](PHASE12.md). Cross-gap spectra; primary/secondary path crosswalk prevents double-counting Fonte/Peskov data, and separates pedestal traces. Preserve floor ambiguity; nine printed numerical means retained.

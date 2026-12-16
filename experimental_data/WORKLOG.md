@@ -79,3 +79,7 @@ Added eight printed Figure 6.7 mean induced charges (conducting vs resistive ano
 ## Phase 11
 
 174 representation rows from thesis Figures 6.3 and 6.4; 162 crossings and 12 marker centers. Source and overlay PNG pairs published. Separate experimental and numerical series. Cumulative 3548 rows; 34/46 graphical records with online comparisons. No fitting or acceptance.
+
+## Phase 12
+
+Extracted 1350 graphical intervals from five thesis panels and nine printed mean charges; 778 numerical intervals, 572 secondary reproductions/pedestals. Verified affine correspondence with primary Fonte/Peskov Fig. 3. Three grouped original/overlay PNG pairs published. Cumulative 4907 representation rows; 39/51 graphical records with online comparisons. No fitting or acceptance.
