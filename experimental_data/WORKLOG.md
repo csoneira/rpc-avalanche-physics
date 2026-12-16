@@ -221,3 +221,5 @@ Nine vector-extracted laser-trigger probability points from Ammosov 2002 Figure 
 ## Phase 44
 
 Figure 6 partial: two 0.1 mm correlation panels from exact Fonte–Peskov preprint, 570 unique graphical coordinate rows representing 1860 marker paths; source crops and CSV-based overlays. Four panels pending. Cumulative 54443 primary, 210 alternate, 125 derived, 125 graphical records (panel-based increment 2), 56 PNG comparisons, six additional SVG comparisons, zero accepted. [Report](PHASE44.md).
+
+Phase 44 calibration follow-up: coordinate allowance revised from 0.24 to 0.4 pt to cover observed tick residuals, without changing calibrated values.

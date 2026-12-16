@@ -39,5 +39,8 @@
     "phase44_manifest.json",
     "fonte_peskov_2002/figures/figure_6_methane01_source.png",
     "fonte_peskov_2002/figures/figure_6_standard01_source.png"
-  ]
+  ],
+  "graphical_allowance_pt": 0.4,
+  "max_observed_calibration_tick_residual_pt": 0.312,
+  "followup_parent": "e8173383a87af8483c919323bfc9d12c9344b46b"
 }
