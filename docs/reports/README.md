@@ -16,3 +16,7 @@ Consolidates the recent weak-space-charge, modern transport, growth/charge, radi
 ### Individual concept reports
 
 [2026-12-11 concept reports](2026-12-11_concept_reports/README.md): nine independent one-page scientific briefs, each in Markdown and Word 97–2003 (.doc), covering field scaling, gas sensitivity, modern transport, geometry-dependent coupling, growth-based charge closure, collection, radius and strong suppression, trajectories and deciles, and synchronized electrode effects. These are concise summaries of prior investigations, not new simulations or fits. Checksums are included.
+
+## 2026-12-16
+
+[Axisymmetric RPC avalanche investigation: consolidated findings through 43 ns](AXISYMMETRIC_CAMPAIGN_FINDINGS_2026-12-16.md) (Markdown-only closure report). Summarizes numerical controls, geometry-sensitive reaction, conditional closure fits, species-resolved charge budgets and partial collection continuation. Execution closed at the user's request; no full collection or experimental validation claimed. Earlier detailed axisymmetric reports remain unchanged.
