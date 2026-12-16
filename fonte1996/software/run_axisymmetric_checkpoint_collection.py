@@ -6,6 +6,7 @@ requires an explicitly authorized packet and a separately enforced OS cap.
 import argparse
 import json
 from pathlib import Path
+from types import SimpleNamespace
 from axisymmetric_resource_guard import resource_guard, thread_guard
 
 MAX_SEGMENTS=5
@@ -70,9 +71,38 @@ def dispatch(phase, historical, prefix, store, report, segments, *, evidence):
     reason=guard()
     if reason:
         return dict(status='blocked',phase=phase,reason=reason)
-    if phase=='analyze':
+    if phase=='import':
+        # No Poisson construction or time advance is needed to persist
+        # and verify a historical state.
+        imported=run_segments(store,SimpleNamespace(mesh=m),**plan,
+                              max_new_segments=0,guard=guard)
+        if imported.get('index')!=0 or imported.get('reason'):
+            return dict(imported,phase=phase,store=str(store))
+        reason=guard()
+        if reason:
+            return dict(status='blocked',phase=phase,reason=reason)
         suffix=checkpoint_history(store,m,**plan)
         result=reference_budget(prefix,suffix)
+        if len(suffix['history'])!=1 or suffix['horizon_complete']:
+            raise ValueError('Import must contain exactly the anchor')
+        reason=guard()
+        if reason:
+            return dict(status='blocked',phase=phase,reason=reason)
+        receipt=dict(status='imported',phase=phase,store=str(store),
+                     plan_sha256=suffix['plan_sha256'],anchor_record=suffix['records'][0],
+                     anchor=suffix['history'][0],historical_budget_sha256=result['historical_budget_sha256'],
+                     historical_inputs=result['historical_inputs'],
+                     historical_steps=plan['anchor']['steps'],
+                     historical_frames=plan['identity']['historical_frames'],
+                     observed_endpoint_ns=result['observed_endpoint_ns'],
+                     reference_collection_verified=False)
+        write_report(report,receipt)
+        return receipt
+    # Revalidate existing frames and the historical scalar seam before
+    # either advancing or reporting. No growth reconstruction here.
+    suffix=checkpoint_history(store,m,**plan)
+    result=reference_budget(prefix,suffix)
+    if phase=='analyze':
         result['suffix_diagnostics_source_sha256']=suffix['source_sha256']
         result['driver_phase']=phase
         reason=guard()
@@ -83,8 +113,12 @@ def dispatch(phase, historical, prefix, store, report, segments, *, evidence):
                     sha256=digest(report),horizon_complete=result['horizon_complete'],
                     reference_collection_verified=result['reference_collection_verified'])
 
-    # Import constructs the matching solver but cannot call advance:
-    # max_new_segments=0. Analysis never constructs a solver.
+    if suffix['terminal'] is not None:
+        raise ValueError('Terminal checkpoint evidence; no advance')
+    reason=guard()
+    if reason:
+        return dict(status='blocked',phase=phase,reason=reason)
+    # Construct the numerical solver only during an advance invocation.
     table=TransportTable(np.loadtxt(TABLE/'transport.csv',delimiter=',',skiprows=1),
                          json.loads((TABLE/'transport.json').read_text()))
     if table.metadata['data_kind']!='synthetic_test':
