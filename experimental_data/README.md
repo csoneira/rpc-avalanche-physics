@@ -55,3 +55,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 31 checkpoint
 
 [Phase 31](PHASE31.md): 13 new printed experimental representation rows, including total/half-prompt working points, SF6 thresholds and laser fit parameters; 3 derived ratios of means and one auxiliary model parameter set. Cumulative 38415 primary, 210 alternate, 110 derived, 99 graphical records, 56 PNG comparisons, no accepted datasets. Source-image retrieval blockers remain.
+
+## Phase 32 checkpoint
+
+[Phase 32](PHASE32.md): six cross-gap working points from Aielli 2016, matched across journal tables; three derived ratios. Cumulative 38421 primary, 210 alternate, 113 derived, 99 graphical records, 56 PNG comparisons, zero accepted. Preprint duplicates excluded; image retrieval blocked.

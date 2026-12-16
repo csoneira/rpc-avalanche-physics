@@ -167,3 +167,7 @@ Transcribed two induced-charge summaries from DESY-04-057 Table 1 (avalanche and
 ## Phase 31
 
 Transcribed Cardarelli 2013 Table 3 (3 working points); Camarri 1998 Table 1/Section 3 (4 threshold conditions and 1 grouped full-efficiency charge); Golovatyuk 2003 (4 provisional printed fit boxes); Chiodini 2009 (1 laser ionization fit). Three derived charge ratios; one Stocco 2025 model parameter set excluded from counts. Updated Fonte/Peskov source status only; no new spectrum digitization. Cumulative 38415 primary, 210 alternate, 110 derived; no acceptance or fitting. [Report](PHASE31.md).
+
+## Phase 32
+
+Aielli 2016: six matched experimental working points, three derived mean-ratio rows; journal/preprint total-charge values agree, no duplicate counting. 38421 primary, 210 alternate, 113 derived. Source images unavailable, no fit or acceptance. [Report](PHASE32.md).
