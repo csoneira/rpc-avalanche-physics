@@ -67,3 +67,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 34 checkpoint
 
 [Phase 34](PHASE34.md): 3028 provisional Fig.24 radial-field plotting nodes, 6108 raw segments excluded from primary count. Mirror-pair diagnostic without symmetry filling; electron-empty zero mask and differing histories documented. Cumulative 44422 primary, 210 alternate, 113 derived, 107 graphical records, 56 PNG comparisons, zero accepted.
+
+## Phase 35 checkpoint
+
+[Phase 35](PHASE35.md): 4903 provisional Fig.19 electron-density plotting nodes, 10115 raw segments excluded from primary count. Source multipliers preserved, arbitrary units, unknown absolute normalization. Mirror-pair diagnostic without symmetry filling. Cumulative 49325 primary, 210 alternate, 113 derived, 113 graphical records, 56 PNG comparisons, zero accepted.

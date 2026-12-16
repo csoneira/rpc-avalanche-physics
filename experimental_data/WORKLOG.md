@@ -179,3 +179,7 @@ Inverted all four Fig.22 numerical field wireframes; 2973 retained nodes, 6292 r
 ## Phase 34
 
 Inverted all four Fig.24 numerical radial-field wireframes; 3028 retained nodes, 6108 raw segments; 1370 mirror pairs (66 nonbaseline), all within coordinate allowances without symmetry filling. No occupancy, no interpolation, no new population rows. Cumulative 44422 primary, 210 alternate, 113 derived. No fitting or acceptance. [Report](PHASE34.md).
+
+## Phase 35
+
+Inverted all six Fig.19 numerical electron-density wireframes; 4903 retained nodes, 10115 raw segments; 2228 mirror pairs (177 nonbaseline), all within coordinate allowances without symmetry filling. Arbitrary units with source multipliers, no absolute normalization, no interpolation, no new population rows. Cumulative 49325 primary, 210 alternate, 113 derived. No fitting or acceptance. [Report](PHASE35.md).

@@ -17,3 +17,7 @@ See [Phase 29](../PHASE29.md) and [manifest](../phase29_manifest.json). Actual F
 ## Phase 34 implementation
 
 [Phase 34](../PHASE34.md) extends the graph inversion to all four Fig.24 radial-field panels: 3028 retained nodes, 6108 raw segments. Interior radial ticks define a full box approximately ±0.12 mm. Signed Er[kV/cm], explicit zero mask at electron-empty points, unknown occupancy. Mirror-index pair check performed after inversion: 1370 pairs (66 nonbaseline) agree within summed coordinate allowances; no symmetry fill. Fig.22 and Fig.24 populations differ even at equal times, so no matched vector-field synthesis.
+
+## Phase 35 implementation
+
+[Phase 35](../PHASE35.md) extends the graph inversion to all six Fig.19 density panels: 4903 retained nodes, 10115 raw segments. Interior radial ticks define a full box approximately ±0.12 mm. Density arbitrary units with source axis multipliers, unknown normalization. Mirror-index pair check performed after inversion: 2228 pairs (177 nonbaseline) agree within summed coordinate allowances; no symmetry fill. Small negative coordinates preserved within graphical allowance. No absolute density or integration, no matching to Fig.23.

@@ -269,6 +269,66 @@
       "evidence_kind": "numerical",
       "review_status": "pending_independent_review",
       "extraction_note": "Phase34: partial inferred plotting mesh, signed radial field; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19a",
+      "figure": "19a",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19b",
+      "figure": "19b",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19c",
+      "figure": "19c",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19d",
+      "figure": "19d",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19e",
+      "figure": "19e",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19f",
+      "figure": "19f",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
     }
   ],
   "source_title_verified": "Space charge effects in Resistive Plate Chambers",

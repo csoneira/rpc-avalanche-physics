@@ -20,7 +20,18 @@
     "decoded_stream_length": 449038,
     "stroke_groups": 854,
     "fill_operations": 0,
-    "physical_grid_recovered": false
+    "physical_grid_recovered": false,
+    "geometry_recovered": true,
+    "plotting_lattice_inferred": true,
+    "plotting_grid_partial": true,
+    "recovered_plotting_nodes": 4903,
+    "raw_projected_segments": 10115,
+    "occupancy_recovered": false,
+    "density_units": "arbitrary units, printed multipliers applied; normalization unknown",
+    "radial_domain_note": "fitted box approximately ±0.12 mm; major tick labels interior",
+    "mirror_pairs": 2228,
+    "nonbaseline_mirror_pairs": 177,
+    "phase35_manifest": "phase35_manifest.json"
   },
   {
     "figure": 20,
