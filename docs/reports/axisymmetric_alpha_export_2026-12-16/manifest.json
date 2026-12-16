@@ -1,0 +1,102 @@
+{
+  "available_outputs": [
+    "export.py",
+    "alpha_history.csv",
+    "README.md",
+    "manifest.json"
+  ],
+  "csv_bytes": 88345,
+  "csv_sha256": "e4437e8cae50ebd2dd07842acff6169caf700002400266d0a3168843d1971bdf",
+  "data_kind": "synthetic_test",
+  "derived_columns": [
+    "anode_distance_m",
+    "wall_loss_rate_s_inv",
+    "alpha_ionization_m_inv",
+    "eta_attachment_m_inv"
+  ],
+  "execution": {
+    "consistency_checks": [
+      "213 CSV rows in run/time order",
+      "213 unique (run,time) pairs",
+      "qualifying flags 66/66/71",
+      "full-precision CSV parse/write round trip",
+      "all six input byte hashes rechecked after export",
+      "published N and F values checked at 30, 32.5, 33 and 35 ns for all three cases within report rounding"
+    ],
+    "export_elapsed_seconds": "not separately measured",
+    "export_preflight": {
+      "disk_free_MiB": 5445,
+      "memavailable_kB": 1945356,
+      "psi_full_avg10_percent": 0.0,
+      "psi_some_avg10_percent": 0.0,
+      "timestamp": "2026-12-16T19:53:23+02:00"
+    },
+    "plot_preflight": {
+      "disk_free_MiB": 5437,
+      "gate": "blocked: PSI full avg10 must be <0.1%",
+      "memavailable_kB": 1984492,
+      "psi_full_avg10_percent": 0.41,
+      "psi_some_avg10_percent": 0.61,
+      "timestamp": "2026-12-16T19:57:51+02:00"
+    },
+    "plotting": "skipped; no plot process launched"
+  },
+  "export_script_sha256": "4e1767ceeeeca236f62b751e46618b0679681a656a39de3d4b31919b81e1f4c8",
+  "figures": {},
+  "input_sha256": {
+    "coarse": {
+      "charge": "d83de74fefac17d297ac52ad3241f40222d84385dd689cb23d7a9dda8787079c",
+      "growth": "cb2f5832722734a82d2bb09f50df14a5a6fead29fe23184a002c588dfbe9bf58",
+      "qualifying": 66,
+      "rows": 71
+    },
+    "fine": {
+      "charge": "0a3fe2bf228176278e1d4716373be2612d19d4fa841daedf7000d88a9121fb40",
+      "growth": "1acf4435c25927cd74def91c288147314362aa7f4adfb536cd09934637adb25d",
+      "qualifying": 66,
+      "rows": 71
+    },
+    "long": {
+      "charge": "89a185fc003d0fe4d589c1c5f36d918e2e48c86c635e1e559f30c23cc49c5136",
+      "growth": "84c7b66ddfaed414dc39f8687642a59d4ca274407ef6f0625a3d52b383f2e825",
+      "qualifying": 71,
+      "rows": 71
+    }
+  },
+  "limitations": [
+    "Saved synthetic transport observations only; no interpolation or fabricated times.",
+    "The 43 ns continuation remains charge-only; these exported growth histories end at 35 ns.",
+    "No experimental validation or new physical inference is claimed."
+  ],
+  "omitted_outputs": [
+    "seven figures in PNG and SVG; skipped because the pre-plot PSI full gate failed"
+  ],
+  "output_files": {
+    "README.md": {
+      "bytes": 2496,
+      "sha256": "b2d74a0fcf9f145b387c69f25acf9ce3e46ff0c99a28240aa8226a1a932c6d47"
+    },
+    "alpha_history.csv": {
+      "bytes": 88345,
+      "sha256": "e4437e8cae50ebd2dd07842acff6169caf700002400266d0a3168843d1971bdf"
+    },
+    "export.py": {
+      "bytes": 21930,
+      "sha256": "4e1767ceeeeca236f62b751e46618b0679681a656a39de3d4b31919b81e1f4c8"
+    }
+  },
+  "qualifying_rows": {
+    "coarse": 66,
+    "fine": 66,
+    "long": 71
+  },
+  "reference": "Paulo Fonte (1996), DOI 10.1109/23.502307",
+  "result_status": "PARTIAL",
+  "row_count": 213,
+  "schema_source_sha256": {
+    "fonte1996/software/analyze_axisymmetric_geometry_law.py": "2514d71d285094b8fda5189642b7d6280813bc6fffde020f150373b8268882d8",
+    "fonte1996/software/analyze_axisymmetric_growth.py": "67a98fde4c3eaa23355582ef4390851ec45948e682b7f200094d683402c6ceb6",
+    "fonte1996/software/analyze_axisymmetric_reduced.py": "a76ad02e6b16bd4bd7cf9b00ea43582ab73ce61aba181e1745a3b286006e7f72"
+  },
+  "schema_version": 1
+}
