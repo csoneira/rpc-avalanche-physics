@@ -87,3 +87,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 39 checkpoint
 
 [Phase 39](PHASE39.md): Six conference-version CMS mean pickup charge working points, six nominal-field derived rows, six auxiliary published voltage-domain fit parameter rows excluded from primary counts. Source-version discrepancy retained; no independent visual review. Cumulative 53834 primary, 210 alternate, 125 derived, 119 graphical records, 56 PNG comparisons, zero accepted.
+
+## Phase 40 checkpoint
+
+[Phase 40](PHASE40.md): Fourteen original PDF hashes inventoried; Naumann 2014 Figure 7 eight laser-induced charge measurements digitized from native raster with seven visible error bars and separate graphical allowances. Three auxiliary coefficient rows excluded from primary counts. Local Python reproduction and overlay checked; source and overlay PNGs not yet remote. Cumulative 53842 primary, 210 alternate, 125 derived, 120 graphical records, 56 repository PNG comparisons, zero accepted.
