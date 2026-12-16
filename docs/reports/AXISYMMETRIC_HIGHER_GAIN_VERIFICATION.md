@@ -1,0 +1,24 @@
+# Higher-gain axisymmetric numerical verification through AXISYM-014
+
+Independent extension of Paulo Fonte's 1996 hydrodynamic model (DOI 10.1109/23.502307). This record concerns one synthetic trajectory, not real RPC validation.
+
+## Provisional reference
+
+AXISYM-010: 9 kV/cm, gap 2.5 mm, radius 1 mm, 48x500 cells (dr=20.833333 um, dz=5 um), CFL .4, MUSCL, 25 ns, .5 ns saves, original 100-electron neutral Gaussian seed (sigma_r=sigma_z=50 um, truncated at 3 sigma, z0=.2 mm). Fixed synthetic flux/temporal transport and isotropic diffusion, stationary ions, artificial radial wall, ideal planar weighting. Nominal alpha=8302.722482 m^-1. 51 saved states, all satisfy positive net reaction, L/(I-A)<.01 and N/sampled_peak>1e-6. All saved N strictly increase as reported by matched-population branch analysis. At 25 ns N=6574243.074, F=.767472, Qe=5.987847e-14 C, conditional eventual Qtot=1.195647e-12 C. No half-coefficient state or saturation plateau observed. Conditional Qtot assumes eventual collection without further reaction or side loss; not a full collection simulation. All five runs have balance residuals near roundoff and no reported field extrapolation; this is accounting consistency, not independent validation.
+
+## Independent sensitivity controls relative to AXISYM-010
+
+| Control | Endpoint N change (%) | Endpoint F change (%) | Max equal-time abs N difference / ref peak | Max equal-time abs F difference | Max matched-N abs F difference |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 011 radial cells 48->96 | +.05946 | -.00290 | .00059464 | .000164805 | .00017251 |
+| 012 axial cells 500->1000 | -.58335 | -.24311 | .0058335 | .00186577 | .00236633 |
+| 013 CFL .4->.2 | +.007711 | +.002834 | .00007711 | .00002175 | .00002672 |
+| 014 radius 1->2 mm, fixed dr | -.09727 | -.08807 | .00097274 | .00067592 | .00059864 |
+
+Matched populations 1e4,1e5,1e6,5e6 electrons; interpolated F linearly against log N within the initial contiguous strictly increasing reaction-dominated branch. Both AXISYM-013/014 provisional review thresholds (<.001 for normalized population discrepancy and matched-N F difference) met. Retain AXISYM-010 as economical exploratory reference, not a fully converged solution. Axial sensitivity is largest in these comparisons. Combined errors are not bounded; spatial refinements also change accepted steps and seed sampling; domain changes both Poisson and absorbing walls. The 2 mm test is not an asymptotic domain limit. At 25 ns suppression is 23.2528%; appreciably larger than any tested individual F difference. Initial seed and fixed field/geometry constrain generalization.
+
+## Reduced-law identification
+
+See [original model and evidence](../../fonte1996/docs/MODEL_AND_EVIDENCE.md) for historical M3 definition F=1/(1+(N/Ns)^B). Here F is the **net temporal reaction per electron drift length** normalized to its nominal value, not the historical impact-only coefficient. Ns denotes half-coefficient population, not a finite population equilibrium. The M3 form with B>0 stays positive at all finite populations. To test its descriptive adequacy, compare no suppression (F=1), M3 with B=1, free-B M3, and an exponential half-population law F=exp[-ln(2) N/N_half]. These are deliberately simple competitors; the exponential is a diagnostic alternative, not a claim of Fonte attribution. Fit in F space, using equal saved-time sample weights through 20, 22.5 and 25 ns, score the remaining saved states separately. Fit each of the five numerical trajectories, then use a common 51-point log-N grid on their intersection to assess parameter/support sensitivity and transfer of the reference fit to the numerical variants. No extrapolation of numerical data; holdout model predictions are explicitly beyond training support but within observed history. No physical independence of numerical variants and no statistical confidence intervals on correlated deterministic snapshots. Report parameter bounds, Jacobian conditioning, half-suppression support and fit-window dependence; an unobserved half population remains extrapolated even if residuals are small. No physics integration or physical validation in this analysis. Subsequent independent field/seed/geometry controls and realistic transport are required before universal closure or charge-spectrum predictions.
+
+Evidence: [010](../research_log/2026-12-15_16-25-06_codex_axisym_010.md), [011](../research_log/2026-12-15_16-42-26_codex_axisym_011.md), [012](../research_log/2026-12-16_02-21-26_codex_axisym_012.md), [013](../research_log/2026-12-16_07-32-19_codex_axisym_013.md), [014](../research_log/2026-12-16_08-34-03_codex_axisym_014.md). The review records correct the AXISYM-011 weighted-field units. Raw numerical files and full analysis JSON remain outside Git with published SHA-256 identities. The inherited PCHIP tiny-rate warning persists.
