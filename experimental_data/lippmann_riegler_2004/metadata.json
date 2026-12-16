@@ -129,6 +129,46 @@
       "evidence_kind": "numerical",
       "review_status": "pending_visual_and_independent_review",
       "extraction_note": "2988 plotted marker centres, source coordinate and semantic caveats in phase25_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase26-6",
+      "figure": "6",
+      "observable": "mean_charge_vs_spatial_steps",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "20 rows; primary_representation. See phase26_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase26-8",
+      "figure": "8",
+      "observable": "induced_charge_spectrum_alternate",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "120 rows; alternate_potential_duplicate. See phase26_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase26-11a",
+      "figure": "11a",
+      "observable": "mean_total_signal_charge_vs_field_alternate",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "45 rows; alternate_potential_duplicate. See phase26_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase26-11b",
+      "figure": "11b",
+      "observable": "mean_induced_charge_vs_field_alternate",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "45 rows; alternate_potential_duplicate. See phase26_manifest.json."
     }
   ],
   "source_title_verified": "Space charge effects in Resistive Plate Chambers",
@@ -156,5 +196,32 @@
     "page_count": 23,
     "verified_readable": true,
     "notes": "Distinct from publisher source; Phase24 uses page 3 embedded vector paths."
-  }
+  },
+  "phase26_cross_references": [
+    {
+      "figure": "8",
+      "thesis": "6.13",
+      "reason": "Same three candidate voltages, published mean values and 120 intervals; potential duplicate, not yet validated."
+    },
+    {
+      "figure": "10a",
+      "thesis": "6.8a",
+      "reason": "Same 0.3mm simulated total signal charge spectra; prior primary extraction 321 intervals; defer alternate extraction."
+    },
+    {
+      "figure": "10b",
+      "thesis": "6.8b",
+      "reason": "Same secondary reproduced measured spectra; prior 370 intervals and links to primary source; defer alternate extraction."
+    },
+    {
+      "figure": "11a",
+      "thesis": "6.15",
+      "reason": "Same total charge vs field for three gaps; 45 markers each."
+    },
+    {
+      "figure": "11b",
+      "thesis": "6.16",
+      "reason": "Same induced charge vs field for three gaps; 45 markers each."
+    }
+  ]
 }

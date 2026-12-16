@@ -1001,6 +1001,50 @@
       "overlay": null,
       "reconstruction": null,
       "review": "lippmann_riegler_2004/validation/phase25_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "6",
+      "group": "6",
+      "data": "lippmann_riegler_2004/digitized/figure_6_convergence.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase26_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "8",
+      "group": "8",
+      "data": "lippmann_riegler_2004/digitized/figure_8_alternate_intervals.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase26_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "11a",
+      "group": "11",
+      "data": "lippmann_riegler_2004/digitized/figure_11a_alternate_markers.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase26_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "11b",
+      "group": "11",
+      "data": "lippmann_riegler_2004/digitized/figure_11b_alternate_markers.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase26_review.md"
     }
   ],
   "transcription_records": [

@@ -143,3 +143,7 @@ Extracted 16 field-dependent transport paths (437 vertices) and 11 secondary exp
 ## Phase 25
 
 Recovered 6389 plotted scatter markers from 2004 Figures 15–17: 1395 charge–time, 2006 leading-cluster position–charge, 1228 random-start and 1760 cathode-start single-electron charge–time markers. Preserve repeated coordinates; Fig.15 charge definition ambiguous, Fig.16 inferred upper tick and step offsets, Fig.17 operating details unconfirmed. Cumulative 29308 representations plus 45 prior derived rows. No fitting or comprehensive validation. See [PHASE25.md](PHASE25.md).
+
+## Phase 26
+
+Extracted 20 Fig.6 convergence vertices and 210 alternate-source rows (Fig.8 120 intervals, Fig.11a/b 90 markers). Alternate rows excluded from cumulative primary count because of likely thesis duplicates; Fig.10 counterparts documented, not re-extracted. Cumulative 29328 primary representation rows, 45 prior derived rows separately. Review deferred. See [PHASE26.md](PHASE26.md).
