@@ -1,8 +1,8 @@
 dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_order,status,evidence_kind
 "fonte_peskov_2002-01","fonte_peskov_2002","experimental","5","mean_charge_vs_field","P1","1","extracted",
 "fonte_peskov_2002-02","fonte_peskov_2002","experimental","3","charge_spectra","P1","9","extracted","experimental"
-"fonte_peskov_2002-03","fonte_peskov_2002","experimental","6","fast_vs_total_charge","P1","11","candidate_unverified",
-"fonte_peskov_2002-04","fonte_peskov_2002","experimental","2","multigap_charge_spectrum","P2",,"candidate_unverified",
+"fonte_peskov_2002-03","fonte_peskov_2002","experimental","6","fast_vs_total_charge","P1","11","source_verified",
+"fonte_peskov_2002-04","fonte_peskov_2002","experimental","2","multigap_charge_spectrum","P2",,"source_verified",
 "lippmann_vincke_riegler_2009-01","lippmann_vincke_riegler_2009","numerical","8","effective_townsend_vs_population","P1","2","extracted",
 "lippmann_riegler_2003-01","lippmann_riegler_2003","numerical","5(a)","electron_population_vs_time","P1","3","extracted","numerical"
 "lippmann_riegler_2003-02","lippmann_riegler_2003","numerical","6(a,b)","total_and_induced_charge_vs_field","P1","4","extracted",
@@ -115,3 +115,14 @@ lippmann_riegler_2004-phase29-23e,lippmann_riegler_2004,numerical,23e,effective_
 lippmann_riegler_2004-phase29-23f,lippmann_riegler_2004,numerical,23f,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
 ammosov_et_al_2004_dhcal-01,ammosov_et_al_2004_dhcal,experimental,Table 1,printed_induced_charge_summary,P1,,extracted,experimental
 ikram_et_al_2025-01,ikram_et_al_2025,experimental,Fig.6 caption,printed_gaussian_mean_strip_induced_charge,P1,,extracted,experimental
+cardarelli_et_al_2013-01,cardarelli_et_al_2013,experimental,Table 3,total_and_half_prompt_charge_at_working_points,P1,,extracted,experimental
+camarri_et_al_1998-01,camarri_et_al_1998,experimental,Table 1 / Section 3,sf6_dependent_efficiency_and_streamer_threshold_charge,P1,,extracted,experimental
+camarri_et_al_1998-02,camarri_et_al_1998,experimental,Section 3,full_efficiency_mean_avalanche_charge,P1,,extracted,experimental
+camarri_et_al_1998-03,camarri_et_al_1998,experimental,8,charge_spectra_vs_voltage,P1,,source_verified,experimental
+camarri_et_al_1998-04,camarri_et_al_1998,experimental,9,mean_avalanche_and_total_signal_charge_vs_voltage,P1,,source_verified,experimental
+golovatyuk_et_al_2003-01,golovatyuk_et_al_2003,experimental,3/5/6/7 fit boxes,printed_fit_parameters_provisional,P1,,extracted,experimental
+golovatyuk_et_al_2003-02,golovatyuk_et_al_2003,experimental,2/3,single_electron_spectra_and_amplitude_vs_voltage,P1,,source_verified,experimental
+chiodini_et_al_2009-01,chiodini_et_al_2009,experimental,3 discussion,laser_primary_ionization_fit,P1,,extracted,experimental
+chiodini_et_al_2009-02,chiodini_et_al_2009,experimental,5,pulse_height_spectra_vs_voltage,P1,,source_verified,experimental
+chiodini_et_al_2009-03,chiodini_et_al_2009,experimental,6,effective_townsend_coefficient_vs_field,P1,,source_verified,experimental
+stocco_et_al_2025-01,stocco_et_al_2025,numerical,Table 1 / Section 4,fitted_gamma_charge_model_parameters_auxiliary,P1,,extracted,numerical

@@ -163,3 +163,7 @@ Inverted all six Fig.23 wireframes conditionally on calibrated affine projection
 ## Phase 30
 
 Transcribed two induced-charge summaries from DESY-04-057 Table 1 (avalanche and streamer) and one Gaussian strip-charge mean from Ikram et al. 2025 (possible duplicate of Abhishek et al. 2025; no second count). ECOgas 2024 Table 3 mixture compositions auxiliary; Fig.5 source verified but image unavailable. Naumann figures remain blocked on screenshot access. New experimental literature leads logged. Cumulative 38402 primary representations; no fitting or acceptance. [Report](PHASE30.md).
+
+## Phase 31
+
+Transcribed Cardarelli 2013 Table 3 (3 working points); Camarri 1998 Table 1/Section 3 (4 threshold conditions and 1 grouped full-efficiency charge); Golovatyuk 2003 (4 provisional printed fit boxes); Chiodini 2009 (1 laser ionization fit). Three derived charge ratios; one Stocco 2025 model parameter set excluded from counts. Updated Fonte/Peskov source status only; no new spectrum digitization. Cumulative 38415 primary, 210 alternate, 110 derived; no acceptance or fitting. [Report](PHASE31.md).

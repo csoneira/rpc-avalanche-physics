@@ -43,8 +43,10 @@
       "observable": "fast_vs_total_charge",
       "priority": "P1",
       "initial_order": 11,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "source_verified",
+      "evidence_kind": null,
+      "review_status": "source_text_verified_image_retrieval_failed",
+      "extraction_note": "Fig.6 six fast-vs-total correlation panels; fast charge arbitrary units, total pC; no new points extracted."
     },
     {
       "dataset_id": "fonte_peskov_2002-04",
@@ -52,8 +54,10 @@
       "observable": "multigap_charge_spectrum",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "source_verified",
+      "evidence_kind": null,
+      "review_status": "source_text_verified_image_retrieval_failed",
+      "extraction_note": "Fig.2 four-gap observed histogram compared with fourfold self-convolution; different printed bin scales; no bins extracted."
     }
   ],
   "source_title_verified": "High-Resolution TOF with RPCs",

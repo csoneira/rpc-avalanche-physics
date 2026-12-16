@@ -51,3 +51,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 30 checkpoint
 
 [Phase 30](PHASE30.md): three additional published charge summaries (two avalanche-relevant, one streamer comparator); three auxiliary ECOgas mixture compositions not counted. Cumulative 38402 primary representations, 210 alternate, 107 derived, 99 graphical records and 56 existing PNG comparisons. Remaining experimental figure extraction and source-image access blockers documented; no scientific acceptance or fits.
+
+## Phase 31 checkpoint
+
+[Phase 31](PHASE31.md): 13 new printed experimental representation rows, including total/half-prompt working points, SF6 thresholds and laser fit parameters; 3 derived ratios of means and one auxiliary model parameter set. Cumulative 38415 primary, 210 alternate, 110 derived, 99 graphical records, 56 PNG comparisons, no accepted datasets. Source-image retrieval blockers remain.
