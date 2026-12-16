@@ -512,6 +512,23 @@
         347
       ],
       "source_note": "Compact thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "source_sha": "2d1c8dd1b1425b2c994e3279828f292694701592",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "overlay_sha": "2ae072e4a3428f1ca0d832248addc40f7f4f5bce",
+      "w": 240,
+      "h": 430,
+      "circles": 1022,
+      "bytes": 52158,
+      "source_crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "source_note": "Reduced-resolution thresholded hue-class original PDF crop; purple selected vertex markers. Eight grouped panels; full-resolution comparison and complete 5398 vertices reproducible with script. Dense markers overlap."
     }
   ]
 }

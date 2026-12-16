@@ -39,3 +39,5 @@ Latest phase: [Phase 13](PHASE13.md). Timing and trigger RPC space-charge on/off
 Latest phase: [Phase 14](PHASE14.md). Trigger RPC charge spectra; 9.5 kV induced trace assignment tentative; preserve different averaging selections and unresolved bin-scale discrepancy.
 
 Latest phase: [Phase 15](PHASE15.md). Unsuppressed baseline (visible mean differs from printed) and fourfold-convolution quad-gap spectra, dependent on single-gap Fig. 6.7. Keep derived evidence separate.
+
+Latest phase: [Phase 16](PHASE16.md). Spatial profiles and induced current in one trigger-RPC event; full-resolution vertex recovery script, compact repository sample, current abscissa unit ambiguous.

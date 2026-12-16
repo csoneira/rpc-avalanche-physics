@@ -99,3 +99,7 @@ Extracted thesis Figs. 6.13 and 6.14: 399 intervals and six printed means. Publi
 ## Phase 15
 
 Extracted thesis Figs. 6.5 and 6.11: 364 intervals and one printed mean. Published original/overlay PNG pairs, noted unresolved unsuppressed mean discrepancy and derived fourfold convolution dependency on Fig. 6.7. Cumulative 6618 representation rows; 47/59 graphical comparisons. No fitting or acceptance.
+
+## Phase 16
+
+Figure 6.12: 29 vector paths, 5398 complete vertices recovered locally, 1022 selected vertices published with source/overlay PNG and full recovery script. Eight graphical records. Preserve charges/step and printed current abscissa; all one numerical event. Cumulative 7640 repository representation rows; 55/67 online graphical comparisons. No fitting or acceptance.

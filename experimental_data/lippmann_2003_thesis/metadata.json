@@ -362,6 +362,110 @@
         "6_5"
       ],
       "extraction_note": "Printed mean; visible diagnostic disagrees. Correlated with plotted spectrum."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12a",
+      "figure": "6.12a",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12a"
+      ],
+      "extraction_note": "138 selected of 138 vector vertices; all recoverable using reproduction script; same event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12b",
+      "figure": "6.12b",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12b"
+      ],
+      "extraction_note": "378 selected of 463 vector vertices; all recoverable using reproduction script; same event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12c",
+      "figure": "6.12c",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12c"
+      ],
+      "extraction_note": "104 selected of 813 vector vertices; all recoverable using reproduction script; same event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12d",
+      "figure": "6.12d",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12d"
+      ],
+      "extraction_note": "113 selected of 900 vector vertices; all recoverable using reproduction script; same event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12e",
+      "figure": "6.12e",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12e"
+      ],
+      "extraction_note": "90 selected of 969 vector vertices; all recoverable using reproduction script; same event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12f",
+      "figure": "6.12f",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12f"
+      ],
+      "extraction_note": "86 selected of 994 vector vertices; all recoverable using reproduction script; same event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12g",
+      "figure": "6.12g",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12g"
+      ],
+      "extraction_note": "95 selected of 848 vector vertices; all recoverable using reproduction script; same event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12h",
+      "figure": "6.12h",
+      "observable": "induced_current_vs_printed_abscissa",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12h"
+      ],
+      "extraction_note": "18 selected of 273 vector vertices; all recoverable using reproduction script; same event."
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",

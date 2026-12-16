@@ -174,6 +174,14 @@ Original published crops are shown beside extraction overlays, grouped by public
 
 177 graphical annotations. Preview: 260 × 238 px. Compact thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended.
 
+### Figure 6.12
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_12_source_preview.png)](lippmann_2003_thesis/figures/figure_6_12_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_12_overlay.png)](lippmann_2003_thesis/validation/figure_6_12_overlay.png) |
+
+1022 selected graphical vertices; Reduced-resolution thresholded hue-class original PDF crop; purple selected vertex markers. Eight grouped panels; full-resolution comparison and complete 5398 vertices reproducible with script. Dense markers overlap. [Review](lippmann_2003_thesis/validation/figure_6_12_review.md).
+
 ### Figure 6.13
 
 | Original published figure | Extraction overlay |
