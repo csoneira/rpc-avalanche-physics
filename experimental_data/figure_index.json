@@ -297,6 +297,17 @@
     },
     {
       "paper": "lippmann_2003_thesis",
+      "figure": "6.5",
+      "group": "6_5",
+      "data": "lippmann_2003_thesis/digitized/figure_6_5.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_5_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_5_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_5_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
       "figure": "6.8a",
       "group": "6_8",
       "data": "lippmann_2003_thesis/digitized/figure_6_8a.csv",
@@ -349,6 +360,17 @@
       "overlay": "lippmann_2003_thesis/validation/figure_6_10_overlay.png",
       "reconstruction": null,
       "review": "lippmann_2003_thesis/validation/figure_6_10_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.11",
+      "group": "6_11",
+      "data": "lippmann_2003_thesis/digitized/figure_6_11.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_11_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_11_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_11_review.md"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -669,6 +691,13 @@
       "description": "Printed timing entries, mean and RMS",
       "data": "lippmann_2003_thesis/digitized/figure_6_2_timing_statistics.csv",
       "source": "lippmann_2003_thesis/figures/figure_6_2_source_preview.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.5",
+      "description": "Printed unsuppressed mean charge",
+      "data": "lippmann_2003_thesis/digitized/figure_6_5_printed_mean.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_5_source_preview.png"
     },
     {
       "paper": "lippmann_2003_thesis",

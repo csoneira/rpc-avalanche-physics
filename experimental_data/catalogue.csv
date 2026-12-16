@@ -70,3 +70,6 @@ lippmann_2003_thesis-6_13,lippmann_2003_thesis,numerical,6.13,induced_charge_spe
 lippmann_2003_thesis-6_13_printed_means,lippmann_2003_thesis,numerical,6.13,printed_mean_charge,P1,,extracted,numerical
 lippmann_2003_thesis-6_14,lippmann_2003_thesis,numerical,6.14,total_signal_charge_spectrum,P1,,extracted,numerical
 lippmann_2003_thesis-6_14_printed_means,lippmann_2003_thesis,numerical,6.14,printed_mean_charge,P1,,extracted,numerical
+lippmann_2003_thesis-6_5,lippmann_2003_thesis,numerical,6.5,induced_charge_spectrum,P1,,extracted,numerical
+lippmann_2003_thesis-6_11,lippmann_2003_thesis,numerical,6.11,induced_charge_spectrum,P1,,extracted,numerical
+lippmann_2003_thesis-6_5_printed_mean,lippmann_2003_thesis,numerical,6.5,printed_mean_induced_charge,P1,,extracted,numerical

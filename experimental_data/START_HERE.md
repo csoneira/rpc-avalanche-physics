@@ -37,3 +37,5 @@ Latest phase: [Phase 12](PHASE12.md). Cross-gap spectra; primary/secondary path 
 Latest phase: [Phase 13](PHASE13.md). Timing and trigger RPC space-charge on/off comparison; distinguish average-signal crossing from mean event crossing; printed timing statistics retained separately.
 
 Latest phase: [Phase 14](PHASE14.md). Trigger RPC charge spectra; 9.5 kV induced trace assignment tentative; preserve different averaging selections and unresolved bin-scale discrepancy.
+
+Latest phase: [Phase 15](PHASE15.md). Unsuppressed baseline (visible mean differs from printed) and fourfold-convolution quad-gap spectra, dependent on single-gap Fig. 6.7. Keep derived evidence separate.

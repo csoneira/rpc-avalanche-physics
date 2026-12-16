@@ -323,6 +323,45 @@
         "6_14"
       ],
       "extraction_note": "Three exact printed means; diagnostic means not additional observations."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_5",
+      "figure": "6.5",
+      "observable": "induced_charge_spectrum",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_5"
+      ],
+      "extraction_note": "187 intervals; unsuppressed_baseline."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_11",
+      "figure": "6.11",
+      "observable": "induced_charge_spectrum",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_11"
+      ],
+      "extraction_note": "177 intervals; derived_fourfold_convolution."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_5_printed_mean",
+      "figure": "6.5",
+      "observable": "printed_mean_induced_charge",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_5"
+      ],
+      "extraction_note": "Printed mean; visible diagnostic disagrees. Correlated with plotted spectrum."
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",

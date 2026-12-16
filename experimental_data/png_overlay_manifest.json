@@ -476,6 +476,42 @@
         677
       ],
       "source_note": "Reduced-resolution thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_5_source_preview.png",
+      "source_sha": "b6138123b2dc5e81b23d103c19965881ebd0852c",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_5_overlay.png",
+      "overlay_sha": "c2d99bd2d7ad27d57d4e604ea7d47cc46b1c057a",
+      "w": 260,
+      "h": 232,
+      "circles": 0,
+      "segments": 187,
+      "bytes": 15404,
+      "source_crop_pdf_points": [
+        157,
+        102,
+        423,
+        339
+      ],
+      "source_note": "Compact thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_11_source_preview.png",
+      "source_sha": "afb0ef16dfbeea7a3cdb48de64633d3362d914ef",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_11_overlay.png",
+      "overlay_sha": "3f468b119bebb95d868de3d33293e3875a2280d1",
+      "w": 260,
+      "h": 238,
+      "circles": 0,
+      "segments": 177,
+      "bytes": 15800,
+      "source_crop_pdf_points": [
+        157,
+        103,
+        424,
+        347
+      ],
+      "source_note": "Compact thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
     }
   ]
 }

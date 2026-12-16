@@ -134,6 +134,14 @@ Original published crops are shown beside extraction overlays, grouped by public
 
 12 graphical annotations. Preview: 300 × 277 px. Compact monochrome actual PDF crop, red rings around 12 marker centers; close measurement/simulation pairs overlap.
 
+### Figure 6.5
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_5_source_preview.png)](lippmann_2003_thesis/figures/figure_6_5_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_5_overlay.png)](lippmann_2003_thesis/validation/figure_6_5_overlay.png) |
+
+187 graphical annotations. Preview: 260 × 232 px. Compact thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended.
+
 ### Figure 6.8
 
 | Original published figure | Extraction overlay |
@@ -157,6 +165,14 @@ Original published crops are shown beside extraction overlays, grouped by public
 | [![Original](lippmann_2003_thesis/figures/figure_6_10_source_preview.png)](lippmann_2003_thesis/figures/figure_6_10_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_10_overlay.png)](lippmann_2003_thesis/validation/figure_6_10_overlay.png) |
 
 239 graphical annotations. Preview: 280 × 267 px. Compact thresholded monochrome original crop. Red midpoint ticks identify extracted horizontal graphical intervals; overlapping markers can merge. Full-resolution original and comparison available by reproduction script.
+
+### Figure 6.11
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_11_source_preview.png)](lippmann_2003_thesis/figures/figure_6_11_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_11_overlay.png)](lippmann_2003_thesis/validation/figure_6_11_overlay.png) |
+
+177 graphical annotations. Preview: 260 × 238 px. Compact thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended.
 
 ### Figure 6.13
 

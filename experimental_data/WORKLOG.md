@@ -95,3 +95,7 @@ Digitized Figures 6.1–6.2: 480 average signal vertices, 457 timing histogram i
 ## Phase 14
 
 Extracted thesis Figs. 6.13 and 6.14: 399 intervals and six printed means. Published both source/overlay PNG pairs. Recorded threshold-selection difference, skipped high-charge events, 9.5 kV induced-charge discrepancy and total-charge bin-label inconsistency. 6253 representation rows, 45/57 graphical comparisons. No fitting or acceptance.
+
+## Phase 15
+
+Extracted thesis Figs. 6.5 and 6.11: 364 intervals and one printed mean. Published original/overlay PNG pairs, noted unresolved unsuppressed mean discrepancy and derived fourfold convolution dependency on Fig. 6.7. Cumulative 6618 representation rows; 47/59 graphical comparisons. No fitting or acceptance.
