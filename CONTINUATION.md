@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 51
-Status: READY
+Sequence: 52
+Status: RUNNING
 Owner: CODEX
 Packet: [AXISYM-022](docs/coordination/packets/AXISYM-022.md)
-Base: 22083f1658f729a5729d3d78c34f467f7460dc82
-Evidence: [review](docs/research_log/2026-12-16_12-19-36_axisym_021_review.md)
-Summary: Late charge budget complete; collection remains incomplete at 35 ns.
-Next: Extend original reference to 65 ns; verify prefix, collection and species-resolved final charge.
-Handoff: 2026-12-16T12:19:36+02:00 | CHATGPT -> CODEX
+Base: 00e0ca826495880fde471992d502764619c25ad5
+Evidence: [running record](docs/research_log/2026-12-16_12-28-24_codex_axisym_022_running.md)
+Summary: 50 tests passed; the single locked 65 ns reference extension is running under PID 24095.
+Next: Resume this same job after verifying PID, start ticks, lock and status; never relaunch.
+Handoff: 2026-12-16T12:28:24+02:00 | CODEX -> CODEX
