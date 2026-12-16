@@ -195,3 +195,7 @@ Recovered six Park et al. 2016 Table 1 experimental efficiency working points (j
 ## Phase 38
 
 Two Lee et al. 2012 approximate four-/six-gap cosmic-muon mean induced charges, streamer exclusion and threshold documented. Alternate Park conference source repeats Table 1, no duplicate rows; no Table 2 values assigned from ambiguous prose. Incremental inventory extended. Cumulative 53828 primary, 210 alternate, 119 derived, 119 graphical records, 56 PNG comparisons, zero accepted. [Report](PHASE38.md).
+
+## Phase 39
+
+Six conference-version CMS mean pickup charge working points, six nominal-field derived rows, six auxiliary published voltage-domain fit parameter rows excluded from primary counts. Source-version discrepancy retained; no independent visual review. Cumulative 53834 primary, 210 alternate, 125 derived, 119 graphical records, 56 PNG comparisons, zero accepted. [Report](PHASE39.md).

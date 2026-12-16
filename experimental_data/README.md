@@ -83,3 +83,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 38 checkpoint
 
 [Phase 38](PHASE38.md): two Lee et al. 2012 mid-plateau induced-strip charge means with threshold, gap geometry and gas mass fractions. Cumulative 53828 primary, 210 alternate, 119 derived, 119 graphical records, 56 PNG comparisons, zero accepted. [Incremental phases 37–38 inventory](experimental_inventory_phase37_38.json); original figure access remains blocked.
+
+## Phase 39 checkpoint
+
+[Phase 39](PHASE39.md): Six conference-version CMS mean pickup charge working points, six nominal-field derived rows, six auxiliary published voltage-domain fit parameter rows excluded from primary counts. Source-version discrepancy retained; no independent visual review. Cumulative 53834 primary, 210 alternate, 125 derived, 119 graphical records, 56 PNG comparisons, zero accepted.

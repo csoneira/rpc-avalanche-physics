@@ -155,3 +155,5 @@ atlas_2021-02,atlas_2021,experimental,34a,module_average_charge_distribution,P2,
 lee_et_al_2012-01,lee_et_al_2012,experimental,Section 4 / Fig. 3,mid_plateau_mean_induced_strip_charge,P1,,extracted,experimental
 lee_et_al_2012-02,lee_et_al_2012,experimental,Figures 3–6,mean_charge_and_spectra_vs_voltage_and_background,P1,,source_verified,experimental
 lee_et_al_2012-03,lee_et_al_2012,experimental,Figure 7,gamma_current_vs_count_rate,P2,,source_verified,experimental
+park_et_al_2016-03,park_et_al_2016,experimental,Conference slide 28,mean_pickup_charge_vs_gap_at_working_efficiency,P1,,extracted,experimental
+park_et_al_2016-04,park_et_al_2016,analytical,Conference slides 22–27,published_empirical_voltage_charge_fit,P2,,extracted,analytical

@@ -41,5 +41,14 @@
   "duplicate": "preprint Table 1 is same experiment, excluded as alternate count; conference presentation and CMS upgrade TDR potential duplicates",
   "rights": "numerical facts only; original PDF not archived",
   "review_date": "2026-12-16",
-  "validation": "source PNG and independent review pending"
+  "validation": "source PNG and independent review pending",
+  "conference_extension": {
+    "metadata": "conference_metadata.json",
+    "dataset_ids": [
+      "park_et_al_2016-03",
+      "park_et_al_2016-04"
+    ],
+    "status": "extracted_provisional",
+    "note": "same campaign; source version discrepancies; journal Table 2 unresolved"
+  }
 }
