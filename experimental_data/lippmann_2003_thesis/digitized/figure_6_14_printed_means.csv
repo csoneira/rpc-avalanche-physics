@@ -1,0 +1,4 @@
+figure,voltage_kV,printed_mean_pC,selection,candidate_series_id,voltage_assignment_status,diagnostic_visible_mean_pC
+6.14,9.5,5.24,includes inefficient events,path_16_4,inferred_from_printed_mean,5.2458920344
+6.14,9.75,16.3,includes inefficient events,path_18_0,inferred_from_printed_mean,16.306783571
+6.14,10,33.6,includes inefficient events,path_18_176,inferred_from_printed_mean,33.570282118

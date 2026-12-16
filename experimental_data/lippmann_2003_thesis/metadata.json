@@ -271,6 +271,58 @@
         "6_2b"
       ],
       "extraction_note": "Two printed statistics rows; no assumed binning."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_13",
+      "figure": "6.13",
+      "observable": "induced_charge_spectrum",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_13"
+      ],
+      "extraction_note": "120 intervals; assignment and selection caveats in manifest."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_13_printed_means",
+      "figure": "6.13",
+      "observable": "printed_mean_charge",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_13"
+      ],
+      "extraction_note": "Three exact printed means; diagnostic means not additional observations."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_14",
+      "figure": "6.14",
+      "observable": "total_signal_charge_spectrum",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_14"
+      ],
+      "extraction_note": "279 intervals; assignment and selection caveats in manifest."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_14_printed_means",
+      "figure": "6.14",
+      "observable": "printed_mean_charge",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_14"
+      ],
+      "extraction_note": "Three exact printed means; diagnostic means not additional observations."
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",

@@ -158,6 +158,22 @@ Original published crops are shown beside extraction overlays, grouped by public
 
 239 graphical annotations. Preview: 280 × 267 px. Compact thresholded monochrome original crop. Red midpoint ticks identify extracted horizontal graphical intervals; overlapping markers can merge. Full-resolution original and comparison available by reproduction script.
 
+### Figure 6.13
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_13_source_preview.png)](lippmann_2003_thesis/figures/figure_6_13_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_13_overlay.png)](lippmann_2003_thesis/validation/figure_6_13_overlay.png) |
+
+120 graphical annotations. Preview: 300 × 290 px. Reduced-resolution thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended.
+
+### Figure 6.14
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_14_source_preview.png)](lippmann_2003_thesis/figures/figure_6_14_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_14_overlay.png)](lippmann_2003_thesis/validation/figure_6_14_overlay.png) |
+
+279 graphical annotations. Preview: 300 × 290 px. Reduced-resolution thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended.
+
 ### Figure 6.15
 
 | Original published figure | Extraction overlay |

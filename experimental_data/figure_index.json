@@ -352,6 +352,28 @@
     },
     {
       "paper": "lippmann_2003_thesis",
+      "figure": "6.13",
+      "group": "6_13",
+      "data": "lippmann_2003_thesis/digitized/figure_6_13.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_13_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_13_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_13_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.14",
+      "group": "6_14",
+      "data": "lippmann_2003_thesis/digitized/figure_6_14.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_14_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_14_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_14_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
       "figure": "6.15",
       "group": "6_15",
       "data": "lippmann_2003_thesis/digitized/figure_6_15.csv",
@@ -661,6 +683,20 @@
       "description": "Printed means",
       "data": "lippmann_2003_thesis/digitized/phase12_printed_means.csv",
       "source": "lippmann_2003_thesis/figures/figure_6_8_source_preview.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.13",
+      "description": "Printed mean charges (distinct event selection)",
+      "data": "lippmann_2003_thesis/digitized/figure_6_13_printed_means.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_13_source_preview.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.14",
+      "description": "Printed mean charges (distinct event selection)",
+      "data": "lippmann_2003_thesis/digitized/figure_6_14_printed_means.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_14_source_preview.png"
     },
     {
       "paper": "lippmann_riegler_2004",

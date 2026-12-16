@@ -91,3 +91,7 @@ Replaced work-batch organization in public figure index and gallery with publica
 ## Phase 13
 
 Digitized Figures 6.1–6.2: 480 average signal vertices, 457 timing histogram intervals and four directly printed timing-statistics rows. Both grouped source and overlay PNGs published. Cumulative 5848 representation rows. Updated publication-oriented index (43/55 graphical comparisons). No model fitting or acceptance.
+
+## Phase 14
+
+Extracted thesis Figs. 6.13 and 6.14: 399 intervals and six printed means. Published both source/overlay PNG pairs. Recorded threshold-selection difference, skipped high-charge events, 9.5 kV induced-charge discrepancy and total-charge bin-label inconsistency. 6253 representation rows, 45/57 graphical comparisons. No fitting or acceptance.

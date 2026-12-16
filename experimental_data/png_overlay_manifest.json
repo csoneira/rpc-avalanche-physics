@@ -440,6 +440,42 @@
         638
       ],
       "source_note": "Compact thresholded red/black hue-class preview of original PDF; blue marks 250 signal vertices and 212 timing histogram interval midpoints. Dense annotations can overlap. Full-resolution verification via reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_13_source_preview.png",
+      "source_sha": "6570547d04a0eacb6be192d6919043bff7fe0f10",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_13_overlay.png",
+      "overlay_sha": "d192faa64573f24d5c71df0ac75c05b68c260231",
+      "w": 300,
+      "h": 290,
+      "circles": 0,
+      "segments": 120,
+      "bytes": 22132,
+      "source_crop_pdf_points": [
+        177,
+        101,
+        439,
+        354
+      ],
+      "source_note": "Reduced-resolution thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_14_source_preview.png",
+      "source_sha": "e2141fa886b286832ff37d14bf445d86d44b19ac",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_14_overlay.png",
+      "overlay_sha": "29526a226d976d27797008c9e4b6b23fe41b1672",
+      "w": 300,
+      "h": 290,
+      "circles": 0,
+      "segments": 279,
+      "bytes": 22132,
+      "source_crop_pdf_points": [
+        177,
+        422,
+        441,
+        677
+      ],
+      "source_note": "Reduced-resolution thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
     }
   ]
 }

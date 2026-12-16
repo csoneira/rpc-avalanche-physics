@@ -66,3 +66,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "lippmann_2003_thesis-6_2b","lippmann_2003_thesis","numerical","6.2b","threshold_crossing_time_histogram_displayed_intervals","P1",,"extracted","numerical"
 "lippmann_2003_thesis-6_1_timing_statistics","lippmann_2003_thesis","numerical","6.1b","printed_threshold_crossing_time_statistics","P1",,"extracted","numerical"
 "lippmann_2003_thesis-6_2_timing_statistics","lippmann_2003_thesis","numerical","6.2b","printed_threshold_crossing_time_statistics","P1",,"extracted","numerical"
+lippmann_2003_thesis-6_13,lippmann_2003_thesis,numerical,6.13,induced_charge_spectrum,P1,,extracted,numerical
+lippmann_2003_thesis-6_13_printed_means,lippmann_2003_thesis,numerical,6.13,printed_mean_charge,P1,,extracted,numerical
+lippmann_2003_thesis-6_14,lippmann_2003_thesis,numerical,6.14,total_signal_charge_spectrum,P1,,extracted,numerical
+lippmann_2003_thesis-6_14_printed_means,lippmann_2003_thesis,numerical,6.14,printed_mean_charge,P1,,extracted,numerical
