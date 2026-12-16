@@ -116,3 +116,5 @@ See [initial axisymmetric model, tests and runtime](docs/AXISYMMETRIC_INITIAL.md
 [AXISYM-020 review](../docs/research_log/2026-12-16_12-01-19_axisym_020_review.md): geometry correction improves conditional coefficient scores; fixed k transfers better to longer gap. User prioritizes final electronic and ionic charge. See [charge-observable validation programme](../docs/reports/AXISYMMETRIC_CHARGE_VALIDATION_PLAN.md); next read-only species-resolved budget, no additional trajectory.
 
 [AXISYM-021 charge-budget review](../docs/research_log/2026-12-16_12-19-36_axisym_021_review.md): late-stage projected ionic charge grows more strongly than projected electronic charge; coarse/fine projected total at 35 ns differs by -.471%, but collection incomplete. Next: one bounded 65 ns reference extension, no model fit.
+
+[AXISYM-022 interruption review](../docs/research_log/2026-12-16_12-44-23_axisym_022_review.md): no persisted case, unknown termination cause. Scientific continuation paused for tiny checkpoint/restart and resource-safety validation; old 35 ns evidence remains intact.
