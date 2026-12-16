@@ -103,3 +103,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 42 checkpoint
 
 [Phase 42](PHASE42.md): Nine vector-extracted laser-trigger probability points from Ammosov 2002 Figure 2 at 7.8 kV, with raw marker bounds, log-log calibration, unthresholded source crop, three-panel SVG comparison and reproduction scripts. Same campaign as Fig.4; no N0 calibration. Cumulative 53851 primary, 210 alternate, 125 derived, 121 graphical records, 56 PNG comparisons, two additional SVG comparisons, zero accepted.
+
+## Phase 43 checkpoint
+
+[Phase 43](PHASE43.md): 22 PDF vector markers (13 Fig.5 induced charges, 9 Fig.6 streamer probabilities) with visible error endpoints, original unthresholded crops and CSV-based three-panel comparisons; same UV-laser campaign, no independent acceptance. Cumulative 53873 primary, 210 alternate, 125 derived, 123 graphical records, 56 PNG comparisons, four additional SVG comparisons, zero accepted.

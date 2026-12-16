@@ -18,3 +18,7 @@ See [workflow](../README.md) and [metadata](metadata.json). Original PDF and ext
 ## Phase 42: Figure 2
 
 [Data](digitized/figure_2_detection_probability.csv), [source crop](figures/figure_2_source.png), [three-panel comparison](figures/figure_2_comparison.svg), [raw bounds](raw/figure_2_marker_bounds.csv), [calibration](figure_2_calibration.json), [metadata](figure_2_metadata.json). Nine markers, provisional. No independent review.
+
+## Phase 43
+
+[Figure 5 charge data](digitized/figure_5_data.csv) and [comparison](figures/figure_5_comparison.svg); [Figure 6 probability data](digitized/figure_6_data.csv) and [comparison](figures/figure_6_comparison.svg). Provisional; distinguish avalanche and streamer classes.

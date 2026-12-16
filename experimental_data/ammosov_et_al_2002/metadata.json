@@ -64,6 +64,24 @@
         "2"
       ],
       "extraction_note": "Nine vector markers, source crop and CSV comparison; no event counts or uncertainty bars; Phase 42."
+    },
+    {
+      "dataset_id": "ammosov_et_al_2002-05",
+      "figure": 5,
+      "observable": "mean_induced_charge_pC_vs_voltage_at_max_laser_intensity",
+      "priority": "P2",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "dataset_id": "ammosov_et_al_2002-06",
+      "figure": 6,
+      "observable": "streamer_probability_vs_voltage_at_max_laser_intensity",
+      "priority": "P2",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review"
     }
   ],
   "source_title_verified": "Study of the avalanche to streamer transition in glass RPC excited by UV light",
