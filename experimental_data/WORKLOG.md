@@ -191,3 +191,7 @@ Inverted all six Fig.21 numerical net ionic density wireframes; 4494 retained no
 ## Phase 37
 
 Recovered six Park et al. 2016 Table 1 experimental efficiency working points (journal/preprint agreement) and one ATLAS 2021 Section 6.3 current-per-count mean charge, plus six derived nominal field rows. No plotted values inferred; source PNGs unavailable. Phase-specific inventory and qualitative identifiability matrix. Cumulative 53826 primary, 210 alternate, 119 derived, 119 graphical records, 56 PNG comparisons, no acceptance or fit. [Report](PHASE37.md).
+
+## Phase 38
+
+Two Lee et al. 2012 approximate four-/six-gap cosmic-muon mean induced charges, streamer exclusion and threshold documented. Alternate Park conference source repeats Table 1, no duplicate rows; no Table 2 values assigned from ambiguous prose. Incremental inventory extended. Cumulative 53828 primary, 210 alternate, 119 derived, 119 graphical records, 56 PNG comparisons, zero accepted. [Report](PHASE38.md).

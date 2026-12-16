@@ -152,3 +152,6 @@ park_et_al_2016-01,park_et_al_2016,experimental,Table 1,cross_gap_efficiency_wor
 park_et_al_2016-02,park_et_al_2016,experimental,Figures 7–9 / Table 2,charge_spectra_and_mean_charge_vs_voltage,P1,,source_verified,experimental
 atlas_2021-01,atlas_2021,experimental,Section 6.3 / Fig.34a,mean_current_per_count,P2,,extracted,experimental
 atlas_2021-02,atlas_2021,experimental,34a,module_average_charge_distribution,P2,,source_verified,experimental
+lee_et_al_2012-01,lee_et_al_2012,experimental,Section 4 / Fig. 3,mid_plateau_mean_induced_strip_charge,P1,,extracted,experimental
+lee_et_al_2012-02,lee_et_al_2012,experimental,Figures 3–6,mean_charge_and_spectra_vs_voltage_and_background,P1,,source_verified,experimental
+lee_et_al_2012-03,lee_et_al_2012,experimental,Figure 7,gamma_current_vs_count_rate,P2,,source_verified,experimental

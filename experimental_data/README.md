@@ -79,3 +79,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 37 checkpoint
 
 [Phase 37](PHASE37.md): six CMS double-gap efficiency working points and one ATLAS operational current-per-count charge aggregate; six derived nominal-field rows. Cumulative 53826 primary, 210 alternate, 119 derived, 119 graphical records, 56 PNG comparisons, zero accepted. Experimental figure access blockers persist; [phase inventory](phase37_experimental_inventory.json) and [benchmark matrix](phase37_benchmark_matrix.csv).
+
+## Phase 38 checkpoint
+
+[Phase 38](PHASE38.md): two Lee et al. 2012 mid-plateau induced-strip charge means with threshold, gap geometry and gas mass fractions. Cumulative 53828 primary, 210 alternate, 119 derived, 119 graphical records, 56 PNG comparisons, zero accepted. [Incremental phases 37–38 inventory](experimental_inventory_phase37_38.json); original figure access remains blocked.

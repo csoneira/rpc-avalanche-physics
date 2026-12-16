@@ -1,0 +1,36 @@
+{
+  "phase": 38,
+  "date": "2026-12-16",
+  "base_commit": "725d9e0125045f564e2bccf4a07a92e7dab3a53b",
+  "primary_added": 2,
+  "derived_added": 0,
+  "alternate_added": 0,
+  "graphical_added": 0,
+  "primary_total": 53828,
+  "alternate_total": 210,
+  "derived_total": 119,
+  "graphical_total": 119,
+  "png_comparisons": 56,
+  "accepted": 0,
+  "source_bytes_available": false,
+  "standalone_node_verified": false,
+  "checks": [
+    "two unique configurations",
+    "positive means above thresholds and below streamer cutoff",
+    "gas mass percentages sum to 100",
+    "abstract and Section 4 agreement",
+    "no duplicate Park rows"
+  ],
+  "artifacts": [
+    "lee_et_al_2012/digitized/mid_plateau_mean_charge.csv",
+    "lee_et_al_2012/metadata.json",
+    "lee_et_al_2012/README.md",
+    "scripts/reproduce_phase38.mjs",
+    "experimental_inventory_phase37_38.json",
+    "PHASE38.md",
+    "README.md",
+    "WORKLOG.md",
+    "catalogue.csv",
+    "phase38_manifest.json"
+  ]
+}
