@@ -299,6 +299,23 @@
         485
       ],
       "source_note": "Reduced-resolution thresholded palette render of original PDF crop; retains blue Zurich, green Fan, cyan Chiodini hue classes, omits pale background shading. Orange circles identify Zurich experimental marker centers. Full resolution required for final review."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_22_source_preview.png",
+      "source_sha": "f5b93d6fe6cdb67269cbf26309d0faea8eda49b2",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_22_overlay.png",
+      "overlay_sha": "08e13d37382c8e38550115ac2241e67f11fcc659",
+      "w": 260,
+      "h": 435,
+      "circles": 103,
+      "bytes": 57113,
+      "source_crop_pdf_points": [
+        148,
+        138,
+        439,
+        625
+      ],
+      "source_note": "Grouped compact color-preserving hue-class preview of source PDF; source colors approximated, orange marks selected exact vector vertices."
     }
   ]
 }

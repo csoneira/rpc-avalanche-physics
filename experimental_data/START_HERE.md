@@ -25,3 +25,5 @@ Latest phase: [Phase 07](PHASE07.md). Continue remaining PNG publication and sci
 Latest phase: [Phase 08](PHASE08.md). Fixed-length single-avalanche spectrum tests negative feedback; use separate experimental and analytical series, no fit until acceptance.
 
 Latest phase: [Phase 09](PHASE09.md). Cross-gap total and induced numerical charges; related journal simulations and correlated observables must not be double counted. Continue remaining visual gaps.
+
+Latest phase: [Phase 10](PHASE10.md). Electron histories and local peak fields; retain arbitrary time units and distinguish local maximum from applied field. No streamer-model validation from this numerical source.

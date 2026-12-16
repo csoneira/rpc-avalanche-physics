@@ -30,6 +30,32 @@
         "6_16"
       ],
       "extraction_note": "45 numerical markers, 13/15/17 by gap. Correlated total and induced observables. Eye guides excluded."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_22a",
+      "figure": "6.22a",
+      "observable": "electron_population_as_plotted_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_22a"
+      ],
+      "extraction_note": "52 selected vector vertices across four correlated trajectories. Time calibration and clipping caveats in manifest."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_22b",
+      "figure": "6.22b",
+      "observable": "maximum_axial_field_kV_mm_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_22b"
+      ],
+      "extraction_note": "51 selected vector vertices across four correlated trajectories. Time calibration and clipping caveats in manifest."
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",

@@ -177,3 +177,11 @@ Every source is an actual published crop; overlays mark the recorded extraction 
 | [![Original](stocco_et_al_2024/figures/figure_3_source_preview.png)](stocco_et_al_2024/figures/figure_3_source_preview.png) | [![Overlay](stocco_et_al_2024/validation/figure_3_overlay.png)](stocco_et_al_2024/validation/figure_3_overlay.png) |
 
 13 previously recorded Zurich bulk drift velocity centers. Compact thresholded hue-class preview, 320 × 235 px. Pale shading omitted, source colors approximated; original full-resolution render preferred for independent review.
+
+## Lippmann thesis: Figure 6.22(a,b)
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_22_source_preview.png)](lippmann_2003_thesis/figures/figure_6_22_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_22_overlay.png)](lippmann_2003_thesis/validation/figure_6_22_overlay.png) |
+
+103 selected vector vertices, compact 260 × 435 hue-class preview. [Scientific review](lippmann_2003_thesis/validation/figure_6_22_review.md).

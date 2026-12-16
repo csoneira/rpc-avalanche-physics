@@ -47,3 +47,5 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "mangiarotti_et_al_2006-02","mangiarotti_et_al_2006","mixed","1","published_analytical_saturation_model_density_comparison","P1",,"extracted","analytical"
 "lippmann_2003_thesis-6_15","lippmann_2003_thesis","numerical","6.15","mean_total_signal_charge_pC_vs_field_three_gaps","P1",,"extracted","numerical"
 "lippmann_2003_thesis-6_16","lippmann_2003_thesis","numerical","6.16","mean_induced_charge_pC_vs_field_three_gaps","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_22a","lippmann_2003_thesis","numerical","6.22a","electron_population_as_plotted_vs_time","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_22b","lippmann_2003_thesis","numerical","6.22b","maximum_axial_field_kV_mm_vs_time","P1",,"extracted","numerical"
