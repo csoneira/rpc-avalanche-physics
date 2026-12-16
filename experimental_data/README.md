@@ -63,3 +63,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 33 checkpoint
 
 [Phase 33](PHASE33.md): 2973 provisional Fig.22 field plotting nodes, 6292 raw segments excluded from primary count. Signed axis values preserved; caption absolute-value ambiguity and electron-empty zero mask documented. Cumulative 41394 primary, 210 alternate, 113 derived, 103 graphical records, 56 PNG comparisons, zero accepted. Experimental source-image blockers persist.
+
+## Phase 34 checkpoint
+
+[Phase 34](PHASE34.md): 3028 provisional Fig.24 radial-field plotting nodes, 6108 raw segments excluded from primary count. Mirror-pair diagnostic without symmetry filling; electron-empty zero mask and differing histories documented. Cumulative 44422 primary, 210 alternate, 113 derived, 107 graphical records, 56 PNG comparisons, zero accepted.

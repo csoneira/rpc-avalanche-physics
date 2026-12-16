@@ -175,3 +175,7 @@ Aielli 2016: six matched experimental working points, three derived mean-ratio r
 ## Phase 33
 
 Inverted all four Fig.22 numerical field wireframes; 2973 retained nodes, 6292 raw segments, signed plotted field and interior radial tick calibration preserved. No occupancy, no interpolation, no new population rows. Cumulative 41394 primary, 210 alternate, 113 derived. Experimental screenshot retries failed. No fitting or acceptance. [Report](PHASE33.md).
+
+## Phase 34
+
+Inverted all four Fig.24 numerical radial-field wireframes; 3028 retained nodes, 6108 raw segments; 1370 mirror pairs (66 nonbaseline), all within coordinate allowances without symmetry filling. No occupancy, no interpolation, no new population rows. Cumulative 44422 primary, 210 alternate, 113 derived. No fitting or acceptance. [Report](PHASE34.md).

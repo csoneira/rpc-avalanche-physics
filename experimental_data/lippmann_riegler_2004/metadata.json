@@ -229,6 +229,46 @@
       "evidence_kind": "numerical",
       "review_status": "pending_independent_review",
       "extraction_note": "Phase33: partial inferred plotting mesh, signed axis preserved despite absolute-value caption; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase34-24a",
+      "figure": "24a",
+      "observable": "radial_space_charge_field_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase34: partial inferred plotting mesh, signed radial field; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase34-24b",
+      "figure": "24b",
+      "observable": "radial_space_charge_field_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase34: partial inferred plotting mesh, signed radial field; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase34-24c",
+      "figure": "24c",
+      "observable": "radial_space_charge_field_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase34: partial inferred plotting mesh, signed radial field; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase34-24d",
+      "figure": "24d",
+      "observable": "radial_space_charge_field_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase34: partial inferred plotting mesh, signed radial field; zero mask at empty positions, occupancy unknown."
     }
   ],
   "source_title_verified": "Space charge effects in Resistive Plate Chambers",
