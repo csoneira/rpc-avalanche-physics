@@ -27,11 +27,16 @@
     {
       "dataset_id": "proto_et_al_2022-02",
       "figure": 10,
-      "observable": "ionic_prompt_charge_correlations",
+      "observable": "ionic_to_prompt_charge_ratio_distributions_by_signal_class",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "partial_raster_extraction_pending_independent_review",
+      "extracted_panels": [
+        "10a_partial"
+      ],
+      "extraction_note": "Phase 48: 18 selected nominal avalanche spans and one visible streamer span, 0% Cl-HFO only; no original binning or integer counts inferred. Native colour JPEG and validated reproduction comparison archived. Other trace regions and panels pending."
     },
     {
       "dataset_id": "proto_et_al_2022-03",

@@ -1,0 +1,44 @@
+{
+  "dataset_id": "proto_et_al_2022-02",
+  "source": "Proto et al. (2022), On a new environment-friendly gas mixture for Resistive Plate Chambers, arXiv:2112.02659v2, Figure 10(a), printed p.14",
+  "doi": "10.1088/1748-0221/17/05/P05005",
+  "source_pdf_sha256": "ef0549aa0e1dfb230d652fd5667e60115eedd049a17e44d9b124e04e5579161a",
+  "source_native_jpeg_sha256": "12cdeb13b62f5d9deb9d40141f52ca3ca08dcc4372251362899069d056e1fa5c",
+  "source_image_xref": 242,
+  "gas_gap_mm": 2,
+  "electrode_thickness_mm": 1.8,
+  "electrode_material": "phenolic-resin high-pressure laminate",
+  "primary_ionization": "cosmic-ray trigger",
+  "gas_mixture_percent": {
+    "HFO1234ze": 15,
+    "CO2": 77,
+    "iC4H10": 7,
+    "HFO1233zd": 0
+  },
+  "composition_note": "Section 4.1 lists F-HFO/i-butane 15/7 and CO2/Cl-HFO 77/0; these listed fractions sum to 99%, not 100%; no renormalization applied.",
+  "operating_voltage_kV": null,
+  "figure_specific_event_selection": null,
+  "efficiency_measurement_threshold_pC": 0.5,
+  "threshold_note": "0.5 pC applies to efficiency measurement; exact Figure 10 event selection not established.",
+  "ionic_integration_window_us": 100,
+  "total_prompt_integration_window_ns": 170,
+  "single_avalanche_prompt_integration_window_ns": 10,
+  "observable": "dimensionless ionic-to-prompt charge ratio distribution",
+  "prompt_denominator_note": "Sections 3.4–3.5 distinguish total prompt and single avalanche integration windows; Figure 10 label alone does not establish denominator window for every signal class.",
+  "classes": {
+    "avalanche": "red; authors define single avalanche by prompt charge <=5 pC and time over threshold <12 ns",
+    "transition": "black; defined by authors' charge/time-over-threshold or exceeding-charge criteria",
+    "streamer": "blue; total prompt charge >30 pC and time over threshold >30 ns"
+  },
+  "recovered": {
+    "avalanche_nominal_spans": 18,
+    "streamer_visible_span": 1,
+    "transition_spans": 0
+  },
+  "representation": "partial displayed horizontal spans with calibrated heights; nominal red grid intervals not verified original histogram bins; no integer event counts or normalization inferred",
+  "uncertainty": "3 px manual graphical allowance; statistical uncertainty not established",
+  "missing": "overlapping low-ratio avalanche region, remaining streamer trace, transition trace, panels b–d",
+  "dependency": "same campaign as Figs.7,9,13,14 and Tables 4–5; event pairing not established",
+  "rights": "user authorized figure archival; independent redistribution license not established",
+  "status": "partial extraction; independent review pending"
+}

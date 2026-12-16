@@ -23,7 +23,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "rcc_2026-04","rcc_2026","mixed","16","charge_ratio_and_correlations","P2",,"candidate_unverified",
 "rcc_2026-05","rcc_2026","mixed","18","charge_ratio_and_efficiency_vs_field","P2",,"candidate_unverified",
 "proto_et_al_2022-01","proto_et_al_2022","experimental","9","ionic_charge_vs_shifted_voltage","P2",,"extracted","experimental"
-"proto_et_al_2022-02","proto_et_al_2022","experimental","10","ionic_prompt_charge_correlations","P2",,"candidate_unverified",
+"proto_et_al_2022-02","proto_et_al_2022","experimental","10","ionic_to_prompt_charge_ratio_distributions_by_signal_class","P2",,"extracted","experimental"
 "proto_et_al_2022-03","proto_et_al_2022","experimental","14","prompt_charge_spectra","P2",,"candidate_unverified",
 "proto_et_al_2022-04","proto_et_al_2022","experimental","7","efficiency_and_streamer_probability","P2",,"candidate_unverified",
 "proto_et_al_2022-05","proto_et_al_2022","experimental","13","ionic_charge_vs_efficiency","P2",,"candidate_unverified",

@@ -17,3 +17,7 @@ Candidate source; bibliographic details, figure numbers and descriptions are pre
 | Tables 1–2 | tabulated_charge_data | P2 | later |
 
 See [workflow](../README.md) and [metadata](metadata.json). Original PDF and extracted figures/overlays go in the external evidence directory with the same paper ID, unless redistribution and storage are explicitly authorized. Keep numerical derivatives traceable to exact source and calibration. No data are present yet.
+
+## Phase 48: Figure 10(a), partial
+
+[CSV](digitized/figure_10a_partial.csv) · [full native source JPEG](figures/figure_10a_source.jpg) · [comparison SVG](figures/figure_10a_comparison.svg) · [metadata](figure_10a_metadata.json). 19 selected spans; nominal red grid not verified binning. Other regions/panels unresolved.

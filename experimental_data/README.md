@@ -123,3 +123,7 @@ See [data contract](DATA_CONTRACT.md) and [archive leads](ARCHIVE_LEADS.md).
 ## Phase 47 checkpoint
 
 [Phase 47](PHASE47.md): Lopes et al. Figure 1 partial: 20 manually traced native-raster intervals for pure-isobutane total charge, 24.28–34.85 pC, above streamer boundary; original selected crop, calibrated CSV, raw coordinates and three-panel comparison published. Other spectra unresolved. Cumulative 56470 primary representations, 210 alternate, 125 derived, 131 graphical records, 56 PNG and 12 additional SVG comparisons, zero accepted.
+
+## Phase 48 checkpoint
+
+[Phase 48](PHASE48.md): Proto et al. Figure 10(a), 0% Cl-HFO: 19 partial graphical spans (18 avalanche, one streamer), native full-colour JPEG and exact CSV-based three-panel comparison committed. Observable corrected from charge correlation to charge-ratio distributions. Cumulative 56489 primary representations, 210 alternate, 125 derived, 132 graphical records, 56 PNG and 13 additional SVG comparisons, zero scientifically accepted.
