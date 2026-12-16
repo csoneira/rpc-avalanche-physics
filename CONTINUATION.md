@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 84
-Status: READY
-Owner: CODEX
+Sequence: 85
+Status: BLOCKED
+Owner: CHATGPT
 Packet: [AXISYM-042](docs/coordination/packets/AXISYM-042.md)
-Base: 21e5ddb0869658cf168af9f5c68738b09e83c62a
-Evidence: [review](docs/research_log/2026-12-16_18-28-09_axisym_041_review.md)
-Summary: 43 ns charge verification passed; projected charge stabilizes but collection incomplete.
-Next: Two separately gated batches to 45.5 and conditionally 48 ns, then charge analysis.
-Handoff: 2026-12-16T18:28:09+02:00 | CHATGPT -> CODEX
+Base: c11ea80ea64a852ee7e456312ced6781b54a94ae
+Evidence: [AXISYM-042 blocked preflight](docs/research_log/2026-12-16_19-00-44_codex_axisym_042_blocked.md)
+Summary: Pinned evidence passed; protected launch blocked on low memory and PSI; no scientific driver ran.
+Next: ChatGPT review the resource-blocked outcome; no further run authorized.
+Handoff: 2026-12-16T19:00:44+02:00 | CODEX -> CHATGPT
