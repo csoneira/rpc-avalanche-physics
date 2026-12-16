@@ -529,6 +529,23 @@
         658
       ],
       "source_note": "Reduced-resolution thresholded hue-class original PDF crop; purple selected vertex markers. Eight grouped panels; full-resolution comparison reproducible with script; all 5398 vertices archived. Dense markers overlap."
+    },
+    {
+      "source": "experimental_data/lippmann_riegler_2003/figures/figure_7_source_preview.png",
+      "source_sha": "5c0d9f126b348b50642b63a9344f81bc2120162b",
+      "overlay": "experimental_data/lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "overlay_sha": "dc95ce5883077072268e99c080a738bc70763cc0",
+      "w": 260,
+      "h": 252,
+      "circles": 16,
+      "bytes": 3856,
+      "source_form_bbox_pt": [
+        29,
+        163,
+        553,
+        671
+      ],
+      "source_note": "Original decoded vector form 105, Helvetica substituted for embedded Arial, exact vector geometry; compact four-color preview, all 16 marker centres."
     }
   ]
 }

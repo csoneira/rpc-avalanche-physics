@@ -113,3 +113,7 @@ Recovered source state; Lopes original and RCC Fig. 17 visual evidence remain bl
 ## Phase 18
 
 Transcribed Rigoletti Table 2, Lippmann Fig. 6.21a means and RCC preprint v1 Figs. 15–16 statistics; nine new unique representation rows, one repeated reference excluded. Six Fig. 7.9 labels match existing 2004 Fig. 23 and are cross-referenced with local alpha bounds, not counted again. Total 12025 original representation rows plus 45 Phase 17 derived rows. Two reconstructed SVGs, no new source PNG comparisons or acceptance. See [PHASE18.md](PHASE18.md).
+
+## Phase 19
+
+Recovered exact source PDF form 105 of Lippmann & Riegler (2003) Fig. 7, all 16 square-marker centres; original vector geometry rendered with documented Helvetica font substitution, compact PNG comparison published. Historical 13-row extraction cross-referenced (12 matches); no duplicate independent evidence. Cumulative 12041 representation rows plus 45 prior derived rows; 56/68 graphical comparisons. See [PHASE19.md](PHASE19.md). No fitting or acceptance.

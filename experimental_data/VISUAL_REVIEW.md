@@ -2,7 +2,7 @@
 
 [Side-by-side PNG gallery](PNG_GALLERY.md) · [Benchmark catalogue](catalogue.csv) · [PNG provenance](png_overlay_manifest.json).
 
-**Current coverage:** 35 source/overlay PNG pairs (34 distinct source crops) covering 55 of 67 graphical records. 12 graphical records await source/overlay publication.
+**Current coverage:** 36 source/overlay PNG pairs (35 distinct source crops) covering 56 of 68 graphical records. 12 graphical records await source/overlay publication.
 
 Organized by publication and original figure number. PNG previews are reduced-resolution; their palette and extraction limitations are documented in the provenance manifest. Reconstructed plots are not original-source evidence. All datasets remain provisional. Graphical records may share a crop, and rows are not independent observations.
 
@@ -141,6 +141,7 @@ Organized by publication and original figure number. PNG previews are reduced-re
 |---|---|---|---|---|---|
 | 5a | [CSV](lippmann_riegler_2003/digitized/figure_5a.csv) | Pending | Pending | [SVG](lippmann_riegler_2003/validation/figure_5a_reconstructed.svg) | [Notes](lippmann_riegler_2003/validation/figure_5a_review.md) |
 | 6a | [CSV](lippmann_riegler_2003/digitized/figure_6a.csv) | [Original](lippmann_riegler_2003/figures/figure_6a_source_preview.png) | [Overlay](lippmann_riegler_2003/validation/figure_6a_overlay.png) | [SVG](lippmann_riegler_2003/validation/figure_6a_reconstructed.svg) | [Notes](lippmann_riegler_2003/validation/figure_6a_review.md) |
+| 7 | [CSV](lippmann_riegler_2003/digitized/figure_7.csv) | [Original](lippmann_riegler_2003/figures/figure_7_source_preview.png) | [Overlay](lippmann_riegler_2003/validation/figure_7_overlay.png) | — | [Notes](lippmann_riegler_2003/validation/figure_7_review.md) |
 
 ## Lippmann & Riegler (2004)
 

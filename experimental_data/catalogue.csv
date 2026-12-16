@@ -7,7 +7,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "lippmann_riegler_2003-01","lippmann_riegler_2003","numerical","5(a)","electron_population_vs_time","P1","3","extracted","numerical"
 "lippmann_riegler_2003-02","lippmann_riegler_2003","numerical","6(a,b)","total_and_induced_charge_vs_field","P1","4","extracted",
 "lippmann_riegler_2003-03","lippmann_riegler_2003","numerical","4(b)","charge_spectrum","P2",,"candidate_unverified",
-"lippmann_riegler_2003-04","lippmann_riegler_2003","numerical","7","normalized_induced_to_total_charge_ratio","P2",,"candidate_unverified",
+"lippmann_riegler_2003-04","lippmann_riegler_2003","numerical","7","normalized_induced_to_total_charge_ratio","P2",,"extracted",numerical
 "aielli_et_al_2003-01","aielli_et_al_2003","mixed","2","total_charge_vs_voltage","P1","5","extracted","experimental"
 "aielli_et_al_2003-02","aielli_et_al_2003","mixed","1","prompt_charge_vs_voltage","P1","6","extracted","experimental"
 "aielli_et_al_2003-03","aielli_et_al_2003","mixed","7","charge_ratio_vs_voltage","P1","7","extracted","experimental"

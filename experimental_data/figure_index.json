@@ -788,6 +788,17 @@
       "overlay": "stocco_et_al_2024/validation/figure_5_sst_overlay.png",
       "reconstruction": "stocco_et_al_2024/validation/figure_5_sst_reconstructed.svg",
       "review": "stocco_et_al_2024/validation/figure_5_sst_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "7",
+      "group": "7",
+      "data": "lippmann_riegler_2003/digitized/figure_7.csv",
+      "additional_data": [],
+      "source": "lippmann_riegler_2003/figures/figure_7_source_preview.png",
+      "overlay": "lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/figure_7_review.md"
     }
   ],
   "transcription_records": [

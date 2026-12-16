@@ -237,7 +237,15 @@ Source crop for direct transcription, not a histogram overlay.
 |---|---|
 | [![Original](lippmann_riegler_2003/figures/figure_6a_source_preview.png)](lippmann_riegler_2003/figures/figure_6a_source_preview.png) | [![Overlay](lippmann_riegler_2003/validation/figure_6a_overlay.png)](lippmann_riegler_2003/validation/figure_6a_overlay.png) |
 
-34 graphical annotations. Preview: 480 × 380 px. 
+34 graphical annotations. Preview: 480 × 380 px.
+
+### Figure 7
+
+| Original form preview | Extraction overlay |
+|---|---|
+| ![Original](lippmann_riegler_2003/figures/figure_7_source_preview.png) | ![Overlay](lippmann_riegler_2003/validation/figure_7_overlay.png) |
+
+[Review and source-rendering limitations](lippmann_riegler_2003/validation/figure_7_review.md).
 
 
 ## Lippmann & Riegler (2004)

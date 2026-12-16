@@ -51,8 +51,13 @@
       "observable": "normalized_induced_to_total_charge_ratio",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "7"
+      ],
+      "extraction_note": "16 exact square-marker centres from original PDF form 105; historical archive cross-reference; related Fig.6."
     }
   ],
   "source_title_verified": "Simulation of Space Charge Effects in Resistive Plate Chambers",
