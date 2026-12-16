@@ -118,3 +118,5 @@ Three existing comparison gaps closed (Fonte Fig. 3, Stocco Fig. 5 SST, Blanco F
 |---|---:|---|---|
 | Lippmann thesis 6.22a | 52 | [Original](lippmann_2003_thesis/figures/figure_6_22_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_22_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_22a.csv) |
 | Lippmann thesis 6.22b | 51 | [Original](lippmann_2003_thesis/figures/figure_6_22_source_preview.png), [overlay](lippmann_2003_thesis/validation/figure_6_22_overlay.png) | [CSV](lippmann_2003_thesis/digitized/figure_6_22b.csv) |
+
+Directly transcribed Figure 6.7 means: [source legend PNG](lippmann_2003_thesis/figures/figure_6_7_means_source.png) · [CSV](lippmann_2003_thesis/digitized/figure_6_7_means.csv). Eight values; histogram traces not extracted. Does not change graphical comparison denominator.

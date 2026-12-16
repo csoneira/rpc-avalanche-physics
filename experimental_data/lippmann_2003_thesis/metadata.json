@@ -56,6 +56,16 @@
         "6_22b"
       ],
       "extraction_note": "51 selected vector vertices across four correlated trajectories. Time calibration and clipping caveats in manifest."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_7_means",
+      "figure": "6.7",
+      "observable": "mean_induced_charge_vs_voltage_anode_type",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Eight printed means, four voltages × two anode types. Histograms not extracted."
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",

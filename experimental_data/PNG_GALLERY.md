@@ -185,3 +185,9 @@ Every source is an actual published crop; overlays mark the recorded extraction 
 | [![Original](lippmann_2003_thesis/figures/figure_6_22_source_preview.png)](lippmann_2003_thesis/figures/figure_6_22_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_22_overlay.png)](lippmann_2003_thesis/validation/figure_6_22_overlay.png) |
 
 103 selected vector vertices, compact 260 × 435 hue-class preview. [Scientific review](lippmann_2003_thesis/validation/figure_6_22_review.md).
+
+## Lippmann thesis: Figure 6.7 printed means
+
+[![Original legend](lippmann_2003_thesis/figures/figure_6_7_means_source.png)](lippmann_2003_thesis/figures/figure_6_7_means_source.png)
+
+Eight printed numerical mean charges, four voltages for each anode type. This is a legible original legend crop, not a histogram overlay. [CSV](lippmann_2003_thesis/digitized/figure_6_7_means.csv).
