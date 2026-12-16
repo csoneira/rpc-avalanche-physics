@@ -126,3 +126,5 @@ See [initial axisymmetric model, tests and runtime](docs/AXISYMMETRIC_INITIAL.md
 [AXISYM-025 review](../docs/research_log/2026-12-16_13-05-55_axisym_025_review.md): hosted anchor regressions passed; next framewise charge diagnostics and optional growth reconstruction, no local execution.
 
 [AXISYM-026 review](../docs/research_log/2026-12-16_13-11-57_axisym_026_review.md): hosted 78-test suite passed; next scalar historical/continuation charge merge and common-endpoint budgets, no local execution.
+
+[AXISYM-027 review](../docs/research_log/2026-12-16_13-16-49_axisym_027_review.md): hosted 82-test suite passed; next protected reference driver with separate import/advance/analysis phases, no local execution authorized.
