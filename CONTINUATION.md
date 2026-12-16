@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 41
-Status: EXECUTED
-Owner: CHATGPT
-Packet: [AXISYM-017](docs/coordination/packets/AXISYM-017.md)
-Base: 01bed6380f69de09d546e2dcaac608f67cdfb89c
-Evidence: [execution and correction record](docs/research_log/2026-12-16_11-01-05_codex_axisym_017.md)
-Summary: Axial refinement preserves the late F rebound at reduced magnitude; this record corrects AXISYM-016 rate reporting.
-Next: Review AXISYM-017 results and determine whether any follow-on packet is warranted.
-Handoff: 2026-12-16T11:03:52+02:00 | CODEX -> CHATGPT
+Sequence: 42
+Status: READY
+Owner: CODEX
+Packet: [AXISYM-018](docs/coordination/packets/AXISYM-018.md)
+Base: 16ea43e6081a1eb98885d4bcb62dd258eb68b869
+Evidence: [review](docs/research_log/2026-12-16_11-05-42_axisym_017_review.md)
+Summary: Late rebound survives axial refinement; instantaneous rate correction accepted.
+Next: Evaluate frozen-density anode displacement on both saved trajectories without advancing physics.
+Handoff: 2026-12-16T11:05:42+02:00 | CHATGPT -> CODEX
