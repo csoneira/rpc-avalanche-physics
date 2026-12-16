@@ -99,6 +99,36 @@
       "evidence_kind": "experimental",
       "review_status": "pending_primary_source_and_independent_review",
       "extraction_note": "11 marker centres, secondary references 26/27, unit typography and filled-circle mixture pending."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-scatter-15",
+      "figure": "15",
+      "observable": "charge_pC_as_axis_label_vs_threshold_crossing_time_ns",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "1395 plotted marker centres, source coordinate and semantic caveats in phase25_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-scatter-16",
+      "figure": "16",
+      "observable": "leading_cluster_position_step_as_plotted_vs_total_signal_charge_pC",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "2006 plotted marker centres, source coordinate and semantic caveats in phase25_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-scatter-17",
+      "figure": "17",
+      "observable": "total_signal_charge_pC_vs_time_ns_as_plotted",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "2988 plotted marker centres, source coordinate and semantic caveats in phase25_manifest.json."
     }
   ],
   "source_title_verified": "Space charge effects in Resistive Plate Chambers",

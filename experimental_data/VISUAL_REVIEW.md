@@ -281,3 +281,11 @@ Organized by publication and original figure number. PNG previews are reduced-re
 | 3b | [CSV](lippmann_riegler_2004/digitized/figure_3b_transport.csv) | Pending |
 | 4a | [CSV](lippmann_riegler_2004/digitized/figure_4a_transport.csv) · [Experimental markers](lippmann_riegler_2004/digitized/figure_4a_experimental_markers.csv) | Pending |
 | 4b | [CSV](lippmann_riegler_2004/digitized/figure_4b_transport.csv) | Pending |
+
+## Phase 25 scatter extraction (review deferred)
+
+| Figure | Data | Source and overlay |
+|---|---|---|
+| 15 | [CSV](lippmann_riegler_2004/digitized/figure_15_scatter.csv) | Pending |
+| 16 | [CSV](lippmann_riegler_2004/digitized/figure_16_scatter.csv) | Pending |
+| 17 | [CSV](lippmann_riegler_2004/digitized/figure_17_scatter.csv) | Pending |

@@ -968,6 +968,39 @@
       "overlay": null,
       "reconstruction": null,
       "review": "lippmann_riegler_2004/validation/phase24_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "15",
+      "group": "15",
+      "data": "lippmann_riegler_2004/digitized/figure_15_scatter.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase25_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "16",
+      "group": "16",
+      "data": "lippmann_riegler_2004/digitized/figure_16_scatter.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase25_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "17",
+      "group": "17",
+      "data": "lippmann_riegler_2004/digitized/figure_17_scatter.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase25_review.md"
     }
   ],
   "transcription_records": [

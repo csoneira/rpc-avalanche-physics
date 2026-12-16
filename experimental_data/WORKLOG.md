@@ -139,3 +139,7 @@ Extraction-first; comprehensive validation deferred at user request. Located arc
 ## Phase 24
 
 Extracted 16 field-dependent transport paths (437 vertices) and 11 secondary experimental drift-velocity markers from Fig.3a/b and Fig.4a/b of archived 2004 re-rendered PDF, page 3. Separate IMONTE/MAGBOLTZ/experimental evidence, original coordinate scales and source offsets; drift/diffusion unit interpretation and some mixture associations pending. Cumulative 22919 representation rows plus 45 prior derived rows. No fitting or comprehensive validation. See [PHASE24.md](PHASE24.md).
+
+## Phase 25
+
+Recovered 6389 plotted scatter markers from 2004 Figures 15–17: 1395 charge–time, 2006 leading-cluster position–charge, 1228 random-start and 1760 cathode-start single-electron charge–time markers. Preserve repeated coordinates; Fig.15 charge definition ambiguous, Fig.16 inferred upper tick and step offsets, Fig.17 operating details unconfirmed. Cumulative 29308 representations plus 45 prior derived rows. No fitting or comprehensive validation. See [PHASE25.md](PHASE25.md).
