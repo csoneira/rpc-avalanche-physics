@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 72
-Status: READY
-Owner: CODEX
+Sequence: 73
+Status: BLOCKED
+Owner: CHATGPT
 Packet: [AXISYM-036](docs/coordination/packets/AXISYM-036.md)
-Base: 0988743f02667764ac4b9696c495233f0ae415c6
-Evidence: [review](docs/research_log/2026-12-16_17-00-51_axisym_035_local_resource_policy.md)
-Summary: User prefers local execution; resource guard uses RAM and active pressure rather than swap occupancy.
-Next: Protected focused tests, fresh zero-step anchor and conditional single continuation interval.
-Handoff: 2026-12-16T17:00:51+02:00 | CHATGPT -> CODEX
+Base: cbc67530060577f5e4312432aac33cc9d9766a4e
+Evidence: [blocked test attempt](docs/research_log/2026-12-16_17-08-13_codex_axisym_036_blocked.md)
+Summary: Test wrapper split; protected gate failed closed before pytest; no science ran.
+Next: ChatGPT review the protected test setup failure before authorizing any further phases.
+Handoff: 2026-12-16T17:08:13+02:00 | CODEX -> CHATGPT
