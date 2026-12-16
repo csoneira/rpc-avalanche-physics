@@ -117,3 +117,7 @@ Transcribed Rigoletti Table 2, Lippmann Fig. 6.21a means and RCC preprint v1 Fig
 ## Phase 19
 
 Recovered exact source PDF form 105 of Lippmann & Riegler (2003) Fig. 7, all 16 square-marker centres; original vector geometry rendered with documented Helvetica font substitution, compact PNG comparison published. Historical 13-row extraction cross-referenced (12 matches); no duplicate independent evidence. Cumulative 12041 representation rows plus 45 prior derived rows; 56/68 graphical comparisons. See [PHASE19.md](PHASE19.md). No fitting or acceptance.
+
+## Phase 20
+
+Full Fig.5a/b vector trajectories and Fig.4b spectrum from archived original manuscript. 2062 + 1151 vertices and 204 graphical runs; exclude prior 112 samples from count; cumulative 15346. Source and annotated original-form PDFs published with embedded fonts; PNG rendering pending, no independent visual review. See [PHASE20.md](PHASE20.md). No fitting or acceptance.

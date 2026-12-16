@@ -563,7 +563,9 @@
       "figure": "5a",
       "group": "5a",
       "data": "lippmann_riegler_2003/digitized/figure_5a.csv",
-      "additional_data": [],
+      "additional_data": [
+        "lippmann_riegler_2003/digitized/figure_5a_full.csv"
+      ],
       "source": null,
       "overlay": null,
       "reconstruction": "lippmann_riegler_2003/validation/figure_5a_reconstructed.svg",
@@ -799,6 +801,28 @@
       "overlay": "lippmann_riegler_2003/validation/figure_7_overlay.png",
       "reconstruction": null,
       "review": "lippmann_riegler_2003/validation/figure_7_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "5b",
+      "group": "5b",
+      "data": "lippmann_riegler_2003/digitized/figure_5b_full.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase20_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "4b",
+      "group": "4b",
+      "data": "lippmann_riegler_2003/digitized/figure_4b_intervals.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase20_review.md"
     }
   ],
   "transcription_records": [

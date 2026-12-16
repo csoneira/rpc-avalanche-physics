@@ -20,8 +20,10 @@
       "evidence_kind": "numerical",
       "review_status": "pending_independent_review",
       "extracted_panels": [
-        "5a"
-      ]
+        "5a",
+        "5b"
+      ],
+      "extraction_note": "Full 2062 + 1151 original form vertices, paired paths, phase20_manifest.json; prior subset preserved."
     },
     {
       "dataset_id": "lippmann_riegler_2003-02",
@@ -42,8 +44,10 @@
       "observable": "charge_spectrum",
       "priority": "P2",
       "initial_order": null,
-      "status": "candidate_unverified",
-      "evidence_kind": null
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "204 graphical runs, original-form PDF evidence; PNG pending."
     },
     {
       "dataset_id": "lippmann_riegler_2003-04",

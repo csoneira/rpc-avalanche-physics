@@ -1,0 +1,242 @@
+{
+  "source_commit": "341905374c9315e7ac9c213bb5121f974019d2e8",
+  "source_path": "lippmann_riegler_2003/original_paper.pdf",
+  "source_git_blob_sha1": "78fe262069e3b5b0ede87537f31e1adab8eae143",
+  "source_pdf_sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+  "source_version": "Author manuscript dated 2002-11-07",
+  "figure5": {
+    "page_1based": 4,
+    "gap_mm": 0.3,
+    "gas_percent": {
+      "C2H2F4": 85,
+      "iC4H10": 5,
+      "SF6": 10
+    },
+    "initial_electrons": 1,
+    "initial_position": "cathode",
+    "time_unit": "a.U.; caption gives approximate 100 steps per 0.5 ns",
+    "notes": "Four individual paired numerical histories, not ensembles or independent vertices. Figure 5a axis says electron number although caption uses broader charge-carrier wording. Full vertices supersede 112 earlier samples in cumulative count; earlier files unchanged. Panel calibrations are separate, 100-a.u. tick slightly displaced; no artificial alignment/interpolation. Values below one electron at plotted termination not physical fractional electrons. 5b y-axis starts at 5 kV/mm; field is maximum in gap, not field at electron centroid.",
+    "series": [
+      {
+        "panel": "5a",
+        "form": 79,
+        "offsets": [
+          4585,
+          17380,
+          29517,
+          40350
+        ],
+        "counts": [
+          587,
+          557,
+          497,
+          421
+        ],
+        "x": [
+          186.03027,
+          510.28711,
+          0,
+          600
+        ],
+        "y": [
+          524.30469,
+          803.26465,
+          0,
+          8
+        ],
+        "log": true,
+        "dashes": [
+          "[2 2]",
+          "[]",
+          "[6 2 2 2]",
+          "[4 4]"
+        ],
+        "stats": [
+          {
+            "voltage_kV": 2.8,
+            "vertices": 587,
+            "peak": 23793067.744120106,
+            "peak_time_au": 388.49954869109314,
+            "initial": 1.9782143290312701,
+            "last_time_au": 632.4467974214515,
+            "last_value": 0.49954373390754914
+          },
+          {
+            "voltage_kV": 3,
+            "vertices": 557,
+            "peak": 39821622.968397036,
+            "peak_time_au": 366.4756185251173,
+            "initial": 1,
+            "last_time_au": 625.4716970658199,
+            "last_value": 0.4995595677179206
+          },
+          {
+            "voltage_kV": 3.2,
+            "vertices": 497,
+            "peak": 60528607.102529936,
+            "peak_time_au": 350.40763365238496,
+            "initial": 1,
+            "last_time_au": 542.988619762038,
+            "last_value": 0.4998175975818679
+          },
+          {
+            "voltage_kV": 3.4,
+            "vertices": 421,
+            "peak": 89804945.03772575,
+            "peak_time_au": 335.3768635998549,
+            "initial": 1,
+            "last_time_au": 458.4057995507511,
+            "last_value": 0.4993824555608514
+          }
+        ],
+        "vertex_count": 2062
+      },
+      {
+        "panel": "5b",
+        "form": 79,
+        "offsets": [
+          51626,
+          57702,
+          63940,
+          70339
+        ],
+        "counts": [
+          279,
+          286,
+          293,
+          293
+        ],
+        "x": [
+          185.91309,
+          511.06641,
+          0,
+          600
+        ],
+        "y": [
+          182.63574,
+          454.4668,
+          10,
+          50
+        ],
+        "log": false,
+        "dashes": [
+          "[2 2]",
+          "[]",
+          "[6 2 2 2]",
+          "[4 4]"
+        ],
+        "stats": [
+          {
+            "voltage_kV": 2.8,
+            "vertices": 279,
+            "peak": 24.047529373574896,
+            "peak_time_au": 375.6142671401909,
+            "initial": 9.324604038993924,
+            "last_time_au": 629.365949577264,
+            "last_value": 15.93917854714616
+          },
+          {
+            "voltage_kV": 3,
+            "vertices": 286,
+            "peak": 31.39914842696784,
+            "peak_time_au": 351.65802397465905,
+            "initial": 10,
+            "last_time_au": 629.365949577264,
+            "last_value": 20.071599617792025
+          },
+          {
+            "voltage_kV": 3.2,
+            "vertices": 293,
+            "peak": 39.424583048015194,
+            "peak_time_au": 328.3937436037867,
+            "initial": 10.675109018079098,
+            "last_time_au": 629.3587345194567,
+            "last_value": 25.475634020630316
+          },
+          {
+            "voltage_kV": 3.4,
+            "vertices": 293,
+            "peak": 48.25733232986694,
+            "peak_time_au": 308.60020128350527,
+            "initial": 11.324496177883425,
+            "last_time_au": 629.369547879751,
+            "last_value": 31.476746623435897
+          }
+        ],
+        "vertex_count": 1151
+      }
+    ]
+  },
+  "figure4b": {
+    "page_1based": 3,
+    "gap_mm": 0.3,
+    "voltage_kV": 3,
+    "pressure_mbar": 1013,
+    "temperature_K": 296.15,
+    "gas_percent": {
+      "C2H2F4": 85,
+      "iC4H10": 5,
+      "SF6": 10
+    },
+    "source_kind": "numerical space-charge-enabled total signal charge spectrum",
+    "form": 63,
+    "offset": 1120,
+    "path_vertices": 418,
+    "interval_count": 204,
+    "x": [
+      191.16992,
+      508.97363,
+      0,
+      10
+    ],
+    "y": [
+      106.61133,
+      417.87012,
+      0,
+      70
+    ],
+    "major_ticks": [
+      191.16992,
+      254.76904,
+      318.17676,
+      381.77637,
+      445.37402,
+      508.97363,
+      191.16992,
+      159.37061
+    ],
+    "printed_mean_pC": 1.95,
+    "notes": "Displayed positive-width horizontal runs only, including baseline runs and negative displayed charge coordinate. Counts remain calibrated floating-point graphical levels; no integer rounding, bin reconstruction, or normalization. The first large peak near zero is retained, no pedestal subtraction."
+  },
+  "coordinate_sensitivity": {
+    "page_pt": 0.5,
+    "page_scale_fig5": 0.5336,
+    "notes": "Nominal coordinate sensitivity only; axis-label placement, irregular tick spacing and curve discretization impose additional uncertainty. No physical statistical error inferred."
+  },
+  "evidence": {
+    "pdf_git_blob_sha1": {
+      "lippmann_riegler_2003/figures/figure_5_source_form.pdf": "912e3712f348ee17702df87bead920c691982928",
+      "lippmann_riegler_2003/validation/figure_5_source_overlay.pdf": "b317165991cf8903b927b629d765d92cfff59221",
+      "lippmann_riegler_2003/figures/figure_4b_source_form.pdf": "b2a65677c947a76a88d0b79b2662c85b98937f2c",
+      "lippmann_riegler_2003/validation/figure_4b_source_overlay.pdf": "0a04b390174e5506f19f1633fb107af6e2c083dd"
+    },
+    "marks": {
+      "figure5": 234,
+      "figure4b": 204
+    },
+    "method": "Source forms and recursive original objects copied byte-for-byte into cropped standalone PDFs, embedded fonts retained; overlays add purple crosshairs in native form coordinates. PDF xref and source paths checked programmatically; no raster render or independent visual inspection in this session. PNG evidence gate remains pending."
+  },
+  "counts": {
+    "prior": 12041,
+    "figure5a_full": 2062,
+    "figure5a_previous_subset_excluded": 112,
+    "figure5b": 1151,
+    "figure4b_intervals": 204,
+    "net_new_representation_rows": 3305,
+    "current": 15346,
+    "graphical_records": 70,
+    "covered_png_records": 56,
+    "derived_phase17": 45
+  },
+  "status": "extracted_pending_visual_and_independent_review"
+}

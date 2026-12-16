@@ -6,7 +6,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "lippmann_vincke_riegler_2009-01","lippmann_vincke_riegler_2009","numerical","8","effective_townsend_vs_population","P1","2","extracted",
 "lippmann_riegler_2003-01","lippmann_riegler_2003","numerical","5(a)","electron_population_vs_time","P1","3","extracted","numerical"
 "lippmann_riegler_2003-02","lippmann_riegler_2003","numerical","6(a,b)","total_and_induced_charge_vs_field","P1","4","extracted",
-"lippmann_riegler_2003-03","lippmann_riegler_2003","numerical","4(b)","charge_spectrum","P2",,"candidate_unverified",
+"lippmann_riegler_2003-03","lippmann_riegler_2003","numerical","4(b)","charge_spectrum","P2",,"extracted",numerical
 "lippmann_riegler_2003-04","lippmann_riegler_2003","numerical","7","normalized_induced_to_total_charge_ratio","P2",,"extracted",numerical
 "aielli_et_al_2003-01","aielli_et_al_2003","mixed","2","total_charge_vs_voltage","P1","5","extracted","experimental"
 "aielli_et_al_2003-02","aielli_et_al_2003","mixed","1","prompt_charge_vs_voltage","P1","6","extracted","experimental"
@@ -85,3 +85,4 @@ rigoletti_et_al_2023-03,rigoletti_et_al_2023,experimental,Table 2,mean_avalanche
 lippmann_2003_thesis-6_21a_printed_means,lippmann_2003_thesis,numerical,6.21a,mean_total_signal_charge_pure_isobutane,P1,,extracted,numerical
 lippmann_2003_thesis-7_9_crossref,lippmann_2003_thesis,numerical,7.9,duplicate_population_labels_and_local_alpha_bounds,P1,,extracted,numerical
 rcc_2026-preprint_v1-15_16_stats,rcc_2026,numerical,15;16,preprint_printed_charge_and_ratio_statistics,P1,,extracted,numerical
+lippmann_riegler_2003-01b,lippmann_riegler_2003,numerical,5(b),maximum_electric_field_vs_time,P1,,extracted,numerical
