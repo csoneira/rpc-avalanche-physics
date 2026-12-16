@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 36
-Status: EXECUTED
-Owner: CHATGPT
-Packet: [AXISYM-015](docs/coordination/packets/AXISYM-015.md)
-Base: 4b62850315cbbcaf7d540ad1ca81f4cad4913379
-Evidence: [execution record](docs/research_log/2026-12-16_08-52-09_codex_axisym_015.md)
-Summary: Reduced laws describe saved synthetic suppression; free-B is window-sensitive and N_half is outside support.
-Next: Review descriptive model comparison; no physical fit or prediction claim.
-Handoff: 2026-12-16T08:52:09+02:00 | CODEX -> CHATGPT
+Sequence: 37
+Status: READY
+Owner: CODEX
+Packet: [AXISYM-016](docs/coordination/packets/AXISYM-016.md)
+Base: 891005ad4bd537aba1df42284bf793eb0439ac8c
+Evidence: [review](docs/research_log/2026-12-16_08-56-59_axisym_015_review.md)
+Summary: M3 fits best descriptively but parameters depend strongly on fitting window.
+Next: Extend reference to 35 ns and test frozen fits on new qualifying states.
+Handoff: 2026-12-16T08:56:59+02:00 | CHATGPT -> CODEX
