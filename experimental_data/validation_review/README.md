@@ -8,7 +8,7 @@ Inventory: 210 graphical files, 256 digitized CSV files (includes raw, alternate
 
 ## Recorded review decisions
 
-**Aielli et al. (2003): graphically validated by user**, Figures 1, 2 and 7. Three datasets approved visually; zero scientifically accepted. [Decision register](decisions.json).
+**Aielli et al. (2003): graphically validated by user**, Figures 1, 2 and 7. **Ammosov et al. (2002): graphically validated by user**, Figures 2, 3(a,b), 5 and 6; Figure 4(a,b) pending source comparison. Eight datasets approved visually across two publications; zero scientifically accepted. [Decision register](decisions.json).
 
 ## Publication review pages
 
@@ -16,7 +16,7 @@ Inventory: 210 graphical files, 256 digitized CSV files (includes raw, alternate
 |---|---:|---:|---:|---:|
 | [aielli et al 2003 — validated visually](aielli_et_al_2003.md) | 12 | 6 | 3 | 0 |
 | [aielli et al 2016](aielli_et_al_2016.md) | 0 | 1 | 0 | 0 |
-| [ammosov et al 2002](ammosov_et_al_2002.md) | 16 | 11 | 5 | 1 |
+| [ammosov et al 2002 — five comparisons validated](ammosov_et_al_2002.md) | 16 | 11 | 5 | 1 |
 | [ammosov et al 2004 dhcal](ammosov_et_al_2004_dhcal.md) | 0 | 1 | 0 | 0 |
 | [atlas 2021](atlas_2021.md) | 0 | 1 | 0 | 0 |
 | [blanco fonte lopes 2023](blanco_fonte_lopes_2023.md) | 7 | 8 | 1 | 0 |

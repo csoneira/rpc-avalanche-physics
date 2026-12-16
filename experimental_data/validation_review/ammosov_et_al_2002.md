@@ -2,7 +2,7 @@
 
 [Return to review index](README.md) · [Publication directory](../ammosov_et_al_2002/README.md)
 
-Inventory grouped by publication figure number; grouping does not establish exact panel/series correspondence. Every file below existed at the pinned Phase 50 commit. Images are unchanged repository artifacts, not newly generated comparisons. Inspect source fidelity, coverage and physical meaning before acceptance. All decisions pending.
+Inventory grouped by publication figure number; grouping does not establish exact panel/series correspondence. Every file below existed at the pinned Phase 50 commit. Images are unchanged repository artifacts, not newly generated comparisons. Inspect source fidelity, coverage and physical meaning before acceptance. **User graphical approval recorded on 2026-12-16 for Figures 2, 3(a,b), 5 and 6.** Figure 4(a,b) remains pending because its source comparison is missing. [Decision record](decisions.json).
 
 ## Figure 2
 
@@ -18,7 +18,7 @@ Numerical files: [figure_2_detection_probability.csv](../ammosov_et_al_2002/digi
 
 [![figure_2_source.png](../ammosov_et_al_2002/figures/figure_2_source.png)](../ammosov_et_al_2002/figures/figure_2_source.png)
 
-Review decision: **pending**.
+Review decision: **graphically validated by user** (2026-12-16). Scientific acceptance pending.
 
 ## Figure 3
 
@@ -58,7 +58,7 @@ Numerical files: [figure_3a.csv](../ammosov_et_al_2002/digitized/figure_3a.csv) 
 
 [![figure_3b_overlay.svg](../ammosov_et_al_2002/validation/figure_3b_overlay.svg)](../ammosov_et_al_2002/validation/figure_3b_overlay.svg)
 
-Review decision: **pending**.
+Review decision: **graphically validated by user** (2026-12-16). Scientific acceptance pending.
 
 ## Figure 4
 
@@ -74,7 +74,7 @@ Numerical files: [figure_4a.csv](../ammosov_et_al_2002/digitized/figure_4a.csv) 
 
 [![figure_4b_reconstructed.svg](../ammosov_et_al_2002/validation/figure_4b_reconstructed.svg)](../ammosov_et_al_2002/validation/figure_4b_reconstructed.svg)
 
-Review decision: **pending**.
+Review decision: **pending source comparison**; positive user feedback recorded for the publication page.
 
 ## Figure 5
 
@@ -90,7 +90,7 @@ Numerical files: [figure_5_data.csv](../ammosov_et_al_2002/digitized/figure_5_da
 
 [![figure_5_source.png](../ammosov_et_al_2002/figures/figure_5_source.png)](../ammosov_et_al_2002/figures/figure_5_source.png)
 
-Review decision: **pending**.
+Review decision: **graphically validated by user** (2026-12-16). Scientific acceptance pending.
 
 ## Figure 6
 
@@ -106,5 +106,5 @@ Numerical files: [figure_6_data.csv](../ammosov_et_al_2002/digitized/figure_6_da
 
 [![figure_6_source.png](../ammosov_et_al_2002/figures/figure_6_source.png)](../ammosov_et_al_2002/figures/figure_6_source.png)
 
-Review decision: **pending**.
+Review decision: **graphically validated by user** (2026-12-16). Scientific acceptance pending.
 

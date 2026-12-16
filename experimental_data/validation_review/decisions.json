@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "graphically_validated_datasets": 3,
+  "graphically_validated_datasets": 8,
   "scientifically_accepted_datasets": 0,
   "decisions": [
     {
@@ -52,6 +52,91 @@
               "sha": "5e234f607596b7375755f0fe80daf20948d83a99"
             }
           ]
+        }
+      ]
+    },
+    {
+      "paper_id": "ammosov_et_al_2002",
+      "date": "2026-12-16",
+      "reviewer": "user",
+      "statement": "excellent",
+      "scope": "User approval of the displayed publication review page, applied to the five available source comparisons (2, 3a, 3b, 5, 6).",
+      "evidence_commit": "b1e6b5c1655b8840171dc0666339204655871047",
+      "review_page_commit": "05b217f80c22b8a610bb966ddad7c194b13c20e1",
+      "scientifically_accepted": false,
+      "limitations": "Figure 4(a,b) has reconstructions but no source overlay; comparison validation remains pending despite positive publication-level feedback. Exact PDF provenance and physical-context/uncertainty acceptance remain pending.",
+      "datasets": [
+        {
+          "dataset_id": "ammosov_et_al_2002-01",
+          "figure": "3(a)",
+          "observable": "mean_induced_charge_vs_voltage",
+          "review_status": "graphically_validated_by_user",
+          "scientifically_accepted": false,
+          "evidence": [
+            {
+              "path": "experimental_data/ammosov_et_al_2002/validation/figure_3a_overlay.png",
+              "sha": "89d08bcbfc011f0ebe8404b949b53390d5265835"
+            }
+          ]
+        },
+        {
+          "dataset_id": "ammosov_et_al_2002-02",
+          "figure": "3(b)",
+          "observable": "streamer_probability_vs_voltage",
+          "review_status": "graphically_validated_by_user",
+          "scientifically_accepted": false,
+          "evidence": [
+            {
+              "path": "experimental_data/ammosov_et_al_2002/validation/figure_3b_overlay.png",
+              "sha": "e582371bf7d7470dcbdce5bb0e484d7a77e8c1c8"
+            }
+          ]
+        },
+        {
+          "dataset_id": "ammosov_et_al_2002-04",
+          "figure": 2,
+          "observable": "detection_probability_vs_laser_intensity",
+          "review_status": "graphically_validated_by_user",
+          "scientifically_accepted": false,
+          "evidence": [
+            {
+              "path": "experimental_data/ammosov_et_al_2002/figures/figure_2_comparison.svg",
+              "sha": "7970914db4a3fd6e74910736e941b6efa7c72e67"
+            }
+          ]
+        },
+        {
+          "dataset_id": "ammosov_et_al_2002-05",
+          "figure": 5,
+          "observable": "mean_induced_charge_pC_vs_voltage_at_max_laser_intensity",
+          "review_status": "graphically_validated_by_user",
+          "scientifically_accepted": false,
+          "evidence": [
+            {
+              "path": "experimental_data/ammosov_et_al_2002/figures/figure_5_comparison.svg",
+              "sha": "aade0012a760380ad2250d7f7021368548fa4a1e"
+            }
+          ]
+        },
+        {
+          "dataset_id": "ammosov_et_al_2002-06",
+          "figure": 6,
+          "observable": "streamer_probability_vs_voltage_at_max_laser_intensity",
+          "review_status": "graphically_validated_by_user",
+          "scientifically_accepted": false,
+          "evidence": [
+            {
+              "path": "experimental_data/ammosov_et_al_2002/figures/figure_6_comparison.svg",
+              "sha": "20c2a93a08a92c9deac832ad0f5d1f6c45d9362a"
+            }
+          ]
+        }
+      ],
+      "pending_datasets": [
+        {
+          "dataset_id": "ammosov_et_al_2002-03",
+          "figure": "4(a,b)",
+          "reason": "missing original-source comparison"
         }
       ]
     }

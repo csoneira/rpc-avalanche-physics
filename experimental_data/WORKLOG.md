@@ -256,3 +256,7 @@ Extraction paused at user direction. [Visual review gallery](validation_review/R
 ### Phase 51 — first user validation decision (2026-12-16)
 
 Aielli et al. (2003), Figures 1, 2 and 7: user approved the graphical comparisons. Recorded three graphically validated datasets in the [decision register](validation_review/decisions.json). No scientific acceptance, new extraction or modifications to numerical evidence. Figure 6 remains unextracted.
+
+### Phase 51 — Ammosov 2002 user graphical approval (2026-12-16)
+
+User assessment: excellent. Five source comparisons (2, 3a, 3b, 5, 6) approved; Figure 4(a,b) pending source overlay. Cumulative eight graphically validated datasets and eight direct comparisons, zero scientifically accepted. No numerical changes. [Decision register](validation_review/decisions.json).

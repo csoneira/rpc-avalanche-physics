@@ -22,3 +22,7 @@ See [workflow](../README.md) and [metadata](metadata.json). Original PDF and ext
 ## Phase 43
 
 [Figure 5 charge data](digitized/figure_5_data.csv) and [comparison](figures/figure_5_comparison.svg); [Figure 6 probability data](digitized/figure_6_data.csv) and [comparison](figures/figure_6_comparison.svg). Provisional; distinguish avalanche and streamer classes.
+
+## User graphical review (2026-12-16)
+
+Figures 2, 3(a,b), 5 and 6 approved visually by the user. Figure 4(a,b) remains pending source comparison; no scientific acceptance yet. See [review page](../validation_review/ammosov_et_al_2002.md) and [decision register](../validation_review/decisions.json).
