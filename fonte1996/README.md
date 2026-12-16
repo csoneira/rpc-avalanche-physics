@@ -132,3 +132,5 @@ See [initial axisymmetric model, tests and runtime](docs/AXISYMMETRIC_INITIAL.md
 [AXISYM-028 review](../docs/research_log/2026-12-16_13-31-49_axisym_028_review.md): hosted 91-test suite passed; phase integration and scalar-seam validation before advancement, no local execution authorized.
 
 [AXISYM-030 review](../docs/research_log/2026-12-16_13-39-18_axisym_030_review.md): local-first policy retained, 93-test numerical acceptance reused. AXISYM-031 conditional protected historical import only; zero integration steps.
+
+[AXISYM-031 blocked review](../docs/research_log/2026-12-16_15-37-51_axisym_031_review.md): swap gate failed before any import. AXISYM-032 conditional resource recheck and first protected zero-step import only; thresholds unchanged.
