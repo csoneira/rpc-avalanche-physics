@@ -316,6 +316,40 @@
         625
       ],
       "source_note": "Grouped compact color-preserving hue-class preview of source PDF; source colors approximated, orange marks selected exact vector vertices."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_3_source_preview.png",
+      "source_sha": "d091bc32c9f486ce32bbdc0431259550c1ad8fd8",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_3_overlay.png",
+      "overlay_sha": "07bd80285aca43f2f3ff3d836604b7db77b76f79",
+      "w": 400,
+      "h": 200,
+      "circles": 162,
+      "bytes": 40328,
+      "source_crop_pdf_points": [
+        90,
+        104,
+        493,
+        306
+      ],
+      "source_note": "Compact thresholded hue-class source preview; orange crossing markers. Closely spaced histories overlap. Full-resolution color review preferred."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_4_source_preview.png",
+      "source_sha": "b2a7e2c2c8cb6d56f122e61b6aec6108b99ce3f0",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_4_overlay.png",
+      "overlay_sha": "cf28421cff71cda5a16a98c584490c1afd59dc4c",
+      "w": 300,
+      "h": 277,
+      "circles": 12,
+      "bytes": 21144,
+      "source_crop_pdf_points": [
+        175,
+        104,
+        435,
+        344
+      ],
+      "source_note": "Compact monochrome actual PDF crop, red rings around 12 marker centers; close measurement/simulation pairs overlap."
     }
   ]
 }

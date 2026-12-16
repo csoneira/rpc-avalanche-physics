@@ -66,6 +66,58 @@
       "evidence_kind": "numerical",
       "review_status": "pending_independent_review",
       "extraction_note": "Eight printed means, four voltages × two anode types. Histograms not extracted."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_3a",
+      "figure": "6.3a",
+      "observable": "induced_charge_threshold_crossing_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_3a"
+      ],
+      "extraction_note": "98 crossings; same ten histories in both panels. No extrapolation."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_3b",
+      "figure": "6.3b",
+      "observable": "induced_charge_threshold_crossing_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_3b"
+      ],
+      "extraction_note": "64 crossings; same ten histories in both panels. No extrapolation."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_4_simulation",
+      "figure": "6.4",
+      "observable": "effective_growth_rate_vs_field",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_4_simulation"
+      ],
+      "extraction_note": "Six solid markers; simulated 40/80 fC thresholds."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_4_measurement",
+      "figure": "6.4",
+      "observable": "effective_growth_rate_vs_field",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_4_measurement"
+      ],
+      "extraction_note": "Six open markers; measurement reported secondarily from workshop talk."
     }
   ],
   "source_title_verified": "Detector Physics of Resistive Plate Chambers",

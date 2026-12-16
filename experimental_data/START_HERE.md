@@ -27,3 +27,5 @@ Latest phase: [Phase 08](PHASE08.md). Fixed-length single-avalanche spectrum tes
 Latest phase: [Phase 09](PHASE09.md). Cross-gap total and induced numerical charges; related journal simulations and correlated observables must not be double counted. Continue remaining visual gaps.
 
 Latest phase: [Phase 10](PHASE10.md). Electron histories and local peak fields; retain arbitrary time units and distinguish local maximum from applied field. No streamer-model validation from this numerical source.
+
+Latest phase: [Phase 11](PHASE11.md). Aligned stochastic histories and threshold-dependent growth rates; do not identify finite-threshold rate with unsuppressed transport coefficient. Measurements in Fig. 6.4 are secondary evidence from reference [102].

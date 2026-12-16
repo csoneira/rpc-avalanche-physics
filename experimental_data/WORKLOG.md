@@ -75,3 +75,7 @@ Published Stocco Fig. 3 reduced-resolution hue-class source and overlay PNG for 
 Extracted 103 vector vertices from thesis Fig. 6.22, two panels, four voltages. Published grouped original-source and PNG overlay. Documented time calibration irregularity, clipping, paired histories, no photonic effects. No fitting or acceptance.
 
 Added eight printed Figure 6.7 mean induced charges (conducting vs resistive anode), with legible original source legend PNG. No histogram extraction. Cumulative 3374 representation rows. No fitting or acceptance.
+
+## Phase 11
+
+174 representation rows from thesis Figures 6.3 and 6.4; 162 crossings and 12 marker centers. Source and overlay PNG pairs published. Separate experimental and numerical series. Cumulative 3548 rows; 34/46 graphical records with online comparisons. No fitting or acceptance.

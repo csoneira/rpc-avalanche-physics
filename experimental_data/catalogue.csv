@@ -50,3 +50,7 @@ dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_ord
 "lippmann_2003_thesis-6_22a","lippmann_2003_thesis","numerical","6.22a","electron_population_as_plotted_vs_time","P1",,"extracted","numerical"
 "lippmann_2003_thesis-6_22b","lippmann_2003_thesis","numerical","6.22b","maximum_axial_field_kV_mm_vs_time","P1",,"extracted","numerical"
 "lippmann_2003_thesis-6_7_means","lippmann_2003_thesis","numerical","6.7","mean_induced_charge_vs_voltage_anode_type","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_3a","lippmann_2003_thesis","numerical","6.3a","induced_charge_threshold_crossing_time","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_3b","lippmann_2003_thesis","numerical","6.3b","induced_charge_threshold_crossing_time","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_4_simulation","lippmann_2003_thesis","mixed","6.4","effective_growth_rate_vs_field","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_4_measurement","lippmann_2003_thesis","mixed","6.4","effective_growth_rate_vs_field","P1",,"extracted","experimental"

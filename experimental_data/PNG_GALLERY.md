@@ -191,3 +191,19 @@ Every source is an actual published crop; overlays mark the recorded extraction 
 [![Original legend](lippmann_2003_thesis/figures/figure_6_7_means_source.png)](lippmann_2003_thesis/figures/figure_6_7_means_source.png)
 
 Eight printed numerical mean charges, four voltages for each anode type. This is a legible original legend crop, not a histogram overlay. [CSV](lippmann_2003_thesis/digitized/figure_6_7_means.csv).
+
+## Lippmann thesis Figure 6.3(a,b)
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_3_source_preview.png)](lippmann_2003_thesis/figures/figure_6_3_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_3_overlay.png)](lippmann_2003_thesis/validation/figure_6_3_overlay.png) |
+
+162 annotations. Compact thresholded hue-class source preview; orange crossing markers. Closely spaced histories overlap. Full-resolution color review preferred.
+
+## Lippmann thesis Figure 6.4
+
+| Original published figure | Extraction overlay |
+|---|---|
+| [![Original](lippmann_2003_thesis/figures/figure_6_4_source_preview.png)](lippmann_2003_thesis/figures/figure_6_4_source_preview.png) | [![Overlay](lippmann_2003_thesis/validation/figure_6_4_overlay.png)](lippmann_2003_thesis/validation/figure_6_4_overlay.png) |
+
+12 annotations. Compact monochrome actual PDF crop, red rings around 12 marker centers; close measurement/simulation pairs overlap.

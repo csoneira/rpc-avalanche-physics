@@ -1,0 +1,45 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_4_measurement",
+  "figure": "6.4",
+  "series_id": "measurement",
+  "pdf_page_1based": 116,
+  "printed_page": 102,
+  "source_filename": "Dissertation.pdf",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "axis_x": [
+    237.4879,
+    424.2166,
+    80,
+    100
+  ],
+  "axis_y": [
+    318.189,
+    113.2371,
+    0,
+    25
+  ],
+  "x_quantity": "applied_field_kV_cm",
+  "y_quantity": "effective_growth_rate_GHz",
+  "log_y": false,
+  "point_count": 6,
+  "path_indices": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "evidence_kind": "experimental",
+  "status": "extracted_pending_independent_review",
+  "method": "Vector marker bounding-box center",
+  "coordinate_bound_pt": 0.5,
+  "crop_pdf_points": [
+    175,
+    104,
+    435,
+    344
+  ],
+  "notes": "Figure 6.4, PDF page 116, printed page 102. Six solid-circle 1.5-D numerical values, six open-circle measurements attributed by the dissertation to reference [102], P. Fonte, Resistive plate chambers for time of flight, talk at the Compressed Baryonic Matter Workshop, GSI Darmstadt, May 13–16 2002. Original measurement source not independently recovered. Numerical Q1=40 fC and Q2=80 fC; measurement thresholds and experimental uncertainty are not stated in this caption. The reported observable is the effective two-threshold growth rate ln(Q2/Q1)/(t2-t1); equality to (alpha-eta)*v_D holds only for exponential growth. The dashed 23.5 GHz unsuppressed reference is a printed reference line, not a series of transport measurements and not a universal field-independent gas coefficient. No fitting. Coordinate allowance +/-0.5 pt is graphical sensitivity only."
+}
