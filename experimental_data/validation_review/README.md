@@ -27,9 +27,9 @@ Progress: **51/51 overlay views approved by the user**. Formal scientific accept
 
 **User review completed on 2026-12-17:** all displayed overlays approved. Missing overlays and scientific acceptance remain outstanding; approval applies to the exact reviewed view bytes recorded in the register.
 
-## Second review stage
+## Second review stage (completed)
 
-[Open the side-by-side numerical-axis review gallery](axis_review/README.md): approved overlay on the left, numerical reconstruction on the right. All 51 pairs await axis/unit approval.
+[Open the side-by-side numerical-axis review gallery](axis_review/README.md): approved overlay on the left, numerical reconstruction on the right. All 51 pairs approved by the user on 2026-12-17.
 
 ## Overlay figures
 

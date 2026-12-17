@@ -71,10 +71,10 @@ The [literature database](../../../experimental_data/README.md), [worklog](../..
 | Graphically approved overlay views across 16 publications | 51 |
 | Individually graphically validated datasets | 8 |
 | Paired axis-review entries | 51 |
-| Axis review approved | 0 |
+| Axis review approved | 51 |
 | Scientifically accepted datasets | 0 |
 
-Counts use different definitions and pinned inventories; do not reconcile them by inventing missing figures or treating graphical approval as acceptance. All 51 displayed overlay views were approved by the user; scope and source/display Git blob IDs are in the [decision register](../../../experimental_data/validation_review/decisions.json). Phase 52 provides numerical-axis reconstructions for inspection, not approval. Partial extraction, missing native source images, uncertain calibration/context, nonpositive points omitted from logarithmic display and unknown units remain documented. No literature dataset is authorized for quantitative fitting until source/units/selection/uncertainty/observable review and accepted status. Keep experimental observations, published simulations, theory and derived rows separate.
+Counts use different definitions and pinned inventories; do not reconcile them by inventing missing figures or treating graphical approval as acceptance. All 51 displayed overlay views were approved by the user; scope and source/display Git blob IDs are in the [decision register](../../../experimental_data/validation_review/decisions.json). Phase 52 numerical-axis reconstructions were subsequently approved in full by the user on 2026-12-17 (Phase 53, 51 paired entries / 78 reconstruction references). See the [final literature review](../../../experimental_data/FINAL_REVIEW.md). Partial extraction, missing native source images, uncertain calibration/context, nonpositive points omitted from logarithmic display and unknown units remain documented. No literature dataset is authorized for quantitative fitting until source/units/selection/uncertainty/observable review and accepted status. Keep experimental observations, published simulations, theory and derived rows separate.
 
 ## 4. Verification and version
 

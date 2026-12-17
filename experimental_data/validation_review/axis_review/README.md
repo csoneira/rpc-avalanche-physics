@@ -2,7 +2,7 @@
 
 Second review stage. Left: exact previously approved source overlay. Right: numerical reconstruction(s), with quantitative axis labels and tick values. Click any image for full size. No standalone original panels are displayed.
 
-**All 51 overlays have been approved in the first review; all 51 numerical-axis review decisions remain pending.** Existing reconstructions are reused without a new calibration audit. Newly generated plots expose the stored values and units; their review limits can differ from the original publication. No scientific acceptance or new extraction.
+**All 51 overlays have been approved in the first review; all 51 numerical-axis comparisons have also been approved by the user on 2026-12-17.** Existing reconstructions are reused without a new calibration audit. Newly generated plots expose the stored values and units; their review limits can differ from the original publication. No scientific acceptance or new extraction.
 
 | Publication | Paired overlays |
 |---|---:|
@@ -25,13 +25,15 @@ Second review stage. Left: exact previously approved source overlay. Right: nume
 
 [Overlay-only gallery](../README.md) · [Pairing manifest](manifest.json) · [New reconstruction configs: batch 1](csv_reconstruction_batch1.json) · [Batch 2](csv_reconstruction_batch2.json) · [Extracted reconstruction panels](derived_reconstructions.json)
 
+**Review complete (51/51).** Approval covers the displayed numerical representations, not missing evidence, uncertainty or physical acceptance. See the [final consolidation](../../FINAL_REVIEW.md).
+
 ## All comparisons
 
 ### aielli et al 2003
 
 #### figure 1
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -39,7 +41,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 2
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -47,7 +49,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 7
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -57,7 +59,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 2
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -65,7 +67,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 3a
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -73,7 +75,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 3b
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -81,7 +83,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 5
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -89,7 +91,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 6
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -99,7 +101,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 2c
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -109,7 +111,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 5
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -117,7 +119,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 8
 
-Reconstruction: existing panel reconstructions. Axis review: **pending**.
+Reconstruction: existing panel reconstructions. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -127,7 +129,7 @@ Reconstruction: existing panel reconstructions. Axis review: **pending**.
 
 #### figure 2
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -135,7 +137,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 3
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -143,7 +145,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 5
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -151,7 +153,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 6 isobutane01
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -159,7 +161,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 6 isobutane03
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -167,7 +169,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 6 methane01
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -175,7 +177,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 6 methane03
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -183,7 +185,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 6 standard01
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -191,7 +193,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 6 standard03
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -201,7 +203,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 6 1
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -211,7 +213,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 2
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -221,7 +223,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 3
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -231,7 +233,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 4
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -241,7 +243,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 5
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical. Very large archived pC values require unit/calibration review; no rescaling applied.
 
@@ -251,7 +253,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 8
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -261,7 +263,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 9
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -271,7 +273,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 10
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -281,7 +283,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 11
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical. 171/177 intervals plotted on log y; six nonpositive ordinates excluded, retained in CSV.
 
@@ -291,7 +293,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 12 field extrema
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical. Right: extrema versus snapshot time, not the spatial profiles on the left.
 
@@ -301,7 +303,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 12
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical. Selected overlay vertices, split by physical units; panel h uses abscissa as printed.
 
@@ -311,7 +313,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 13
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -321,7 +323,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 14
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -331,7 +333,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 6 15
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -339,7 +341,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 6 16
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -347,7 +349,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 6 22
 
-Reconstruction: existing panel reconstructions. Axis review: **pending**.
+Reconstruction: existing panel reconstructions. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -357,7 +359,7 @@ Reconstruction: existing panel reconstructions. Axis review: **pending**.
 
 #### figure 6a
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -365,7 +367,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 7
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -377,7 +379,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 18
 
-Reconstruction: existing panel reconstructions. Axis review: **pending**.
+Reconstruction: existing panel reconstructions. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -387,7 +389,7 @@ Reconstruction: existing panel reconstructions. Axis review: **pending**.
 
 #### figure 8a
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -395,7 +397,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 8b
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -405,7 +407,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 1 total isobutane partial
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 Source crop lacks original axis labels; numerical axes can be inspected but full source-axis verification is pending.
 
@@ -417,7 +419,7 @@ Source crop lacks original axis labels; numerical axes can be inspected but full
 
 #### figure 1 models
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -427,7 +429,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 1
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -437,7 +439,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 7
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 Thresholded source derivative; full-fidelity source remains pending.
 
@@ -449,7 +451,7 @@ Thresholded source derivative; full-fidelity source remains pending.
 
 #### figure 10a
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -457,7 +459,7 @@ Reconstruction: existing comparison reconstruction isolated. Axis review: **pend
 
 #### figure 10b
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical. Source crop lacks original axis labels; numerical axes can be inspected but full source-axis verification is pending.
 
@@ -469,7 +471,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 2
 
-Reconstruction: existing panel reconstructions. Axis review: **pending**.
+Reconstruction: existing panel reconstructions. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -479,7 +481,7 @@ Reconstruction: existing panel reconstructions. Axis review: **pending**.
 
 #### figure 3
 
-Reconstruction: existing panel reconstructions. Axis review: **pending**.
+Reconstruction: existing panel reconstructions. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -489,7 +491,7 @@ Reconstruction: existing panel reconstructions. Axis review: **pending**.
 
 #### figure 3
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
@@ -497,7 +499,7 @@ Reconstruction: existing reconstruction. Axis review: **pending**.
 
 #### figure 5 sst
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|
