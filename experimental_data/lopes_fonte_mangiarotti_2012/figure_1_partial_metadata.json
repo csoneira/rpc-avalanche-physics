@@ -1,0 +1,24 @@
+{
+  "dataset_id": "lopes_fonte_mangiarotti_2012-01",
+  "source": "Lopes, Fonte and Mangiarotti, NIM A 661 (2012) S194–S197, DOI 10.1016/j.nima.2010.08.073, Figure 1 bottom panel",
+  "source_pdf_sha256": "b094435d1dabbab7ff960c8ac613ea1a8415dcac6df3d47320d00c9c088c884f",
+  "gas": {
+    "iC4H10": 100
+  },
+  "gap_count": 1,
+  "gap_mm": 0.3,
+  "primary_ionization": "cosmic rays; coincidence of outer chambers",
+  "hardware_threshold_mV": 10,
+  "reduced_field_Td": null,
+  "field_condition": "highest measured E/N for this mixture with streamer fraction at or below 10%; exact value not assigned",
+  "observable": "total charge spectrum",
+  "streamer_boundary_pC": 10,
+  "physical_classification": "above authors' streamer boundary; unsuitable for avalanche-only fitting",
+  "representation": "20 partial displayed horizontal step intervals, not verified original histogram bins or counts",
+  "statistical_uncertainty": null,
+  "coordinate_allowance_px": 1.5,
+  "source_crop_note": "native pixel crop of selected segment, no axes or legend in crop; full native image recoverable from exact PDF xref 16",
+  "rights": "publisher copyright indicated; user authorized limited figure crop archival; independent license not verified",
+  "remaining": "all prompt traces and remaining total charge traces/regions; cannot reconstruct where grayscale overlap makes identity ambiguous",
+  "status": "partial extraction, independent review pending"
+}

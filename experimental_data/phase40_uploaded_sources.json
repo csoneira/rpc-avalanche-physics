@@ -1,0 +1,128 @@
+[
+  {
+    "filename": "2012_Review_of_RPC_simula.pdf",
+    "pages": 69,
+    "sha256": "9424c9c0574459ff001a40fb423f82b5865a0ff29364198a55b40d84e0dc25ad",
+    "publication": "Fonte 2012",
+    "priority_note": "review; analytical and numerical evidence",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2012_Systematic_study_of.pdf",
+    "pages": 4,
+    "sha256": "b094435d1dabbab7ff960c8ac613ea1a8415dcac6df3d47320d00c9c088c884f",
+    "publication": "Lopes, Fonte and Mangiarotti 2012",
+    "priority_note": "Figure 1 prompt and total charge spectra; 0.3 mm single gap",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2013_Analytical_calculati.pdf",
+    "pages": 10,
+    "sha256": "41fdab190b68f23b6491aa51e34964f73099e4f612194f613dbfec48be9babd1",
+    "publication": "Fonte 2013",
+    "priority_note": "analytical low-gain spectrum; distinguish reused evidence",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2013_Study_of_standalone.pdf",
+    "pages": 9,
+    "sha256": "e65b2a17c4e427ec3c1fb7240247a7fe6ab266ec1b2a3af6bc35fd1fb4184420",
+    "publication": "Lopes et al. 2013",
+    "priority_note": "outdoor RPC charge spectra",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2014_Precision_measuremen.pdf",
+    "pages": 10,
+    "sha256": "9017e887f6f474f1f49b12721a641309ca814608bd324b84bb86861ed546c6f9",
+    "publication": "Naumann et al. 2014",
+    "priority_note": "Figure 7 extracted in phase 40; Figures 6, 8, 9 pending",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2019_Charge_measurement_o.pdf",
+    "pages": 7,
+    "sha256": "52032472ff580e13131b710b7ef9018f5ac5bda776c0c035c69f756a15e27ce6",
+    "publication": "Shiroya et al. 2019",
+    "priority_note": "existing fit means; remaining spectral geometry",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2022_On_a_new_environment.pdf",
+    "pages": 22,
+    "sha256": "ef0549aa0e1dfb230d652fd5667e60115eedd049a17e44d9b124e04e5579161a",
+    "publication": "Proto et al. 2022 (arXiv v2)",
+    "priority_note": "Figures 10, 14 and other charge observables",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2022_Precise_measurement.pdf",
+    "pages": 7,
+    "sha256": "f01e34b3021b96675db09917cabb03198f165f00d2a6179819fa93f681da77e6",
+    "publication": "Fan et al. 2022",
+    "priority_note": "existing transport and signal charge; validation",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2023_Performance_studies.pdf",
+    "pages": 7,
+    "sha256": "acaf5cfa0d680eefa2645cb1f5e01299be59c1ffde5fef3c19753ac11e2388ac",
+    "publication": "Rigoletti et al. 2023",
+    "priority_note": "Figure 8 five vector spectra; vertical numerical scale absent",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2023_Sealed_zero_gas_flow.pdf",
+    "pages": 6,
+    "sha256": "be18aae93338f47d1f81d2b5c67857f7067a2dbe66491f1d75235edb985a59b4",
+    "publication": "Blanco et al. 2023",
+    "priority_note": "existing Figure 2; validation; arbitrary charge units",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2024_High_rate_tests_on_r.pdf",
+    "pages": 15,
+    "sha256": "ae08eb0d9eca34ab20f8541abf1a22c0a05d20b97658bddb0125c548011a687c",
+    "publication": "RPC ECOgas@GIF++ 2024",
+    "priority_note": "Figure 5 and irradiation benchmarks",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2024_Pulsed_townsend_elec.pdf",
+    "pages": 5,
+    "sha256": "0bd358bf289a2f6524655971eed3004710477e566289097085e494639306ff5c",
+    "publication": "Stocco et al. 2024",
+    "priority_note": "existing transport; original LXCat data preferred",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2024_Timing_RPCs_25_years.pdf",
+    "pages": 33,
+    "sha256": "44bae69c9c86e9b22b6524395e94f78820801e947c55b3c539c6e91651d23279",
+    "publication": "Fonte 2024",
+    "priority_note": "slide 32 model motivation; duplicated historical results",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2026_A_standalone_simulat.pdf",
+    "pages": 22,
+    "sha256": "4542f59c71b7bdb1920117ea7e19389301eae762a175c888741d13c1af7f31cb",
+    "publication": "Abbrescia et al. 2026",
+    "priority_note": "existing numerical benchmarks; Figure 17 follow-up",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "proposal_id": "reference_reconstruction",
+  "abstract_experiments": {
+    "reference": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {},
+      "axes": {}
+    },
+    "mesh": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "duration_ns": 200
+      },
+      "axes": {
+        "n": [
+          200,
+          400,
+          800
+        ]
+      }
+    },
+    "extended_800": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "n": 800,
+        "duration_ns": 280
+      },
+      "axes": {}
+    },
+    "extended_1200": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "duration_ns": 400
+      },
+      "axes": {}
+    },
+    "no_photo": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "n": 400,
+        "duration_ns": 200,
+        "M": 0
+      },
+      "axes": {}
+    },
+    "symmetric": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "n": 400,
+        "duration_ns": 200,
+        "photo": "symmetric"
+      },
+      "axes": {}
+    },
+    "half_cfl": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "n": 400,
+        "duration_ns": 200,
+        "cfl": 0.175
+      },
+      "axes": {}
+    },
+    "townsend": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "space": false,
+        "M": 0
+      },
+      "axes": {
+        "n": [
+          400,
+          800
+        ]
+      }
+    }
+  }
+}

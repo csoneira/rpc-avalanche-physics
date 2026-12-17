@@ -1,0 +1,78 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_9a",
+  "figure": "6.9a",
+  "pdf_page_1based": 122,
+  "printed_page": 108,
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_filename": "Dissertation.pdf",
+  "gap_mm": 0.1,
+  "evidence_kind": "numerical",
+  "source_role": "numerical",
+  "independent_of_fonte_peskov_2002": null,
+  "axis_x": [
+    128.114,
+    286.741,
+    0,
+    10
+  ],
+  "axis_y": [
+    267.004,
+    160.955,
+    0,
+    3
+  ],
+  "log_floor_pt": 288.2759,
+  "coordinate_bound_pt": 0.5,
+  "crop_pdf_points": [
+    97,
+    110,
+    497,
+    332
+  ],
+  "point_count": 218,
+  "series": [
+    {
+      "series_id": "path_56_0",
+      "path": 56,
+      "start": 0,
+      "end": 73,
+      "point_count": 37,
+      "floor_count": 5,
+      "role": "simulation",
+      "voltage_kV": 1.2,
+      "primary_pdf_path_index": null,
+      "diagnostic_mean_pC": 0.06416010346770952,
+      "printed_mean_pC": 0.064
+    },
+    {
+      "series_id": "path_92_0",
+      "path": 92,
+      "start": 0,
+      "end": 131,
+      "point_count": 66,
+      "floor_count": 5,
+      "role": "simulation",
+      "voltage_kV": 1.4,
+      "primary_pdf_path_index": null,
+      "diagnostic_mean_pC": 0.24562714384884962,
+      "printed_mean_pC": 0.249
+    },
+    {
+      "series_id": "path_92_131",
+      "path": 92,
+      "start": 131,
+      "end": 360,
+      "point_count": 115,
+      "floor_count": 6,
+      "role": "simulation",
+      "voltage_kV": 1.6,
+      "primary_pdf_path_index": null,
+      "diagnostic_mean_pC": 0.5523784549372693,
+      "printed_mean_pC": 0.559
+    }
+  ],
+  "method": "Positive-width horizontal vector intervals; exact segment indices; endpoints rounded to 0.001 PDF point",
+  "status": "extracted_pending_independent_review",
+  "notes": "Lippmann (2003) dissertation, Chapter 6, Figs. 6.8–6.10. Total signal charge spectra, 0.1/0.2/0.3 mm single-gap timing RPC, R134a/isobutane/SF6 85/5/10, T=296.15 K, p=970 mbar. Simulated means include inefficient events. 100 fC noise explicitly added for Fig. 6.8a and 6.9a; not stated for Fig. 6.10. Positive-width horizontal vector segments are displayed intervals, not necessarily original histogram bins. Preserve negative displayed charge from noise and baseline geometry. Floor rows retain graphical level but nonfloor count is blank there; never interpret floor as zero or one count. Do not extrapolate or renormalize; digitization allowance +/-0.5 PDF point per axis; raw coordinates rounded to 0.001 pt. No statistical errors inferred. Simulation voltage assignment inferred by matching width-weighted mean of nonfloor graphical intervals to the three printed means, in agreement within 3.1%; not an independent fitted mean. The printed mean is authoritative."
+}

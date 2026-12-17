@@ -1,0 +1,5 @@
+series_id,point_index,field_kV_cm,electron_drift_velocity_um_ns,sign_of_observable,y_err_minus_as_plotted,y_err_plus_as_plotted,x_digitization_bound,y_digitization_bound
+trigger_rpc,0,49.997093,87.848837,1,9.0116279,9.0116279,0.01744186,0.58139535
+trigger_rpc,1,51,105.87209,1,10.465116,10.755814,0.01744186,0.58139535
+trigger_rpc,2,51.994186,119.82558,1,11.918605,12.209302,0.01744186,0.58139535
+trigger_rpc,3,52.997093,125.05814,1,12.790698,12.5,0.01744186,0.58139535

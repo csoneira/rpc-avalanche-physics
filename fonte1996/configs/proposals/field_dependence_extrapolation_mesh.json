@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "proposal_id": "field_dependence_extrapolation_mesh",
+  "abstract_experiments": {
+    "field": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "n": 2400,
+        "duration_ns": 70
+      },
+      "axes": {
+        "E_V_m": [
+          825000,
+          850000
+        ]
+      }
+    }
+  }
+}

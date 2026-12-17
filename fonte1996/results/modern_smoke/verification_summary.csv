@@ -1,0 +1,4 @@
+mesh_cells,exact_variance_increment_m2,upwind_variance_increment_m2,muscl_variance_increment_m2
+200,4e-10,4.4e-9,8.890329360683515e-10
+400,4e-10,2.4e-9,5.175239946765589e-10
+800,4e-10,1.4e-9,4.292587279474896e-10

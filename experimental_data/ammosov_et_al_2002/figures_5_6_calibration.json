@@ -1,0 +1,139 @@
+{
+  "source_filename": "2002_Study_of_the_avalanc.pdf",
+  "pdf_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+  "page_index": 11,
+  "printed_page": 12,
+  "coordinate_system": "PyMuPDF page points, top-left origin",
+  "x": {
+    "anchors": [
+      [
+        168.1361,
+        7.2
+      ],
+      [
+        479.7811,
+        8.8
+      ]
+    ],
+    "scale": "linear",
+    "tick_paths": [
+      45,
+      77
+    ],
+    "intermediate_ticks": [
+      [
+        207.1546,
+        7.4
+      ],
+      [
+        245.9227,
+        7.6
+      ],
+      [
+        284.9412,
+        7.8
+      ],
+      [
+        323.9586,
+        8
+      ],
+      [
+        362.9771,
+        8.2
+      ],
+      [
+        401.9956,
+        8.4
+      ],
+      [
+        441.0141,
+        8.6
+      ]
+    ]
+  },
+  "figures": {
+    "5": {
+      "y": {
+        "anchors": [
+          [
+            339.6848,
+            0.1
+          ],
+          [
+            215.5154,
+            100
+          ]
+        ],
+        "scale": "log10",
+        "intermediate_ticks": [
+          [
+            298.2202,
+            1
+          ],
+          [
+            256.9801,
+            10
+          ]
+        ]
+      },
+      "crop": [
+        112,
+        178,
+        488,
+        375
+      ],
+      "source_sha256": "982af7fd137794452f5c8bc3902c56adc99c11aaafadde1dc1ffd88c82b6449d",
+      "git_blob": "0b50e5ba017962d655148ce7f7c063b32e0d0102",
+      "quantity": "mean_induced_charge_pC",
+      "dataset": "ammosov_et_al_2002-05"
+    },
+    "6": {
+      "y": {
+        "anchors": [
+          [
+            651.4449,
+            0
+          ],
+          [
+            505.6412,
+            1
+          ]
+        ],
+        "scale": "linear",
+        "intermediate_ticks": [
+          [
+            622.3743,
+            0.2
+          ],
+          [
+            593.0779,
+            0.4
+          ],
+          [
+            564.0082,
+            0.6
+          ],
+          [
+            534.7119,
+            0.8
+          ]
+        ]
+      },
+      "crop": [
+        112,
+        490,
+        488,
+        687
+      ],
+      "source_sha256": "90c7a3dd23131a8ce9c52b1227d12a50805bb6e7c15ea34338aa4fdccb607c81",
+      "git_blob": "41fa83857bd15881718a8ed11b7b5c8904b4e7ea",
+      "quantity": "streamer_probability",
+      "dataset": "ammosov_et_al_2002-06"
+    }
+  },
+  "coordinate_allowance_pt": 0.3,
+  "source_render": "72 dpi grayscale PDF crop, no threshold or resize; 376 x 197 px",
+  "marker_center": "bounding box midpoint; triangle placement consistent with Figure 6 guide endpoints; guide paths excluded",
+  "error_note": "visible vertical line endpoints only; missing endpoints not inferred; statistical meaning not established; one-sided recorded endpoints may be hidden by marker",
+  "boundary_snap_pt": 0.01
+}

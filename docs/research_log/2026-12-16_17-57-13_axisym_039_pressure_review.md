@@ -1,0 +1,7 @@
+# AXISYM-039 transient-pressure review and bounded admission
+
+Created: 2026-12-16T17:57:13+02:00 (Europe/Bucharest).
+
+User requested continue. Reverified develop cbea8bb184b1e286d2aca254cca934e32af77a67, sequence 79 BLOCKED owner CHATGPT, AXISYM-039 and report, draft PR #2, unchanged main/test. Publication only report and handover. At 17:45:50 local MemAvailable 2,301,416 KiB, SwapFree 76,808 KiB advisory, PSI some/full avg10 0.24/0.16%, disk 5538 MiB, no current-boot OOM entries; only full PSI (<0.1%) failed. No scope or numerical work started. Prior 35.5 ns charge report and two checkpoint records reverified by Codex. Initial JSON status-field assumption corrected; no data modified. No new science.
+
+Keep 1536 MiB RAM, PSI some <1.0% and full <0.1%, 512 MiB/zero swap cap, current <75%, 800 MiB disk, one thread, 60s timeout and immutable per-save checkpoints. A single avg10 measurement cannot distinguish transient from persistent pressure. AXISYM-040 allows up to two additional host snapshots spaced 10s apart solely on transient PSI pre-launch failure; max 20s sleep, no polling beyond three snapshots, no repeated scientific launch, no in-scope bypass or retries. Stop on any other failure. Same five intervals 35.5–38 ns and conditional charge analysis, no repeat import/tests/previous analysis, no source changes or plan migration. No online science, host changes, CI dispatch or data transfer. Current host state unknown; no guarantees of safe execution. Review actual results before further batch.

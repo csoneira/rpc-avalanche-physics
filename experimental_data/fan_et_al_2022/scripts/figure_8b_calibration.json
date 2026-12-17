@@ -1,0 +1,35 @@
+{
+  "paper_id": "fan_et_al_2022",
+  "figure": "8b",
+  "pdf_page_1based": 5,
+  "xref": 42,
+  "crop_pdf_points": [
+    0,
+    550,
+    801,
+    1049
+  ],
+  "coordinate_system": "native raster pixels (crop in native image coordinates)",
+  "axis_x": [
+    168,
+    719,
+    70,
+    110
+  ],
+  "axis_y": [
+    953,
+    575,
+    140,
+    260
+  ],
+  "log_y": false,
+  "notes": "Timing gas 85/5/10 R134a/isobutane/SF6; at 110 kV/cm authors report streamer ratio 50%, versus 10–12% below 110. Magboltz line excluded.",
+  "x_quantity": "field_kV_cm",
+  "y_quantity": "electron_drift_velocity_um_ns",
+  "coordinate_bound": 2,
+  "source_filename": "1-s2.0-S0168900221010202-main.pdf",
+  "source_sha256": "f01e34b3021b96675db09917cabb03198f165f00d2a6179819fa93f681da77e6",
+  "point_count": 10,
+  "status": "extracted_pending_independent_review",
+  "method": "manual marker identification in native raster; Fig.5 seed-refined using dark-pixel distance transform"
+}

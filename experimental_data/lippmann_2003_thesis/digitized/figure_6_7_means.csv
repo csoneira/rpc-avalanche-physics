@@ -1,0 +1,9 @@
+dataset_id,anode_type,voltage_kV,mean_induced_charge_pC
+lippmann_2003_thesis-6_7_means,resistive,2.3,0.024
+lippmann_2003_thesis-6_7_means,resistive,2.5,0.058
+lippmann_2003_thesis-6_7_means,resistive,2.8,0.134
+lippmann_2003_thesis-6_7_means,resistive,3,0.212
+lippmann_2003_thesis-6_7_means,conducting,2.3,0.028
+lippmann_2003_thesis-6_7_means,conducting,2.5,0.068
+lippmann_2003_thesis-6_7_means,conducting,2.8,0.180
+lippmann_2003_thesis-6_7_means,conducting,3,0.279

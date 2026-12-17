@@ -1,0 +1,36 @@
+{
+  "paper_id": "ammosov_et_al_2002",
+  "dataset_id": "ammosov_et_al_2002-02",
+  "figure": "3b",
+  "source_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+  "source_filename": "0204026v1.pdf",
+  "pdf_page_1based": 10,
+  "axis_calibration": [
+    168.13562,
+    480.03,
+    7.4,
+    8.8,
+    594.9,
+    416.28,
+    0,
+    1
+  ],
+  "y_log10": false,
+  "x_quantity": "applied_voltage_kV",
+  "y_quantity": "streamer_fraction",
+  "coordinate_system": "PyMuPDF points, origin top left",
+  "method": "PDF vector marker bounding-box centers, rounded to 0.001 pt",
+  "crop_pdf_points": [
+    115,
+    405,
+    490,
+    635
+  ],
+  "x_bound_pt": 0.5,
+  "y_bound_pt": 2,
+  "status": "extracted_pending_independent_review",
+  "notes": "Experimental. Triangle bounding-box midpoint used; 2 pt y digitization bound for marker anchor uncertainty.",
+  "point_count": 4,
+  "validation": "Visual overlay inspected online; independent review not completed; PNG evidence retained in downloadable local archive.",
+  "error_bar_semantics": "Visible plotted endpoints only; statistical interpretation not established."
+}

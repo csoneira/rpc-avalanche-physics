@@ -1,0 +1,30 @@
+{
+  "paper_id": "fan_et_al_2022",
+  "figure": "7",
+  "pdf_page_1based": 5,
+  "xref": 39,
+  "crop_pdf_points": null,
+  "coordinate_system": "native raster pixels (crop in native image coordinates)",
+  "axis_x": [
+    100,
+    718,
+    30,
+    120
+  ],
+  "axis_y": [
+    403,
+    132,
+    2,
+    3
+  ],
+  "log_y": true,
+  "notes": "HZDR measurements only, timing open squares and clear subset of trigger open circles. Low-field overlapping circles/diamonds not resolved, excluded. Visible uncertainty endpoints approximate (raster); comparison data and Magboltz curves excluded. These fitted coefficients measured in RPC, not assumed unsuppressed at high fields. Mixtures timing 85/5/10 and trigger 94.7/5/0.3 R134a/isobutane/SF6.",
+  "x_quantity": "field_kV_cm",
+  "y_quantity": "effective_Townsend_cm_inverse",
+  "coordinate_bound": 3,
+  "source_filename": "1-s2.0-S0168900221010202-main.pdf",
+  "source_sha256": "f01e34b3021b96675db09917cabb03198f165f00d2a6179819fa93f681da77e6",
+  "point_count": 14,
+  "status": "extracted_pending_independent_review",
+  "method": "manual marker identification in native raster; Fig.5 seed-refined using dark-pixel distance transform"
+}

@@ -1,0 +1,13 @@
+{
+  "markers": 9,
+  "series_counts": {
+    "streamer_B": 6,
+    "streamer_A": 3
+  },
+  "visible_upper_endpoints": 5,
+  "visible_lower_endpoints": 4,
+  "roundtrip_residual_pt": 0.00021000000003823516,
+  "x_tick_residual_pt": 0.18862500000017235,
+  "y_tick_residual_pt": 0.09014000000001943,
+  "independent_review": false
+}

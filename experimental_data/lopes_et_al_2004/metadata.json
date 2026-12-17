@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "lopes_et_al_2004",
+  "citation_candidate": "Development of high-rate timing RPCs",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2004.07.003",
+  "proposed_source_class": "experimental",
+  "targets": [],
+  "source_title_verified": "Development of high-rate timing RPCs",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "f0551477780848ff296ea236689d766ba6f3cfa7521f349029820518eed47d50",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S016890020401407X-main.pdf",
+    "planned_repo_path": "experimental_data/lopes_et_al_2004/original_paper.pdf",
+    "bytes": 252204,
+    "pages": 5,
+    "git_blob_sha1": "99eb34cdb902aa5b44bf6fab6f4ccaa7c6ae4968",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

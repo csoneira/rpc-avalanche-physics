@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "paper_id": "proto_et_al_2022",
+  "citation_candidate": "Proto et al. (2022), On a new environment-friendly gas mixture for Resistive Plate Chambers",
+  "doi_url_candidate": "https://doi.org/10.1088/1748-0221/17/05/P05005",
+  "access_url_candidate": "https://arxiv.org/abs/2112.02659",
+  "proposed_source_class": "experimental",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "ef0549aa0e1dfb230d652fd5667e60115eedd049a17e44d9b124e04e5579161a",
+  "source_version": "arXiv:2112.02659v2",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "proto_et_al_2022-01",
+      "figure": "9",
+      "observable": "ionic_charge_vs_shifted_voltage",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "9_ionic_subset"
+      ],
+      "extraction_note": "39 clear square markers only; partial raster extraction; error bars not yet recovered."
+    },
+    {
+      "dataset_id": "proto_et_al_2022-02",
+      "figure": 10,
+      "observable": "ionic_to_prompt_charge_ratio_distributions_by_signal_class",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "partial_raster_extraction_pending_independent_review",
+      "extracted_panels": [
+        "10a_partial",
+        "10b_partial"
+      ],
+      "extraction_note": "Phase 48: 18 selected nominal avalanche spans and one visible streamer span, 0% Cl-HFO only; no original binning or integer counts inferred. Native colour JPEG and validated reproduction comparison archived. Other trace regions and panels pending. Phase 49: six separated red avalanche spans, crop-based display comparison; full original transfer pending."
+    },
+    {
+      "dataset_id": "proto_et_al_2022-03",
+      "figure": 14,
+      "observable": "prompt_charge_spectra",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "proto_et_al_2022-04",
+      "figure": 7,
+      "observable": "efficiency_and_streamer_probability",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "proto_et_al_2022-05",
+      "figure": 13,
+      "observable": "ionic_charge_vs_efficiency",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "proto_et_al_2022-06",
+      "figure": "Tables 1–2",
+      "observable": "tabulated_charge_data",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "Tables 1–2"
+      ],
+      "extraction_note": "8 tabulated rows, one repeated reference."
+    },
+    {
+      "dataset_id": "proto_et_al_2022-07",
+      "figure": "Tables 4–5",
+      "observable": "charge_and_streamer_transition_fraction_vs_efficiency",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extraction_note": "21 rows, efficiency and mixture matched; absolute voltage unavailable."
+    }
+  ],
+  "source_title_verified": "On a new environment-friendly gas mixture for Resistive Plate Chambers",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "2112.02659v2.pdf",
+    "planned_repo_path": "experimental_data/proto_et_al_2022/original_paper.pdf",
+    "bytes": 2601158,
+    "pages": 22,
+    "git_blob_sha1": "4d5faa80118364de67a7e3b1d2372265a6b11a54",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

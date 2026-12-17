@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "paper_id": "blanco_fonte_lopes_2023",
+  "citation_candidate": "Blanco, Fonte & Lopes (2023), Sealed (zero gas flow) resistive plate chambers",
+  "doi_url_candidate": "https://doi.org/10.1140/epjp/s13360-023-04647-1",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "be18aae93338f47d1f81d2b5c67857f7067a2dbe66491f1d75235edb985a59b4",
+  "source_version": "Publisher PDF",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "blanco_fonte_lopes_2023-01",
+      "figure": "2(a–c)",
+      "observable": "charge_spectra_and_voltage_scan",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "2a_eff",
+        "2a_charge",
+        "2b",
+        "2c"
+      ],
+      "extraction_note": "48 plotted markers; 357 horizontal runs expanded to 400 displayed bins. Charge A.U., two gaps."
+    }
+  ],
+  "source_title_verified": "Sealed (zero gas flow) resistive plate chambers",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "s13360-023-04647-1.pdf",
+    "planned_repo_path": "experimental_data/blanco_fonte_lopes_2023/original_paper.pdf",
+    "bytes": 1992036,
+    "pages": 6,
+    "git_blob_sha1": "f1b320d20e0080102b76d8e42c639f5eeb607861",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

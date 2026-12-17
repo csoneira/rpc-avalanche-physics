@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "proposal_id": "field_dependence_extrapolation",
+  "points": [
+    {
+      "point_id": "field-000",
+      "physical": {
+        "E_V_m": 825000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-001",
+      "physical": {
+        "E_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    }
+  ],
+  "run_id": "field_fft_1200",
+  "selected_points": [
+    "field-000",
+    "field-001"
+  ],
+  "solver_backend": "fft_toeplitz_hankel",
+  "solver_sha256": "7d4b77db10567fdf25d61aade01738dda293a47082b02c1b3a4b7d1940819d3e",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "executions": [
+    {
+      "point_id": "field-000",
+      "physical": {
+        "E_V_m": 825000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "stopped: extreme density or step size",
+      "last_ns": 104.36414588453248,
+      "steps": 4871,
+      "sha256": "3ed4593de30a9a3ee6c5210e02e73ff7a404b7b85177d217f029ba42dd90f26c",
+      "raw": "raw/field-000/result.npz"
+    },
+    {
+      "point_id": "field-001",
+      "physical": {
+        "E_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "stopped: extreme density or step size",
+      "last_ns": 83.11821224818186,
+      "steps": 3630,
+      "sha256": "9ae441f4170f4c6222a77725f1f3d1079b157a28463d2c1fd7e21a7f59c50aa9",
+      "raw": "raw/field-001/result.npz"
+    }
+  ],
+  "state": "incomplete"
+}

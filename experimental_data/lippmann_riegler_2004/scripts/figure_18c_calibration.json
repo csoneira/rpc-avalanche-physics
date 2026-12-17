@@ -1,0 +1,38 @@
+{
+  "paper_id": "lippmann_riegler_2004",
+  "figure": "18c",
+  "pdf_page_1based": 14,
+  "source_filename": "1-s2.0-S0168900203026421-main(1).pdf",
+  "source_sha256": "64beec75fa8b1faa16903187a430401c7d7ff459d2c18593c768ea2545fe98e7",
+  "axis_x": [
+    143.302,
+    254.739,
+    0,
+    2
+  ],
+  "axis_y": [
+    590.492,
+    472.218,
+    0,
+    2.2
+  ],
+  "log_y": false,
+  "y_quantity": "induced_current_mA",
+  "x_quantity": "time_ns",
+  "coordinate_bound": 0.5,
+  "point_count": 30,
+  "status": "extracted_pending_independent_review",
+  "evidence_kind": "numerical",
+  "paths": [
+    23,
+    24
+  ],
+  "crop_pdf_points": [
+    114,
+    462,
+    270,
+    609
+  ],
+  "method": "Selected exact PDF vector vertices: every 15th, minimum PDF-y and endpoint. Not original independent time samples.",
+  "notes": "Random avalanches initiated by one cathode electron at 2.8 kV, 0.3 mm timing RPC, R134a/isobutane/SF6 85/5/10; 296.15 K, 1013 mbar. 18a and 18b show the same N(t); 18c/d are associated induced current/charge. 1.5D and 2D different random avalanche histories, not paired controlled stochastic realization. Log-floor values may be clipped. Bounds ±0.5 pt coordinate sensitivity, not physical uncertainty."
+}

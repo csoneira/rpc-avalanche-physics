@@ -1,0 +1,28 @@
+{
+  "dataset_id": "ammosov_et_al_2002-04",
+  "source": "arXiv:hep-ex/0204026v1 (19 April 2002), Figure 2, printed p.9; experimental setup pp.2–4",
+  "source_pdf_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+  "gas_composition_percent": {
+    "Ar": 54,
+    "iC4H10": 36,
+    "CF3Br": 10
+  },
+  "gas_fraction_basis": null,
+  "gap_mm": 2,
+  "gap_count": 1,
+  "applied_voltage_kV": 7.8,
+  "nominal_field_kV_cm": 39,
+  "pressure": null,
+  "temperature": null,
+  "primary_ionization": "UV laser 337 nm, 8 ns pulse, focused on entry glass; cathode photoelectrons hypothesized by authors",
+  "laser_relative_intensity_definition": "I/I0; I0 maximum available laser intensity; no calibrated electron population",
+  "pulse_interval_s": ">10",
+  "threshold_mV": 6,
+  "threshold_note": "reported after amplifier when estimating efficiency; no Fig.2-specific threshold uncertainty",
+  "observable": "probability of RPC reply per laser pulse, dimensionless",
+  "uncertainties": "no event counts or statistical errors given; blank uncertainty fields; graphical allowance separate",
+  "dependencies": "same experimental campaign and 7.8 kV laser-intensity scan as Figure 4; do not treat as independent campaign or direct N0 calibration",
+  "status": "extracted",
+  "validation": "native PDF vector marker geometry, source crop, CSV-based reconstruction and overlay; independent review pending",
+  "rights": "user authorized figure archival; no independent redistribution license established; limited source crop only"
+}

@@ -1,0 +1,5 @@
+sf6_percent_as_labelled,gap_mm,V50_V,V95_V,V98_V,V_streamer_1pct_V,nominal_streamer_field_kV_cm,mean_avalanche_signal_charge_at_streamer_threshold_pC_approx,charge_source,charge_uncertainty_pC
+0,2,8300,8700,8800,9000,45,1,Sec.3 prose; Fig.9,
+1,2,8700,9200,9400,10300,51.5,3,Sec.3 grouped prose; Fig.9,
+2,2,8950,9400,9600,10600,53,3,Sec.3 grouped prose; Fig.9,
+5,2,9600,10000,10300,11200,56,3,Sec.3 grouped prose; Fig.9,

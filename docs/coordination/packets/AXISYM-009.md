@@ -1,0 +1,21 @@
+# AXISYM-009: reaction versus collection diagnostics on preserved states
+
+Owner CODEX. One objective: verify the new saved-state growth diagnostics and analyze the one preserved AXISYM-008 .5 ns trajectory. No new scientific simulation, source fixes, fitting, gas data fabrication, dependency installs, prior trajectory reruns, promotion or release. Tiny simulations internal to regression tests only. Read docs/reports/AXISYMMETRIC_LOW_GAIN_VERIFICATION.md for definitions and caveats.
+
+1. Confirm principal checkout ~/REPOSITORIES/rpc-avalanche-physics, clean state, upstream origin/develop, no competing writer. Fetch explicit develop/test/main without pruning or force, pin remote develop; read AGENTS, adapter and CONTINUATION from it. Require Sequence 22 READY AXISYM-009, descendant of 341c31ff0cfff6ccd210f8ff0e230518ac3f7096; main 821087811e8ba9247712fbac53985287dea85b49 and test a61ef06934a28258513746d2131ecce25281f83f. Fast-forward only. Inspect exact-source push/PR CI; stop if failed. Verify exact solver/transport/driver and input hashes against AXISYM-008 report; record analyzer/test hashes. Existing Python/dependencies only. Verify AXISYM-008 manifest, NPZ and charge analysis checksums against docs/research_log/2026-12-15_15-50-14_codex_axisym_008_result.md before use. INPUT is the existing AXISYM-008-20261215T154217/output directory under registered axisym-evidence. If invalid or absent, report BLOCKED, do not rerun.
+
+2. Run once with single-thread settings and plugin autoload disabled:
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+export PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MPLBACKEND=Agg
+python3 -B -m pytest -q -p no:cacheprovider fonte1996/tests/test_axisymmetric.py fonte1996/tests/test_axisymmetric_charge.py fonte1996/tests/test_axisymmetric_mesh_plan.py fonte1996/tests/test_axisymmetric_domain_plan.py fonte1996/tests/test_axisymmetric_axial_plan.py fonte1996/tests/test_axisymmetric_temporal_plan.py fonte1996/tests/test_axisymmetric_sampling_plan.py fonte1996/tests/test_axisymmetric_growth.py
+```
+If 25 tests pass, analyze existing output exactly once:
+```bash
+python3 -B fonte1996/software/analyze_axisymmetric_growth.py --input "$INPUT" --output "$GROWTH_ANALYSIS"
+```
+GROWTH_ANALYSIS is a new absolute file outside Git under registered axisym-evidence. >=500 MB available memory, >=200 MB free disk. Preserve stdout/stderr/timing. Do not call any scientific trajectory driver. The diagnostic reconstructs fields and instantaneous RHS without stepping. No retries or additional cases. Target 3 min agent work, review/stop by 5 min.
+
+3. Verify output provenance, 171 aligned time rows, peak matches existing charge analysis, every N agrees within 1e-12*max(peak,1), max instantaneous balance residual <1e-10, finite non-null quantities and explicit null undefined ratios. Report source/input/output hashes, timing, inherited PCHIP warning. For t=0,10,25,47.5,49,50,55,60 ns (only if N/peak>1e-6; otherwise label excluded), report N, I, A, L=sum wall rates, dN/dt, drift path rate, nominal/reaction/population coefficients, F_reaction, L/net reaction (if defined), electron-weighted field and extrema with units. Report min/max F_reaction on above-cutoff population with times, first sampled t with L>=I-A where net reaction positive, and whether dN/dt becomes negative while net reaction remains positive; no continuous crossing inference. Compare the reaction coefficient with the population coefficient in collection. At t=0 neutral seed require F_reaction=1 within 1e-12 and population agrees with stored seed; do not require monotonicity of F or fit any saturation parameter. These are instantaneous discrete diagnostics not an independent time-integrated reaction verification, SST measurement, real RPC prediction or proof of a universal N-only closure. Report limitations and failures.
+
+4. Publish one timestamped exchange record and replacement CONTINUATION, Sequence 23, actual status and Owner CHATGPT, Base exact fetched head, packet/evidence links and actual offset-aware time. Validate shared checker with previous/expected base and proposed tree. Expected-parent push, verify changed paths (only report and handover), remote/local SHA, main/test unchanged. No source fixes or next READY from Codex. End common two-line footer, last line actual UTC time. Stop.

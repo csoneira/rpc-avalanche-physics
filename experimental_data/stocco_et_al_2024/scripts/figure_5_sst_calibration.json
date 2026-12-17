@@ -1,0 +1,64 @@
+{
+  "source_sha256": "0bd358bf289a2f6524655971eed3004710477e566289097085e494639306ff5c",
+  "pdf_page_1based": 3,
+  "figure": 5,
+  "crop_pdf_points": [
+    306,
+    285,
+    558,
+    470
+  ],
+  "marker_paths": [
+    1802,
+    1803,
+    1804,
+    1805,
+    1807,
+    1809,
+    1811,
+    1813,
+    1814,
+    1816,
+    1817,
+    1819,
+    1820
+  ],
+  "errorbar_paths": [
+    1334,
+    1335,
+    1336,
+    1337,
+    1338,
+    1339,
+    1340,
+    1341,
+    1342,
+    1343,
+    1344,
+    1345,
+    1346
+  ],
+  "axis_calibration": {
+    "x_pt": [
+      351.532,
+      541.879
+    ],
+    "x_Td": [
+      100,
+      330
+    ],
+    "y_pt": [
+      412.619,
+      300.255
+    ],
+    "y_1e_minus21_m2": [
+      0,
+      4
+    ]
+  },
+  "coordinate_rounding_note": "Raw coordinates transferred from original local extraction rounded to eight significant digits. Bounds 0.5 pt.",
+  "evidence_kind": "experimental_transport",
+  "quantity": "steady-state Townsend effective ionization coefficient divided by gas number density",
+  "status": "extracted_pending_independent_review",
+  "note": "Only blue main-panel SST markers. Excludes PT, comparison measurements, inset duplicates, simulations. Original numerical data preferred if recovered."
+}

@@ -1,0 +1,3 @@
+# Lee et al. (2012)
+
+[Journal manuscript](https://backoffice.biblio.ugent.be/download/8592794/8593628), JINST 7 P10009, DOI 10.1088/1748-0221/7/10/P10009. Two printed experimental means in [CSV](digitized/mid_plateau_mean_charge.csv); [metadata](metadata.json). Thresholds differ between configurations. The quoted gas composition is a mass ratio, not a volume ratio. Figure 3 means exclude charges at or above 10 pC. Exact mid-plateau voltage, efficiency and statistical uncertainties are unavailable in the summary. Figures 3–7 remain graphical extraction candidates. The double-gap comparison is external reference [9] and is not counted. No source-image validation or acceptance.

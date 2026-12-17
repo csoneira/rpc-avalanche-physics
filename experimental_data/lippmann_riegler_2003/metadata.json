@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "paper_id": "lippmann_riegler_2003",
+  "citation_candidate": "Lippmann & Riegler (2003), Simulation of Space Charge Effects in Resistive Plate Chambers",
+  "doi_url_candidate": null,
+  "access_url_candidate": "https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf",
+  "proposed_source_class": "numerical",
+  "source_status": "source_verified",
+  "source_sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+  "source_version": "Author manuscript dated 2002-11-07, published 2003",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "lippmann_riegler_2003-01",
+      "figure": "5(a)",
+      "observable": "electron_population_vs_time",
+      "priority": "P1",
+      "initial_order": 3,
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "5a",
+        "5b"
+      ],
+      "extraction_note": "Full 2062 + 1151 original form vertices, paired paths, phase20_manifest.json; prior subset preserved."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-02",
+      "figure": "6(a,b)",
+      "observable": "total_and_induced_charge_vs_field",
+      "priority": "P1",
+      "initial_order": 4,
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6a",
+        "6b"
+      ],
+      "extraction_note": "34 log markers and 33 duplicate linear markers; 25 resolved cross-scale matches consistent, 8 baseline-unresolved, 1 outside linear range. Log panel primary. Phase 22."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-03",
+      "figure": "4(b)",
+      "observable": "charge_spectrum",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "204 graphical runs, original-form PDF evidence; PNG pending."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-04",
+      "figure": 7,
+      "observable": "normalized_induced_to_total_charge_ratio",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "7"
+      ],
+      "extraction_note": "16 exact square-marker centres from original PDF form 105; historical archive cross-reference; related Fig.6."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-05",
+      "figure": "3",
+      "observable": "spatial_field_and_charge_per_step_snapshots",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extracted_panels": [
+        "3a",
+        "3b",
+        "3c",
+        "3d",
+        "3e",
+        "3f"
+      ],
+      "extraction_note": "5311 source vertices on selected paths, carrier identities provisional, not exhaustive; phase21_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2003-06",
+      "figure": "4(a)",
+      "observable": "unsuppressed_charge_spectrum",
+      "priority": "P2",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extracted_panels": [
+        "4a"
+      ],
+      "extraction_note": "80 graphical horizontal runs, not recovered original event bins."
+    }
+  ],
+  "source_title_verified": "Simulation of Space Charge Effects in Resistive Plate Chambers",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "TNS-00029-2002(1).pdf",
+    "planned_repo_path": "experimental_data/lippmann_riegler_2003/original_paper.pdf",
+    "bytes": 385735,
+    "pages": 5,
+    "git_blob_sha1": "78fe262069e3b5b0ede87537f31e1adab8eae143",
+    "remote_pdf_verified": true,
+    "transfer_method": "Reuse identical Git blob already present at CONVERSATION/files/248-TNS-00029-2002.pdf"
+  }
+}

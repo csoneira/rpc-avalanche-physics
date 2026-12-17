@@ -1,0 +1,59 @@
+{
+  "input_manifest_sha256": "babc0c98d3c8e2e939d30569abc26c7231d54943c6b07d7582830c07a7bb9321",
+  "analysis_sha256": "bf8a17727455f870138fbe4044e340eabb97c57ebe17af1f85ed0b74220ddaab",
+  "boundary_tolerance": 0.01,
+  "gif": false,
+  "gif_stop_ns": null,
+  "fit_max_ns": null,
+  "points": [
+    {
+      "point_id": "field-000",
+      "E_V_m": 700000,
+      "simulation_status": "completed",
+      "status": "fit",
+      "Ns": 116437509.1373001,
+      "B": 0.9176838572965024,
+      "rmse": 9.472389541415982e-05,
+      "points": 45,
+      "max_N": 934726.1546676828,
+      "min_F": 0.9885854351304006,
+      "max_N_over_Ns": 0.008027706549145412,
+      "last_time_ns": 79.99999999999997,
+      "weak_suppression_only": true,
+      "at_parameter_bound": false
+    },
+    {
+      "point_id": "field-001",
+      "E_V_m": 725000,
+      "simulation_status": "completed",
+      "status": "fit",
+      "Ns": 128082838.49582565,
+      "B": 0.8923882835486179,
+      "rmse": 0.00047502546635728565,
+      "points": 45,
+      "max_N": 4120239.908051414,
+      "min_F": 0.9574925304070862,
+      "max_N_over_Ns": 0.032168555572616366,
+      "last_time_ns": 79.99999999999997,
+      "weak_suppression_only": true,
+      "at_parameter_bound": false
+    },
+    {
+      "point_id": "field-002",
+      "E_V_m": 750000,
+      "simulation_status": "completed",
+      "status": "fit",
+      "Ns": 185514819.47433144,
+      "B": 0.7898481091148432,
+      "rmse": 0.004249968744095098,
+      "points": 45,
+      "max_N": 18581006.343540825,
+      "min_F": 0.8760730291715081,
+      "max_N_over_Ns": 0.10015914845073477,
+      "last_time_ns": 79.99999999999997,
+      "weak_suppression_only": true,
+      "at_parameter_bound": false
+    }
+  ],
+  "metadata_correction": "Updated input-manifest checksum following explicit interrupted-run state correction; raw inputs unchanged."
+}

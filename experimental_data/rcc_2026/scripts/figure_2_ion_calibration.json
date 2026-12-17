@@ -1,0 +1,35 @@
+{
+  "paper_id": "rcc_2026",
+  "figure": "2_ion",
+  "pdf_page_1based": 4,
+  "source_filename": "s10052-026-15576-5.pdf",
+  "source_sha256": "4542f59c71b7bdb1920117ea7e19389301eae762a175c888741d13c1af7f31cb",
+  "axis_x": [
+    131,
+    927,
+    0,
+    2
+  ],
+  "axis_y": [
+    1486,
+    887,
+    0,
+    200000
+  ],
+  "log_y": false,
+  "y_quantity": "positive_ions_per_4um_step",
+  "x_quantity": "propagation_distance_mm",
+  "coordinate_bound": 2,
+  "point_count": 26,
+  "status": "extracted_pending_independent_review",
+  "evidence_kind": "numerical",
+  "xref": 87,
+  "crop_native_px": [
+    0,
+    775,
+    969,
+    1544
+  ],
+  "method": "Native raster sampled trace centres; manually seeded local dark-pixel selection. Only identifiable late-growth segment; early curve unresolved on linear scale.",
+  "notes": "Planar 2 mm gap, 10 kV, standard gas; 500 steps, 4 µm each. Simulation. Bottom plot is the final spatial profile of positive ions per step left along the avalanche path, not cumulative ion population."
+}

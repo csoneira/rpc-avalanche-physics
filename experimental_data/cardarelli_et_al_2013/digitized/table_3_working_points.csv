@@ -1,0 +1,4 @@
+front_end,gap_mm,voltage_V,nominal_field_kV_cm,efficiency_percent,mean_total_gas_charge_fC,mean_half_prompt_charge_fC,threshold_table_fC,threshold_text_fC,mean_total_gas_charge_pC,mean_half_prompt_charge_pC
+SiGe,1,5800,58,90,2000,35,4,4,2,0.035
+Si,1,6050,60.5,90,4500,125,14,10,4.5,0.125
+oscilloscope,1,6300,63,90,8500,225,26,100,8.5,0.225

@@ -1,0 +1,13 @@
+{
+  "spans": 6,
+  "max_x_tick_residual_px": 0.5,
+  "max_y_tick_residual_px": 0.2142857142857224,
+  "max_roundtrip_px": 6.249990747164702e-9,
+  "coordinate_allowance_px": 3,
+  "local_extraction_script_executed": true,
+  "local_crop_svg_rendered_and_inspected": true,
+  "source_crop_git_blob_verified": true,
+  "full_source_transfer": false,
+  "independent_graphical_review": false,
+  "scientifically_accepted": false
+}

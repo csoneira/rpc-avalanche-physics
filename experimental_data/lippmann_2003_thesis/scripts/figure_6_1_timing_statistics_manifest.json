@@ -1,0 +1,15 @@
+{
+  "dataset_id": "lippmann_2003_thesis-6_1_timing_statistics",
+  "paper_id": "lippmann_2003_thesis",
+  "figure": "6.1b",
+  "pdf_page_1based": 114,
+  "printed_page": 100,
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_crop_png": "lippmann_2003_thesis/figures/figure_6_1_source_preview.png",
+  "source_crop_git_sha": "8f3ff3c822e19f4655c1a11f19003ffbaf32af32",
+  "point_count": 2,
+  "evidence_kind": "numerical",
+  "status": "extracted_pending_independent_review",
+  "method": "Direct transcription of printed entries, mean and RMS; correlated with timing histograms",
+  "notes": "Lippmann (2003) doctoral dissertation, PDF page 114 (printed page 100). Single-gap timing RPC at 3 kV or single-gap trigger RPC at 10 kV, T=296.15 K and p=970 mbar. Both are numerical simulations, not experimental observations. Panel (a) average induced signals at early stage; panel (b) intrinsic threshold crossing-time distributions without amplifier. Black dashed: space charge disabled; red solid: enabled. Caption indicates typical thresholds 20 fC (timing) and 100 fC (trigger); do not infer that individual-event histogram threshold is exactly those values if not explicitly specified. Crossings of average signal are not the means of individual-event crossing times. Per-curve affine calibration of panel (a) uses the underlying frame of each overlaid plot, correcting the approximately 0.37 PDF point offset of black relative to red; source coordinates preserved. Digitization bound +/-0.5 PDF point per axis; no simulation statistical uncertainty inferred. Raw points rounded to 0.001 PDF point. No extrapolation. Horizontal graphical intervals include the linear zero baseline, which is not a logarithmic floor. Original bin edges/counts not independently recovered; do not treat each displayed run as a bin, round to integer counts or renormalize. Printed ROOT-style entries, means and RMS are authoritative separate transcriptions. A candidate uniform-bin-width reconstruction did not reproduce all printed entries, notably timing RPC; no assumed binning published."
+}

@@ -1,0 +1,29 @@
+# Radius and high-field strong-space-charge study
+
+Scientific foundation: Paulo Fonte, A Model of Breakdown in Parallel-Plate Detectors, IEEE TNS 43(3), 2135–2140 (1996), DOI 10.1109/23.502307. This is an independent reconstruction and extension, not Fonte's original source code. See repository NOTICE.md. Modern RPC simulations motivate diffusion-dependent radial charge distributions (Lippmann & Riegler, DOI 10.1016/j.nima.2003.08.174). Gonzalez-Diaz, Chen and Wang (2011), DOI 10.1016/j.nima.2011.05.039, estimate diffusion radii near 10 um in 0.3 mm gaps and 30 um in 2 mm gaps, in different realistic gases/fields; these are not measurements of the fixed uniform-cylinder radius and are not directly transferable to this synthetic gas.
+
+## Design and execution
+
+Same synthetic transport.csv/transport.json and charge_sim.py as previous growth/charge study. Finite neutral seed of 100 electrons centered at 0.4 mm, sigma 70 um, stationary ions, attachment, longitudinal diffusion, no photons, fixed uniform cylinder, ideal parallel-plate weighting field and historical nearest-image electrostatics. This is not a realistic RPC gas simulation. Main campaign: 20 fixed experiments, follow-up 13, all returned data. Fixed E=8 kV/cm radius scan (25,50,100,150,300 um); fixed R=100 um field scan (8,8.5,9,9.5 kV/cm). Free 6 mm gap, virtual stop at centroid 4.05 mm; collecting gaps 1.8–4 mm; dx=6.67 um, selected dx=3.33 um. 120 ns maximum, 0.25 ns output cadence, CFL=.4, MUSCL. Six collected below 1e-6 of peak electron population; nine virtual stops; eight actual collecting runs reached time horizon without meeting collection; ten stopped due to stage stability/field support. Check analysis/status_summary.csv; the legacy solver's `completed` alone means it reached the time horizon, NOT complete collection. Strong runs reach absolute local fields at 4 MV/m, the synthetic table ceiling; no extrapolation. PCHIP emits overflow warning constructing slopes at extremely tiny ionization rates, evaluated diagnostics finite in selected domain. No temporal convergence, realistic gas or streamer validation.
+
+## Analysis
+
+Use stored primitive arrays only. alpha_growth=(d ln N/dt)/(dz_centroid/dt), normalized to positive nominal net drift coefficient; eligible contiguous interval after centroid >=0.9 mm, N>=1000, positive growth/centroid velocity and minimum field, cumulative collection <1e-6 of created positive ions, 99% electron quantile >0.3 mm from anode. The last stored point excluded if all eligible through horizon. Finite-difference derivative from 0.25 ns snapshots. Fit first contiguous window before crossing F=.95,.8,.5,.2, or full eligible region (cut=0); M3 both free B and fixed B=1. Fitting is on normalized alpha residual; direct N(z) fitting also provided (least squares in log N with analytical M3 solution). N_s is the fitted scale; in weak fits its half-growth interpretation is extrapolated. Starting deterministic state anchored to the reference free trajectory, not initial stochastic prediction.
+
+At E=8 kV/cm, R=300/150/100/50/25 um, weak B=.987/.973/.965/.953/.943; weak Ns=1.702e7/7.956e6/5.611e6/3.526e6/2.514e6; minimum F=.354/.363/.343/.304/.288. At R=100 um, higher E=8.5/9/9.5 gives F_min=.225/.186/.174 on coarse mesh; last two stop at table support. At 8.5 the fine mesh also stops at support, so only coarse reached intended virtual endpoint. For R=25 um, E=8, fine F_min=.286919 vs coarse .287573. At E=8,R=100, fine .359869 vs coarse .343148. At E=9,R=100, fine .209816 vs coarse .186122; high-field endpoints not converged. Absolute charge-balance error normalized to positive population <=1.45e-14, not a physical validation.
+
+Common weak radius-only fit at 8 kV/cm: B=1, Ns(R)=5.087647e6*(R/100 um)^0.68014345, RMSE=.000776826 and leave-one-radius-out RMSE=.00220311, common N=1359.27–108642.11. This is empirical, not universal; curves depart from M3 in strong regime. For E=8.5,R=100 coarse virtual case: final eligible N=3.862157e8; weak B=1 prediction -85.50%, weak free B -83.46%, full-alpha fit -24.21%. Direct N(z) fitting through F>=.5 still predicts final N -75.78%; fit to full trajectory -23.90%, integrated N dz over deterministic interval -8.23% (in-sample; not measured charge). Weak-scale fit not adequate for strong evolution. Six actual collected test cases all remain in weak eligible regime (min F>=.9105); not a strong-charge validation. Uncorrected weak free-B M3 MAPE on these six: Qe 11.25%, Qtot 12.99%, ratio 3.15%; full-window free-B M3 19.96%,19.48%,3.09%. Incomplete endpoints excluded. Do not equate growth suppression in free propagation with completed anode charge; the idealized boundary model may be insufficient. Next address charge collection/field support and radius evolution with traceable gas inputs, then test simple models on independent completed strongly suppressed cases.
+
+## Reproduction
+
+All archived files have SHA256SUMS. Verify in radius_scan/ with `sha256sum -c SHA256SUMS`. Do not rerun in archived directory. Copy software/, transport.csv, transport.json into a fresh directory, create empty raw/ and analysis/, install numpy, scipy, pandas, matplotlib. Run from that directory:
+
+```
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python software/run.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python software/run_more.py
+OPENBLAS_NUM_THREADS=1 python software/analyze.py
+OPENBLAS_NUM_THREADS=1 python software/compare_radius.py
+OPENBLAS_NUM_THREADS=1 python software/fit_population.py
+```
+
+Simulation scripts produce NPZ and manifests; analysis scripts never advance transport. The exact executed code is preserved; optional summary/status tables were additionally derived from the archived histories. Figures are diagnostic, not validated experimental predictions. `manifest.json` and `additional_manifest.json` record resolved settings and hashes. Historical solvers are unchanged.

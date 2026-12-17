@@ -1,0 +1,235 @@
+[
+  {
+    "paper_id": "lippmann_riegler_2004",
+    "figure": "18a",
+    "pdf_page_1based": 14,
+    "source_filename": "1-s2.0-S0168900203026421-main(1).pdf",
+    "source_sha256": "64beec75fa8b1faa16903187a430401c7d7ff459d2c18593c768ea2545fe98e7",
+    "axis_x": [
+      142.578,
+      260.306,
+      0,
+      2
+    ],
+    "axis_y": [
+      439.218,
+      319.977,
+      -1,
+      8
+    ],
+    "log_y": true,
+    "y_quantity": "electron_population",
+    "x_quantity": "time_ns",
+    "coordinate_bound": 0.5,
+    "point_count": 52,
+    "status": "extracted_pending_independent_review",
+    "evidence_kind": "numerical",
+    "paths": [
+      13,
+      14
+    ],
+    "crop_pdf_points": [
+      114,
+      305,
+      270,
+      459
+    ],
+    "method": "Selected exact PDF vector vertices: every 15th, minimum PDF-y and endpoint. Not original independent time samples.",
+    "notes": "Random avalanches initiated by one cathode electron at 2.8 kV, 0.3 mm timing RPC, R134a/isobutane/SF6 85/5/10; 296.15 K, 1013 mbar. 18a and 18b show the same N(t); 18c/d are associated induced current/charge. 1.5D and 2D different random avalanche histories, not paired controlled stochastic realization. Log-floor values may be clipped. Bounds ±0.5 pt coordinate sensitivity, not physical uncertainty."
+  },
+  {
+    "paper_id": "lippmann_riegler_2004",
+    "figure": "18b",
+    "pdf_page_1based": 14,
+    "source_filename": "1-s2.0-S0168900203026421-main(1).pdf",
+    "source_sha256": "64beec75fa8b1faa16903187a430401c7d7ff459d2c18593c768ea2545fe98e7",
+    "axis_x": [
+      303.245,
+      420.971,
+      0,
+      2
+    ],
+    "axis_y": [
+      439.354,
+      320.115,
+      0,
+      70000000
+    ],
+    "log_y": false,
+    "y_quantity": "electron_population",
+    "x_quantity": "time_ns",
+    "coordinate_bound": 0.5,
+    "point_count": 31,
+    "status": "extracted_pending_independent_review",
+    "evidence_kind": "numerical",
+    "paths": [
+      17,
+      18
+    ],
+    "crop_pdf_points": [
+      276,
+      305,
+      432,
+      459
+    ],
+    "method": "Selected exact PDF vector vertices: every 15th, minimum PDF-y and endpoint. Not original independent time samples.",
+    "notes": "Random avalanches initiated by one cathode electron at 2.8 kV, 0.3 mm timing RPC, R134a/isobutane/SF6 85/5/10; 296.15 K, 1013 mbar. 18a and 18b show the same N(t); 18c/d are associated induced current/charge. 1.5D and 2D different random avalanche histories, not paired controlled stochastic realization. Log-floor values may be clipped. Bounds ±0.5 pt coordinate sensitivity, not physical uncertainty."
+  },
+  {
+    "paper_id": "lippmann_riegler_2004",
+    "figure": "18c",
+    "pdf_page_1based": 14,
+    "source_filename": "1-s2.0-S0168900203026421-main(1).pdf",
+    "source_sha256": "64beec75fa8b1faa16903187a430401c7d7ff459d2c18593c768ea2545fe98e7",
+    "axis_x": [
+      143.302,
+      254.739,
+      0,
+      2
+    ],
+    "axis_y": [
+      590.492,
+      472.218,
+      0,
+      2.2
+    ],
+    "log_y": false,
+    "y_quantity": "induced_current_mA",
+    "x_quantity": "time_ns",
+    "coordinate_bound": 0.5,
+    "point_count": 30,
+    "status": "extracted_pending_independent_review",
+    "evidence_kind": "numerical",
+    "paths": [
+      23,
+      24
+    ],
+    "crop_pdf_points": [
+      114,
+      462,
+      270,
+      609
+    ],
+    "method": "Selected exact PDF vector vertices: every 15th, minimum PDF-y and endpoint. Not original independent time samples.",
+    "notes": "Random avalanches initiated by one cathode electron at 2.8 kV, 0.3 mm timing RPC, R134a/isobutane/SF6 85/5/10; 296.15 K, 1013 mbar. 18a and 18b show the same N(t); 18c/d are associated induced current/charge. 1.5D and 2D different random avalanche histories, not paired controlled stochastic realization. Log-floor values may be clipped. Bounds ±0.5 pt coordinate sensitivity, not physical uncertainty."
+  },
+  {
+    "paper_id": "lippmann_riegler_2004",
+    "figure": "18d",
+    "pdf_page_1based": 14,
+    "source_filename": "1-s2.0-S0168900203026421-main(1).pdf",
+    "source_sha256": "64beec75fa8b1faa16903187a430401c7d7ff459d2c18593c768ea2545fe98e7",
+    "axis_x": [
+      303.724,
+      415.877,
+      0,
+      2
+    ],
+    "axis_y": [
+      591.17,
+      482.925,
+      0,
+      0.5
+    ],
+    "log_y": false,
+    "y_quantity": "induced_charge_pC",
+    "x_quantity": "time_ns",
+    "coordinate_bound": 0.5,
+    "point_count": 26,
+    "status": "extracted_pending_independent_review",
+    "evidence_kind": "numerical",
+    "paths": [
+      27,
+      28
+    ],
+    "crop_pdf_points": [
+      277,
+      462,
+      432,
+      609
+    ],
+    "method": "Selected exact PDF vector vertices: every 15th, minimum PDF-y and endpoint. Not original independent time samples.",
+    "notes": "Random avalanches initiated by one cathode electron at 2.8 kV, 0.3 mm timing RPC, R134a/isobutane/SF6 85/5/10; 296.15 K, 1013 mbar. 18a and 18b show the same N(t); 18c/d are associated induced current/charge. 1.5D and 2D different random avalanche histories, not paired controlled stochastic realization. Log-floor values may be clipped. Bounds ±0.5 pt coordinate sensitivity, not physical uncertainty."
+  },
+  {
+    "paper_id": "rcc_2026",
+    "figure": "2_electron",
+    "pdf_page_1based": 4,
+    "source_filename": "s10052-026-15576-5.pdf",
+    "source_sha256": "4542f59c71b7bdb1920117ea7e19389301eae762a175c888741d13c1af7f31cb",
+    "axis_x": [
+      131,
+      927,
+      0,
+      2
+    ],
+    "axis_y": [
+      695,
+      95,
+      0,
+      25000000
+    ],
+    "log_y": false,
+    "y_quantity": "electron_population",
+    "x_quantity": "propagation_distance_mm",
+    "coordinate_bound": 2,
+    "point_count": 26,
+    "status": "extracted_pending_independent_review",
+    "evidence_kind": "numerical",
+    "xref": 87,
+    "crop_native_px": [
+      0,
+      0,
+      969,
+      755
+    ],
+    "method": "Native raster sampled trace centres; manually seeded local dark-pixel selection. Only identifiable late-growth segment; early curve unresolved on linear scale.",
+    "notes": "Planar 2 mm gap, 10 kV, standard gas; 500 steps, 4 µm each. Simulation. Bottom plot is the final spatial profile of positive ions per step left along the avalanche path, not cumulative ion population."
+  },
+  {
+    "paper_id": "rcc_2026",
+    "figure": "2_ion",
+    "pdf_page_1based": 4,
+    "source_filename": "s10052-026-15576-5.pdf",
+    "source_sha256": "4542f59c71b7bdb1920117ea7e19389301eae762a175c888741d13c1af7f31cb",
+    "axis_x": [
+      131,
+      927,
+      0,
+      2
+    ],
+    "axis_y": [
+      1486,
+      887,
+      0,
+      200000
+    ],
+    "log_y": false,
+    "y_quantity": "positive_ions_per_4um_step",
+    "x_quantity": "propagation_distance_mm",
+    "coordinate_bound": 2,
+    "point_count": 26,
+    "status": "extracted_pending_independent_review",
+    "evidence_kind": "numerical",
+    "xref": 87,
+    "crop_native_px": [
+      0,
+      775,
+      969,
+      1544
+    ],
+    "method": "Native raster sampled trace centres; manually seeded local dark-pixel selection. Only identifiable late-growth segment; early curve unresolved on linear scale.",
+    "notes": "Planar 2 mm gap, 10 kV, standard gas; 500 steps, 4 µm each. Simulation. Bottom plot is the final spatial profile of positive ions per step left along the avalanche path, not cumulative ion population."
+  },
+  {
+    "paper_id": "lippmann_riegler_2004",
+    "figure": "23_snapshots",
+    "pdf_page_1based": 20,
+    "source_sha256": "64beec75fa8b1faa16903187a430401c7d7ff459d2c18593c768ea2545fe98e7",
+    "source_filename": "1-s2.0-S0168900203026421-main(1).pdf",
+    "point_count": 6,
+    "method": "Direct transcription of printed subplot titles; spatial coefficient surface not digitized.",
+    "evidence_kind": "numerical",
+    "status": "extracted_pending_independent_review"
+  }
+]

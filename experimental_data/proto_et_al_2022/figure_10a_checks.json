@@ -1,0 +1,8 @@
+{
+  "avalanche_spans": 18,
+  "streamer_spans": 1,
+  "max_roundtrip_px": 1.8000037016463466e-08,
+  "max_intermediate_tick_residual_px": 0.6000000000000227,
+  "coordinate_allowance_px": 3,
+  "independent_review": false
+}

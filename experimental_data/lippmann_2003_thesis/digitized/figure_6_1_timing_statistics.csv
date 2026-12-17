@@ -1,0 +1,3 @@
+dataset_id,space_charge,voltage_kV,printed_entries,printed_mean_ns,printed_RMS_ns
+lippmann_2003_thesis-6_1_timing_statistics,disabled,3,4004,0.5456,0.0491
+lippmann_2003_thesis-6_1_timing_statistics,enabled,3,4000,0.5674,0.0522

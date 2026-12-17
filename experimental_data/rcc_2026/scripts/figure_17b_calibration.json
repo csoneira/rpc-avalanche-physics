@@ -1,0 +1,34 @@
+{
+  "paper_id": "rcc_2026",
+  "source_filename": "s10052-026-15576-5.pdf",
+  "source_sha256": "4542f59c71b7bdb1920117ea7e19389301eae762a175c888741d13c1af7f31cb",
+  "pdf_page_1based": 12,
+  "figure": "17b",
+  "dataset_id": "rcc_2026-01",
+  "axis_calibration": [
+    336.907,
+    522.297,
+    45,
+    85,
+    378.163,
+    248.504,
+    -3,
+    0
+  ],
+  "y_log10": true,
+  "crop_pdf_points": [
+    300,
+    223,
+    550,
+    395
+  ],
+  "x_quantity": "electric_field_kV_cm",
+  "y_quantity": "mean_prompt_charge_pC",
+  "evidence_kind": "numerical",
+  "notes": "Simulation only; caption says induced charge, axis says prompt. Standard gas mixture, rescaled coefficient; charge selection requires review.",
+  "point_count": 38,
+  "x_bound_pt": 0.5,
+  "y_bound_pt": 0.5,
+  "status": "extracted_pending_independent_review",
+  "method": "PDF vector marker centres or explicitly selected curve vertices; see raw path indices and reproduction script"
+}

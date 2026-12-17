@@ -1,0 +1,36 @@
+{
+  "paper_id": "lippmann_vincke_riegler_2009",
+  "dataset_id": "lippmann_vincke_riegler_2009-01",
+  "figure": "8a",
+  "source_sha256": "b444b7e6b7a34d168d1d91bfc41873d66813da45761e7244b24662c352013923",
+  "source_filename": "NIMA-2009-602-735.pdf",
+  "pdf_page_1based": 5,
+  "axis_calibration": [
+    65.93,
+    247.88,
+    0,
+    50000000,
+    237.29,
+    97.93,
+    0,
+    1
+  ],
+  "y_log10": false,
+  "x_quantity": "electron_population",
+  "y_quantity": "alpha_eff_over_alpha0",
+  "coordinate_system": "PyMuPDF points, origin top left",
+  "method": "PDF vector marker bounding-box centers, rounded to 0.001 pt",
+  "crop_pdf_points": [
+    35,
+    85,
+    285,
+    250
+  ],
+  "x_bound_pt": 0.5,
+  "y_bound_pt": 0.5,
+  "status": "extracted_pending_independent_review",
+  "notes": "Numerical population-weighted effective Townsend coefficient. PDF drawing order is not simulation chronology. Preserve all points.",
+  "point_count": 54,
+  "validation": "Visual overlay inspected online; independent review not completed; PNG evidence retained in downloadable local archive.",
+  "error_bar_semantics": "Visible plotted endpoints only; statistical interpretation not established."
+}

@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "paper_id": "lippmann_riegler_2004",
+  "citation_candidate": "Lippmann & Riegler (2004), Space charge effects in Resistive Plate Chambers",
+  "doi_url_candidate": null,
+  "access_url_candidate": "https://www.sciencedirect.com/science/article/pii/S0168900203026421",
+  "proposed_source_class": "numerical",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "64beec75fa8b1faa16903187a430401c7d7ff459d2c18593c768ea2545fe98e7",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "lippmann_riegler_2004-01",
+      "figure": 23,
+      "observable": "effective_multiplication_evolution",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "partial_plotting_lattice_inversion_pending_visual_and_independent_review",
+      "extraction_note": "Phase29: 4406 provisional plotting nodes; 9364 raw projected segments separate; occupancy unknown. Figure 23 populations not counted again."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase06-18",
+      "figure": "18(a–d)",
+      "observable": "electron_population_current_charge_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_full_path_visual_and_independent_review",
+      "extracted_panels": [
+        "18a",
+        "18b",
+        "18c",
+        "18d"
+      ],
+      "extraction_note": "Phase23: 1822 complete original vertices from archived publisher PDF, 139 earlier samples retained but excluded from count. No full-path review yet."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase06-23",
+      "figure": "23",
+      "observable": "printed_population_at_spatial_townsend_snapshots",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "23_snapshots"
+      ],
+      "extraction_note": "Six printed values only; no spatial surface digitization."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-3a",
+      "figure": "3a",
+      "observable": "coefficient_mm_inv",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "29 native vector vertices from archived alternate copy. Units/mixture caveats in phase24_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-3b",
+      "figure": "3b",
+      "observable": "coefficient_mm_inv",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "55 native vector vertices from archived alternate copy. Units/mixture caveats in phase24_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-4a",
+      "figure": "4a",
+      "observable": "drift_velocity_axis_value",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "229 native vector vertices from archived alternate copy. Units/mixture caveats in phase24_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-4b",
+      "figure": "4b",
+      "observable": "diffusion_axis_value",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "124 native vector vertices from archived alternate copy. Units/mixture caveats in phase24_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-transport-4a-experimental",
+      "figure": "4a",
+      "observable": "secondary_drift_velocity_measurements",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_primary_source_and_independent_review",
+      "extraction_note": "11 marker centres, secondary references 26/27, unit typography and filled-circle mixture pending."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-scatter-15",
+      "figure": "15",
+      "observable": "charge_pC_as_axis_label_vs_threshold_crossing_time_ns",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "1395 plotted marker centres, source coordinate and semantic caveats in phase25_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-scatter-16",
+      "figure": "16",
+      "observable": "leading_cluster_position_step_as_plotted_vs_total_signal_charge_pC",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "2006 plotted marker centres, source coordinate and semantic caveats in phase25_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-scatter-17",
+      "figure": "17",
+      "observable": "total_signal_charge_pC_vs_time_ns_as_plotted",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "2988 plotted marker centres, source coordinate and semantic caveats in phase25_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase26-6",
+      "figure": "6",
+      "observable": "mean_charge_vs_spatial_steps",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "20 rows; primary_representation. See phase26_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase26-8",
+      "figure": "8",
+      "observable": "induced_charge_spectrum_alternate",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "120 rows; alternate_potential_duplicate. See phase26_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase26-11a",
+      "figure": "11a",
+      "observable": "mean_total_signal_charge_vs_field_alternate",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "45 rows; alternate_potential_duplicate. See phase26_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase26-11b",
+      "figure": "11b",
+      "observable": "mean_induced_charge_vs_field_alternate",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "45 rows; alternate_potential_duplicate. See phase26_manifest.json."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase27-13a",
+      "figure": "13a",
+      "observable": "induced_charge_vs_time_unshifted",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "2661 full path vertices. Same ten histories across panels; thesis threshold crossings correlated. Phase27."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase27-13b",
+      "figure": "13b",
+      "observable": "induced_charge_vs_time_shifted_to_common_20fC_threshold",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_visual_and_independent_review",
+      "extraction_note": "1099 full path vertices. Same ten histories across panels; thesis threshold crossings correlated. Phase27."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase33-22a",
+      "figure": "22a",
+      "observable": "signed_field_as_plotted_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase33: partial inferred plotting mesh, signed axis preserved despite absolute-value caption; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase33-22b",
+      "figure": "22b",
+      "observable": "signed_field_as_plotted_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase33: partial inferred plotting mesh, signed axis preserved despite absolute-value caption; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase33-22c",
+      "figure": "22c",
+      "observable": "signed_field_as_plotted_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase33: partial inferred plotting mesh, signed axis preserved despite absolute-value caption; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase33-22d",
+      "figure": "22d",
+      "observable": "signed_field_as_plotted_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase33: partial inferred plotting mesh, signed axis preserved despite absolute-value caption; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase34-24a",
+      "figure": "24a",
+      "observable": "radial_space_charge_field_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase34: partial inferred plotting mesh, signed radial field; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase34-24b",
+      "figure": "24b",
+      "observable": "radial_space_charge_field_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase34: partial inferred plotting mesh, signed radial field; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase34-24c",
+      "figure": "24c",
+      "observable": "radial_space_charge_field_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase34: partial inferred plotting mesh, signed radial field; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase34-24d",
+      "figure": "24d",
+      "observable": "radial_space_charge_field_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase34: partial inferred plotting mesh, signed radial field; zero mask at empty positions, occupancy unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19a",
+      "figure": "19a",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19b",
+      "figure": "19b",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19c",
+      "figure": "19c",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19d",
+      "figure": "19d",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19e",
+      "figure": "19e",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase35-19f",
+      "figure": "19f",
+      "observable": "electron_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase35: partial inferred plotting mesh, arbitrary density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21a",
+      "figure": "21a",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21b",
+      "figure": "21b",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21c",
+      "figure": "21c",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21d",
+      "figure": "21d",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21e",
+      "figure": "21e",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    },
+    {
+      "dataset_id": "lippmann_riegler_2004-phase36-21f",
+      "figure": "21f",
+      "observable": "net_ion_density_arbitrary_units_provisional_nodes",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase36: partial inferred plotting mesh, arbitrary net ion density units with printed multiplier; absolute normalization unknown."
+    }
+  ],
+  "source_title_verified": "Space charge effects in Resistive Plate Chambers",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900203026421-main(1).pdf",
+    "planned_repo_path": "experimental_data/lippmann_riegler_2004/original_paper.pdf",
+    "bytes": 1326254,
+    "pages": 23,
+    "git_blob_sha1": "17bb03c24f4cb580eb719cf2d00549d36be3b7b1",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  },
+  "archived_alternate_source": {
+    "path": "CONVERSATION/files/172-1-s2.0-S0168900203026421-main.pdf",
+    "git_blob_sha1": "ff64e430a66546e10912e0fba8e80cb8eb6dde5d",
+    "bytes": 1326536,
+    "verified_readable": true,
+    "notes": "Different source blob from Phase06 intake; source path and page geometry pinned in Phase23 manifest."
+  },
+  "archived_rerendered_source": {
+    "path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+    "git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+    "bytes": 1208226,
+    "page_count": 23,
+    "verified_readable": true,
+    "notes": "Distinct from publisher source; Phase24 uses page 3 embedded vector paths."
+  },
+  "phase26_cross_references": [
+    {
+      "figure": "8",
+      "thesis": "6.13",
+      "reason": "Same three candidate voltages, published mean values and 120 intervals; potential duplicate, not yet validated."
+    },
+    {
+      "figure": "10a",
+      "thesis": "6.8a",
+      "reason": "Same 0.3mm simulated total signal charge spectra; prior primary extraction 321 intervals; defer alternate extraction."
+    },
+    {
+      "figure": "10b",
+      "thesis": "6.8b",
+      "reason": "Same secondary reproduced measured spectra; prior 370 intervals and links to primary source; defer alternate extraction."
+    },
+    {
+      "figure": "11a",
+      "thesis": "6.15",
+      "reason": "Same total charge vs field for three gaps; 45 markers each."
+    },
+    {
+      "figure": "11b",
+      "thesis": "6.16",
+      "reason": "Same induced charge vs field for three gaps; 45 markers each."
+    }
+  ],
+  "phase27_spatial_inventory": "lippmann_riegler_2004/surface_extraction_inventory.json"
+}

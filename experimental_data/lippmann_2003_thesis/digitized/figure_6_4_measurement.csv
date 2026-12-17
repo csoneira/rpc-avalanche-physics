@@ -1,0 +1,7 @@
+dataset_id,series_id,point_index,pdf_path_index,applied_field_kV_cm,effective_growth_rate_GHz,x_digitization_bound_kV_cm,y_digitization_bound_GHz
+lippmann_2003_thesis-6_4_measurement,measurement,0,21,96.66567485,9.401275372,0.05355363155,0.06098992007
+lippmann_2003_thesis-6_4_measurement,measurement,1,22,93.33179849,8.722305087,0.05355363155,0.06098992007
+lippmann_2003_thesis-6_4_measurement,measurement,2,23,89.99797139,8.140314874,0.05355363155,0.06098992007
+lippmann_2003_thesis-6_4_measurement,measurement,3,24,86.66414215,7.475158806,0.05355363155,0.06098992007
+lippmann_2003_thesis-6_4_measurement,measurement,4,25,83.33028934,6.713021446,0.05355363155,0.06098992007
+lippmann_2003_thesis-6_4_measurement,measurement,5,26,79.99646118,6.117218235,0.05355363155,0.06098992007

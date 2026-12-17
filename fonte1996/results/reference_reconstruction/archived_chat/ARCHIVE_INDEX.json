@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "proposal_id": "reference_reconstruction",
+  "run_id": "archived_chat",
+  "state": "incomplete",
+  "original_binary_payload": "external companion ZIP required; not yet committed",
+  "source_solver_sha256": "405f489f9da881a44e317d76ce661ce1eb03fcad33edbd340b05e1eb61dd7757",
+  "provenance": "Original chat-generated NPZ files; M and requested duration inferred from historical execution labels and source notes; original package versions not recorded. No recomputation.",
+  "gas": {
+    "gap_m": 0.004,
+    "radius_m": 0.0003,
+    "sigma_m": 0.0003,
+    "x0_m": -0.0009,
+    "ne0": 100,
+    "vmax_m_s": 50000,
+    "ev_V_m": 30000,
+    "reference_E_V_m": 750000,
+    "reference_gain": 4000000,
+    "townsend_C_V_m": 3000000,
+    "photon_lambda_m": 0.0005
+  },
+  "executions": [
+    {
+      "point_id": "reference-000",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 0.000001
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "status": "completed",
+      "last_ns": 139.99999999999972,
+      "steps": 6020,
+      "sha256": "e10aa8f272a1aedd154b80b76d206eac15c01d46da40a1691d35675797318365",
+      "raw": "raw/reference-000/result.npz",
+      "original_filename": "reference_1200.npz"
+    },
+    {
+      "point_id": "mesh-000",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 0.000001
+      },
+      "computational": {
+        "n": 200,
+        "duration_ns": 200,
+        "cfl": 0.35
+      },
+      "status": "completed",
+      "last_ns": 199.99999999999946,
+      "steps": 2724,
+      "sha256": "88d84d98ed399ae9ea3ac8fded96d1c8501e5bc73c3a6b254d081ca271c75732",
+      "raw": "raw/mesh-000/result.npz",
+      "original_filename": "reference_200.npz"
+    },
+    {
+      "point_id": "mesh-001",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 0.000001
+      },
+      "computational": {
+        "n": 400,
+        "duration_ns": 200,
+        "cfl": 0.35
+      },
+      "status": "completed",
+      "last_ns": 199.99999999999946,
+      "steps": 3188,
+      "sha256": "ef7a12c73e71ae825f03d7448ff784360d547514f3d8e29ae63f9b2af39661f6",
+      "raw": "raw/mesh-001/result.npz",
+      "original_filename": "reference_400.npz"
+    },
+    {
+      "point_id": "mesh-002",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 0.000001
+      },
+      "computational": {
+        "n": 800,
+        "duration_ns": 200,
+        "cfl": 0.35
+      },
+      "status": "completed",
+      "last_ns": 199.99999999999946,
+      "steps": 5800,
+      "sha256": "eb4f5c385fd2294d29214ac5f5280c685b714d70b1a5041b2574e433616de850",
+      "raw": "raw/mesh-002/result.npz",
+      "original_filename": "reference_800.npz"
+    },
+    {
+      "point_id": "extended_800-000",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 0.000001
+      },
+      "computational": {
+        "n": 800,
+        "duration_ns": 280,
+        "cfl": 0.35
+      },
+      "status": "stopped: extreme density or step size",
+      "last_ns": 249.14829721944406,
+      "steps": 8101,
+      "sha256": "a7d5da5f5f4e998e5a9401eec5cf7b03723e96830af4acd231d4cc31e86a1208",
+      "raw": "raw/extended_800-000/result.npz",
+      "original_filename": "reference_800_280ns.npz"
+    },
+    {
+      "point_id": "extended_1200-000",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 0.000001
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 400,
+        "cfl": 0.35
+      },
+      "status": "stopped: extreme density or step size",
+      "last_ns": 251.42026676038304,
+      "steps": 11193,
+      "sha256": "feec36dbd61ad6291b360ff30a500e455728dce337be6aff16867e14bcd675e7",
+      "raw": "raw/extended_1200-000/result.npz",
+      "original_filename": "reference_1200_400ns.npz"
+    },
+    {
+      "point_id": "no_photo-000",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 0
+      },
+      "computational": {
+        "n": 400,
+        "duration_ns": 200,
+        "cfl": 0.35
+      },
+      "status": "completed",
+      "last_ns": 199.99999999999946,
+      "steps": 3000,
+      "sha256": "e43e74efb43fd7dc0c984b8aecd6e290bb7f8c142c94793859f065db2c056a84",
+      "raw": "raw/no_photo-000/result.npz",
+      "original_filename": "no_photo_400.npz"
+    },
+    {
+      "point_id": "symmetric-000",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "symmetric",
+        "space": true,
+        "M": 0.000001
+      },
+      "computational": {
+        "n": 400,
+        "duration_ns": 200,
+        "cfl": 0.35
+      },
+      "status": "completed",
+      "last_ns": 199.99999999999946,
+      "steps": 3000,
+      "sha256": "d94e73ebfa595980414e47e8a2cd8ba85b3e2493b5c61c6f411bbc061837c44f",
+      "raw": "raw/symmetric-000/result.npz",
+      "original_filename": "symmetric_400.npz"
+    },
+    {
+      "point_id": "half_cfl-000",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 0.000001
+      },
+      "computational": {
+        "n": 400,
+        "duration_ns": 200,
+        "cfl": 0.175
+      },
+      "status": "completed",
+      "last_ns": 199.99999999999946,
+      "steps": 5812,
+      "sha256": "5021aaaa0dd6f9d792eefe0967fb06a0b4ef107b58cd47a66baa98270a929fce",
+      "raw": "raw/half_cfl-000/result.npz",
+      "original_filename": "timestep_400.npz"
+    },
+    {
+      "point_id": "townsend-000",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": false,
+        "M": 0
+      },
+      "computational": {
+        "n": 400,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "status": "completed",
+      "last_ns": 139.99999999999972,
+      "steps": 2100,
+      "sha256": "1b521b8d0da77f627c80918a10db2c34c43170bc153479fdb379ce53e58de783",
+      "raw": "raw/townsend-000/result.npz",
+      "original_filename": "townsend_400.npz"
+    },
+    {
+      "point_id": "townsend-001",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": false,
+        "M": 0
+      },
+      "computational": {
+        "n": 800,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "status": "completed",
+      "last_ns": 139.99999999999972,
+      "steps": 4060,
+      "sha256": "2c990a36dad0af8084a6d30ece2a67281594013702d2ee50fbc0c763500c131a",
+      "raw": "raw/townsend-001/result.npz",
+      "original_filename": "townsend_800.npz"
+    }
+  ]
+}

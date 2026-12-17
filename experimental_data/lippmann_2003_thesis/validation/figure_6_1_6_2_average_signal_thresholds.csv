@@ -1,0 +1,5 @@
+figure,space_charge,threshold_pC,average_signal_crossing_time_ns
+6_1a,disabled,0.02,0.60423549188
+6_1a,enabled,0.02,0.70420942288
+6_2a,disabled,0.1,8.7206938946
+6_2a,enabled,0.1,9.2767828222

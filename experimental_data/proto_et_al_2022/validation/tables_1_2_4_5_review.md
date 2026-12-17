@@ -1,0 +1,3 @@
+# Tables 1, 2, 4 and 5
+
+Direct transcription from user-supplied arXiv:2112.02659v2 PDF, pages 5 and 17. Tables 1–2 summarize previously published measurements (reference [14]); duplicate reference composition flagged. Measurement voltage calculated as Vknee+0.2 kV, not a voltage scan of a fixed gas. Do not assume the apparatus in section 3 was identical to the earlier data. Tables 4–5: 2 mm test gap described in section 3, 15% F-HFO, 7% isobutane, 0–6% Cl-HFO, balance CO2. Joined on efficiency and composition. Absolute voltages not in these tables; no assumed conversion to field. Streamer/transition percentages retained; means not avalanche-only. No uncertainties reported in tables. 29 rows total, one repeated reference. Status: extracted pending independent review.

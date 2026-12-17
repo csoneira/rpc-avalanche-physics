@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "proposal_id": "field_dependence",
+  "points": [
+    {
+      "point_id": "field-000",
+      "physical": {
+        "E_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-001",
+      "physical": {
+        "E_V_m": 725000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-002",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-003",
+      "physical": {
+        "E_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "field-004",
+      "physical": {
+        "E_V_m": 800000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      }
+    }
+  ],
+  "run_id": "field_fft_1200",
+  "selected_points": [
+    "field-000",
+    "field-001",
+    "field-002",
+    "field-003",
+    "field-004"
+  ],
+  "solver_backend": "fft_toeplitz_hankel",
+  "solver_sha256": "7d4b77db10567fdf25d61aade01738dda293a47082b02c1b3a4b7d1940819d3e",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "executions": [
+    {
+      "point_id": "field-000",
+      "physical": {
+        "E_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "completed",
+      "last_ns": 139.99999999999972,
+      "steps": 6020,
+      "sha256": "e0c3c374c0a847c70c228de06de82da38d33daa92e7e8a32f733dec783cdab59",
+      "raw": "raw/field-000/result.npz"
+    },
+    {
+      "point_id": "field-001",
+      "physical": {
+        "E_V_m": 725000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "completed",
+      "last_ns": 139.99999999999972,
+      "steps": 6020,
+      "sha256": "a281f9ef97f35f91d7a672db16d375717ee1e6c3f37ef188ac909f5e42b923a0",
+      "raw": "raw/field-001/result.npz"
+    },
+    {
+      "point_id": "field-002",
+      "physical": {
+        "E_V_m": 750000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "completed",
+      "last_ns": 139.99999999999972,
+      "steps": 6020,
+      "sha256": "04ce811bfda0ab7dc8334cb043cf5a2397b0590d0e8d7fb1102af60f242d54f2",
+      "raw": "raw/field-002/result.npz"
+    },
+    {
+      "point_id": "field-003",
+      "physical": {
+        "E_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "completed",
+      "last_ns": 139.99999999999972,
+      "steps": 6253,
+      "sha256": "e72472370b159206a3d88e1a70faa26b4570946c7fc50980d507faa8b15ff25e",
+      "raw": "raw/field-003/result.npz"
+    },
+    {
+      "point_id": "field-004",
+      "physical": {
+        "E_V_m": 800000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 140,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "status": "stopped: extreme density or step size",
+      "last_ns": 117.97476217170512,
+      "steps": 5465,
+      "sha256": "9024376423538f468df49f4ad2f8d79084a593df3e327da48f68a04a95413f11",
+      "raw": "raw/field-004/result.npz"
+    }
+  ],
+  "state": "incomplete"
+}

@@ -1,0 +1,51 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_12h",
+  "figure": "6.12h",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_filename": "Dissertation.pdf",
+  "pdf_page_1based": 125,
+  "printed_page": 111,
+  "evidence_kind": "numerical",
+  "gap_mm": 2,
+  "voltage_kV": 10,
+  "simulation_steps": 500,
+  "snapshot_time_ns": null,
+  "point_count": 18,
+  "full_vertex_count": 273,
+  "series": [
+    {
+      "path": 23,
+      "observable": "induced_current",
+      "axis_x": [
+        321.750549,
+        408.303,
+        0,
+        14
+      ],
+      "axis_y": [
+        633.595276,
+        549.053,
+        0,
+        1.6
+      ],
+      "x_unit": "as_printed_mm",
+      "y_unit": "mA",
+      "full_vertex_count": 273,
+      "selected_vertex_count": 18
+    }
+  ],
+  "crop_pdf_points": [
+    137,
+    105,
+    446,
+    658
+  ],
+  "coordinate_bound_pt": 0.5,
+  "simplification_tolerance_pt": 0.35,
+  "status": "extracted_pending_independent_review",
+  "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+  "full_csv": "lippmann_2003_thesis/digitized/figure_6_12h_full.csv",
+  "full_csv_git_sha": "50e3b6d33cd61a1ea32603dcbe49fa1756aca1cf",
+  "full_archive_status": "published"
+}

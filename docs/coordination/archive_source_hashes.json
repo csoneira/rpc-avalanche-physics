@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/software/analyze_charge.py",
+      "sha": "835b4d078f627a403b5d1e19e3686a13026babfe",
+      "sha256": "993ad98e526c06d08578893f75ad29be07590368de2b59b917acbee7707edeb3"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/software/run_controls.py",
+      "sha": "49f1ec236194195898995b13dbb5c104ec4f3619",
+      "sha256": "883c14d37847fedb5304cc0f50fb56c7659734018eef4cb0a931a0387953eb55"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/software/plot_charge.py",
+      "sha": "7951d53864f49a1a99cdc718cfc1e60853248f6b",
+      "sha256": "bb85cd3493837260d30ea50499d4747f0716a83b8af1d972ed03c65f92c981ed"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/software/charge_sim.py",
+      "sha": "245ca28cd5c330f8fe7b040fa607470ee2480459",
+      "sha256": "358bbd6a1c7c2ca892325b8e3ef693f560a397fbb3f98cd93ec49efc8ff4ea19"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/software/run_charge.py",
+      "sha": "b172b25169e2f5228f1a110865f55d06af80a2b2",
+      "sha256": "057e78190043bb63c6730433d00acc9f48b3787d9a287bf41d8c77a79ef9caff"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/software/modern_transport.py",
+      "sha": "cbd5ae36a89aee6a6bf174e6368741b47d655da9",
+      "sha256": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/software/test_operator.py",
+      "sha": "4dbf3ee87ed0ce48cc917b5bbbbb553402fe7e90",
+      "sha256": "be8e252c8af6c14ca887ebaa92f129dc4f0aa8d4809246a23f5c1516308e0f70"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/analysis_manifest.json",
+      "sha": "241c6aad3b110808b6a41289aec740a807617668",
+      "sha256": "8c47634491c564d95b604ce39aa448dc0b069c094e987ed769a05da9cfc441c6"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/transport.csv",
+      "sha": "68cf858e810a051e5da1cf4457ed0ddc1683d90c",
+      "sha256": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/SHA256SUMS",
+      "sha": "e7fe1a3de6778a286cf2193e74cbecb826d37d49",
+      "sha256": "7f386ab7c846c0eaabda76ec6c06dba9c6d86fbb2f4abfc67ea78e3ebd9dd298"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/transport.json",
+      "sha": "e9f118599234fc981d6dad9c2f543745a9de278a",
+      "sha256": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/README.md",
+      "sha": "a5824ca7bbb48d2b5fc559653da0ebf4f4903b2b",
+      "sha256": "e34a2c23a9a3c80ee4a035b7aa6cd5eb1b78c2014162bf6927d5b4e6c335dae2"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/charge_closure/charge_closure/manifest.json",
+      "sha": "ed844ce3630faed57272347137026e35fd7c89f7",
+      "sha256": "256bb7a4696e078b3ca755111047225162e63e439d59751495f7699f1febacb1"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/configs/proposals/field_dependence.json",
+      "sha": "6f7d449b152fb5d0d67d75f758de50603dc705ec",
+      "sha256": "4d030a6d000acfa742f03524d9400e2b2eb99f27ffbb702b7040835b1e9c65bb"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/configs/proposals/field_dependence_extrapolation.json",
+      "sha": "0f6f01c7fe51081258342c7f0d290fc6559bcfbb",
+      "sha256": "d46090b14c4ff1adfe6a526395cc0c0789745a1fff164f66a3e15707c02d5ef7"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/configs/proposals/field_dependence_extrapolation_mesh.json",
+      "sha": "0df8b88a1ae45bf6090877bef4dc30d6c84e8381",
+      "sha256": "7f5813bb8fbbe13555c3506a629e40c350fa623019dfe030ca6565e10c859dd2"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/configs/proposals/field_dependence_mesh_check.json",
+      "sha": "f342ed08e656f4854b7b788ed741acbdd2764e7e",
+      "sha256": "1568ed0660e75b64ac96da3bece66c84810076f8225e8daf81333893e089b305"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/configs/proposals/reference_reconstruction.json",
+      "sha": "3fa8036c89e827434cf505769112f9688da356ad",
+      "sha256": "0358a3e1212bd9c9b55553cfa95bffdf5c8df19b08992ec684041269962ba536"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/configs/proposals/smoke.json",
+      "sha": "cfcc22064034d5a6c219a37f71ac2a4cdd83172b",
+      "sha256": "1003de10b63ee0bdca31a8a0fe9579110bfe12a40f28350da8b9afa64ef7e49e"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/configs/shared/computational.json",
+      "sha": "11e254c7ed9987009b0715fb5fed0eda808b7b31",
+      "sha256": "d3ab903b4a41c4348568986f61b2f43de564d4bd3e305181aa146f756013358b"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/configs/shared/physical.json",
+      "sha": "8fdec15e41ba7d472580d7becf79410e6ae6f274",
+      "sha256": "406719bb5b2b601f2dda616e81896a63d18742bc529bc0e77468b9c4e8631761"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence/field_01/interrupted_manifest_original.json",
+      "sha": "815194f001a1bdd3c8491ee02c14c8e952902423",
+      "sha256": "7b151eebd5f15796d79c1cc4062c20ec24865237599610e35bb53dc30b842eea"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence/field_01/run_manifest.json",
+      "sha": "31ec0c2c0823b57fb7d49619ad6fdf68851e6a69",
+      "sha256": "8986e14d21d30058d16a516155de42357710a69d0dc7e5ec51cd81e2845d23e3"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence/field_fft_1200/analysis/alpha_fit/analysis_manifest.json",
+      "sha": "6a9d6ec01b16a2233520e9c7344b84ab0e08077f",
+      "sha256": "422e2b0adb9d5d058ddf2f9a0b0e4a90c32f48af480befcc184fb7c3bd430cd0"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence/field_fft_1200/analysis/extrapolation/analysis_manifest.json",
+      "sha": "6ca3d786aa2e3e37d64457f3c73760669d74bf1d",
+      "sha256": "00156b160ca4b6ec7754f3ca06ab05cd5a08904a1152505cf49610bec5838665"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence/field_fft_1200/analysis/patterns/analysis_manifest.json",
+      "sha": "4adf840913047e92a90caaf99be955bb43e27862",
+      "sha256": "520753d750b9cbb5af9ea1d96c646d1d56e03bce075d539ed92651f0c460835a"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence/field_fft_1200/run_manifest.json",
+      "sha": "788d186a6c4733ba03eebb35ae1602d521b7fc4c",
+      "sha256": "ca1f0fd3bda8b4f5597eeea1dbe200b6a5f1ef8e1509f23b65f1f695d8353f64"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence_extrapolation/field_fft_1200/analysis/alpha_fit/analysis_manifest.json",
+      "sha": "fb872ee5632b8459e138442c99081c9f20991f50",
+      "sha256": "1f4fed57c9bb565865fabad3414862464246f3381ffb5681b2dd426444d269e6"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence_extrapolation/field_fft_1200/run_manifest.json",
+      "sha": "a8a5d28a88d4af68522c76da001a794f9bf1efb2",
+      "sha256": "ba6a1038e50ea6df913a29773519b19046fa5810965b7870fcefcfe5d7e4eb9a"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence_extrapolation_mesh/field_fft_2400/analysis/alpha_fit/analysis_manifest.json",
+      "sha": "9140d171d00ce3f796c3b5aa75561af7be44f1a8",
+      "sha256": "44bc0600b3580c0ac417fd1f19ba43a137d17a7e9851d60c6e1d3aa2d5255cf0"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence_extrapolation_mesh/field_fft_2400/run_manifest.json",
+      "sha": "71ab34d0fa9a6c264ab34da902ba7ef6ae874140",
+      "sha256": "929e6a3292ecc3dcf79c581f1bfd72bc9cedaa2181da0cdf0f0478ccd8f56023"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence_mesh_check/field_fft_2400/analysis/alpha_fit/analysis_manifest.json",
+      "sha": "397cad289445edd823fbde7be73f8c04907ea7db",
+      "sha256": "6e299727d0077146beb39930bf4b77b76dee1f302d44777ff715ac379c0cce54"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence_mesh_check/field_fft_2400/interrupted_manifest_original.json",
+      "sha": "7c0e70208972eff9b62e4e627d6f7f1bd4eb4a2d",
+      "sha256": "ca699e564c5e15543d12efbd60983b15c4e973e49a551b1f259bd7355f72ffc0"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence_mesh_check/field_fft_2400/run_manifest.json",
+      "sha": "04e362af5d7186e04efd0c301badb427a47106d4",
+      "sha256": "babc0c98d3c8e2e939d30569abc26c7231d54943c6b07d7582830c07a7bb9321"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence_mesh_check/field_fft_2400_high/analysis/alpha_fit/analysis_manifest.json",
+      "sha": "bd23970e4fb6d4194b9d393e39e1cc5d4ad97d12",
+      "sha256": "739a58fd66800e9cca65d2184f1e7d42cd28f9d76ffe19ec21245334d8db682a"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/results/field_dependence_mesh_check/field_fft_2400_high/run_manifest.json",
+      "sha": "2e6fbafb67162eae1022ead43131e75d1620da63",
+      "sha256": "f10f0785652750367ff1477783689282b9843bd113e1210fc7630970d3bd0a6c"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/software/analyze_proposal.py",
+      "sha": "7313ad16fe7356a33a71ecea9d72af476a973911",
+      "sha256": "bf8a17727455f870138fbe4044e340eabb97c57ebe17af1f85ed0b74220ddaab"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/software/compare_field.py",
+      "sha": "dafa12a0ca79099d1155cf61d63ddc5d40846aad",
+      "sha256": "9a39967fff833584e75b9116d807df26d0f320115d9e67bac23edf0a3f555419"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/software/field_extrapolation.py",
+      "sha": "1e147ffa3d6781c7a19ac2c0fdde9666e4d24b61",
+      "sha256": "b9d5c1df33ebbe486d6f49ffc2daf519536cdf06973938140e525b3a131dc76c"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/software/field_patterns.py",
+      "sha": "435cd8c3ba63e008cf6844eb77b62321e14779d4",
+      "sha256": "12a06cba0fcc2f8a4b9c483896fb79dcd0154944d3a5287d9cfc32773b92cc6a"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/software/fonte_sim.py",
+      "sha": "39194fb3e257ba61ac2bcc86a7b3827a1328ad37",
+      "sha256": "405f489f9da881a44e317d76ce661ce1eb03fcad33edbd340b05e1eb61dd7757"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/software/fonte_sim_fft.py",
+      "sha": "88893ee3aa127d955bc0a74025b0d3951b3b34be",
+      "sha256": "7d4b77db10567fdf25d61aade01738dda293a47082b02c1b3a4b7d1940819d3e"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/software/run_proposal.py",
+      "sha": "8e5587446e59a7710717b292a245289e87134eb8",
+      "sha256": "8705118aefa0bd820fbfdc3a5ad26fe3221bde1f2af1fe5fc76b4bde312d03e5"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/software/run_proposal_fft.py",
+      "sha": "aa1d65231e4ec3fda8cba8d2a433fcc1d86a3767",
+      "sha256": "55313999037a2244f70278b262322befa665eb9fe5a506324a6fc4f61f88e92e"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/software/workflow.py",
+      "sha": "3baadba2fc70d92fd327af1edfc6b0032b51de1d",
+      "sha256": "a5c892fe07f284e94257e9843a2f1621b21f390bf942873ffe191117e5fd7f74"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/tests/test_fft_backend.py",
+      "sha": "3db78a7297e6cff68e8acc15c5d20d66e81b196d",
+      "sha256": "22d0a18fcd06fdc87ee17c3ff15cc3f66aba42677c630779c124c56c01070c07"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/tests/test_workflow.py",
+      "sha": "2e24ee0e3d84132d202a1a9f826c26f73b1252c5",
+      "sha256": "f85a8807b7eeb16dd2a6d19f8636b6e6645560ecfd49176cc835b60207864d59"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/field_sweep/fonte1996/FIELD_SWEEP_SHA256SUMS",
+      "sha": "71edb2a8d7271aae6656d5fcade04a9b5d6dd79a",
+      "sha256": "1bc3a11e09aa974a8bc661413499d32a7196f56a6ae72b2055e19b3c27b585b7"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/configs/proposals/gas_sensitivity_1200.json",
+      "sha": "c58a5692c8ba1ca0fbe7c003ba3207565b57445d",
+      "sha256": "e5cb7385fbb1ab8f39e07c7f5d8fc9ed3f26724944a7db200a799b0e59f61123"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/configs/proposals/gas_sensitivity_2400.json",
+      "sha": "ee68a39c6179f6e4b044067df88e25e084fce826",
+      "sha256": "15607f017be2b3f531bc1d5cd81a96ab18008c9259fe53cec1ee15437a5f47bd"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/configs/shared/computational.json",
+      "sha": "11e254c7ed9987009b0715fb5fed0eda808b7b31",
+      "sha256": "d3ab903b4a41c4348568986f61b2f43de564d4bd3e305181aa146f756013358b"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/configs/shared/gas_sensitivity_physical.json",
+      "sha": "faf55d4416ce92a3372ea8f16cc505a3ad2e1aed",
+      "sha256": "7bf3ae353f4a5902ef9355dfb1ccd2153b6f1f1acb47cd0360f977524f46c795"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/results/gas_sensitivity_1200/matched_gain/analysis/scaling/analysis_manifest.json",
+      "sha": "e1c2cd6a765729aa76627333c63c3d71628e29e9",
+      "sha256": "abd599fcc18f839633433a10586056c5d0123158a2eca0c6ff867eecb3a38dd0"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/results/gas_sensitivity_1200/matched_gain/run_manifest.json",
+      "sha": "cb58952166a6f0308fd1e9ffaf21762317914a1c",
+      "sha256": "7f3f6391a197f0d7c70ff3d93b91219fcae334f9335389fb3342b1a30c0d6f9d"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/results/gas_sensitivity_2400/matched_gain/interrupted_manifest.json",
+      "sha": "c8edfb34c69acada5594025406d6b01950605362",
+      "sha256": "099e9dddd561526392a98a9a377b8c6e067af6ad4563abb0fd74a8d2713b88d9"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/results/gas_sensitivity_2400/matched_gain/run_manifest.json",
+      "sha": "11b0a56dab226a09fbd141edb0e7226a1d1f50e4",
+      "sha256": "e09ae376211672ae8cb37c2400dd8075d8dcdac2216ac271a427b0c070c7dc50"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/software/analyze_gas_sensitivity.py",
+      "sha": "0f9b3d9c5c978d82e1e9a146af895646f69e246c",
+      "sha256": "afdeb81b2e95c9b57caa00f1aec1402c27a037f60ace50f479e6d45cd1ef7907"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/software/analyze_proposal.py",
+      "sha": "7313ad16fe7356a33a71ecea9d72af476a973911",
+      "sha256": "bf8a17727455f870138fbe4044e340eabb97c57ebe17af1f85ed0b74220ddaab"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/software/fonte_sim.py",
+      "sha": "39194fb3e257ba61ac2bcc86a7b3827a1328ad37",
+      "sha256": "405f489f9da881a44e317d76ce661ce1eb03fcad33edbd340b05e1eb61dd7757"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/software/fonte_sim_fft.py",
+      "sha": "1b9bbdba7cf705fa1a19cd73999f9005f6f529d0",
+      "sha256": "231e196b1ad5df9f3f169db112f1fb39ca275da59f941c7c55a24b0338b8318f"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/software/gas_law.py",
+      "sha": "68a82ab378e0af29ff735c80bed837763caafebf",
+      "sha256": "86120ddd004263b77c648ce542eaad62eb3b4611cc564577b5fbf8155d91152b"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/software/run_gas_sensitivity.py",
+      "sha": "49a3fb163a0577fb4c758ce2b55bb73647a52f79",
+      "sha256": "0c59696e1c32b807b1735932637bfc5f257696853ecd9cd2124c1c5832d79e18"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/software/run_proposal_fft.py",
+      "sha": "aa1d65231e4ec3fda8cba8d2a433fcc1d86a3767",
+      "sha256": "55313999037a2244f70278b262322befa665eb9fe5a506324a6fc4f61f88e92e"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/software/workflow.py",
+      "sha": "3baadba2fc70d92fd327af1edfc6b0032b51de1d",
+      "sha256": "a5c892fe07f284e94257e9843a2f1621b21f390bf942873ffe191117e5fd7f74"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/tests/test_fft_backend.py",
+      "sha": "3db78a7297e6cff68e8acc15c5d20d66e81b196d",
+      "sha256": "22d0a18fcd06fdc87ee17c3ff15cc3f66aba42677c630779c124c56c01070c07"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/tests/test_gas_law.py",
+      "sha": "6b9a1a46cce33533c8d16a3b1728f47d7163026c",
+      "sha256": "9a5af48d57de2bf9b544aabb4c3c4170d6500e729afc44f6ddc05b028fab3432"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/fonte1996/tests/test_workflow.py",
+      "sha": "2e24ee0e3d84132d202a1a9f826c26f73b1252c5",
+      "sha256": "f85a8807b7eeb16dd2a6d19f8636b6e6645560ecfd49176cc835b60207864d59"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/gas_sensitivity/GAS_SENSITIVITY_SHA256SUMS",
+      "sha": "62fdcc5958809a55711b8694c51b8aa4bccca4af",
+      "sha256": "821c2f4bccc40089b62ff4cd64ddaa2a4d88453f08727571bd82ccdf66fcc1e6"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/software/analyze_modern.py",
+      "sha": "19ec6876ae05cef70870e3a3897fb579e27ec230",
+      "sha256": "edf4ca4cdefdd47704cffcaef224af1ce679c4757214999e5d312be31e43b92c"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/software/run_modern.py",
+      "sha": "f71cfe601f3878091b80e43d84b02f4bc73c7e63",
+      "sha256": "46ad4e99bcf64e0046fa2b4c3f7a3b70e6c7fb9aad50c994f2a57b4054ac48a4"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/software/modern_transport.py",
+      "sha": "cbd5ae36a89aee6a6bf174e6368741b47d655da9",
+      "sha256": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/software/modern_sim.py",
+      "sha": "198b388aec9a616c92f720a2401c4a729e4ed9ae",
+      "sha256": "995e171b5230cce4400d7ca47681260f5618512381ef5cf9607536c502c5cca7"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/software/run_modern_hv.py",
+      "sha": "3f46a4a55507c299ea34d3cc8a49f6d41966985d",
+      "sha256": "ad03cdb020e36d63dafd99aa116699daf6ff02e1394879b78b6256da990b5260"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/software/analyze_modern_hv.py",
+      "sha": "716e35969a22bbd85f485b60672b5b5ad7699775",
+      "sha256": "d8697d0396f3cc576b071fd015b25d980ea80addba39a40b552bfd15a3e4017b"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/configs/modern_hv.json",
+      "sha": "380a0c1f269d4ce861390c357ada42406a957671",
+      "sha256": "c966c4cedb7c92d9ad30605edae32c3dd52bce4a8ba66a1a18c3ba1babbc9574"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/transport.csv",
+      "sha": "68cf858e810a051e5da1cf4457ed0ddc1683d90c",
+      "sha256": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/transport.json",
+      "sha": "e9f118599234fc981d6dad9c2f543745a9de278a",
+      "sha256": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/campaign_manifest.json",
+      "sha": "283c757ece97584a3becf5dc9f02ca4bfb12c824",
+      "sha256": "b1e5f2dc02375ecf2bd55f8670a2c1645170e7c67844e18eff50c306df6dc79d"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/analysis/fits/analysis_manifest.json",
+      "sha": "4cc427522067f3d5d1dde23706cad1a1cd3d421a",
+      "sha256": "1126f824e3e78b243bfe9881e8afe252f956a68e592a66b7feff384cdb57fd72"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n600_E725000/run_manifest.json",
+      "sha": "77abefb1a3112e25fd7020a6b00473f135dc12a7",
+      "sha256": "b27c06b08f0069d8bbdde2f321dce1b00a899b8349889f666ef3f2d475687665"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n1200_E700000/run_manifest.json",
+      "sha": "cee2e9e2985ef73dc32a062176bd231f07dc57b3",
+      "sha256": "49f799f507076d804685414bd99631b48b9fbed45a1224e23c60ce703c90feb6"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n600_E825000/run_manifest.json",
+      "sha": "0708983c4c7b54e82bd330b5193816cffe95769b",
+      "sha256": "84ce2971d44679fa115559528e5b9c95903aa31de263bd7b9725d652c56a5605"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n1200_E825000/run_manifest.json",
+      "sha": "11be3acd2bbd84497c3472416b5ba0ea4b4a2136",
+      "sha256": "ccdfbce8bbbc26b5d9dcb39d1004136f4d903287379c6f8cd83d883bd0560918"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n1200_E850000/run_manifest.json",
+      "sha": "c38c9f093ee91d071f1c6679bc5a1351f1510bd0",
+      "sha256": "c963e516f9914be6ab1837e08068cee53c02714c6825cc045e3fc539385e3d7b"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n1200_E775000/run_manifest.json",
+      "sha": "380cc042c955ef0e50c722379e028fcdefecdd92",
+      "sha256": "7624caf6b7f3570baf839dafe1e39683d87e7a2784d6d8eb061a791d7be63148"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n600_E700000/run_manifest.json",
+      "sha": "569c73c236902bdd549bd9000e783cd015e5abc3",
+      "sha256": "0685a4a596de2988e53b6a20e00f1883409fe9169fc8acd1b971998e3a71acb3"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n600_E850000/run_manifest.json",
+      "sha": "d979df488f403cf1d93aa4746f84fb430126c8e6",
+      "sha256": "e12a316699a699a81e51fdb600d933c633e0dabe4359f3f405f760802e9a0258"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n600_E775000/run_manifest.json",
+      "sha": "9c671594e9e1f0d1e48ca025d227ad2ebce1e794",
+      "sha256": "8453a9202fe7ef8f30302277be7ff4126c7ccd1eff5dcc7a4855ddef6ce4df3e"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n1200_E800000/run_manifest.json",
+      "sha": "a3abed987d2609dafcbb742d5258543735b68eeb",
+      "sha256": "764296809b89ab735322758322d58a004cc618024b2bd15bfeffbfd94387d154"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n1200_E750000/run_manifest.json",
+      "sha": "b4febe184866651285215b40ae0168cbfb69af74",
+      "sha256": "195bcd40e355282508b785128054aa1e4b39afbb65abd1e41ec40282a90c13cf"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n600_E800000/run_manifest.json",
+      "sha": "cfcd45688abc549b63089c5b9daccf23d9c8b7c9",
+      "sha256": "f0ecd1487b9e9a14796da06668bfe2a718b18d452afd80101d7ab75ccf66cb2a"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n1200_E725000/run_manifest.json",
+      "sha": "bdf66317b96b725aa7e204ab7f3d24e1983e10cc",
+      "sha256": "779d174942d3629876dbb7f53f218947b7914b4e25ebf11e5cf27be0a0908646"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/fonte1996/results/modern_hv_synthetic/scan01/raw/n600_E750000/run_manifest.json",
+      "sha": "64b07e12644564a916653f373ef2a01c9d56aa9b",
+      "sha256": "f141a628f18742ae7235660fd53e39fc2573ac2602c1b2a42c8febe258c805af"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/modern_hv_scan/SHA256SUMS",
+      "sha": "d3dd60c7dbe00e3c1b8816ad9bede26feb974f0f",
+      "sha256": "1d1b695d7bb40f497930604920d5df9b7ae3df504bc0ed83d517d44de5b2d8f1"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/software/run_pairs.py",
+      "sha": "2c832fc4fda829b516616f294c00b1aaa2334005",
+      "sha256": "3222a1c5b352461e54c7ed5f46738c877f3a2f175a850bf8463d8a7887fd624d"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/software/charge_sim.py",
+      "sha": "245ca28cd5c330f8fe7b040fa607470ee2480459",
+      "sha256": "358bbd6a1c7c2ca892325b8e3ef693f560a397fbb3f98cd93ec49efc8ff4ea19"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/software/modern_transport.py",
+      "sha": "cbd5ae36a89aee6a6bf174e6368741b47d655da9",
+      "sha256": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/software/plot_differences.py",
+      "sha": "faddfabc92d862e9a833553fc49381f4375ca3b9",
+      "sha256": "da6aa82cf1ba84da34baa369c26741b18ef58e84130de69adbe96bf875e142b4"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/software/analyze_pairs.py",
+      "sha": "5aa7e6382c9fac4a962125c071fdc97b3c59bc0b",
+      "sha256": "c5a2d891507c9f3866f18b035f7ab943ffdb421d58c7e65c6306f57fd536bb27"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/analysis/verified/analysis_manifest.json",
+      "sha": "22439dcb6e056ed6418b8ecaaeb685b1c959b843",
+      "sha256": "51bd2ffac66dbf10cdbac79ba23cdca4054c181c68b062af90e73f4fa8d223d6"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/transport.csv",
+      "sha": "68cf858e810a051e5da1cf4457ed0ddc1683d90c",
+      "sha256": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/transport.json",
+      "sha": "e9f118599234fc981d6dad9c2f543745a9de278a",
+      "sha256": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/manifest_all.json",
+      "sha": "387dd80ef281f65b8297ddff3c05cec1c5dd3000",
+      "sha256": "04008ccb45c9a7ca9fd423fc99010d3975566fe6bf2b59b87bed8dfaea156574"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/README.md",
+      "sha": "04182301add197392d1ac03c57d9afc50edd2d28",
+      "sha256": "ca57b3226cb1f9b3d0b831d9a9d9836ef404275ee9ea97604a0184e3c3ca9bb1"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/paired_electrode_scan/paired_electrodes/SHA256SUMS",
+      "sha": "088a7298acd4fb32803c15d22bbfe208c3a287fd",
+      "sha256": "040c6f8a9c67af68e72f947824be27921cd6ac860c530a61b5b09597b7cae122"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/additional_manifest.json",
+      "sha": "973bf97fdbc0ce891cbe7ca69746a707fa942c4a",
+      "sha256": "f4fcfffd6f5ee2af7c723384e67a3a01d52cddab6ce4392e5d15c8514e7db37a"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/software/analyze.py",
+      "sha": "b21e9e6377257000332b7546751d3c51d14406de",
+      "sha256": "83d7f02ecbd7305c428d32b8dc79b03f7c9efb14aa8bb1177c081403bb1aed11"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/software/compare_radius.py",
+      "sha": "9f7a43ab3b463c05cc51c10b7da0ba304099c5c9",
+      "sha256": "1576057330a371a89dcaf20162e3cff84d9fc031113ecb7995ce20d06d07669c"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/software/charge_sim.py",
+      "sha": "245ca28cd5c330f8fe7b040fa607470ee2480459",
+      "sha256": "358bbd6a1c7c2ca892325b8e3ef693f560a397fbb3f98cd93ec49efc8ff4ea19"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/software/fit_population.py",
+      "sha": "254e0f066a5b6f97eaadc02548089bc3df1b4f01",
+      "sha256": "ed56aad8ceffbad48372ffd33e6d853de7f8bb5acde04dbb343b0c215368bd2a"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/software/modern_transport.py",
+      "sha": "cbd5ae36a89aee6a6bf174e6368741b47d655da9",
+      "sha256": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/software/run_more.py",
+      "sha": "5f076b152cf5823d8b094f108d28e8369dd20e2a",
+      "sha256": "4ad2cd1d58eb8ae245b5f483a83cc8b5893e0f9007ac445324bee20aae6edcdc"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/software/run.py",
+      "sha": "88443dfc9632012d6ca5a39439ac99d4b837989f",
+      "sha256": "6cb8f2b41b20a40800034b197505acb14aa35fa780e86f1b80e57129518e7c0e"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/transport.csv",
+      "sha": "68cf858e810a051e5da1cf4457ed0ddc1683d90c",
+      "sha256": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/SHA256SUMS",
+      "sha": "32c9ec7eb41a9b18460798c3f7f378a473bf2da2",
+      "sha256": "b54a616f93cb2cbe6d7bff4fccdd1fccd5cc551fd0923980ff9371dadc51803f"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/transport.json",
+      "sha": "e9f118599234fc981d6dad9c2f543745a9de278a",
+      "sha256": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/README.md",
+      "sha": "92b65eab82d2270294448ea425294eee95767605",
+      "sha256": "a32e94860069df59d4250e643aaae76c9207d3df33505c70e6fe19d28e843f04"
+    },
+    {
+      "path": "fonte1996/research/archive_sources/radius_field_scan/radius_scan/manifest.json",
+      "sha": "3d3be3f0e6b3e3bdfadb08abfbc20afd44f5f485",
+      "sha256": "7c3e32ea9b45a3014f7ea3d3b85dee55408bd3386fc7c28b86696ea889261981"
+    }
+  ]
+}

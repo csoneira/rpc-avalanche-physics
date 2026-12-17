@@ -1,0 +1,90 @@
+{
+  "source_commit": "4d4029c31051d579754d6c991d7425262130affb",
+  "records": [
+    {
+      "dataset_id": "lippmann_riegler_2003-04",
+      "paper_id": "lippmann_riegler_2003",
+      "figure": "7",
+      "source_url": "https://web-docs.gsi.de/~lippmann/files/paper/TNS-00029-2002.pdf",
+      "source_path": "lippmann_riegler_2003/original_paper.pdf",
+      "source_git_blob_sha1": "78fe262069e3b5b0ede87537f31e1adab8eae143",
+      "source_pdf_sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+      "source_version": "Author manuscript dated 2002-11-07, published 2003",
+      "pdf_page_1based": 5,
+      "form_object": 105,
+      "decoded_stream_sha256": "3cef556efaabbe8319d5d2f20e87f56c317f68203910e6924b6fa192ca186f93",
+      "form_bbox_pt": [
+        29,
+        163,
+        553,
+        671
+      ],
+      "form_coordinate_origin": "bottom left, before page transform",
+      "page_scale": 0.43277,
+      "x_axis_calibration": [
+        96.91406,
+        509.16406,
+        6,
+        11
+      ],
+      "y_axis_calibration": [
+        227.44531,
+        660.4458,
+        0,
+        40
+      ],
+      "axis_scale": "linear",
+      "coordinate_bound_page_pt": 0.5,
+      "coordinate_bound_form_pt": 1.1553481063844537,
+      "x_digitization_bound_kV_mm": 0.01401271202406857,
+      "y_digitization_bound_mm_inv": 0.10672949643862563,
+      "marker_shape": "filled 6.5 x 6.5 form-point square; 16 exact centres, sorted by x; byte offset in decoded form stream retained",
+      "evidence_kind": "numerical",
+      "gap_mm": 0.3,
+      "gas_percent": {
+        "C2H2F4": 85,
+        "iC4H10": 5,
+        "SF6": 10
+      },
+      "initial_electrons": 1,
+      "initial_position": "cathode",
+      "observable": "alpha * Q_ind / Q_tot as printed, mm^-1 inferred from Eq. (2) and weighting-field units; not effective alpha or unnormalized charge ratio",
+      "selection": "simulated average avalanches, related to Fig. 6; not independent event measurements",
+      "source_point_count": 16,
+      "status": "extracted_pending_independent_review",
+      "data": "lippmann_riegler_2003/digitized/figure_7.csv",
+      "raw": "lippmann_riegler_2003/digitized/figure_7_raw.csv",
+      "source_preview": "lippmann_riegler_2003/figures/figure_7_source_preview.png",
+      "source_preview_git_sha1": "5c0d9f126b348b50642b63a9344f81bc2120162b",
+      "source_preview_sha256": "4d6d2cb41eeb8859981733332c182d3986442b7e3908296a81ac411cc775084a",
+      "overlay": "lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "overlay_git_sha1": "dc95ce5883077072268e99c080a738bc70763cc0",
+      "overlay_sha256": "35bb1ea5126f3b525f29e55c84544c3510efcc572b9e4f24d9123da7f4d65564",
+      "preview_size_px": [
+        260,
+        252
+      ],
+      "preview_method": "Exact decoded published PDF form drawn with Base14 Helvetica substituted for embedded Arial only; geometry and text operators otherwise unchanged; 524x508 native render downsampled and quantized to 4 colors. Purple circles on all 16 centres. Full-resolution original embedded-font page remains in original_paper.pdf.",
+      "historical_comparison": {
+        "path": "CONVERSATION/files/214-Direct Fig. 7 digitization.csv",
+        "git_sha1": "ff30fc5212c04b44d82e1a05d5995978e328ed9f",
+        "rows": 13,
+        "matched_rows": 12,
+        "matching_tolerance_kV_mm": 0.02,
+        "max_abs_field_difference_kV_mm": 0.008626570718073268,
+        "max_abs_ordinate_difference_mm_inv": 0.03722044708857997,
+        "notes": "Historical archive not independent; first historical point has no marker within tolerance."
+      }
+    }
+  ],
+  "counts": {
+    "new_graphical_representation_rows": 16,
+    "previous_unique_representation_rows": 12025,
+    "current_unique_representation_rows": 12041,
+    "phase17_derived_rows": 45,
+    "graphical_records": 68,
+    "covered_graphical_records": 56,
+    "source_overlay_pairs": 36,
+    "distinct_source_crops": 35
+  }
+}

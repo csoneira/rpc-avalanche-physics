@@ -1,0 +1,42 @@
+{
+  "input_manifest_sha256": "f10f0785652750367ff1477783689282b9843bd113e1210fc7630970d3bd0a6c",
+  "analysis_sha256": "bf8a17727455f870138fbe4044e340eabb97c57ebe17af1f85ed0b74220ddaab",
+  "boundary_tolerance": 0.01,
+  "gif": false,
+  "gif_stop_ns": null,
+  "fit_max_ns": null,
+  "points": [
+    {
+      "point_id": "field-003",
+      "E_V_m": 775000,
+      "simulation_status": "completed",
+      "status": "fit",
+      "Ns": 525688654.3207519,
+      "B": 0.5616333202020787,
+      "rmse": 0.03250587958822926,
+      "points": 44,
+      "max_N": 64397800.9801586,
+      "min_F": 0.76098526506886,
+      "max_N_over_Ns": 0.12250178970167752,
+      "last_time_ns": 78.99999999999999,
+      "weak_suppression_only": true,
+      "at_parameter_bound": false
+    },
+    {
+      "point_id": "field-004",
+      "E_V_m": 800000,
+      "simulation_status": "completed",
+      "status": "fit",
+      "Ns": 2.353852668370183e+17,
+      "B": 0.11904749903254809,
+      "rmse": 0.26464626911332295,
+      "points": 43,
+      "max_N": 256040059.20883793,
+      "min_F": 0.6431740980742056,
+      "max_N_over_Ns": 1.0877488750649847e-09,
+      "last_time_ns": 77.99999999999999,
+      "weak_suppression_only": true,
+      "at_parameter_bound": true
+    }
+  ]
+}

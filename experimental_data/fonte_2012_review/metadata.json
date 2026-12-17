@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "fonte_2012_review",
+  "citation_candidate": "Review of RPC simulation and modelling",
+  "doi_url_candidate": null,
+  "proposed_source_class": "mixed",
+  "targets": [],
+  "source_title_verified": "Review of RPC simulation and modelling",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "9424c9c0574459ff001a40fb423f82b5865a0ff29364198a55b40d84e0dc25ad",
+  "source_version": "PoS(RPC2012)033",
+  "redistribution_status": "user_authorized",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "RPC2012_033.pdf",
+    "planned_repo_path": "experimental_data/fonte_2012_review/original_paper.pdf",
+    "bytes": 1146843,
+    "pages": 69,
+    "git_blob_sha1": "cc7d71834069cb74a9514a5d4c514503529e0184",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

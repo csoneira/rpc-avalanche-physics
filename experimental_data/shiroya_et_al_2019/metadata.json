@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "paper_id": "shiroya_et_al_2019",
+  "citation_candidate": "Charge measurement of oil-free single gap Bakelite Resistive Plate Chamber",
+  "doi_url_candidate": "https://doi.org/10.1088/1748-0221/14/08/P08007",
+  "proposed_source_class": "experimental",
+  "targets": [
+    {
+      "dataset_id": "shiroya_et_al_2019-01",
+      "figure": "2(a–e), 3",
+      "observable": "polya_fit_mean_charge_and_calculated_gain_vs_voltage",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "2_polya_mean",
+        "3_charge",
+        "3_gain"
+      ],
+      "extraction_note": "Five exact fit means, five digitized mean markers (same data), five derived gain markers."
+    }
+  ],
+  "source_title_verified": "Charge measurement of oil-free single gap Bakelite Resistive Plate Chamber",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "52032472ff580e13131b710b7ef9018f5ac5bda776c0c035c69f756a15e27ce6",
+  "source_version": "Publisher PDF including download cover page",
+  "redistribution_status": "user_authorized",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "Shiroya_2019_J._Inst._14_P08007.pdf",
+    "planned_repo_path": "experimental_data/shiroya_et_al_2019/original_paper.pdf",
+    "bytes": 463777,
+    "pages": 7,
+    "git_blob_sha1": "d0c34beb70fd46a564a5af477d9f1d0a13d1dbf0",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending.",
+    "privacy_note": "Original publisher download cover page may contain download IP address and timestamp; review before public redistribution."
+  }
+}

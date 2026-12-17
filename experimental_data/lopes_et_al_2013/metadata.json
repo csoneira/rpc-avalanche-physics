@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "paper_id": "lopes_et_al_2013",
+  "citation_candidate": "Study of standalone RPC detectors for cosmic ray experiments in outdoor environment (2013)",
+  "doi_url_candidate": "https://doi.org/10.1088/1748-0221/8/03/T03004",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "e65b2a17c4e427ec3c1fb7240247a7fe6ab266ec1b2a3af6bc35fd1fb4184420",
+  "source_version": "Publisher PDF including download cover page",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "lopes_et_al_2013-01",
+      "figure": null,
+      "observable": "charge_spectra_and_voltage_scan",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ],
+  "source_title_verified": "Study of standalone RPC detectors for cosmic ray experiments in outdoor environment",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "L_Lopes_2013_J._Inst._8_T03004.pdf",
+    "planned_repo_path": "experimental_data/lopes_et_al_2013/original_paper.pdf",
+    "bytes": 1109311,
+    "pages": 9,
+    "git_blob_sha1": "a259290be997bb37c368191ed06aa30bd4ff01f2",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending.",
+    "privacy_note": "Original publisher download cover page may contain download IP address and timestamp; review before public redistribution."
+  }
+}

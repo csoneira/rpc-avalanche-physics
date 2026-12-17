@@ -1,0 +1,17 @@
+{
+  "source_manifest_sha256": "256bb7a4696e078b3ca755111047225162e63e439d59751495f7699f1febacb1",
+  "analysis_scripts": {
+    "analyze_charge.py": "993ad98e526c06d08578893f75ad29be07590368de2b59b917acbee7707edeb3",
+    "run_controls.py": "883c14d37847fedb5304cc0f50fb56c7659734018eef4cb0a931a0387953eb55",
+    "plot_charge.py": "bb85cd3493837260d30ea50499d4747f0716a83b8af1d972ed03c65f92c981ed",
+    "charge_sim.py": "358bbd6a1c7c2ca892325b8e3ef693f560a397fbb3f98cd93ec49efc8ff4ea19",
+    "run_charge.py": "057e78190043bb63c6730433d00acc9f48b3787d9a287bf41d8c77a79ef9caff",
+    "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2",
+    "test_operator.py": "be8e252c8af6c14ca887ebaa92f129dc4f0aa8d4809246a23f5c1516308e0f70"
+  },
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "primary_scored_cases": 10
+}

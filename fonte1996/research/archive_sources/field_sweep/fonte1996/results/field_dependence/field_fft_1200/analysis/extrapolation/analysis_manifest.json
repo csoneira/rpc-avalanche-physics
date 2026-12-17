@@ -1,0 +1,9 @@
+{
+  "inputs": {
+    "results/field_dependence/field_fft_1200": "ca1f0fd3bda8b4f5597eeea1dbe200b6a5f1ef8e1509f23b65f1f695d8353f64",
+    "results/field_dependence_extrapolation/field_fft_1200": "ba6a1038e50ea6df913a29773519b19046fa5810965b7870fcefcfe5d7e4eb9a",
+    "results/field_dependence_extrapolation_mesh/field_fft_2400": "929e6a3292ecc3dcf79c581f1bfd72bc9cedaa2181da0cdf0f0478ccd8f56023"
+  },
+  "training_fit_sha256": "e5daacaa34addcced7337d626bae990c1b5ec6105a7bdf6854ce72fadcb2db81",
+  "source_sha256": "b9d5c1df33ebbe486d6f49ffc2daf519536cdf06973938140e525b3a131dc76c"
+}

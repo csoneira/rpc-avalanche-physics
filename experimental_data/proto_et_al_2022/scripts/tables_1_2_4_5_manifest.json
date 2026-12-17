@@ -1,0 +1,14 @@
+{
+  "source_sha256": "ef0549aa0e1dfb230d652fd5667e60115eedd049a17e44d9b124e04e5579161a",
+  "pages": [
+    5,
+    17
+  ],
+  "method": "direct table transcription; calculated composition balance and measurement voltage; join tables 4 and 5 by efficiency and Cl-HFO percentage",
+  "row_counts": [
+    8,
+    21
+  ],
+  "duplicate_reference_rows": 1,
+  "status": "extracted_pending_independent_review"
+}

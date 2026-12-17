@@ -1,0 +1,1321 @@
+{
+  "phase": 35,
+  "date": "2026-12-16",
+  "base_commit": "7b753a490c39ada4e62f2ed0094ebbbceea189ed",
+  "source_path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+  "source_git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+  "source_page_printed": 69,
+  "page_object": 93,
+  "content_object": 95,
+  "decoded_stream_length": 449038,
+  "stroke_groups": 854,
+  "source_class": "numerical",
+  "status": "extracted_provisional",
+  "source_conditions": {
+    "gap_mm": 0.3,
+    "voltage_kV": 2.8,
+    "gas": "standard timing mixture as stated in caption",
+    "initial_electrons": 1,
+    "initial_r_mm": 0,
+    "initial_z_mm": 0
+  },
+  "specs": [
+    [
+      "a",
+      1,
+      22083969,
+      3390,
+      68760,
+      [
+        201.305,
+        255.727
+      ],
+      [
+        151.969,
+        219.762
+      ],
+      [
+        286.754,
+        234.992
+      ],
+      [
+        [
+          0,
+          219.762
+        ],
+        [
+          1,
+          208.988
+        ],
+        [
+          2,
+          198.215
+        ],
+        [
+          3,
+          187.441
+        ],
+        [
+          4,
+          176.668
+        ],
+        [
+          5,
+          165.895
+        ],
+        [
+          6,
+          155.121
+        ]
+      ],
+      147.836,
+      69671,
+      70942,
+      71663,
+      [
+        [
+          197.145,
+          252.754
+        ],
+        [
+          186.891,
+          245.246
+        ],
+        [
+          176.637,
+          237.742
+        ],
+        [
+          166.309,
+          230.238
+        ],
+        [
+          156.055,
+          222.809
+        ]
+      ],
+      10000
+    ],
+    [
+      "b",
+      1.05,
+      38260973,
+      72769,
+      145901,
+      [
+        370.918,
+        255.824
+      ],
+      [
+        321.508,
+        219.805
+      ],
+      [
+        456.492,
+        235.062
+      ],
+      [
+        [
+          0,
+          219.805
+        ],
+        [
+          2,
+          213.555
+        ],
+        [
+          4,
+          207.305
+        ],
+        [
+          6,
+          201.055
+        ],
+        [
+          8,
+          194.805
+        ],
+        [
+          10,
+          188.555
+        ],
+        [
+          12,
+          182.301
+        ],
+        [
+          14,
+          176.051
+        ],
+        [
+          16,
+          169.801
+        ],
+        [
+          18,
+          163.551
+        ],
+        [
+          20,
+          157.301
+        ],
+        [
+          22,
+          151.047
+        ]
+      ],
+      147.773,
+      147389,
+      148752,
+      149471,
+      [
+        [
+          366.75,
+          252.848
+        ],
+        [
+          356.48,
+          245.332
+        ],
+        [
+          346.211,
+          237.816
+        ],
+        [
+          335.867,
+          230.301
+        ],
+        [
+          325.602,
+          222.859
+        ]
+      ],
+      10000
+    ],
+    [
+      "c",
+      1.19,
+      32774968,
+      151896,
+      218559,
+      [
+        203.527,
+        421.133
+      ],
+      [
+        153.684,
+        384.801
+      ],
+      [
+        289.859,
+        400.188
+      ],
+      [
+        [
+          0,
+          384.801
+        ],
+        [
+          1,
+          372.113
+        ],
+        [
+          2,
+          359.5
+        ],
+        [
+          3,
+          346.816
+        ],
+        [
+          4,
+          334.129
+        ],
+        [
+          5,
+          321.516
+        ]
+      ],
+      312.133,
+      219275,
+      220549,
+      221275,
+      [
+        [
+          199.324,
+          418.133
+        ],
+        [
+          188.965,
+          410.551
+        ],
+        [
+          178.605,
+          402.969
+        ],
+        [
+          168.172,
+          395.387
+        ],
+        [
+          157.809,
+          387.879
+        ]
+      ],
+      10000
+    ],
+    [
+      "d",
+      1.29,
+      8736025,
+      222143,
+      290132,
+      [
+        371.324,
+        420.832
+      ],
+      [
+        322.418,
+        385.184
+      ],
+      [
+        456.027,
+        400.281
+      ],
+      [
+        [
+          0,
+          385.184
+        ],
+        [
+          2,
+          378.184
+        ],
+        [
+          4,
+          371.262
+        ],
+        [
+          6,
+          364.262
+        ],
+        [
+          8,
+          357.266
+        ],
+        [
+          10,
+          350.344
+        ],
+        [
+          12,
+          343.348
+        ],
+        [
+          14,
+          336.422
+        ],
+        [
+          16,
+          329.426
+        ],
+        [
+          18,
+          322.43
+        ],
+        [
+          20,
+          315.504
+        ]
+      ],
+      313.883,
+      291317,
+      292581,
+      293307,
+      [
+        [
+          367.199,
+          417.887
+        ],
+        [
+          357.035,
+          410.445
+        ],
+        [
+          346.871,
+          403.008
+        ],
+        [
+          336.633,
+          395.566
+        ],
+        [
+          326.469,
+          388.203
+        ]
+      ],
+      10000
+    ],
+    [
+      "e",
+      1.38,
+      1134153,
+      295394,
+      367386,
+      [
+        202.789,
+        581.176
+      ],
+      [
+        153.113,
+        544.965
+      ],
+      [
+        288.832,
+        560.301
+      ],
+      [
+        [
+          0,
+          544.965
+        ],
+        [
+          2,
+          536.133
+        ],
+        [
+          4,
+          527.305
+        ],
+        [
+          6,
+          518.402
+        ],
+        [
+          8,
+          509.574
+        ],
+        [
+          10,
+          500.746
+        ],
+        [
+          12,
+          491.918
+        ],
+        [
+          14,
+          483.016
+        ],
+        [
+          16,
+          474.184
+        ]
+      ],
+      472.539,
+      368530,
+      369800,
+      370526,
+      [
+        [
+          198.602,
+          578.184
+        ],
+        [
+          188.277,
+          570.629
+        ],
+        [
+          177.953,
+          563.07
+        ],
+        [
+          167.551,
+          555.512
+        ],
+        [
+          157.227,
+          548.031
+        ]
+      ],
+      100
+    ],
+    [
+      "f",
+      1.52,
+      50399,
+      372259,
+      441178,
+      [
+        371.699,
+        581.465
+      ],
+      [
+        322.523,
+        545.621
+      ],
+      [
+        456.867,
+        560.805
+      ],
+      [
+        [
+          0,
+          545.621
+        ],
+        [
+          20,
+          532.957
+        ],
+        [
+          40,
+          520.219
+        ],
+        [
+          60,
+          507.555
+        ],
+        [
+          80,
+          494.816
+        ],
+        [
+          100,
+          482.152
+        ]
+      ],
+      473.93,
+      442119,
+      443647,
+      444364,
+      [
+        [
+          367.555,
+          578.504
+        ],
+        [
+          357.332,
+          571.023
+        ],
+        [
+          347.113,
+          563.547
+        ],
+        [
+          336.816,
+          556.062
+        ],
+        [
+          326.598,
+          548.656
+        ]
+      ],
+      1
+    ]
+  ],
+  "spec_fields": [
+    "panel",
+    "time_ns",
+    "population_as_printed",
+    "mesh_start_offset",
+    "mesh_end_offset_exclusive",
+    "origin_lower_r_min_z_min_pt",
+    "r_max_box_endpoint_pt",
+    "z_max_box_endpoint_pt",
+    "density_major_ticks_unscaled_value_y_pt_at_r_max",
+    "density_axis_top_y_pt",
+    "z_axis_group_offset",
+    "r_axis_group_offset",
+    "density_axis_group_offset",
+    "radial_major_tick_endpoints_pt_for_minus_0p1_to_plus_0p1_mm",
+    "printed_density_multiplier"
+  ],
+  "summary": [
+    {
+      "symmetry": {
+        "paired_nodes": 660,
+        "pairs": 330,
+        "nonbaseline_pairs": 24,
+        "within_two_coordinate_allowances": 330,
+        "nonbaseline_within_two_allowances": 24,
+        "maximum_abs_difference_axis_tick_units": 0.0075958486929913575,
+        "rms_difference_nonbaseline_axis_tick_units": 0.0032085450545555417
+      },
+      "multiplier": 10000,
+      "density_range_arbitrary_units": [
+        -57.65949735238084,
+        60591.40212692606
+      ],
+      "density_coordinate_allowance_arbitrary_units": 464.10480812581227,
+      "negative_beyond_allowance": 0,
+      "peak_node": [
+        252.945,
+        154.75
+      ],
+      "panel": "a",
+      "time_ns": 1,
+      "population_as_printed": 22083969,
+      "raw_segments": 1586,
+      "dashed_segments": 80,
+      "unique_projected_endpoints": 919,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1482,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 778,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1484,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 780,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1485,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 781,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            },
+            {
+              "component": 1,
+              "nodes": 2,
+              "span": [
+                2,
+                1
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 0
+            }
+          ]
+        }
+      ],
+      "nodes": 773,
+      "secondary_nodes": 0,
+      "unresolved_grid_cells": 127,
+      "rejected": {
+        "unstable_assignment": 2,
+        "x_residual": 0,
+        "low_support": 5,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "density_range_axis_tick_units": [
+        -0.005765949735238084,
+        6.059140212692606
+      ],
+      "negative_nodes": 377,
+      "baseline_estimate_axis_tick_units": -0.0005370355636878007,
+      "baseline_like_nodes": 678,
+      "outer_nodes": 95,
+      "q_axis_range_tick_units": [
+        -0.000026520274748288668,
+        6.676213965576686
+      ],
+      "q_tick_fit_max_residual_pt": 0.0004285714285927611,
+      "axis_tick_source_residuals_pt": {
+        "r": 0,
+        "z": 0.06310000880436922,
+        "q": 0
+      },
+      "density_coordinate_allowance_axis_tick_units": 0.04641048081258123,
+      "maximum_abs_x_residual_pt": 0.052249999999986585,
+      "radial_fit_mm": [
+        -0.1200955439007453,
+        0.24006459835748384
+      ],
+      "radial_tick_max_residual_mm": 0.00013996924585189807,
+      "dr": [
+        -1.6445333333333338,
+        -1.1988333333333334
+      ],
+      "dz": [
+        2.8483000000000005,
+        -0.6911666666666672
+      ],
+      "q_scale_tick_units_per_pt": 0.09282096162516246,
+      "q_zero_y_at_r_max_z0": 219.7617142857143
+    },
+    {
+      "symmetry": {
+        "paired_nodes": 848,
+        "pairs": 424,
+        "nonbaseline_pairs": 63,
+        "within_two_coordinate_allowances": 424,
+        "nonbaseline_within_two_allowances": 63,
+        "maximum_abs_difference_axis_tick_units": 0.02579995316111415,
+        "rms_difference_nonbaseline_axis_tick_units": 0.009208996057499303
+      },
+      "multiplier": 10000,
+      "density_range_arbitrary_units": [
+        -191.77059979152222,
+        209229.6168757261
+      ],
+      "density_coordinate_allowance_arbitrary_units": 1599.8317379766486,
+      "negative_beyond_allowance": 0,
+      "peak_node": [
+        431.191,
+        152.609
+      ],
+      "panel": "b",
+      "time_ns": 1.05,
+      "population_as_printed": 38260973,
+      "raw_segments": 1782,
+      "dashed_segments": 90,
+      "unique_projected_endpoints": 1010,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1679,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 875,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1679,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 875,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1679,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 875,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        }
+      ],
+      "nodes": 874,
+      "secondary_nodes": 0,
+      "unresolved_grid_cells": 26,
+      "rejected": {
+        "unstable_assignment": 0,
+        "x_residual": 0,
+        "low_support": 1,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "density_range_axis_tick_units": [
+        -0.01917705997915222,
+        20.92296168757261
+      ],
+      "negative_nodes": 363,
+      "baseline_estimate_axis_tick_units": 0.00019690236775610955,
+      "baseline_like_nodes": 734,
+      "outer_nodes": 108,
+      "q_axis_range_tick_units": [
+        0.00041021326615098324,
+        23.048226163252945
+      ],
+      "q_tick_fit_max_residual_pt": 0.002051282051283465,
+      "axis_tick_source_residuals_pt": {
+        "r": 0,
+        "z": 0.05847411583105748,
+        "q": 0
+      },
+      "density_coordinate_allowance_axis_tick_units": 0.15998317379766486,
+      "maximum_abs_x_residual_pt": 0.05420000000003711,
+      "radial_fit_mm": [
+        -0.12009826538382333,
+        0.24007706841268908
+      ],
+      "radial_tick_max_residual_mm": 0.00014417272915522028,
+      "dr": [
+        -1.647000000000001,
+        -1.2006333333333334
+      ],
+      "dz": [
+        2.852466666666667,
+        -0.6920666666666667
+      ],
+      "q_scale_tick_units_per_pt": 0.3199663475953297,
+      "q_zero_y_at_r_max_z0": 219.80628205128207
+    },
+    {
+      "symmetry": {
+        "paired_nodes": 692,
+        "pairs": 346,
+        "nonbaseline_pairs": 18,
+        "within_two_coordinate_allowances": 346,
+        "nonbaseline_within_two_allowances": 18,
+        "maximum_abs_difference_axis_tick_units": 0.007114896895309081,
+        "rms_difference_nonbaseline_axis_tick_units": 0.002929640124057343
+      },
+      "multiplier": 10000,
+      "density_range_arbitrary_units": [
+        -56.58927326043479,
+        52132.94369548809
+      ],
+      "density_coordinate_allowance_arbitrary_units": 394.9794723525656,
+      "negative_beyond_allowance": 0,
+      "peak_node": [
+        249.922,
+        320.465
+      ],
+      "panel": "c",
+      "time_ns": 1.19,
+      "population_as_printed": 32774968,
+      "raw_segments": 1627,
+      "dashed_segments": 80,
+      "unique_projected_endpoints": 929,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1524,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 797,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1525,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 798,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1525,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 798,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        }
+      ],
+      "nodes": 796,
+      "secondary_nodes": 0,
+      "unresolved_grid_cells": 104,
+      "rejected": {
+        "unstable_assignment": 1,
+        "x_residual": 0,
+        "low_support": 1,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "density_range_axis_tick_units": [
+        -0.005658927326043479,
+        5.213294369548809
+      ],
+      "negative_nodes": 454,
+      "baseline_estimate_axis_tick_units": -0.0008085794055546124,
+      "baseline_like_nodes": 697,
+      "outer_nodes": 99,
+      "q_axis_range_tick_units": [
+        -0.0006282054465064971,
+        5.739845453936741
+      ],
+      "q_tick_fit_max_residual_pt": 0.028504761904713405,
+      "axis_tick_source_residuals_pt": {
+        "r": 0,
+        "z": 0.06164256285682546,
+        "q": 0
+      },
+      "density_coordinate_allowance_axis_tick_units": 0.03949794723525656,
+      "maximum_abs_x_residual_pt": 0.05595000000002415,
+      "radial_fit_mm": [
+        -0.12008062072785881,
+        0.24004642393742454
+      ],
+      "radial_tick_max_residual_mm": 0.0001329064701803967,
+      "dr": [
+        -1.6614333333333329,
+        -1.2110666666666665
+      ],
+      "dz": [
+        2.877733333333333,
+        -0.6981666666666665
+      ],
+      "q_scale_tick_units_per_pt": 0.07899589447051313,
+      "q_zero_y_at_r_max_z0": 384.79304761904757
+    },
+    {
+      "symmetry": {
+        "paired_nodes": 704,
+        "pairs": 352,
+        "nonbaseline_pairs": 19,
+        "within_two_coordinate_allowances": 352,
+        "nonbaseline_within_two_allowances": 19,
+        "maximum_abs_difference_axis_tick_units": 0.026194508007167976,
+        "rms_difference_nonbaseline_axis_tick_units": 0.007892492476932314
+      },
+      "multiplier": 10000,
+      "density_range_arbitrary_units": [
+        -214.75791518952434,
+        185661.58570791155
+      ],
+      "density_coordinate_allowance_arbitrary_units": 1435.0533970323092,
+      "negative_beyond_allowance": 0,
+      "peak_node": [
+        405.574,
+        324.859
+      ],
+      "panel": "d",
+      "time_ns": 1.29,
+      "population_as_printed": 8736025,
+      "raw_segments": 1669,
+      "dashed_segments": 118,
+      "unique_projected_endpoints": 997,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1525,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 801,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1525,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 801,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1526,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 802,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        }
+      ],
+      "nodes": 797,
+      "secondary_nodes": 0,
+      "unresolved_grid_cells": 103,
+      "rejected": {
+        "unstable_assignment": 0,
+        "x_residual": 0,
+        "low_support": 4,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "density_range_axis_tick_units": [
+        -0.021475791518952434,
+        18.566158570791156
+      ],
+      "negative_nodes": 485,
+      "baseline_estimate_axis_tick_units": -0.00395857305250904,
+      "baseline_like_nodes": 707,
+      "outer_nodes": 100,
+      "q_axis_range_tick_units": [
+        -0.003418036272954495,
+        20.460730416087195
+      ],
+      "q_tick_fit_max_residual_pt": 0.032563636363555304,
+      "axis_tick_source_residuals_pt": {
+        "r": 0,
+        "z": 0.057434503760566434,
+        "q": 0
+      },
+      "density_coordinate_allowance_axis_tick_units": 0.14350533970323093,
+      "maximum_abs_x_residual_pt": 0.054016666666655055,
+      "radial_fit_mm": [
+        -0.12009313999989926,
+        0.24006100188972485
+      ],
+      "radial_tick_max_residual_mm": 0.00014376768422477704,
+      "dr": [
+        -1.6302,
+        -1.1882666666666657
+      ],
+      "dz": [
+        2.8234333333333326,
+        -0.6850333333333329
+      ],
+      "q_scale_tick_units_per_pt": 0.28701067940646185,
+      "q_zero_y_at_r_max_z0": 385.17209090909085
+    },
+    {
+      "symmetry": {
+        "paired_nodes": 736,
+        "pairs": 368,
+        "nonbaseline_pairs": 24,
+        "within_two_coordinate_allowances": 368,
+        "nonbaseline_within_two_allowances": 24,
+        "maximum_abs_difference_axis_tick_units": 0.0203501568077033,
+        "rms_difference_nonbaseline_axis_tick_units": 0.007084829453696162
+      },
+      "multiplier": 100,
+      "density_range_arbitrary_units": [
+        -1.203479593019102,
+        1487.068810176341
+      ],
+      "density_coordinate_allowance_arbitrary_units": 11.301456946157975,
+      "negative_beyond_allowance": 0,
+      "peak_node": [
+        256.734,
+        472.539
+      ],
+      "panel": "e",
+      "time_ns": 1.38,
+      "population_as_printed": 1134153,
+      "raw_segments": 1729,
+      "dashed_segments": 140,
+      "unique_projected_endpoints": 1069,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1536,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 816,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1537,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 817,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1537,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 817,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        }
+      ],
+      "nodes": 808,
+      "secondary_nodes": 0,
+      "unresolved_grid_cells": 92,
+      "rejected": {
+        "unstable_assignment": 1,
+        "x_residual": 0,
+        "low_support": 8,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "density_range_axis_tick_units": [
+        -0.01203479593019102,
+        14.87068810176341
+      ],
+      "negative_nodes": 279,
+      "baseline_estimate_axis_tick_units": 0.0020242165108336745,
+      "baseline_like_nodes": 719,
+      "outer_nodes": 98,
+      "q_axis_range_tick_units": [
+        0.0025365492257046324,
+        16.372922964874466
+      ],
+      "q_tick_fit_max_residual_pt": 0.032277777777707684,
+      "axis_tick_source_residuals_pt": {
+        "r": 0,
+        "z": 0.06031261154274742,
+        "q": 0
+      },
+      "density_coordinate_allowance_axis_tick_units": 0.11301456946157976,
+      "maximum_abs_x_residual_pt": 0.054516666666671654,
+      "radial_fit_mm": [
+        -0.12007856710571622,
+        0.2400417418633879
+      ],
+      "radial_tick_max_residual_mm": 0.0001448508856254499,
+      "dr": [
+        -1.6558666666666662,
+        -1.2070333333333338
+      ],
+      "dz": [
+        2.8681,
+        -0.6958333333333333
+      ],
+      "q_scale_tick_units_per_pt": 0.2260291389231595,
+      "q_zero_y_at_r_max_z0": 544.9762222222223
+    },
+    {
+      "symmetry": {
+        "paired_nodes": 816,
+        "pairs": 408,
+        "nonbaseline_pairs": 29,
+        "within_two_coordinate_allowances": 408,
+        "nonbaseline_within_two_allowances": 29,
+        "maximum_abs_difference_axis_tick_units": 0.13513878388586884,
+        "rms_difference_nonbaseline_axis_tick_units": 0.047592221859916864
+      },
+      "multiplier": 1,
+      "density_range_arbitrary_units": [
+        -0.08776745748876873,
+        102.5837923461856
+      ],
+      "density_coordinate_allowance_arbitrary_units": 0.7875220506174171,
+      "negative_beyond_allowance": 0,
+      "peak_node": [
+        438.203,
+        483.484
+      ],
+      "panel": "f",
+      "time_ns": 1.52,
+      "population_as_printed": 50399,
+      "raw_segments": 1722,
+      "dashed_segments": 59,
+      "unique_projected_endpoints": 969,
+      "graph_runs": [
+        {
+          "tolerance_pt": 0.08,
+          "full_edges": 1636,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 857,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.09,
+          "full_edges": 1638,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 859,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        },
+        {
+          "tolerance_pt": 0.1,
+          "full_edges": 1639,
+          "components": [
+            {
+              "component": 0,
+              "nodes": 860,
+              "span": [
+                30,
+                30
+              ],
+              "cycle_contradictions": 0,
+              "translation_candidates": 1
+            }
+          ]
+        }
+      ],
+      "nodes": 855,
+      "secondary_nodes": 0,
+      "unresolved_grid_cells": 45,
+      "rejected": {
+        "unstable_assignment": 2,
+        "x_residual": 0,
+        "low_support": 2,
+        "outside_q_axis": 0,
+        "duplicate_grid_cell": 0
+      },
+      "density_range_axis_tick_units": [
+        -0.08776745748876873,
+        102.5837923461856
+      ],
+      "negative_nodes": 299,
+      "baseline_estimate_axis_tick_units": 0.015082922321833288,
+      "baseline_like_nodes": 767,
+      "outer_nodes": 102,
+      "q_axis_range_tick_units": [
+        0.017025476713465503,
+        112.93351213833992
+      ],
+      "q_tick_fit_max_residual_pt": 0.02358095238101754,
+      "axis_tick_source_residuals_pt": {
+        "r": 0,
+        "z": 0.05898493216254189,
+        "q": 0
+      },
+      "density_coordinate_allowance_axis_tick_units": 0.7875220506174171,
+      "maximum_abs_x_residual_pt": 0.05220000000002756,
+      "radial_fit_mm": [
+        -0.1200792990480373,
+        0.24005037128900758
+      ],
+      "radial_tick_max_residual_mm": 0.00014713977889654895,
+      "dr": [
+        -1.6391999999999995,
+        -1.1948000000000016
+      ],
+      "dz": [
+        2.8389333333333338,
+        -0.6886666666666694
+      ],
+      "q_scale_tick_units_per_pt": 1.5750441012348342,
+      "q_zero_y_at_r_max_z0": 545.6318095238096
+    }
+  ],
+  "counts": {
+    "new_primary_representation_rows": 4903,
+    "raw_projected_segments": 10115,
+    "cumulative_primary_representation_rows": 49325,
+    "alternate_source_rows": 210,
+    "additional_derived_rows": 113,
+    "graphical_records": 113,
+    "existing_png_comparisons": 56,
+    "accepted_datasets": 0
+  },
+  "limitations": [
+    "Source axis electron density [a.U.] with multipliers 10^4 (a–d), 10^2 (e), unity (f); arbitrary units not an absolute number density. No proof of panel-independent normalization; no absolute or cross-panel integral computed.",
+    "Inferred 30x30 cell-centred plotting lattice, not native simulation mesh. Fit radial labels -0.01 to +0.01 cm at interior major ticks, not full plot box; fitted box spans about -0.12 to +0.12 mm.",
+    "Only stable graph assignments; dashed segments excluded from inversion. No symmetry used to constrain or fill nodes. Pair diagnostic uses mirror indices (i,29-i) at fixed j; nonbaseline pair means max(abs(q1),abs(q2)) exceeds one graphical allowance, not independently established occupancy.",
+    "Small negative numerical density coordinates preserved as projection/rounding artifacts, not physical negative density; no clipping or zero fill. No negative values exceed graphical allowance.",
+    "Population labels metadata only; no new population rows counted; same time does not imply same history. No density weights inferred for Fig.23; no integral-based normalization against total population, no interpolation.",
+    "SVG reconstruction not source PNG comparison; standalone Node wrapper not separately executed; no scientific acceptance. Experimental source-image blockers from Phase 33 remain unresolved; not retried in this phase."
+  ]
+}

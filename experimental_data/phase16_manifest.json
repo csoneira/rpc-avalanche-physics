@@ -1,0 +1,838 @@
+{
+  "records": [
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_12a",
+      "figure": "6.12a",
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "pdf_page_1based": 125,
+      "printed_page": 111,
+      "evidence_kind": "numerical",
+      "gap_mm": 2,
+      "voltage_kV": 10,
+      "simulation_steps": 500,
+      "snapshot_time_ns": 0,
+      "point_count": 138,
+      "full_vertex_count": 138,
+      "series": [
+        {
+          "path": 10,
+          "observable": "electrons",
+          "axis_x": [
+            165.18624877929688,
+            264.00909423828125,
+            0,
+            2
+          ],
+          "axis_y": [
+            218.54776000976562,
+            136.503357,
+            0,
+            3
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 66,
+          "selected_vertex_count": 66
+        },
+        {
+          "path": 9,
+          "observable": "positive_ions",
+          "axis_x": [
+            165.18624877929688,
+            264.00909423828125,
+            0,
+            2
+          ],
+          "axis_y": [
+            218.54776000976562,
+            136.503357,
+            0,
+            3
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 68,
+          "selected_vertex_count": 68
+        },
+        {
+          "path": 11,
+          "observable": "negative_ions",
+          "axis_x": [
+            165.18624877929688,
+            264.00909423828125,
+            0,
+            2
+          ],
+          "axis_y": [
+            218.54776000976562,
+            136.503357,
+            0,
+            3
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 2,
+          "selected_vertex_count": 2
+        },
+        {
+          "path": 14,
+          "observable": "axial_field",
+          "axis_x": [
+            165.18624877929688,
+            264.00909423828125,
+            0,
+            2
+          ],
+          "axis_y": [
+            218.54776000976562,
+            132.744934,
+            0,
+            5
+          ],
+          "x_unit": "mm",
+          "y_unit": "kV/mm",
+          "full_vertex_count": 2,
+          "selected_vertex_count": 2
+        }
+      ],
+      "crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "coordinate_bound_pt": 0.5,
+      "simplification_tolerance_pt": 0.35,
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+      "full_csv": "lippmann_2003_thesis/digitized/figure_6_12a_full.csv",
+      "full_csv_git_sha": "213a7141ceecbfc5a3832e1021ed8d0399503d65",
+      "full_archive_status": "published"
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_12b",
+      "figure": "6.12b",
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "pdf_page_1based": 125,
+      "printed_page": 111,
+      "evidence_kind": "numerical",
+      "gap_mm": 2,
+      "voltage_kV": 10,
+      "simulation_steps": 500,
+      "snapshot_time_ns": 1.42,
+      "point_count": 378,
+      "full_vertex_count": 463,
+      "series": [
+        {
+          "path": 53,
+          "observable": "electrons",
+          "axis_x": [
+            320.7311096191406,
+            419.7272644042969,
+            0,
+            2
+          ],
+          "axis_y": [
+            218.37954711914062,
+            132.372009,
+            0,
+            45
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 45,
+          "selected_vertex_count": 45
+        },
+        {
+          "path": 52,
+          "observable": "positive_ions",
+          "axis_x": [
+            320.7311096191406,
+            419.7272644042969,
+            0,
+            2
+          ],
+          "axis_y": [
+            218.37954711914062,
+            132.372009,
+            0,
+            45
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 335,
+          "selected_vertex_count": 254
+        },
+        {
+          "path": 54,
+          "observable": "negative_ions",
+          "axis_x": [
+            320.7311096191406,
+            419.7272644042969,
+            0,
+            2
+          ],
+          "axis_y": [
+            218.37954711914062,
+            132.372009,
+            0,
+            45
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 81,
+          "selected_vertex_count": 77
+        },
+        {
+          "path": 57,
+          "observable": "axial_field",
+          "axis_x": [
+            320.7311096191406,
+            419.7272644042969,
+            0,
+            2
+          ],
+          "axis_y": [
+            218.37954711914062,
+            132.425964,
+            0,
+            5
+          ],
+          "x_unit": "mm",
+          "y_unit": "kV/mm",
+          "full_vertex_count": 2,
+          "selected_vertex_count": 2
+        }
+      ],
+      "crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "coordinate_bound_pt": 0.5,
+      "simplification_tolerance_pt": 0.35,
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+      "full_csv": "lippmann_2003_thesis/digitized/figure_6_12b_full.csv",
+      "full_csv_git_sha": "90b39e2fecb498694646574b071d077ebaf1074d",
+      "full_archive_status": "published"
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_12c",
+      "figure": "6.12c",
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "pdf_page_1based": 125,
+      "printed_page": 111,
+      "evidence_kind": "numerical",
+      "gap_mm": 2,
+      "voltage_kV": 10,
+      "simulation_steps": 500,
+      "snapshot_time_ns": 5.6,
+      "point_count": 104,
+      "full_vertex_count": 813,
+      "series": [
+        {
+          "path": 71,
+          "observable": "electrons",
+          "axis_x": [
+            164.74603271484375,
+            264.4797668457031,
+            0,
+            2
+          ],
+          "axis_y": [
+            357.9521484375,
+            268.170258,
+            0,
+            12000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 189,
+          "selected_vertex_count": 36
+        },
+        {
+          "path": 70,
+          "observable": "positive_ions",
+          "axis_x": [
+            164.74603271484375,
+            264.4797668457031,
+            0,
+            2
+          ],
+          "axis_y": [
+            357.9521484375,
+            268.170258,
+            0,
+            12000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 403,
+          "selected_vertex_count": 52
+        },
+        {
+          "path": 72,
+          "observable": "negative_ions",
+          "axis_x": [
+            164.74603271484375,
+            264.4797668457031,
+            0,
+            2
+          ],
+          "axis_y": [
+            357.9521484375,
+            268.170258,
+            0,
+            12000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 8,
+          "selected_vertex_count": 3
+        },
+        {
+          "path": 75,
+          "observable": "axial_field",
+          "axis_x": [
+            164.74603271484375,
+            264.4797668457031,
+            0,
+            2
+          ],
+          "axis_y": [
+            357.9521484375,
+            272.074066,
+            0,
+            5
+          ],
+          "x_unit": "mm",
+          "y_unit": "kV/mm",
+          "full_vertex_count": 213,
+          "selected_vertex_count": 13
+        }
+      ],
+      "crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "coordinate_bound_pt": 0.5,
+      "simplification_tolerance_pt": 0.35,
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+      "full_csv": "lippmann_2003_thesis/digitized/figure_6_12c_full.csv",
+      "full_csv_git_sha": "164e5d0aa925c60729a3d36b95bbfab0cc7914fc",
+      "full_archive_status": "published"
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_12d",
+      "figure": "6.12d",
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "pdf_page_1based": 125,
+      "printed_page": 111,
+      "evidence_kind": "numerical",
+      "gap_mm": 2,
+      "voltage_kV": 10,
+      "simulation_steps": 500,
+      "snapshot_time_ns": 7.34,
+      "point_count": 113,
+      "full_vertex_count": 900,
+      "series": [
+        {
+          "path": 88,
+          "observable": "electrons",
+          "axis_x": [
+            320.0582580566406,
+            419.6453857421875,
+            0,
+            2
+          ],
+          "axis_y": [
+            358.015625,
+            272.591705,
+            0,
+            160000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 244,
+          "selected_vertex_count": 41
+        },
+        {
+          "path": 87,
+          "observable": "positive_ions",
+          "axis_x": [
+            320.0582580566406,
+            419.6453857421875,
+            0,
+            2
+          ],
+          "axis_y": [
+            358.015625,
+            272.591705,
+            0,
+            160000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 333,
+          "selected_vertex_count": 39
+        },
+        {
+          "path": 89,
+          "observable": "negative_ions",
+          "axis_x": [
+            320.0582580566406,
+            419.6453857421875,
+            0,
+            2
+          ],
+          "axis_y": [
+            358.015625,
+            272.591705,
+            0,
+            160000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 2,
+          "selected_vertex_count": 2
+        },
+        {
+          "path": 92,
+          "observable": "axial_field",
+          "axis_x": [
+            320.0582580566406,
+            419.6453857421875,
+            0,
+            2
+          ],
+          "axis_y": [
+            358.015625,
+            264.68634,
+            0,
+            6
+          ],
+          "x_unit": "mm",
+          "y_unit": "kV/mm",
+          "full_vertex_count": 321,
+          "selected_vertex_count": 31
+        }
+      ],
+      "crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "coordinate_bound_pt": 0.5,
+      "simplification_tolerance_pt": 0.35,
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+      "full_csv": "lippmann_2003_thesis/digitized/figure_6_12d_full.csv",
+      "full_csv_git_sha": "3fc761ea898db5472be526eba33c52291773e641",
+      "full_archive_status": "published"
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_12e",
+      "figure": "6.12e",
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "pdf_page_1based": 125,
+      "printed_page": 111,
+      "evidence_kind": "numerical",
+      "gap_mm": 2,
+      "voltage_kV": 10,
+      "simulation_steps": 500,
+      "snapshot_time_ns": 9.09,
+      "point_count": 90,
+      "full_vertex_count": 969,
+      "series": [
+        {
+          "path": 105,
+          "observable": "electrons",
+          "axis_x": [
+            165.55029296875,
+            263.9595947265625,
+            0,
+            2
+          ],
+          "axis_y": [
+            494.70794677734375,
+            407.854248,
+            0,
+            2200000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 198,
+          "selected_vertex_count": 25
+        },
+        {
+          "path": 104,
+          "observable": "positive_ions",
+          "axis_x": [
+            165.55029296875,
+            263.9595947265625,
+            0,
+            2
+          ],
+          "axis_y": [
+            494.70794677734375,
+            407.854248,
+            0,
+            2200000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 286,
+          "selected_vertex_count": 23
+        },
+        {
+          "path": 106,
+          "observable": "negative_ions",
+          "axis_x": [
+            165.55029296875,
+            263.9595947265625,
+            0,
+            2
+          ],
+          "axis_y": [
+            494.70794677734375,
+            407.854248,
+            0,
+            2200000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 129,
+          "selected_vertex_count": 14
+        },
+        {
+          "path": 109,
+          "observable": "axial_field",
+          "axis_x": [
+            165.55029296875,
+            263.9595947265625,
+            0,
+            2
+          ],
+          "axis_y": [
+            494.70794677734375,
+            402.212433,
+            0,
+            8
+          ],
+          "x_unit": "mm",
+          "y_unit": "kV/mm",
+          "full_vertex_count": 356,
+          "selected_vertex_count": 28
+        }
+      ],
+      "crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "coordinate_bound_pt": 0.5,
+      "simplification_tolerance_pt": 0.35,
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+      "full_csv": "lippmann_2003_thesis/digitized/figure_6_12e_full.csv",
+      "full_csv_git_sha": "1cca003b5d1d1ec8fc25f1ca79aafed1d80dcaad",
+      "full_archive_status": "published"
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_12f",
+      "figure": "6.12f",
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "pdf_page_1based": 125,
+      "printed_page": 111,
+      "evidence_kind": "numerical",
+      "gap_mm": 2,
+      "voltage_kV": 10,
+      "simulation_steps": 500,
+      "snapshot_time_ns": 10.48,
+      "point_count": 86,
+      "full_vertex_count": 994,
+      "series": [
+        {
+          "path": 122,
+          "observable": "electrons",
+          "axis_x": [
+            321.2509765625,
+            419.0525207519531,
+            0,
+            2
+          ],
+          "axis_y": [
+            494.7193603515625,
+            404.57251,
+            0,
+            4000000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 157,
+          "selected_vertex_count": 20
+        },
+        {
+          "path": 121,
+          "observable": "positive_ions",
+          "axis_x": [
+            321.2509765625,
+            419.0525207519531,
+            0,
+            2
+          ],
+          "axis_y": [
+            494.7193603515625,
+            404.57251,
+            0,
+            4000000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 275,
+          "selected_vertex_count": 15
+        },
+        {
+          "path": 123,
+          "observable": "negative_ions",
+          "axis_x": [
+            321.2509765625,
+            419.0525207519531,
+            0,
+            2
+          ],
+          "axis_y": [
+            494.7193603515625,
+            404.57251,
+            0,
+            4000000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 174,
+          "selected_vertex_count": 19
+        },
+        {
+          "path": 126,
+          "observable": "axial_field",
+          "axis_x": [
+            321.2509765625,
+            419.0525207519531,
+            0,
+            2
+          ],
+          "axis_y": [
+            494.7193603515625,
+            405.058105,
+            0,
+            8
+          ],
+          "x_unit": "mm",
+          "y_unit": "kV/mm",
+          "full_vertex_count": 388,
+          "selected_vertex_count": 32
+        }
+      ],
+      "crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "coordinate_bound_pt": 0.5,
+      "simplification_tolerance_pt": 0.35,
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+      "full_csv": "lippmann_2003_thesis/digitized/figure_6_12f_full.csv",
+      "full_csv_git_sha": "621ad55553c3293161b66f6efd695a3240913e1a",
+      "full_archive_status": "published"
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_12g",
+      "figure": "6.12g",
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "pdf_page_1based": 125,
+      "printed_page": 111,
+      "evidence_kind": "numerical",
+      "gap_mm": 2,
+      "voltage_kV": 10,
+      "simulation_steps": 500,
+      "snapshot_time_ns": 15.48,
+      "point_count": 95,
+      "full_vertex_count": 848,
+      "series": [
+        {
+          "path": 36,
+          "observable": "electrons",
+          "axis_x": [
+            164.51467895507812,
+            263.1820068359375,
+            0,
+            2
+          ],
+          "axis_y": [
+            633.95458984375,
+            543.010437,
+            0,
+            4000000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 2,
+          "selected_vertex_count": 2
+        },
+        {
+          "path": 35,
+          "observable": "positive_ions",
+          "axis_x": [
+            164.51467895507812,
+            263.1820068359375,
+            0,
+            2
+          ],
+          "axis_y": [
+            633.95458984375,
+            543.010437,
+            0,
+            4000000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 275,
+          "selected_vertex_count": 15
+        },
+        {
+          "path": 37,
+          "observable": "negative_ions",
+          "axis_x": [
+            164.51467895507812,
+            263.1820068359375,
+            0,
+            2
+          ],
+          "axis_y": [
+            633.95458984375,
+            543.010437,
+            0,
+            4000000
+          ],
+          "x_unit": "mm",
+          "y_unit": "charges/step",
+          "full_vertex_count": 176,
+          "selected_vertex_count": 35
+        },
+        {
+          "path": 40,
+          "observable": "axial_field",
+          "axis_x": [
+            164.51467895507812,
+            263.1820068359375,
+            0,
+            2
+          ],
+          "axis_y": [
+            633.95458984375,
+            541.052185,
+            0,
+            9
+          ],
+          "x_unit": "mm",
+          "y_unit": "kV/mm",
+          "full_vertex_count": 395,
+          "selected_vertex_count": 43
+        }
+      ],
+      "crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "coordinate_bound_pt": 0.5,
+      "simplification_tolerance_pt": 0.35,
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+      "full_csv": "lippmann_2003_thesis/digitized/figure_6_12g_full.csv",
+      "full_csv_git_sha": "512e7c297b6c7fd4eb885cb1764a23b4966449c0",
+      "full_archive_status": "published"
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_12h",
+      "figure": "6.12h",
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "pdf_page_1based": 125,
+      "printed_page": 111,
+      "evidence_kind": "numerical",
+      "gap_mm": 2,
+      "voltage_kV": 10,
+      "simulation_steps": 500,
+      "snapshot_time_ns": null,
+      "point_count": 18,
+      "full_vertex_count": 273,
+      "series": [
+        {
+          "path": 23,
+          "observable": "induced_current",
+          "axis_x": [
+            321.750549,
+            408.303,
+            0,
+            14
+          ],
+          "axis_y": [
+            633.595276,
+            549.053,
+            0,
+            1.6
+          ],
+          "x_unit": "as_printed_mm",
+          "y_unit": "mA",
+          "full_vertex_count": 273,
+          "selected_vertex_count": 18
+        }
+      ],
+      "crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "coordinate_bound_pt": 0.5,
+      "simplification_tolerance_pt": 0.35,
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+      "full_csv": "lippmann_2003_thesis/digitized/figure_6_12h_full.csv",
+      "full_csv_git_sha": "50e3b6d33cd61a1ea32603dcbe49fa1756aca1cf",
+      "full_archive_status": "published"
+    }
+  ],
+  "repository_sample_count": 1022,
+  "full_extractable_vertex_count": 5398,
+  "correlation": "all from same numerical event",
+  "repository_full_vertex_count": 5398,
+  "cumulative_unique_representation_rows": 12016,
+  "counting_note": "Compact 1022-vertex subset is not counted again in cumulative representation rows."
+}
