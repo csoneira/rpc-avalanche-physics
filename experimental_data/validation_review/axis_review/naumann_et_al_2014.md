@@ -2,11 +2,11 @@
 
 [Return to axis review](README.md) · [Overlay-only gallery](../naumann_et_al_2014.md)
 
-Compare left and right: check physical quantities, units, numerical values, log/linear scales, axis ranges and series identities. Existing graphical approvals are unchanged.
+Compare left and right: check physical quantities, units, numerical values, log/linear scales, axis ranges and series identities. Both graphical and numerical-axis reviews approved by user on 2026-12-17; scientific acceptance remains pending.
 
 #### figure 7
 
-Reconstruction: existing comparison reconstruction isolated. Axis review: **pending**.
+Reconstruction: existing comparison reconstruction isolated. Axis review: **approved by user**.
 
 Thresholded source derivative; full-fidelity source remains pending.
 

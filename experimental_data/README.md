@@ -4,7 +4,7 @@ Independent research workstream for comparing reduced-order avalanche space-char
 
 ## Coordination and freeze
 
-Integrated into develop on 2026-12-17 at the user's request, preserving the complete staging history at `fff1fa7ca407cf5935362cc1947abf2fc4782aab` (original fork `5bf8bb84b32b5ac28978b1e8c2d5b837f145acac`). This collection is frozen, not a second coordination authority. The historical branch is retained for immutable provenance; its inherited CONTINUATION is not executable. The sole live handover is [root CONTINUATION](../CONTINUATION.md) on origin/develop. Follow the [freeze report](../docs/reports/project_freeze_2026-12-17/README.md), [roadmap](../docs/reports/project_freeze_2026-12-17/ROADMAP.md) and [validation ledger](../docs/reports/project_freeze_2026-12-17/VALIDATION.md). No extraction, fitting, acceptance or simulation is currently authorized. All historical numerical, source and graphical evidence is unchanged. User graphical approval does not imply scientific acceptance; numerical-axis review remains pending. Resume only after a new user objective.
+Integrated into develop on 2026-12-17 at the user's request, preserving the complete staging history at `fff1fa7ca407cf5935362cc1947abf2fc4782aab` (original fork `5bf8bb84b32b5ac28978b1e8c2d5b837f145acac`). This collection is frozen, not a second coordination authority. The historical branch is retained for immutable provenance; its inherited CONTINUATION is not executable. The sole live handover is [root CONTINUATION](../CONTINUATION.md) on origin/develop. Follow the [freeze report](../docs/reports/project_freeze_2026-12-17/README.md), [roadmap](../docs/reports/project_freeze_2026-12-17/ROADMAP.md) and [validation ledger](../docs/reports/project_freeze_2026-12-17/VALIDATION.md). No extraction, fitting, scientific acceptance or simulation is currently authorized. See the [final literature review](FINAL_REVIEW.md) for the frozen status and review links. All historical numerical, source and graphical evidence is unchanged. User graphical approval does not imply scientific acceptance; all 51 displayed numerical-axis comparisons are now user-approved. Resume only after a new user objective.
 
 ## Priority hierarchy
 
@@ -144,3 +144,8 @@ Extraction paused at user direction. [Visual review gallery](validation_review/R
 ### Phase 51 — overlay-only human review (2026-12-16)
 
 User requested only source-overlaid digitization figures in the validation report. Gallery and publication review pages now display 36 existing PNG overlays, 14 overlay-only SVG views extracted from the right-hand comparison panel without changing source pixels or overlay geometry, and one additional field-extrema SVG overlay. All original artifacts are preserved. Eight approved views remain approved; 51 views total. The additional view does not resolve the historical comparison count. No new extraction or scientific acceptance. [Overlay gallery](validation_review/README.md).
+
+
+## Phase 53: final human review and closure
+
+All 51 overlays and all 51 side-by-side axis comparisons (78 reconstruction references) approved by user. [Final review](FINAL_REVIEW.md) · [Decision register](validation_review/decisions.json) · [Axis manifest](validation_review/axis_review/manifest.json). Preserve the distinction between human visual approval and scientific acceptance; no datasets accepted for fitting.

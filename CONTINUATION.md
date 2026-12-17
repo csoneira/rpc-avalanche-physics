@@ -1,10 +1,10 @@
 # Current handover
-Sequence: 95
+Sequence: 96
 Status: IDLE
 Owner: USER
 Packet: NONE
-Base: 1fce651386002769a68cc4fe5622c23e43a1b655
-Evidence: [Integrated freeze](docs/reports/project_freeze_2026-12-17/README.md)
-Summary: User confirmed no worker; literature integrated and AXISYM-046 retired.
-Next: No science authorized; complete only user-authorized release validation.
-Handoff: 2026-12-17T10:36:14+02:00 | CHATGPT -> USER
+Base: 96c471284d4d6ecf84cdb00197e302f2ccbcc50e
+Evidence: [Acceptance and reconciliation](docs/reports/project_freeze_2026-12-17/ACCEPTANCE.md)
+Summary: Literature final approval integrated; historical main ancestry reconciled.
+Next: No science authorized; complete only release validation.
+Handoff: 2026-12-17T10:46:31+02:00 | CHATGPT -> USER
