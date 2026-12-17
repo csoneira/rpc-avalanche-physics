@@ -24,3 +24,5 @@ Consolidates the recent weak-space-charge, modern transport, growth/charge, radi
 ## 2026-12-17
 
 [Complete effective Townsend coefficient curves](axisymmetric_alpha_figures_2026-12-17/README.md): eight embedded SVG figures, deterministic renderer, checksums and scientific interpretation using all 213 saved scalar observations (203 qualifying). [Original full-precision CSV](axisymmetric_alpha_export_2026-12-16/alpha_history.csv). No new simulation or refit; collection through 43 ns remains incomplete.
+
+[Integrated project freeze and resumption roadmap](project_freeze_2026-12-17/README.md): both research workstreams, findings, validation ledger, candidate version and nonbinding next steps. No new execution or physical validation.

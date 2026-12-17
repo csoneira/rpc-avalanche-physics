@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "paper_id": "cardarelli_et_al_2013",
+  "citation": "R. Cardarelli et al., Performance of RPCs and diamond detectors using a new very fast low noise preamplifier, JINST 8 P01003 (2013)",
+  "doi": "10.1088/1748-0221/8/01/P01003",
+  "url": "https://project-cms-rpc-endcap.web.cern.ch/rpc/UpscopeHighEta/RPCDevelopements/Korea/Korea/NewChamber10May2017/Documents/papier-Atlas_electronices.pdf",
+  "locator": "PDF page 7 (one-based), printed p.5, Table 3; preceding section 2.2",
+  "context": {
+    "gap_mm": 1,
+    "gaps": 1,
+    "strip_impedance_ohm": 50,
+    "gas_mixture": null,
+    "pressure_mbar": null,
+    "temperature_K": null,
+    "charge_selection": "working points at 90% efficiency; Fig.4 total gas charge curve cites Ref.6 PoS(RPC2012)069",
+    "possible_overlap": "Ref.6 and later presentations of the same electronics working points; not separate campaigns",
+    "charge_definitions": "Total charge per count in gas; half-prompt charge delivered to preamplifier; not the same observable",
+    "threshold_discrepancy": "Table 3 gives 4,14,26 fC (SiGe,Si,oscilloscope); Fig.3 discussion gives 4,10,100 fC. Preserve both, do not reconcile."
+  },
+  "source_pdf_sha256": null,
+  "source_status": "public_source_text_accessible_image_unavailable",
+  "targets": [
+    {
+      "dataset_id": "cardarelli_et_al_2013-01",
+      "figure": "Table 3",
+      "observable": "total_and_half_prompt_charge_at_working_points",
+      "source_class": "experimental",
+      "status": "extracted",
+      "review_status": "pending_independent_review",
+      "data": [
+        "digitized/table_3_working_points.csv"
+      ]
+    }
+  ]
+}

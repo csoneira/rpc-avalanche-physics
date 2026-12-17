@@ -1,0 +1,232 @@
+{
+  "source_commit": "52925cc409c4c1ffeaf6cb01934574e76d1d4db5",
+  "source_path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+  "source_git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+  "source_bytes": 1208226,
+  "source_version": "Archived re-rendered 2004 publication, not Phase23 publisher PDF.",
+  "specs": {
+    "convergence": {
+      "content": 45,
+      "page": 5,
+      "page_object": 43,
+      "x": [
+        99.172,
+        254.93,
+        0,
+        1000
+      ],
+      "series": [
+        {
+          "id": "total_signal_charge",
+          "first": "114.758 -133.66 m",
+          "y": [
+            157.844,
+            121.477,
+            1.8,
+            2.2
+          ]
+        },
+        {
+          "id": "induced_charge",
+          "first": "114.758 -209.277 m",
+          "y": [
+            253.102,
+            198.602,
+            0,
+            0.1
+          ]
+        }
+      ],
+      "gap_mm": 0.3,
+      "voltage_kV": 2.7,
+      "reported_rms_percent_above_200": {
+        "induced_charge": 2.2,
+        "total_signal_charge": 0.3
+      }
+    },
+    "spectrum": {
+      "content": 51,
+      "page": 6,
+      "page_object": 49,
+      "x": [
+        120.02,
+        270.902,
+        0,
+        5
+      ],
+      "y_log10": [
+        552.07,
+        506.07,
+        0,
+        1
+      ],
+      "floor_y_pt": 579.715,
+      "bin_width_pC_as_printed": 0.06,
+      "threshold_fC": 100,
+      "printed_means_pC": [
+        0.46,
+        1.17,
+        2.25
+      ],
+      "series": [
+        {
+          "first": "89.887 -579.715 m 118.824 -579.715 l 118.824 -437.117",
+          "voltage_candidate": 9.5
+        },
+        {
+          "first": "89.887 -442.504 m",
+          "voltage_candidate": 9.75
+        },
+        {
+          "first": "89.887 -414.863 m",
+          "voltage_candidate": 10
+        }
+      ],
+      "notes": "Voltage association from relative peak positions and printed means; pending review. Underflow/unstable entries at -1 treated separately from physical charge; caption identifies unstable events only at 10 kV, whereas two paths have negative-axis marks. Do not equate special entries to unstable event counts before review. At floor not zero or positive count; no normalization. Potential duplicate thesis Fig.6.13."
+    },
+    "charge": [
+      {
+        "panel": "11a",
+        "content": 65,
+        "page": 9,
+        "page_object": 63,
+        "range": [
+          24530,
+          30320
+        ],
+        "x": [
+          110.312,
+          266.727,
+          6,
+          18
+        ],
+        "y": [
+          292.586,
+          124.633,
+          -6,
+          2
+        ],
+        "quantity": "total_signal_charge_pC",
+        "source_y_sign": 1
+      },
+      {
+        "panel": "11b",
+        "content": 65,
+        "page": 9,
+        "page_object": 63,
+        "range": [
+          11273,
+          16840
+        ],
+        "x": [
+          109.895,
+          266.977,
+          6,
+          18
+        ],
+        "y": [
+          501.27,
+          332.598,
+          -8,
+          1
+        ],
+        "quantity": "induced_charge_pC",
+        "source_y_sign": -1
+      }
+    ]
+  },
+  "summary": {
+    "convergence": [
+      {
+        "series_id": "total_signal_charge",
+        "points": 10,
+        "first": 2.0659993950559574,
+        "last": 1.8602854235983173,
+        "relative_first_to_last": 0.1105819401948176
+      },
+      {
+        "series_id": "induced_charge",
+        "points": 10,
+        "first": 0.08041284403669728,
+        "last": 0.06291009174311928,
+        "relative_first_to_last": 0.2782185148457099
+      }
+    ],
+    "spectrum": [
+      {
+        "series": 0,
+        "voltage_candidate": 9.5,
+        "intervals": 11,
+        "baseline": 2,
+        "special_negative_axis": 0
+      },
+      {
+        "series": 1,
+        "voltage_candidate": 9.75,
+        "intervals": 44,
+        "baseline": 2,
+        "special_negative_axis": 1
+      },
+      {
+        "series": 2,
+        "voltage_candidate": 10,
+        "intervals": 65,
+        "baseline": 3,
+        "special_negative_axis": 1
+      }
+    ],
+    "11a": {
+      "circle": 13,
+      "square": 15,
+      "triangle": 17
+    },
+    "11b": {
+      "circle": 13,
+      "square": 15,
+      "triangle": 17
+    }
+  },
+  "cross_references": [
+    {
+      "figure": "8",
+      "thesis": "6.13",
+      "reason": "Same three candidate voltages, published mean values and 120 intervals; potential duplicate, not yet validated."
+    },
+    {
+      "figure": "10a",
+      "thesis": "6.8a",
+      "reason": "Same 0.3mm simulated total signal charge spectra; prior primary extraction 321 intervals; defer alternate extraction."
+    },
+    {
+      "figure": "10b",
+      "thesis": "6.8b",
+      "reason": "Same secondary reproduced measured spectra; prior 370 intervals and links to primary source; defer alternate extraction."
+    },
+    {
+      "figure": "11a",
+      "thesis": "6.15",
+      "reason": "Same total charge vs field for three gaps; 45 markers each."
+    },
+    {
+      "figure": "11b",
+      "thesis": "6.16",
+      "reason": "Same induced charge vs field for three gaps; 45 markers each."
+    }
+  ],
+  "counts": {
+    "prior_primary_representation_rows": 29308,
+    "new_primary_representation_rows": 20,
+    "current_primary_representation_rows": 29328,
+    "alternate_source_rows_excluded": 210,
+    "additional_derived_phase17": 45,
+    "graphical_records": 89,
+    "existing_png_comparisons": 56
+  },
+  "notes": [
+    "Convergence is line vertices at matching marker positions; nominal step counts inferred from axis and regular spacing. 1000 steps is reference, not continuum limit. Fig.6 caption reports RMS above 200 steps, not statistical error bars.",
+    "Fig.8 special negative-axis entries retained separately from physical charge; series assignments and interpretation pending. Displayed log floor not a recovered zero bin.",
+    "Fig.11 marker bounding-box centres, not triangle centroid; calibration and marker conventions pending validation. Eye guides and legend excluded.",
+    "Alternate extractions are not added to primary representation total; no claim of independent science. Previous dissertation datasets retained without changes. No overlays or comprehensive validation."
+  ],
+  "status": "extracted_pending_visual_and_independent_review"
+}

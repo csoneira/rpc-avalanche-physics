@@ -1,0 +1,13 @@
+series_id,point_index,pdf_path_index,pdf_x_pt,pdf_y_pt,error_top_pt,error_bottom_pt
+avalanche,0,132,190.397,336.421,331.697,342.719
+avalanche,1,133,212.658,323.823,,
+avalanche,2,134,257.179,297.503,,
+avalanche,3,135,301.7,287.83,,
+avalanche,4,138,324.21,277.032,269.608,290.529
+avalanche,5,139,346.471,282.881,,
+avalanche,6,142,390.991,277.032,269.159,291.429
+avalanche,7,145,435.512,277.032,268.709,293.679
+streamer_A,0,148,324.21,204.821,198.073,216.07
+streamer_A,1,149,346.471,201.897,,
+streamer_A,2,150,390.992,199.423,,
+streamer_A,3,151,435.512,196.498,,

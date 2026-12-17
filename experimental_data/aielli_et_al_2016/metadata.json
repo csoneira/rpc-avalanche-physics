@@ -1,0 +1,54 @@
+{
+  "paper_id": "aielli_et_al_2016",
+  "citation": "G. Aielli et al., Improving the RPC rate capability, JINST 11 P07014 (2016)",
+  "doi": "10.1088/1748-0221/11/07/P07014",
+  "source_url": "https://arxiv.org/pdf/1606.03448",
+  "source_versions": {
+    "journal": "JINST version, Tables 2 (amplifier working points) and 3 (total charge)",
+    "preprint": "arXiv:1606.03448, Table 2 (total charge; six values and voltages independently agree with journal text)"
+  },
+  "source_pdf_sha256": null,
+  "source_image_status": "unavailable: screenshot retrieval failed for both versions",
+  "method": "direct tabular text transcription; matched tables on gap, efficiency, voltage and amplifier condition; no graphical estimates",
+  "source_class": "experimental",
+  "status": "extracted_pending_source_image_and_independent_review",
+  "gas_mixture_percent": {
+    "C2H2F4": 94.5,
+    "i_C4H10": 5,
+    "SF6": 0.5
+  },
+  "electrode_material": "phenolic HPL",
+  "electrode_thickness_mm_each": 1.8,
+  "active_area_cm": [
+    52.6,
+    7.6
+  ],
+  "trigger_area_cm": [
+    50,
+    3
+  ],
+  "source": "cosmic rays",
+  "strip_impedance_ohm": 50,
+  "temperature_C": null,
+  "pressure_mbar": null,
+  "charge_definitions": {
+    "total": "source prompt plus ionic charge at efficiency plateau knee",
+    "prompt": "journal Table 2 input prompt charge; section 2 states prompt strip charge corrected for signal splitting; preserve table-specific input label, no additional factor of 2 or dielectric correction",
+    "ratios": "ratios of published averages only; not event-level or pure ionic/prompt ratio"
+  },
+  "thresholds": {
+    "unamplified_amplitude_mV": 1.5,
+    "approx_unamplified_charge_fC_for_2mm_only": 150,
+    "amplified_output_amplitude_mV": 40,
+    "approx_amplified_input_charge_fC": 20,
+    "ionic_threshold_noise_sigma": 5
+  },
+  "limitations": [
+    "0.5 mm working points are at 77% efficiency, unlike 90% for 1 and 2 mm",
+    "Possible campaign overlap with Cardarelli 2013 and other Tor Vergata studies; not asserted independent",
+    "Source version table numbering differs; preprint total table is not extra evidence",
+    "No uncertainty given for table means; no fit or acceptance",
+    "Source figure 10 asymptotic ionic/prompt ratio approximately 12 is not the ratio of working-point means"
+  ],
+  "rights": "numerical facts only; image redistribution rights not assessed"
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "paper_id": "stocco_et_al_2025",
+  "citation": "D. Stocco, M. Pulver, C.M. Franck, Markov modeling of performance deterioration in irradiated resistive plate chambers, EPJC 85 (2025) 1381",
+  "doi": "10.1140/epjc/s10052-025-15105-w",
+  "url": "https://link.springer.com/article/10.1140/epjc/s10052-025-15105-w",
+  "locator": "Section 4, Eq.30 and Table 1",
+  "context": {
+    "gap_mm": 1.6,
+    "gaps": 1,
+    "electrode_thickness_mm": 1.6,
+    "gas": "standard mixture as described; numeric fractions not assumed",
+    "excitation": "662 keV Cs-137 gammas",
+    "classification": "model parameters fitted to efficiency curves, not direct measured charge",
+    "erratum": "https://doi.org/10.1140/epjc/s10052-025-15172-z; notice located; parameter review pending"
+  },
+  "source_pdf_sha256": null,
+  "source_status": "public_source_text_accessible_image_unavailable",
+  "targets": [
+    {
+      "dataset_id": "stocco_et_al_2025-01",
+      "figure": "Table 1 / Section 4",
+      "observable": "fitted_gamma_charge_model_parameters_auxiliary",
+      "source_class": "numerical",
+      "status": "extracted",
+      "review_status": "pending_independent_review",
+      "data": [
+        "digitized/table_1_model_parameters.csv"
+      ]
+    }
+  ]
+}

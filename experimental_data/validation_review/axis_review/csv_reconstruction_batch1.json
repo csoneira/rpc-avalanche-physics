@@ -1,0 +1,277 @@
+{
+  "entries": [
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_1b_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_1b.csv",
+      "sha": "bdfcfaab7beacdc8265819795040f8994d7e634c",
+      "rows": 245,
+      "plotted": 245,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_1b",
+        "x": "time_left_ns",
+        "right": "time_right_ns",
+        "y": "displayed_count_level",
+        "group": "space_charge",
+        "mode": "interval",
+        "xlabel": "Time (ns)",
+        "ylabel": "Displayed count level"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_1a_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_1a.csv",
+      "sha": "4da985f5b2da5dfe910134913b4e8a81e2bffe6c",
+      "rows": 230,
+      "plotted": 230,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_1a",
+        "x": "time_ns",
+        "y": "average_induced_charge_pC",
+        "group": "space_charge",
+        "mode": "line",
+        "xlabel": "Time (ns)",
+        "ylabel": "Average induced charge (pC)"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_3a_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_3a.csv",
+      "sha": "45c0055eb42d649647eeef0ebc7d1414f53e5395",
+      "rows": 98,
+      "plotted": 98,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_3a",
+        "x": "time_ns",
+        "y": "induced_charge_pC",
+        "group": "series_id",
+        "mode": "points",
+        "ylog": true,
+        "xlabel": "Time (ns)",
+        "ylabel": "Induced charge (pC)"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_2a_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_2a.csv",
+      "sha": "7b05e04f4bf96f320772f0de66f2eacbee5b74c0",
+      "rows": 250,
+      "plotted": 250,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_2a",
+        "x": "time_ns",
+        "y": "average_induced_charge_pC",
+        "group": "space_charge",
+        "mode": "line",
+        "xlabel": "Time (ns)",
+        "ylabel": "Average induced charge (pC)"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_2b_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_2b.csv",
+      "sha": "0b612042dad61c6596b2e999df8f2849fc6a86d0",
+      "rows": 212,
+      "plotted": 212,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_2b",
+        "x": "time_left_ns",
+        "right": "time_right_ns",
+        "y": "displayed_count_level",
+        "group": "space_charge",
+        "mode": "interval",
+        "xlabel": "Time (ns)",
+        "ylabel": "Displayed count level"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_3b_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_3b.csv",
+      "sha": "d182e1abf62a49631bcc59ef96d3d0e72b54aeb9",
+      "rows": 64,
+      "plotted": 64,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_3b",
+        "x": "time_ns",
+        "y": "induced_charge_pC",
+        "group": "series_id",
+        "mode": "points",
+        "ylog": false,
+        "xlabel": "Time (ns)",
+        "ylabel": "Induced charge (pC)"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_4_measurement_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_4_measurement.csv",
+      "sha": "acff78c8679fea99620011cfc72ddb9909d1260c",
+      "rows": 6,
+      "plotted": 6,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_4_measurement",
+        "x": "applied_field_kV_cm",
+        "y": "effective_growth_rate_GHz",
+        "group": "series_id",
+        "mode": "points",
+        "xlabel": "Applied field (kV/cm)",
+        "ylabel": "Effective growth rate (GHz)"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_4_simulation_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_4_simulation.csv",
+      "sha": "d2f226cce43f7ceb40e22dc13edb68bdb6e405d7",
+      "rows": 6,
+      "plotted": 6,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_4_simulation",
+        "x": "applied_field_kV_cm",
+        "y": "effective_growth_rate_GHz",
+        "group": "series_id",
+        "mode": "points",
+        "xlabel": "Applied field (kV/cm)",
+        "ylabel": "Effective growth rate (GHz)"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_5_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_5.csv",
+      "sha": "372449c6a83e49675991f9b37bd79f4c3edd81b0",
+      "rows": 187,
+      "plotted": 187,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_5",
+        "x": "q_left_pC",
+        "right": "q_right_pC",
+        "y": "displayed_level",
+        "group": "series_id",
+        "mode": "interval",
+        "ylog": true,
+        "xlabel": "Charge (pC)",
+        "ylabel": "Displayed level"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_8a_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_8a.csv",
+      "sha": "5f38d0ad26b3372f000f25d00ba2543cd4e753d9",
+      "rows": 321,
+      "plotted": 321,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_8a",
+        "x": "q_left_pC",
+        "right": "q_right_pC",
+        "y": "displayed_level",
+        "group": "series_id",
+        "mode": "interval",
+        "ylog": true,
+        "xlabel": "Charge (pC)",
+        "ylabel": "Displayed level"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_8b_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_8b.csv",
+      "sha": "2ba6628ac6720567d345d8b71b8a1bc2eaea4bfe",
+      "rows": 370,
+      "plotted": 370,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_8b",
+        "x": "q_left_pC",
+        "right": "q_right_pC",
+        "y": "displayed_level",
+        "group": "series_id",
+        "mode": "interval",
+        "ylog": true,
+        "xlabel": "Charge (pC)",
+        "ylabel": "Displayed level"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_9a_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_9a.csv",
+      "sha": "b447d6a1aface246259b6de6b26ad39c248be788",
+      "rows": 218,
+      "plotted": 218,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_9a",
+        "x": "q_left_pC",
+        "right": "q_right_pC",
+        "y": "displayed_level",
+        "group": "series_id",
+        "mode": "interval",
+        "ylog": true,
+        "xlabel": "Charge (pC)",
+        "ylabel": "Displayed level"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_9b_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_9b.csv",
+      "sha": "768b4e13ae999cfba7d049544b43cba318f22279",
+      "rows": 202,
+      "plotted": 202,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_9b",
+        "x": "q_left_pC",
+        "right": "q_right_pC",
+        "y": "displayed_level",
+        "group": "series_id",
+        "mode": "interval",
+        "ylog": true,
+        "xlabel": "Charge (pC)",
+        "ylabel": "Displayed level"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_10_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_10.csv",
+      "sha": "c743d594d9c656597d1ee3ce826548218b714840",
+      "rows": 239,
+      "plotted": 239,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_10",
+        "x": "q_left_pC",
+        "right": "q_right_pC",
+        "y": "displayed_level",
+        "group": "series_id",
+        "mode": "interval",
+        "ylog": true,
+        "xlabel": "Charge (pC)",
+        "ylabel": "Displayed level"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_11_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_11.csv",
+      "sha": "eb477091525b6d5a55d9739c3fab0abe2911d328",
+      "rows": 177,
+      "plotted": 171,
+      "configuration": {
+        "paper": "lippmann_2003_thesis",
+        "n": "6_11",
+        "x": "q_left_pC",
+        "right": "q_right_pC",
+        "y": "displayed_level",
+        "group": "series_id",
+        "mode": "interval",
+        "ylog": true,
+        "xlabel": "Charge (pC)",
+        "ylabel": "Displayed level"
+      }
+    }
+  ]
+}

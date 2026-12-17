@@ -1,0 +1,4 @@
+front_end,voltage_V,total_fC,half_prompt_fC,ratio_total_to_half_prompt_means,ratio_total_to_inferred_full_prompt_means
+SiGe,5800,2000,35,57.14285714,28.57142857
+Si,6050,4500,125,36,18
+oscilloscope,6300,8500,225,37.77777778,18.88888889

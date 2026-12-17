@@ -1,0 +1,4 @@
+figure,observable,unit,entries_as_printed,mean_as_printed,mean_plusminus_as_printed,std_dev_as_printed,std_dev_plusminus_as_printed,overflow_as_printed
+15,total_charge,pC,10000,15.97,0.14,13.94,0.09898,87
+15,induced_charge,pC,10000,1.247,0.01426,1.426,0.01008,0
+16,eventwise_total_to_induced_ratio,dimensionless,10000,15.21,0.03791,3.791,0.02681,

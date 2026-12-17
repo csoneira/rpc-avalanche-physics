@@ -1,0 +1,551 @@
+{
+  "method": "Rasterized existing source PNG and matching SVG annotation geometry. Compact previews, not full resolution. No numerical data changed.",
+  "records": [
+    {
+      "source": "experimental_data/aielli_et_al_2003/figures/figure_1_source_preview.png",
+      "source_sha": "3f983389032bd96bec4a210a6e979472849bc1aa",
+      "overlay": "experimental_data/aielli_et_al_2003/validation/figure_1_overlay.png",
+      "overlay_sha": "caf57df196cfefa62998f12106e366c80e25353b",
+      "w": 480,
+      "h": 324,
+      "circles": 40,
+      "bytes": 39296
+    },
+    {
+      "source": "experimental_data/aielli_et_al_2003/figures/figure_2_source_preview.png",
+      "source_sha": "5d6f2d1c2df4a30f5ba7e0e9be213cc076569c44",
+      "overlay": "experimental_data/aielli_et_al_2003/validation/figure_2_overlay.png",
+      "overlay_sha": "b8d56272c9e6c21b5134bae077190a7941b6e8a0",
+      "w": 480,
+      "h": 346,
+      "circles": 15,
+      "bytes": 41958
+    },
+    {
+      "source": "experimental_data/aielli_et_al_2003/figures/figure_7_source_preview.png",
+      "source_sha": "c135b17e3ecb511beebd2ce2b16e3907762f9597",
+      "overlay": "experimental_data/aielli_et_al_2003/validation/figure_7_overlay.png",
+      "overlay_sha": "5e234f607596b7375755f0fe80daf20948d83a99",
+      "w": 480,
+      "h": 378,
+      "circles": 7,
+      "bytes": 45830
+    },
+    {
+      "source": "experimental_data/ammosov_et_al_2002/figures/figure_3a_source_preview.png",
+      "source_sha": "a984c8dbe862710fa7f90c5f00825c5a21c8f704",
+      "overlay": "experimental_data/ammosov_et_al_2002/validation/figure_3a_overlay.png",
+      "overlay_sha": "89d08bcbfc011f0ebe8404b949b53390d5265835",
+      "w": 480,
+      "h": 288,
+      "circles": 12,
+      "bytes": 34940
+    },
+    {
+      "source": "experimental_data/ammosov_et_al_2002/figures/figure_3b_source_preview.png",
+      "source_sha": "5f5ff0a47a68904b52c28ed76dbdeff097e12b70",
+      "overlay": "experimental_data/ammosov_et_al_2002/validation/figure_3b_overlay.png",
+      "overlay_sha": "e582371bf7d7470dcbdce5bb0e484d7a77e8c1c8",
+      "w": 480,
+      "h": 294,
+      "circles": 4,
+      "bytes": 35666
+    },
+    {
+      "source": "experimental_data/fonte_peskov_2002/figures/figure_5_source_preview.png",
+      "source_sha": "9b5ca32a6be899a834720984b9a9d7915293a1a1",
+      "overlay": "experimental_data/fonte_peskov_2002/validation/figure_5_overlay.png",
+      "overlay_sha": "e7ba71eac27ae587bd9d7ebbb25b9f2ce1b8c2cc",
+      "w": 480,
+      "h": 322,
+      "circles": 44,
+      "bytes": 39054
+    },
+    {
+      "source": "experimental_data/lippmann_riegler_2003/figures/figure_6a_source_preview.png",
+      "source_sha": "1c37ca548823200fa24455b5013afb5abc0423bf",
+      "overlay": "experimental_data/lippmann_riegler_2003/validation/figure_6a_overlay.png",
+      "overlay_sha": "fb230e67190da45cd86b84d067bd0f802fa991c6",
+      "w": 480,
+      "h": 380,
+      "circles": 34,
+      "bytes": 46072
+    },
+    {
+      "source": "experimental_data/fan_et_al_2022/figures/figure_5_source_preview.png",
+      "source_sha": "6b1dfce97bc99561922e8a3b18248581edec597c",
+      "overlay": "experimental_data/fan_et_al_2022/validation/figure_5_overlay.png",
+      "overlay_sha": "489e6b09a03a0f11e28f4a7b258e1d1f8d1b4ed7",
+      "w": 480,
+      "h": 361,
+      "circles": 37,
+      "bytes": 43773
+    },
+    {
+      "source": "experimental_data/lippmann_vincke_riegler_2009/figures/figure_8a_source_preview.png",
+      "source_sha": "7e3f481fabd844a43ba2c93083e600e0f53662d3",
+      "overlay": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png",
+      "overlay_sha": "e43986c185d113c4b7568f4c6365e56e50850285",
+      "w": 480,
+      "h": 317,
+      "circles": 54,
+      "bytes": 38449
+    },
+    {
+      "source": "experimental_data/lippmann_vincke_riegler_2009/figures/figure_8b_source_preview.png",
+      "source_sha": "9b2cb0c0e79c480b7f81c88185755608b3ef6243",
+      "overlay": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png",
+      "overlay_sha": "4c38d73eed3d7ed294f682408fb2d185d55ad411",
+      "w": 480,
+      "h": 346,
+      "circles": 113,
+      "bytes": 41958
+    },
+    {
+      "source": "experimental_data/shiroya_et_al_2019/figures/figure_3_source_preview.png",
+      "source_sha": "beae2129951bc23b02b9ebcb7061a0733977aaf4",
+      "overlay": "experimental_data/shiroya_et_al_2019/validation/figure_3_overlay.png",
+      "overlay_sha": "9c8302f444aadb02b6fa2a856c3c3e4269f96772",
+      "w": 400,
+      "h": 300,
+      "circles": 10,
+      "bytes": 30392
+    },
+    {
+      "source": "experimental_data/lippmann_riegler_2004/figures/figure_18_source_preview.png",
+      "source_sha": "f0374d041f1007b474981410f7e40b47a5aa26c9",
+      "overlay": "experimental_data/lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "overlay_sha": "1cdb0c23e839a7d5e251ac8d509e18615da553ea",
+      "w": 420,
+      "h": 402,
+      "circles": 139,
+      "bytes": 42704,
+      "source_crop_pdf_points": [
+        114,
+        305,
+        432,
+        609
+      ],
+      "source_note": "420 px thresholded monochrome render of actual PDF page 14, grouped figure."
+    },
+    {
+      "source": "experimental_data/rcc_2026/figures/figure_2_source_preview.png",
+      "source_sha": "04df39ff5b2a216691d04252de05afc3a8f12e2f",
+      "overlay": "experimental_data/rcc_2026/validation/figure_2_overlay.png",
+      "overlay_sha": "e480af25278c1d2d7e88be343ee9f1aecad32bc8",
+      "w": 420,
+      "h": 669,
+      "circles": 52,
+      "bytes": 71011,
+      "source_native_px": [
+        0,
+        0,
+        969,
+        1544
+      ],
+      "source_note": "420 px thresholded monochrome render of native image xref 87, grouped figure."
+    },
+    {
+      "source": "experimental_data/blanco_fonte_lopes_2023/figures/figure_2c_source_preview.png",
+      "source_sha": "08d6c6dfa54e70fbe6217b1ce8a3e7b65e146de6",
+      "overlay": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_overlay.png",
+      "overlay_sha": "dd04c064078d7beb236978812522b3b05b67632d",
+      "w": 360,
+      "h": 388,
+      "circles": 0,
+      "segments": 357,
+      "bytes": 70361,
+      "source_crop_pdf_points": [
+        390,
+        55,
+        545,
+        222
+      ],
+      "source_note": "Color-preserving reduced-resolution palette rendering of original PDF crop, green segments over calibrated histogram intervals. Not full resolution."
+    },
+    {
+      "source": "experimental_data/stocco_et_al_2024/figures/figure_5_sst_source_preview.png",
+      "source_sha": "c35836ea862f9fecffb075d7be6a17c2c6608dde",
+      "overlay": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_overlay.png",
+      "overlay_sha": "359b59e8ba28979930d6f1346615722fc7d9044f",
+      "w": 400,
+      "h": 294,
+      "circles": 13,
+      "bytes": 29786,
+      "source_crop_pdf_points": [
+        306,
+        285,
+        558,
+        470
+      ],
+      "source_note": "Reduced-resolution monochrome preview; original blue SST marker positions identified by vector paths, not by monochrome color."
+    },
+    {
+      "source": "experimental_data/fonte_peskov_2002/figures/figure_3_source_preview.png",
+      "source_sha": "920eeb2466e09279081c851c0f0a9046e2995d8b",
+      "overlay": "experimental_data/fonte_peskov_2002/validation/figure_3_overlay.png",
+      "overlay_sha": "50aeecd2403998c39972b9d199e936ce80f5ccac",
+      "w": 520,
+      "h": 418,
+      "circles": 0,
+      "segments": 1634,
+      "bytes": 54850,
+      "source_crop_pdf_points": [
+        80,
+        80,
+        540,
+        450
+      ],
+      "source_note": "Compact thresholded monochrome original six-panel PDF crop; red lines mark all source-vector horizontal intervals, not separate histogram bins."
+    },
+    {
+      "source": "experimental_data/mangiarotti_et_al_2006/figures/figure_1_source_preview.png",
+      "source_sha": "a9a34adfd4b07697f11cf36a068eb32b57ecbe81",
+      "overlay": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_overlay.png",
+      "overlay_sha": "c694516a682cf5e05717e7af9a1c40184b895d87",
+      "w": 360,
+      "h": 237,
+      "circles": 32,
+      "bytes": 43025,
+      "source_crop_pdf_points": [
+        43,
+        90,
+        253,
+        228
+      ],
+      "source_note": "Reduced-resolution color-preserving indexed source preview; orange circles mark experimental markers."
+    },
+    {
+      "source": "experimental_data/mangiarotti_et_al_2006/figures/figure_1_source_preview.png",
+      "source_sha": "a9a34adfd4b07697f11cf36a068eb32b57ecbe81",
+      "overlay": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_models_overlay.png",
+      "overlay_sha": "a9461304192bc31a8203d3f1284ea45a01519181",
+      "w": 360,
+      "h": 237,
+      "circles": 128,
+      "bytes": 43025,
+      "source_crop_pdf_points": [
+        43,
+        90,
+        253,
+        228
+      ],
+      "source_note": "Same source crop; orange circles mark analytical curve sample positions."
+    },
+    {
+      "source": "experimental_data/fan_et_al_2022/figures/figure_8_source_preview.png",
+      "source_sha": "83fba54dc8a4aaab37f8ebf661f10f37160b2163",
+      "overlay": "experimental_data/fan_et_al_2022/validation/figure_8_overlay.png",
+      "overlay_sha": "2c783d72c09064a655144414fcbaeb869754b6dd",
+      "w": 350,
+      "h": 458,
+      "circles": 14,
+      "bytes": 40854,
+      "source_native_px": [
+        0,
+        0,
+        801,
+        1049
+      ],
+      "source_note": "Grouped source preview from native raster xref 42 in verified Fan PDF. Thresholded grayscale, red circles mark the experimental square centres. Error bars remain visible; simulation line not digitized."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_15_source_preview.png",
+      "source_sha": "5b68ce603b0a9511e407053dbb17a38e55390b2f",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_overlay.png",
+      "overlay_sha": "d0ffc297b5ff9b59ef3a15de80047805d3252741",
+      "w": 320,
+      "h": 304,
+      "circles": 45,
+      "bytes": 24716,
+      "source_crop_pdf_points": [
+        145,
+        104,
+        438,
+        382
+      ],
+      "source_note": "Compact thresholded monochrome render of verified thesis PDF. Red circles mark exact vector marker bounding-box centers; three shape-coded gap series."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_16_source_preview.png",
+      "source_sha": "1cd9f7d6f607d275dc2eef21b1d7806ea7e4eaa7",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_overlay.png",
+      "overlay_sha": "bd19f65fe105c81ddf9c17eb8dd981ca2a1f0275",
+      "w": 320,
+      "h": 304,
+      "circles": 45,
+      "bytes": 24716,
+      "source_crop_pdf_points": [
+        160,
+        100,
+        453,
+        378
+      ],
+      "source_note": "Compact thresholded monochrome render of verified thesis PDF. Red circles mark exact vector marker bounding-box centers; three shape-coded gap series."
+    },
+    {
+      "source": "experimental_data/stocco_et_al_2024/figures/figure_3_source_preview.png",
+      "source_sha": "7174ee33541ef0993c4d419df1b0954903019a09",
+      "overlay": "experimental_data/stocco_et_al_2024/validation/figure_3_overlay.png",
+      "overlay_sha": "27f7ff6fd8d8327273b3ec349e17b8a63e9a7bcb",
+      "w": 320,
+      "h": 235,
+      "circles": 13,
+      "bytes": 37963,
+      "source_crop_pdf_points": [
+        36,
+        300,
+        288,
+        485
+      ],
+      "source_note": "Reduced-resolution thresholded palette render of original PDF crop; retains blue Zurich, green Fan, cyan Chiodini hue classes, omits pale background shading. Orange circles identify Zurich experimental marker centers. Full resolution required for final review."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_22_source_preview.png",
+      "source_sha": "f5b93d6fe6cdb67269cbf26309d0faea8eda49b2",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_22_overlay.png",
+      "overlay_sha": "08e13d37382c8e38550115ac2241e67f11fcc659",
+      "w": 260,
+      "h": 435,
+      "circles": 103,
+      "bytes": 57113,
+      "source_crop_pdf_points": [
+        148,
+        138,
+        439,
+        625
+      ],
+      "source_note": "Grouped compact color-preserving hue-class preview of source PDF; source colors approximated, orange marks selected exact vector vertices."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_3_source_preview.png",
+      "source_sha": "d091bc32c9f486ce32bbdc0431259550c1ad8fd8",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_3_overlay.png",
+      "overlay_sha": "07bd80285aca43f2f3ff3d836604b7db77b76f79",
+      "w": 400,
+      "h": 200,
+      "circles": 162,
+      "bytes": 40328,
+      "source_crop_pdf_points": [
+        90,
+        104,
+        493,
+        306
+      ],
+      "source_note": "Compact thresholded hue-class source preview; orange crossing markers. Closely spaced histories overlap. Full-resolution color review preferred."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_4_source_preview.png",
+      "source_sha": "b2a7e2c2c8cb6d56f122e61b6aec6108b99ce3f0",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_4_overlay.png",
+      "overlay_sha": "cf28421cff71cda5a16a98c584490c1afd59dc4c",
+      "w": 300,
+      "h": 277,
+      "circles": 12,
+      "bytes": 21144,
+      "source_crop_pdf_points": [
+        175,
+        104,
+        435,
+        344
+      ],
+      "source_note": "Compact monochrome actual PDF crop, red rings around 12 marker centers; close measurement/simulation pairs overlap."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_8_source_preview.png",
+      "source_sha": "de72a537938a0f2cb2858a530dbba4ebd52baff7",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_8_overlay.png",
+      "overlay_sha": "0d42e0f9a54f54745166cdb4c0f054c92199a577",
+      "w": 340,
+      "h": 198,
+      "circles": 0,
+      "segments": 691,
+      "bytes": 17120,
+      "source_crop_pdf_points": [
+        97,
+        446,
+        499,
+        680
+      ],
+      "source_note": "Compact thresholded monochrome original crop. Red midpoint ticks identify extracted horizontal graphical intervals; overlapping markers can merge. Full-resolution original and comparison available by reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_9_source_preview.png",
+      "source_sha": "8f9013070b90096ce2bfd16e14770315953fcb9b",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_9_overlay.png",
+      "overlay_sha": "6e71f434311c8e0c7252b814bfe62ef2c7919d3c",
+      "w": 340,
+      "h": 189,
+      "circles": 0,
+      "segments": 420,
+      "bytes": 16346,
+      "source_crop_pdf_points": [
+        97,
+        110,
+        497,
+        332
+      ],
+      "source_note": "Compact thresholded monochrome original crop. Red midpoint ticks identify extracted horizontal graphical intervals; overlapping markers can merge. Full-resolution original and comparison available by reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_10_source_preview.png",
+      "source_sha": "7f3f2e0ba7cf84f59ce2b74163288c9e8374bc78",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_10_overlay.png",
+      "overlay_sha": "569a701ad2491e77b38409ee6465186c1f51bd81",
+      "w": 280,
+      "h": 267,
+      "circles": 0,
+      "segments": 239,
+      "bytes": 19049,
+      "source_crop_pdf_points": [
+        169,
+        445,
+        426,
+        690
+      ],
+      "source_note": "Compact thresholded monochrome original crop. Red midpoint ticks identify extracted horizontal graphical intervals; overlapping markers can merge. Full-resolution original and comparison available by reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_1_source_preview.png",
+      "source_sha": "8f3ff3c822e19f4655c1a11f19003ffbaf32af32",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "overlay_sha": "196fd14d954bba90e7f9bebc9b1138852491a0a8",
+      "w": 400,
+      "h": 199,
+      "circles": 230,
+      "segments": 245,
+      "bytes": 40127,
+      "source_crop_pdf_points": [
+        98,
+        104,
+        500,
+        304
+      ],
+      "source_note": "Compact thresholded red/black hue-class preview of original PDF; blue marks 230 signal vertices and 245 timing histogram interval midpoints. Dense annotations can overlap. Full-resolution verification via reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_2_source_preview.png",
+      "source_sha": "8f31f7cbbc346f491aef0b8a189f0c3ae99a63ea",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "overlay_sha": "15c40a1eb59da8ae7e48db742748d2d5e8b4de76",
+      "w": 400,
+      "h": 201,
+      "circles": 250,
+      "segments": 212,
+      "bytes": 40529,
+      "source_crop_pdf_points": [
+        98,
+        436,
+        500,
+        638
+      ],
+      "source_note": "Compact thresholded red/black hue-class preview of original PDF; blue marks 250 signal vertices and 212 timing histogram interval midpoints. Dense annotations can overlap. Full-resolution verification via reproduction script."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_13_source_preview.png",
+      "source_sha": "6570547d04a0eacb6be192d6919043bff7fe0f10",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_13_overlay.png",
+      "overlay_sha": "d192faa64573f24d5c71df0ac75c05b68c260231",
+      "w": 300,
+      "h": 290,
+      "circles": 0,
+      "segments": 120,
+      "bytes": 22132,
+      "source_crop_pdf_points": [
+        177,
+        101,
+        439,
+        354
+      ],
+      "source_note": "Reduced-resolution thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_14_source_preview.png",
+      "source_sha": "e2141fa886b286832ff37d14bf445d86d44b19ac",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_14_overlay.png",
+      "overlay_sha": "29526a226d976d27797008c9e4b6b23fe41b1672",
+      "w": 300,
+      "h": 290,
+      "circles": 0,
+      "segments": 279,
+      "bytes": 22132,
+      "source_crop_pdf_points": [
+        177,
+        422,
+        441,
+        677
+      ],
+      "source_note": "Reduced-resolution thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_5_source_preview.png",
+      "source_sha": "b6138123b2dc5e81b23d103c19965881ebd0852c",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_5_overlay.png",
+      "overlay_sha": "c2d99bd2d7ad27d57d4e604ea7d47cc46b1c057a",
+      "w": 260,
+      "h": 232,
+      "circles": 0,
+      "segments": 187,
+      "bytes": 15404,
+      "source_crop_pdf_points": [
+        157,
+        102,
+        423,
+        339
+      ],
+      "source_note": "Compact thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_11_source_preview.png",
+      "source_sha": "afb0ef16dfbeea7a3cdb48de64633d3362d914ef",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_11_overlay.png",
+      "overlay_sha": "3f468b119bebb95d868de3d33293e3875a2280d1",
+      "w": 260,
+      "h": 238,
+      "circles": 0,
+      "segments": 177,
+      "bytes": 15800,
+      "source_crop_pdf_points": [
+        157,
+        103,
+        424,
+        347
+      ],
+      "source_note": "Compact thresholded monochrome original PDF crop; red midpoint ticks identify extracted horizontal graphical intervals. Full-resolution review recommended."
+    },
+    {
+      "source": "experimental_data/lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "source_sha": "2d1c8dd1b1425b2c994e3279828f292694701592",
+      "overlay": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "overlay_sha": "2ae072e4a3428f1ca0d832248addc40f7f4f5bce",
+      "w": 240,
+      "h": 430,
+      "circles": 1022,
+      "bytes": 52158,
+      "source_crop_pdf_points": [
+        137,
+        105,
+        446,
+        658
+      ],
+      "source_note": "Reduced-resolution thresholded hue-class original PDF crop; purple selected vertex markers. Eight grouped panels; full-resolution comparison reproducible with script; all 5398 vertices archived. Dense markers overlap."
+    },
+    {
+      "source": "experimental_data/lippmann_riegler_2003/figures/figure_7_source_preview.png",
+      "source_sha": "5c0d9f126b348b50642b63a9344f81bc2120162b",
+      "overlay": "experimental_data/lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "overlay_sha": "dc95ce5883077072268e99c080a738bc70763cc0",
+      "w": 260,
+      "h": 252,
+      "circles": 16,
+      "bytes": 3856,
+      "source_form_bbox_pt": [
+        29,
+        163,
+        553,
+        671
+      ],
+      "source_note": "Original decoded vector form 105, Helvetica substituted for embedded Arial, exact vector geometry; compact four-color preview, all 16 marker centres."
+    }
+  ]
+}

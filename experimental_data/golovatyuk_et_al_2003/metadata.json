@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "paper_id": "golovatyuk_et_al_2003",
+  "citation": "V. Golovatyuk, F. Grancagnolo, R. Perrino, Laser beam studies of RPC behaviour in avalanche mode, NIM A 508 (2003) 29–33",
+  "doi": "10.1016/S0168-9002(03)01272-5",
+  "url": "https://citeseerx.ist.psu.edu/document?doi=c55027214b42859024615bd6780447d4aff6414f&repid=rep1&type=pdf",
+  "locator": "printed pp.31–32, Figs.3,5,6,7 fit boxes",
+  "context": {
+    "gap_mm": 2,
+    "gaps": 1,
+    "electrode_thickness_mm": 2,
+    "electrode_material": "linseed-oil-treated bakelite",
+    "gas_as_printed": "97% C2H2F4, 3% isobutane, 0.1% SF6; sums to 100.1%, not normalized",
+    "excitation": "337 nm pulsed N2 laser; impurity-mediated ionization",
+    "readout": "central strip, voltage amplifier gain 1000",
+    "figure3": "single-electron signal amplitude versus voltage; linear trend described by text",
+    "figure5": "drift time vs position, E/p=84.2 (V/cm)/mmHg",
+    "figures6_7": "irradiation at 5 Hz; electrode/rate degradation, not instantaneous avalanche-population suppression",
+    "fit_caveat": "P1..P5 and adjacent printed errors retained; exact fit-box attribution provisional due to interleaved PDF text; do not infer double-exponential parameter formula or units without image."
+  },
+  "source_pdf_sha256": null,
+  "source_status": "public_source_text_accessible_image_unavailable",
+  "targets": [
+    {
+      "dataset_id": "golovatyuk_et_al_2003-01",
+      "figure": "3/5/6/7 fit boxes",
+      "observable": "printed_fit_parameters_provisional",
+      "source_class": "experimental",
+      "status": "extracted",
+      "review_status": "pending_independent_review",
+      "data": [
+        "digitized/printed_fit_boxes.csv"
+      ]
+    },
+    {
+      "dataset_id": "golovatyuk_et_al_2003-02",
+      "figure": "2/3",
+      "observable": "single_electron_spectra_and_amplitude_vs_voltage",
+      "source_class": "experimental",
+      "status": "source_verified",
+      "review_status": "pending_independent_review",
+      "data": []
+    }
+  ]
+}

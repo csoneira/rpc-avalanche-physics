@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "paper_id": "ikram_et_al_2025",
+  "citation": "S. Ikram et al., Development and performance analysis of glass-based gas-tight RPCs for muography applications, J. Appl. Phys. 138, 174502 (2025).",
+  "url": "https://doi.org/10.1063/5.0275200",
+  "version": "Publisher full-text HTML, sections II.B and III.B, Fig. 6 caption",
+  "doi": "10.1063/5.0275200",
+  "source_sha256": null,
+  "rights": "CC BY 4.0",
+  "method": "Direct transcription of approximately stated Gaussian fitted mean from text and caption; histogram bins not recovered.",
+  "context": {
+    "gaps": 1,
+    "gap_mm": 2,
+    "charge_readout": "one readout strip, 50 ohm signal line, Tektronix MDO3024",
+    "test_particles": "cosmic muons",
+    "pressure": "atmospheric",
+    "pressure_mbar": null,
+    "temperature_K": null,
+    "charge_integration_window_ns": null,
+    "related_publication": "Abhishek et al., NIM A 1075 (2025) 170399, DOI 10.1016/j.nima.2025.170399; probably same data, no second numerical row"
+  },
+  "source_status": "public_source_text_verified_not_byte_hashed",
+  "targets": [
+    {
+      "dataset_id": "ikram_et_al_2025-01",
+      "figure": "Figure 6 caption / Section III.B",
+      "observable": "printed_induced_charge_summary",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "data": "digitized/printed_charge_summaries.csv"
+    }
+  ]
+}

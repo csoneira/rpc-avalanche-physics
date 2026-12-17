@@ -1,0 +1,35 @@
+{
+  "paper_id": "ammosov_et_al_2002",
+  "figure": "4b",
+  "pdf_page_1based": 11,
+  "source_filename": "0204026v1.pdf",
+  "source_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+  "status": "extracted_pending_independent_review",
+  "crop_pdf_points": [
+    116,
+    410,
+    485,
+    635
+  ],
+  "xref": null,
+  "axis_x": [
+    168.136,
+    439.262,
+    -2,
+    0
+  ],
+  "axis_y": [
+    594.895,
+    432.927,
+    0,
+    1
+  ],
+  "log_x": true,
+  "log_y": false,
+  "x_quantity": "relative_laser_intensity",
+  "y_quantity": "streamer_B_fraction",
+  "coordinate_bound": 2,
+  "method": "vector marker bounding-box midpoint",
+  "point_count": 7,
+  "notes": "7.8 kV; fraction of streamer-B. Relative laser intensity is not primary electron count. Triangle midpoint approximation; do not clip values close to 1 without review."
+}

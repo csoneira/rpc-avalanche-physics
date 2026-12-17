@@ -1,0 +1,16 @@
+{
+  "intervals": 20,
+  "charge_range_pC": [
+    24.278438031,
+    34.847198642
+  ],
+  "displayed_ordinate_range": [
+    13.894954944,
+    39.503780136
+  ],
+  "max_roundtrip_residual_px": 5.640004019369371e-9,
+  "intermediate_y_tick_residual_px": 1,
+  "coordinate_allowance_px": 1.5,
+  "all_intervals_above_streamer_cut": true,
+  "independent_review": false
+}

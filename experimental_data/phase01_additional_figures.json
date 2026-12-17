@@ -1,0 +1,122 @@
+[
+  {
+    "paper_id": "fonte_peskov_2002",
+    "source_filename": "0103057v1.pdf",
+    "source_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+    "pdf_page_1based": 9,
+    "figure": "3",
+    "crop_pdf_points": [
+      65,
+      35,
+      550,
+      450
+    ],
+    "status": "figure_extracted_not_digitized",
+    "storage": "local evidence archive"
+  },
+  {
+    "paper_id": "fonte_peskov_2002",
+    "source_filename": "0103057v1.pdf",
+    "source_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+    "pdf_page_1based": 12,
+    "figure": "6",
+    "crop_pdf_points": [
+      65,
+      35,
+      550,
+      428
+    ],
+    "status": "figure_extracted_not_digitized",
+    "storage": "local evidence archive"
+  },
+  {
+    "paper_id": "aielli_et_al_2003",
+    "source_filename": "1-s2.0-S0168900203012683-main.pdf",
+    "source_sha256": "462c5ecd8e4ff46048ed277a1fde14465233b9fc49ad587bf74206c07db16cec",
+    "pdf_page_1based": 2,
+    "figure": "1",
+    "crop_pdf_points": [
+      45,
+      490,
+      260,
+      635
+    ],
+    "status": "figure_extracted_not_digitized",
+    "storage": "local evidence archive"
+  },
+  {
+    "paper_id": "aielli_et_al_2003",
+    "source_filename": "1-s2.0-S0168900203012683-main.pdf",
+    "source_sha256": "462c5ecd8e4ff46048ed277a1fde14465233b9fc49ad587bf74206c07db16cec",
+    "pdf_page_1based": 2,
+    "figure": "2",
+    "crop_pdf_points": [
+      282,
+      85,
+      500,
+      242
+    ],
+    "status": "figure_extracted_not_digitized",
+    "storage": "local evidence archive"
+  },
+  {
+    "paper_id": "aielli_et_al_2003",
+    "source_filename": "1-s2.0-S0168900203012683-main.pdf",
+    "source_sha256": "462c5ecd8e4ff46048ed277a1fde14465233b9fc49ad587bf74206c07db16cec",
+    "pdf_page_1based": 7,
+    "figure": "7",
+    "crop_pdf_points": [
+      280,
+      75,
+      502,
+      250
+    ],
+    "status": "figure_extracted_not_digitized",
+    "storage": "local evidence archive"
+  },
+  {
+    "paper_id": "lippmann_riegler_2003",
+    "source_filename": "TNS-00029-2002(1).pdf",
+    "source_sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+    "pdf_page_1based": 4,
+    "figure": "5a",
+    "crop_pdf_points": [
+      45,
+      48,
+      290,
+      245
+    ],
+    "status": "figure_extracted_not_digitized",
+    "storage": "local evidence archive"
+  },
+  {
+    "paper_id": "rcc_2026",
+    "source_filename": "s10052-026-15576-5.pdf",
+    "source_sha256": "4542f59c71b7bdb1920117ea7e19389301eae762a175c888741d13c1af7f31cb",
+    "pdf_page_1based": 12,
+    "figure": "17",
+    "crop_pdf_points": [
+      300,
+      42,
+      550,
+      403
+    ],
+    "status": "figure_extracted_not_digitized",
+    "storage": "local evidence archive"
+  },
+  {
+    "paper_id": "lopes_fonte_mangiarotti_2012",
+    "source_filename": "1-s2.0-S0168900210018474-main.pdf",
+    "source_sha256": "b094435d1dabbab7ff960c8ac613ea1a8415dcac6df3d47320d00c9c088c884f",
+    "pdf_page_1based": 2,
+    "figure": "1",
+    "crop_pdf_points": [
+      35,
+      40,
+      300,
+      386
+    ],
+    "status": "figure_extracted_not_digitized",
+    "storage": "local evidence archive"
+  }
+]

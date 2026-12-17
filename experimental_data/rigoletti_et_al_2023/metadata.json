@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "paper_id": "rigoletti_et_al_2023",
+  "citation_candidate": "Rigoletti et al. (2023), Performance studies of RPC detectors operated with C2H2F4 and CO2 gas mixtures",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2023.168088",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "acaf5cfa0d680eefa2645cb1f5e01299be59c1ffde5fef3c19753ac11e2388ac",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "rigoletti_et_al_2023-01",
+      "figure": 8,
+      "observable": "charge_spectra",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    },
+    {
+      "dataset_id": "rigoletti_et_al_2023-02",
+      "figure": "Table 3",
+      "observable": "avalanche_and_streamer_charges",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "Table 3"
+      ],
+      "extraction_note": "4 directly transcribed rows; distinct avalanche and streamer means; working points differ."
+    },
+    {
+      "dataset_id": "rigoletti_et_al_2023-03",
+      "figure": "Table 2",
+      "observable": "mean_avalanche_and_streamer_charge_vs_co2_at_working_point",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase18_manifest.json"
+    }
+  ],
+  "source_title_verified": "Performance studies of RPC detectors operated with C2H2F4 and CO2 gas mixtures",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900223000785-main.pdf",
+    "planned_repo_path": "experimental_data/rigoletti_et_al_2023/original_paper.pdf",
+    "bytes": 550034,
+    "pages": 7,
+    "git_blob_sha1": "8bcd172b2526bf8df9d73cc04df62d9c32c0b863",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

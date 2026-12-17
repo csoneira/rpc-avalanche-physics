@@ -1,0 +1,91 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_8b",
+  "figure": "6.8b",
+  "pdf_page_1based": 120,
+  "printed_page": 106,
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_filename": "Dissertation.pdf",
+  "gap_mm": 0.3,
+  "evidence_kind": "experimental",
+  "source_role": "secondary_reproduction_with_adc_pedestal",
+  "independent_of_fonte_peskov_2002": false,
+  "axis_x": [
+    335.588,
+    495.863,
+    0,
+    6
+  ],
+  "axis_y": [
+    634.582,
+    457.67,
+    0,
+    3
+  ],
+  "log_floor_pt": 634.582,
+  "coordinate_bound_pt": 0.5,
+  "crop_pdf_points": [
+    97,
+    446,
+    499,
+    680
+  ],
+  "point_count": 370,
+  "series": [
+    {
+      "series_id": "path_17_0",
+      "path": 17,
+      "start": 0,
+      "end": 349,
+      "point_count": 170,
+      "floor_count": 3,
+      "role": "secondary_reproduced_measurement",
+      "voltage_kV": null,
+      "primary_pdf_path_index": 291,
+      "diagnostic_mean_pC": 1.3716435138061975,
+      "printed_mean_pC": null
+    },
+    {
+      "series_id": "path_18_0",
+      "path": 18,
+      "start": 0,
+      "end": 260,
+      "point_count": 127,
+      "floor_count": 20,
+      "role": "secondary_reproduced_measurement",
+      "voltage_kV": null,
+      "primary_pdf_path_index": 292,
+      "diagnostic_mean_pC": 0.533492857662972,
+      "printed_mean_pC": null
+    },
+    {
+      "series_id": "path_19_0",
+      "path": 19,
+      "start": 0,
+      "end": 116,
+      "point_count": 58,
+      "floor_count": 13,
+      "role": "secondary_reproduced_measurement",
+      "voltage_kV": null,
+      "primary_pdf_path_index": 293,
+      "diagnostic_mean_pC": 0.1081479314467616,
+      "printed_mean_pC": null
+    },
+    {
+      "series_id": "path_20_0",
+      "path": 20,
+      "start": 0,
+      "end": 29,
+      "point_count": 15,
+      "floor_count": 3,
+      "role": "adc_pedestal",
+      "voltage_kV": null,
+      "primary_pdf_path_index": 294,
+      "diagnostic_mean_pC": 0.03267367361862703,
+      "printed_mean_pC": null
+    }
+  ],
+  "method": "Positive-width horizontal vector intervals; exact segment indices; endpoints rounded to 0.001 PDF point",
+  "status": "extracted_pending_independent_review",
+  "notes": "Lippmann (2003) dissertation, Chapter 6, Figs. 6.8–6.10. Total signal charge spectra, 0.1/0.2/0.3 mm single-gap timing RPC, R134a/isobutane/SF6 85/5/10, T=296.15 K, p=970 mbar. Simulated means include inefficient events. 100 fC noise explicitly added for Fig. 6.8a and 6.9a; not stated for Fig. 6.10. Positive-width horizontal vector segments are displayed intervals, not necessarily original histogram bins. Preserve negative displayed charge from noise and baseline geometry. Floor rows retain graphical level but nonfloor count is blank there; never interpret floor as zero or one count. Do not extrapolate or renormalize; digitization allowance +/-0.5 PDF point per axis; raw coordinates rounded to 0.001 pt. No statistical errors inferred. Measurement reproduced from P. Fonte and V. Peskov, High-Resolution TOF with RPCs, preprint LIP/00-04 (16 October 2000), Fig. 3, PDF page 9, reference [96]. Exact segment counts and affine-coordinate matches across all four paths in each panel (maximum residual <0.003 PDF pt) confirm the data are duplicates, not independent experiments. The innermost fourth path is the ADC pedestal (original source caption); retain separately as instrumentation, not avalanche population. Voltage-to-experimental-curve mapping not independently established; do not infer from order. Three physical spectra per panel and one pedestal. Primary Fonte calibration already contains the first three paths, not the fourth."
+}

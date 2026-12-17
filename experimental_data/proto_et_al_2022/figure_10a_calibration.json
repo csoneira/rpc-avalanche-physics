@@ -1,0 +1,104 @@
+{
+  "source_file": "2022_On_a_new_environment.pdf",
+  "pdf_sha256": "ef0549aa0e1dfb230d652fd5667e60115eedd049a17e44d9b124e04e5579161a",
+  "page_index": 14,
+  "printed_page": 14,
+  "figure": "10(a)",
+  "image_xref": 242,
+  "native_dimensions": [
+    995,
+    675
+  ],
+  "native_jpeg_sha256": "12cdeb13b62f5d9deb9d40141f52ca3ca08dcc4372251362899069d056e1fa5c",
+  "source_git_blob": "c9ff0a0ba3859bce2a7229d62406bb432a0c6706",
+  "x_anchors": [
+    [
+      117.5,
+      0
+    ],
+    [
+      843.5,
+      20
+    ]
+  ],
+  "y_anchors": [
+    [
+      578.5,
+      0
+    ],
+    [
+      90.5,
+      800
+    ]
+  ],
+  "x_ticks": [
+    [
+      190,
+      2
+    ],
+    [
+      262.5,
+      4
+    ],
+    [
+      335.5,
+      6
+    ],
+    [
+      408,
+      8
+    ],
+    [
+      480.5,
+      10
+    ],
+    [
+      553.5,
+      12
+    ],
+    [
+      626,
+      14
+    ],
+    [
+      698.5,
+      16
+    ],
+    [
+      771.5,
+      18
+    ]
+  ],
+  "y_ticks": [
+    [
+      517.5,
+      100
+    ],
+    [
+      456.5,
+      200
+    ],
+    [
+      395.5,
+      300
+    ],
+    [
+      334.5,
+      400
+    ],
+    [
+      273.5,
+      500
+    ],
+    [
+      212.5,
+      600
+    ],
+    [
+      151.5,
+      700
+    ]
+  ],
+  "graphical_allowance_px": 3,
+  "note": "Manual source trace picks. Red spans follow nominal grid; internal edges on equal-height plateaus are not separately resolved. No integer counts or original binning inferred. Red below x=193.5, other blue spans, black trace and other panels unresolved."
+}

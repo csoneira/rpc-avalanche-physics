@@ -1,0 +1,6 @@
+configuration_id,rpc_type,gas_label_as_printed,gap_mm,voltage_kV,efficiency_percent,time_resolution_ps,mean_total_signal_charge_pC,mean_induced_charge_pC
+timing_85_5_10_0p3,Timing,85/5/10,0.3,3,76,54,18000000,190000
+timing_85_5_10_0p1,Timing,85/5/10,0.1,1.6,31,16,11000,64
+timing_85_5_10_0p2,Timing,85/5/10,0.2,2.1,48,47,2600,27
+timing_isobutane_0p3,Timing,i-C4H10,0.3,2.8,74,117,7600,110
+trigger_96p7_3_0p3,Trigger,96.7/3/0.3,2,10,90,950,200,6

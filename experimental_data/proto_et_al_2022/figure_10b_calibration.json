@@ -1,0 +1,101 @@
+{
+  "source_version": "arXiv:2112.02659v2",
+  "pdf_sha256": "ef0549aa0e1dfb230d652fd5667e60115eedd049a17e44d9b124e04e5579161a",
+  "page_index": 14,
+  "printed_page": 14,
+  "figure": "10(b)",
+  "image_xref": 243,
+  "native_dimensions": [
+    1017,
+    684
+  ],
+  "native_jpeg_sha256": "bf3e397855894fc0019ef456b4d49e343f75dfcb6ab753076f7a77470e90d1b2",
+  "x_anchors": [
+    [
+      127.5,
+      0
+    ],
+    [
+      877.5,
+      40
+    ]
+  ],
+  "y_anchors": [
+    [
+      579.5,
+      0
+    ],
+    [
+      64.5,
+      350
+    ]
+  ],
+  "x_ticks": [
+    [
+      221.5,
+      5
+    ],
+    [
+      315,
+      10
+    ],
+    [
+      409,
+      15
+    ],
+    [
+      503,
+      20
+    ],
+    [
+      596.5,
+      25
+    ],
+    [
+      690.5,
+      30
+    ],
+    [
+      784,
+      35
+    ]
+  ],
+  "y_ticks": [
+    [
+      506,
+      50
+    ],
+    [
+      432.5,
+      100
+    ],
+    [
+      359,
+      150
+    ],
+    [
+      285,
+      200
+    ],
+    [
+      211.5,
+      250
+    ],
+    [
+      138,
+      300
+    ]
+  ],
+  "graphical_allowance_px": 3,
+  "display_crop_xyxy": [
+    320,
+    416,
+    456,
+    560
+  ],
+  "display_crop_encoding": "JPEG quality 85, 4:4:4, no resize; re-encoded display derivative, not exact original",
+  "display_sha256": "5ccdcb361117f917e8088d0c4c6b165f5856ab3c0f12a4241ce897af86adf00b",
+  "display_git_blob": "0a57c25a23282e764346533dd811c58d14aabb5a",
+  "display_max_rgb_difference": 23,
+  "display_mean_absolute_rgb_difference": 0.5860906862745098
+}

@@ -1,0 +1,3 @@
+Four plotted spectra, 0–100 A.U. only. All displayed runs consistent with integer counts (max residual <0.005 count) and one A.U. width grid; horizontal equal-height runs expanded. No claim about counts outside plotted range or normalization. Two-gap detector; thresholds for spectra not specified in caption. Exact raw vector coordinates regenerate from indexed paths/items; archived locally.
+
+Source path/segment indices and grid runs preserved. Exact raw coordinates are in the local archive or can be regenerated with the verification script. Original crop and overlay checked visually; no normalization or fit. [Reconstruction](figure_2c_reconstructed.svg).

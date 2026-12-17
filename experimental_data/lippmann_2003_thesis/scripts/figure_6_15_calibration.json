@@ -1,0 +1,43 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_15",
+  "figure": "6.15",
+  "pdf_page_1based": 127,
+  "printed_page": 113,
+  "source_filename": "Dissertation.pdf",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "crop_pdf_points": [
+    145,
+    104,
+    438,
+    382
+  ],
+  "axis_x": [
+    206.378,
+    423.476,
+    6,
+    18
+  ],
+  "axis_y": [
+    352.582,
+    119.467,
+    -6,
+    2
+  ],
+  "x_display_unit": "kV/mm",
+  "x_quantity": "applied_field_kV_cm",
+  "x_scale": 10,
+  "y_quantity": "mean_total_signal_charge_pC",
+  "log_y": true,
+  "coordinate_bound_pt": 0.5,
+  "point_count": 45,
+  "series_counts": {
+    "0.1": 13,
+    "0.2": 15,
+    "0.3": 17
+  },
+  "evidence_kind": "numerical",
+  "status": "extracted_pending_independent_review",
+  "method": "Individual vector path bounding-box midpoint, path indices 17–61",
+  "notes": "Numerical 1.5-D model, not experimental. Timing RPC configurations in chapter 4, gas R134a/isobutane/SF6 85/5/10; 0.1, 0.2, 0.3 mm gaps. Table 4.1 lists 2 mm resistive plates, relative permittivity 8, mean free path 0.11 mm, average 2.6 electrons/cluster, 7 GeV pions, weighting field 1.67/1.43/1.25 mm^-1 for 0.1/0.2/0.3 mm. These are chapter-level simulation parameters; individual figure temperature, pressure, sample size, averaging selection, exact event correspondence and statistical uncertainties are not independently stated in these captions. Do not equate total signal charge with prompt induced charge or collected electron population. Solid lines are eye guides, not independent data. The 2003 journal Fig. 6a is a related single-cathode-electron simulation, not established as the same ensemble; avoid treating thesis and journal results as statistically independent. In particular, two thesis charge observables may be correlated. Coordinate bounds +/-0.5 pt are graphical sensitivities, not physical uncertainties."
+}

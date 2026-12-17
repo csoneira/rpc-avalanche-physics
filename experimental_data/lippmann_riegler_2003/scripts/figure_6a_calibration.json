@@ -1,0 +1,36 @@
+{
+  "paper_id": "lippmann_riegler_2003",
+  "dataset_id": "lippmann_riegler_2003-02",
+  "figure": "6a",
+  "source_sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+  "source_filename": "TNS-00029-2002(1).pdf",
+  "pdf_page_1based": 4,
+  "axis_calibration": [
+    355.519,
+    538.548,
+    60,
+    120,
+    224.446,
+    57.882,
+    -6,
+    1
+  ],
+  "y_log10": true,
+  "x_quantity": "applied_field_kV_cm",
+  "y_quantity": "mean_charge_pC",
+  "coordinate_system": "PyMuPDF points, origin top left",
+  "method": "PDF vector marker bounding-box centers, rounded to 0.001 pt",
+  "crop_pdf_points": [
+    300,
+    48,
+    550,
+    246
+  ],
+  "x_bound_pt": 0.5,
+  "y_bound_pt": 0.5,
+  "status": "extracted_pending_independent_review",
+  "notes": "Numerical. Single electron initiated at cathode. Field converted from kV/mm to kV/cm. Log panel; linear panel 6b is the same data, not independent.",
+  "point_count": 34,
+  "validation": "Visual overlay inspected online; independent review not completed; PNG evidence retained in downloadable local archive.",
+  "error_bar_semantics": "Visible plotted endpoints only; statistical interpretation not established."
+}

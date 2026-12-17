@@ -1,0 +1,279 @@
+{
+  "records": [
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_1a",
+      "figure": "6.1a",
+      "pdf_page_1based": 114,
+      "printed_page": 100,
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "evidence_kind": "numerical",
+      "detector": "single_gap_timing_RPC",
+      "voltage_kV": 3,
+      "temperature_K": 296.15,
+      "pressure_mbar": 970,
+      "point_count": 230,
+      "observable": "average_induced_signal_charge_vs_time",
+      "crop_pdf_points": [
+        98,
+        104,
+        500,
+        304
+      ],
+      "coordinate_bound_pt": 0.5,
+      "series": [
+        {
+          "space_charge": "disabled",
+          "path_index": 22,
+          "axis_x": [
+            131.79208374,
+            286.958,
+            0,
+            0.8
+          ],
+          "axis_y": [
+            269.56448364,
+            110.72912598,
+            0,
+            0.05
+          ],
+          "point_count": 87
+        },
+        {
+          "space_charge": "enabled",
+          "path_index": 28,
+          "axis_x": [
+            132.15943909,
+            287.326,
+            0,
+            0.8
+          ],
+          "axis_y": [
+            269.93084717,
+            111.09643555,
+            0,
+            0.05
+          ],
+          "point_count": 143
+        }
+      ],
+      "method": "All vector vertices (segment starts and final endpoint)",
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) doctoral dissertation, PDF page 114 (printed page 100). Single-gap timing RPC at 3 kV or single-gap trigger RPC at 10 kV, T=296.15 K and p=970 mbar. Both are numerical simulations, not experimental observations. Panel (a) average induced signals at early stage; panel (b) intrinsic threshold crossing-time distributions without amplifier. Black dashed: space charge disabled; red solid: enabled. Caption indicates typical thresholds 20 fC (timing) and 100 fC (trigger); do not infer that individual-event histogram threshold is exactly those values if not explicitly specified. Crossings of average signal are not the means of individual-event crossing times. Per-curve affine calibration of panel (a) uses the underlying frame of each overlaid plot, correcting the approximately 0.37 PDF point offset of black relative to red; source coordinates preserved. Digitization bound +/-0.5 PDF point per axis; no simulation statistical uncertainty inferred. Raw points rounded to 0.001 PDF point. No extrapolation."
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_1b",
+      "figure": "6.1b",
+      "pdf_page_1based": 114,
+      "printed_page": 100,
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "evidence_kind": "numerical",
+      "detector": "single_gap_timing_RPC",
+      "voltage_kV": 3,
+      "temperature_K": 296.15,
+      "pressure_mbar": 970,
+      "point_count": 245,
+      "observable": "threshold_crossing_time_histogram_displayed_intervals",
+      "crop_pdf_points": [
+        98,
+        104,
+        500,
+        304
+      ],
+      "coordinate_bound_pt": 0.5,
+      "series": [
+        {
+          "space_charge": "disabled",
+          "path_index": 10,
+          "axis_x": [
+            328.65930176,
+            495.49291992,
+            0.2,
+            1
+          ],
+          "axis_y": [
+            270.53302002,
+            114.09277,
+            0,
+            100
+          ],
+          "point_count": 124
+        },
+        {
+          "space_charge": "enabled",
+          "path_index": 16,
+          "axis_x": [
+            328.65930176,
+            495.49291992,
+            0.2,
+            1
+          ],
+          "axis_y": [
+            270.53302002,
+            114.09277,
+            0,
+            100
+          ],
+          "point_count": 121
+        }
+      ],
+      "method": "Positive-width horizontal vector intervals; segment indices preserved",
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) doctoral dissertation, PDF page 114 (printed page 100). Single-gap timing RPC at 3 kV or single-gap trigger RPC at 10 kV, T=296.15 K and p=970 mbar. Both are numerical simulations, not experimental observations. Panel (a) average induced signals at early stage; panel (b) intrinsic threshold crossing-time distributions without amplifier. Black dashed: space charge disabled; red solid: enabled. Caption indicates typical thresholds 20 fC (timing) and 100 fC (trigger); do not infer that individual-event histogram threshold is exactly those values if not explicitly specified. Crossings of average signal are not the means of individual-event crossing times. Per-curve affine calibration of panel (a) uses the underlying frame of each overlaid plot, correcting the approximately 0.37 PDF point offset of black relative to red; source coordinates preserved. Digitization bound +/-0.5 PDF point per axis; no simulation statistical uncertainty inferred. Raw points rounded to 0.001 PDF point. No extrapolation. Horizontal graphical intervals include the linear zero baseline, which is not a logarithmic floor. Original bin edges/counts not independently recovered; do not treat each displayed run as a bin, round to integer counts or renormalize. Printed ROOT-style entries, means and RMS are authoritative separate transcriptions. A candidate uniform-bin-width reconstruction did not reproduce all printed entries, notably timing RPC; no assumed binning published."
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_2a",
+      "figure": "6.2a",
+      "pdf_page_1based": 114,
+      "printed_page": 100,
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "evidence_kind": "numerical",
+      "detector": "single_gap_trigger_RPC",
+      "voltage_kV": 10,
+      "temperature_K": 296.15,
+      "pressure_mbar": 970,
+      "point_count": 250,
+      "observable": "average_induced_signal_charge_vs_time",
+      "crop_pdf_points": [
+        98,
+        436,
+        500,
+        638
+      ],
+      "coordinate_bound_pt": 0.5,
+      "series": [
+        {
+          "space_charge": "disabled",
+          "path_index": 32,
+          "axis_x": [
+            129.82762146,
+            298.17460632,
+            0,
+            10
+          ],
+          "axis_y": [
+            602.0090332,
+            441.27209473,
+            0,
+            0.3
+          ],
+          "point_count": 113
+        },
+        {
+          "space_charge": "enabled",
+          "path_index": 37,
+          "axis_x": [
+            130.19888306,
+            298.54586792,
+            0,
+            10
+          ],
+          "axis_y": [
+            602.0090332,
+            441.27209473,
+            0,
+            0.3
+          ],
+          "point_count": 137
+        }
+      ],
+      "method": "All vector vertices (segment starts and final endpoint)",
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) doctoral dissertation, PDF page 114 (printed page 100). Single-gap timing RPC at 3 kV or single-gap trigger RPC at 10 kV, T=296.15 K and p=970 mbar. Both are numerical simulations, not experimental observations. Panel (a) average induced signals at early stage; panel (b) intrinsic threshold crossing-time distributions without amplifier. Black dashed: space charge disabled; red solid: enabled. Caption indicates typical thresholds 20 fC (timing) and 100 fC (trigger); do not infer that individual-event histogram threshold is exactly those values if not explicitly specified. Crossings of average signal are not the means of individual-event crossing times. Per-curve affine calibration of panel (a) uses the underlying frame of each overlaid plot, correcting the approximately 0.37 PDF point offset of black relative to red; source coordinates preserved. Digitization bound +/-0.5 PDF point per axis; no simulation statistical uncertainty inferred. Raw points rounded to 0.001 PDF point. No extrapolation."
+    },
+    {
+      "paper_id": "lippmann_2003_thesis",
+      "dataset_id": "lippmann_2003_thesis-6_2b",
+      "figure": "6.2b",
+      "pdf_page_1based": 114,
+      "printed_page": 100,
+      "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+      "source_filename": "Dissertation.pdf",
+      "evidence_kind": "numerical",
+      "detector": "single_gap_trigger_RPC",
+      "voltage_kV": 10,
+      "temperature_K": 296.15,
+      "pressure_mbar": 970,
+      "point_count": 212,
+      "observable": "threshold_crossing_time_histogram_displayed_intervals",
+      "crop_pdf_points": [
+        98,
+        436,
+        500,
+        638
+      ],
+      "coordinate_bound_pt": 0.5,
+      "series": [
+        {
+          "space_charge": "disabled",
+          "path_index": 49,
+          "axis_x": [
+            327.78845215,
+            494.89953613,
+            4,
+            11
+          ],
+          "axis_y": [
+            601.01184082,
+            461.077,
+            0,
+            70
+          ],
+          "point_count": 106
+        },
+        {
+          "space_charge": "enabled",
+          "path_index": 54,
+          "axis_x": [
+            327.78845215,
+            494.89953613,
+            4,
+            11
+          ],
+          "axis_y": [
+            601.01184082,
+            461.077,
+            0,
+            70
+          ],
+          "point_count": 106
+        }
+      ],
+      "method": "Positive-width horizontal vector intervals; segment indices preserved",
+      "status": "extracted_pending_independent_review",
+      "notes": "Lippmann (2003) doctoral dissertation, PDF page 114 (printed page 100). Single-gap timing RPC at 3 kV or single-gap trigger RPC at 10 kV, T=296.15 K and p=970 mbar. Both are numerical simulations, not experimental observations. Panel (a) average induced signals at early stage; panel (b) intrinsic threshold crossing-time distributions without amplifier. Black dashed: space charge disabled; red solid: enabled. Caption indicates typical thresholds 20 fC (timing) and 100 fC (trigger); do not infer that individual-event histogram threshold is exactly those values if not explicitly specified. Crossings of average signal are not the means of individual-event crossing times. Per-curve affine calibration of panel (a) uses the underlying frame of each overlaid plot, correcting the approximately 0.37 PDF point offset of black relative to red; source coordinates preserved. Digitization bound +/-0.5 PDF point per axis; no simulation statistical uncertainty inferred. Raw points rounded to 0.001 PDF point. No extrapolation. Horizontal graphical intervals include the linear zero baseline, which is not a logarithmic floor. Original bin edges/counts not independently recovered; do not treat each displayed run as a bin, round to integer counts or renormalize. Printed ROOT-style entries, means and RMS are authoritative separate transcriptions. A candidate uniform-bin-width reconstruction did not reproduce all printed entries, notably timing RPC; no assumed binning published."
+    }
+  ],
+  "printed_statistics_rows": 4,
+  "derived_crossings": [
+    [
+      "6_1a",
+      "disabled",
+      0.02,
+      0.6042354918835005
+    ],
+    [
+      "6_1a",
+      "enabled",
+      0.02,
+      0.7042094228801745
+    ],
+    [
+      "6_2a",
+      "disabled",
+      0.1,
+      8.72069389457225
+    ],
+    [
+      "6_2a",
+      "enabled",
+      0.1,
+      9.276782822197395
+    ]
+  ]
+}

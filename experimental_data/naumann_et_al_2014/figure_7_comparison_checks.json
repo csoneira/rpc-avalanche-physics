@@ -1,0 +1,8 @@
+{
+  "rows": 8,
+  "max_marker_x_residual_px": 0.00022799999996436782,
+  "max_marker_y_residual_px": 0.000015818181850590918,
+  "max_error_cap_residual_px": 0.00003090909092406946,
+  "source_label": "Source derivative (thresholded, 626 x 460)",
+  "independent_digitization": false
+}

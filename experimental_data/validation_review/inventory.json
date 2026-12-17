@@ -1,0 +1,2978 @@
+{
+  "phase": 51,
+  "evidence_commit": "b1e6b5c1655b8840171dc0666339204655871047",
+  "scope": "experimental_data graphical files and digitized CSV files at pinned commit",
+  "classification": "filename-derived; not validation",
+  "historical_comparison_count": 70,
+  "direct_comparisons": 50,
+  "graphics_count": 210,
+  "digitized_csv_count": 256,
+  "figure_groups_without_direct_comparison": 28,
+  "accepted": 0,
+  "publications": [
+    {
+      "paper": "aielli_et_al_2003",
+      "graphics": 12,
+      "digitized_csv": 6,
+      "direct_comparisons": 3,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "aielli_et_al_2016",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "graphics": 16,
+      "digitized_csv": 11,
+      "direct_comparisons": 5,
+      "figure_groups_without_direct_comparison": 1
+    },
+    {
+      "paper": "ammosov_et_al_2004_dhcal",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "atlas_2021",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "blanco_fonte_lopes_2023",
+      "graphics": 7,
+      "digitized_csv": 8,
+      "direct_comparisons": 1,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "camarri_et_al_1998",
+      "graphics": 0,
+      "digitized_csv": 2,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "cardarelli_et_al_2013",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "chiodini_et_al_2009",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "ecogas_2024",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "fan_et_al_2022",
+      "graphics": 10,
+      "digitized_csv": 8,
+      "direct_comparisons": 2,
+      "figure_groups_without_direct_comparison": 1
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "graphics": 22,
+      "digitized_csv": 13,
+      "direct_comparisons": 9,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "golovatyuk_et_al_2003",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "ikram_et_al_2025",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "lee_et_al_2012",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "graphics": 52,
+      "digitized_csv": 78,
+      "direct_comparisons": 15,
+      "figure_groups_without_direct_comparison": 3
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "graphics": 8,
+      "digitized_csv": 19,
+      "direct_comparisons": 2,
+      "figure_groups_without_direct_comparison": 3
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "graphics": 35,
+      "digitized_csv": 56,
+      "direct_comparisons": 1,
+      "figure_groups_without_direct_comparison": 15
+    },
+    {
+      "paper": "lippmann_vincke_riegler_2009",
+      "graphics": 8,
+      "digitized_csv": 4,
+      "direct_comparisons": 2,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "lopes_fonte_mangiarotti_2012",
+      "graphics": 2,
+      "digitized_csv": 1,
+      "direct_comparisons": 1,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "mangiarotti_et_al_2006",
+      "graphics": 6,
+      "digitized_csv": 4,
+      "direct_comparisons": 2,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "naumann_et_al_2014",
+      "graphics": 2,
+      "digitized_csv": 1,
+      "direct_comparisons": 1,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "park_et_al_2016",
+      "graphics": 0,
+      "digitized_csv": 2,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "graphics": 5,
+      "digitized_csv": 6,
+      "direct_comparisons": 2,
+      "figure_groups_without_direct_comparison": 1
+    },
+    {
+      "paper": "rcc_2026",
+      "graphics": 8,
+      "digitized_csv": 9,
+      "direct_comparisons": 1,
+      "figure_groups_without_direct_comparison": 1
+    },
+    {
+      "paper": "rigoletti_et_al_2023",
+      "graphics": 1,
+      "digitized_csv": 2,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "shiroya_et_al_2019",
+      "graphics": 6,
+      "digitized_csv": 6,
+      "direct_comparisons": 1,
+      "figure_groups_without_direct_comparison": 1
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "graphics": 10,
+      "digitized_csv": 8,
+      "direct_comparisons": 2,
+      "figure_groups_without_direct_comparison": 2
+    },
+    {
+      "paper": "stocco_et_al_2025",
+      "graphics": 0,
+      "digitized_csv": 1,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    },
+    {
+      "paper": "timing_rpc_gas_2014",
+      "graphics": 0,
+      "digitized_csv": 2,
+      "direct_comparisons": 0,
+      "figure_groups_without_direct_comparison": 0
+    }
+  ],
+  "graphics": [
+    {
+      "path": "experimental_data/aielli_et_al_2003/figures/figure_1_source_preview.png",
+      "sha": "3f983389032bd96bec4a210a6e979472849bc1aa",
+      "bytes": 2665,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/figures/figure_2_source_preview.png",
+      "sha": "5d6f2d1c2df4a30f5ba7e0e9be213cc076569c44",
+      "bytes": 2829,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/figures/figure_7_source_preview.png",
+      "sha": "c135b17e3ecb511beebd2ce2b16e3907762f9597",
+      "bytes": 1719,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/validation/figure_1_overlay.png",
+      "sha": "caf57df196cfefa62998f12106e366c80e25353b",
+      "bytes": 39296,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/validation/figure_1_overlay.svg",
+      "sha": "497d7d08e5ebeaf372c2026058ce7bc6188b8ae4",
+      "bytes": 5628,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/validation/figure_1_reconstructed.svg",
+      "sha": "4676fc506be12b495457cae48e30c1192d987d5e",
+      "bytes": 6742,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/validation/figure_2_overlay.png",
+      "sha": "b8d56272c9e6c21b5134bae077190a7941b6e8a0",
+      "bytes": 41958,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/validation/figure_2_overlay.svg",
+      "sha": "12b1cdff3edeb59e094f6ce174eca7551b7926d6",
+      "bytes": 4793,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/validation/figure_2_reconstructed.svg",
+      "sha": "9ddd772221af356b64db020a800fe8093b6bf86c",
+      "bytes": 6351,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/validation/figure_7_overlay.png",
+      "sha": "5e234f607596b7375755f0fe80daf20948d83a99",
+      "bytes": 45830,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/validation/figure_7_overlay.svg",
+      "sha": "ca2eb47a2e80089b9d7477b3aee891ca8ac2e6d8",
+      "bytes": 2980,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/validation/figure_7_reconstructed.svg",
+      "sha": "77dd75404f3ee7777d9a0e5888db8f360d696427",
+      "bytes": 4190,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/figures/figure_2_comparison.svg",
+      "sha": "7970914db4a3fd6e74910736e941b6efa7c72e67",
+      "bytes": 9391,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/figures/figure_2_source.png",
+      "sha": "dc44695bd94e009c5b71a327449cb9981bb42b4d",
+      "bytes": 3254,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/figures/figure_3a_source_preview.png",
+      "sha": "a984c8dbe862710fa7f90c5f00825c5a21c8f704",
+      "bytes": 1166,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/figures/figure_3b_source_preview.png",
+      "sha": "5f5ff0a47a68904b52c28ed76dbdeff097e12b70",
+      "bytes": 1275,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/figures/figure_5_comparison.svg",
+      "sha": "aade0012a760380ad2250d7f7021368548fa4a1e",
+      "bytes": 17231,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/figures/figure_5_source.png",
+      "sha": "0b50e5ba017962d655148ce7f7c063b32e0d0102",
+      "bytes": 3316,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/figures/figure_6_comparison.svg",
+      "sha": "20c2a93a08a92c9deac832ad0f5d1f6c45d9362a",
+      "bytes": 15772,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/figures/figure_6_source.png",
+      "sha": "41fa83857bd15881718a8ed11b7b5c8904b4e7ea",
+      "bytes": 4396,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/validation/figure_3a_overlay.png",
+      "sha": "89d08bcbfc011f0ebe8404b949b53390d5265835",
+      "bytes": 34940,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/validation/figure_3a_overlay.svg",
+      "sha": "9e4e84228cbc6065b7985618abd3aa4e1f2c4e92",
+      "bytes": 2451,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/validation/figure_3a_reconstructed.svg",
+      "sha": "d35d2f3eed48a02557379612f50ca3ed60e7f3b2",
+      "bytes": 4547,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/validation/figure_3b_overlay.png",
+      "sha": "e582371bf7d7470dcbdce5bb0e484d7a77e8c1c8",
+      "bytes": 35666,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/validation/figure_3b_overlay.svg",
+      "sha": "dced864939ab70a3fa90f6ad7d5c4f8cdd70fe82",
+      "bytes": 2262,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/validation/figure_3b_reconstructed.svg",
+      "sha": "c4d4c61375ed5dc18146e6cfe252c92afa90aa7e",
+      "bytes": 3406,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/validation/figure_4a_reconstructed.svg",
+      "sha": "a86e73e3e7fa3edb18df01d105dca6d5b7ecb8a9",
+      "bytes": 2706,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/validation/figure_4b_reconstructed.svg",
+      "sha": "4104ae721ff2d5ca20f80355f53ca6377e1c4a4b",
+      "bytes": 2376,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/figures/figure_2c_source_preview.png",
+      "sha": "08d6c6dfa54e70fbe6217b1ce8a3e7b65e146de6",
+      "bytes": 4209,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2a_charge_reconstructed.svg",
+      "sha": "788b78379cbd3079faa9481cfe12719cf54301d8",
+      "bytes": 2952,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2a_eff_reconstructed.svg",
+      "sha": "2ded1b0337e4a37960066edc266d80b5be81c1b7",
+      "bytes": 3192,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2b_reconstructed.svg",
+      "sha": "553c2b245586f1156128f53a5e694e97b4692140",
+      "bytes": 2874,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_overlay.png",
+      "sha": "dd04c064078d7beb236978812522b3b05b67632d",
+      "bytes": 70361,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_overlay.svg",
+      "sha": "4f89bee375837487fa691904b0488ad377de500b",
+      "bytes": 26732,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_reconstructed.svg",
+      "sha": "a2ef4d223bd2afb9fff2ff0c2abfc2dd1d535ed1",
+      "bytes": 12581,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/figures/figure_5_source_preview.png",
+      "sha": "6b1dfce97bc99561922e8a3b18248581edec597c",
+      "bytes": 3211,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/figures/figure_8_source_preview.png",
+      "sha": "83fba54dc8a4aaab37f8ebf661f10f37160b2163",
+      "bytes": 4212,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/validation/figure_5_overlay.png",
+      "sha": "489e6b09a03a0f11e28f4a7b258e1d1f8d1b4ed7",
+      "bytes": 43773,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/validation/figure_5_overlay.svg",
+      "sha": "4c3a22ba36c4896064d51fa48951465e1b4a7080",
+      "bytes": 6051,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/validation/figure_5_reconstructed.svg",
+      "sha": "85316e1f8f06779f5ab54fe2b18145d061b408ec",
+      "bytes": 4997,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/validation/figure_7_reconstructed.svg",
+      "sha": "a916b08201c333223e2a720e3e39d786f9fe3337",
+      "bytes": 4222,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/validation/figure_8_overlay.png",
+      "sha": "2c783d72c09064a655144414fcbaeb869754b6dd",
+      "bytes": 40854,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/validation/figure_8_overlay.svg",
+      "sha": "fffd711da136cee4ff76655da2e5210496c61c62",
+      "bytes": 6452,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/validation/figure_8a_reconstructed.svg",
+      "sha": "9665a739701f10a0c9101e469552e66026801364",
+      "bytes": 2660,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/validation/figure_8b_reconstructed.svg",
+      "sha": "f396bb163256cf5e23df93728e827be128a01bd5",
+      "bytes": 3664,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_2_comparison.svg",
+      "sha": "46aebb2bbc5dae8ca9cbef654f62474ffbe5d062",
+      "bytes": 37916,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_2_source.png",
+      "sha": "883b96e2493c65a4ae728c9ec13758c874659c09",
+      "bytes": 6837,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_3_source_preview.png",
+      "sha": "920eeb2466e09279081c851c0f0a9046e2995d8b",
+      "bytes": 5201,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_5_source_preview.png",
+      "sha": "9b5ca32a6be899a834720984b9a9d7915293a1a1",
+      "bytes": 3435,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane01_comparison.svg",
+      "sha": "90a38d7bdd6202341a2071c7083a6c6b1404f5a5",
+      "bytes": 79487,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane01_source.png",
+      "sha": "82e33bcce5db2c498e95b8108b4e4c8b34d74ed6",
+      "bytes": 2206,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane03_comparison.svg",
+      "sha": "f5c5e0372aaf9aab6a97ef477ff25da283ff4301",
+      "bytes": 78769,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane03_source.png",
+      "sha": "53ff310e7d635f6d8bc2c5bf8c37670bd36f85d9",
+      "bytes": 2377,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane01_comparison.svg",
+      "sha": "6ca583e056a6debd60a7d389e434abb338fd4777",
+      "bytes": 26884,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane01_source.png",
+      "sha": "e0846a4e18fe6f0de364718adb7c42ab5af4f580",
+      "bytes": 1874,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane03_comparison.svg",
+      "sha": "9a5e33106cfa10485f1201900f214d87acb91bfe",
+      "bytes": 47117,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane03_source.png",
+      "sha": "b3c75189912803633a6f2e9a5e8ba096cb0ff4cc",
+      "bytes": 2764,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard01_comparison.svg",
+      "sha": "ef98edd030738d1bb1d2a6da48fbbbacb383af49",
+      "bytes": 51729,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard01_source.png",
+      "sha": "abf4567767ef9988e97fbd180475c45c7198f006",
+      "bytes": 2424,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard03_comparison.svg",
+      "sha": "dd23079b7e3286e44515db18d98c9ac168b6c500",
+      "bytes": 100619,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard03_source.png",
+      "sha": "8d20e2c952293e1391de06b52d9069aefeb170b5",
+      "bytes": 2807,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/validation/figure_3_overlay.png",
+      "sha": "50aeecd2403998c39972b9d199e936ce80f5ccac",
+      "bytes": 54850,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/validation/figure_3_overlay.svg",
+      "sha": "ab1cd93a48336a68f5ef1aebf857110b77dbafda",
+      "bytes": 102779,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/validation/figure_3_reconstructed.svg",
+      "sha": "e1e963d57723e2c8174a0c8b930000bbb1a08186",
+      "bytes": 55155,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/validation/figure_5_overlay.png",
+      "sha": "e7ba71eac27ae587bd9d7ebbb25b9f2ce1b8c2cc",
+      "bytes": 39054,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/validation/figure_5_overlay.svg",
+      "sha": "e6861da5ab99f6b99f197ca5ebb6e73dbd1b0e0d",
+      "bytes": 6816,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/validation/figure_5_reconstructed.svg",
+      "sha": "e8caf2172750e108131be8a37ff293b0d001a854",
+      "bytes": 7408,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_10_source_preview.png",
+      "sha": "7f3f2e0ba7cf84f59ce2b74163288c9e8374bc78",
+      "bytes": 1821,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_11_source_preview.png",
+      "sha": "afb0ef16dfbeea7a3cdb48de64633d3362d914ef",
+      "bytes": 2286,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "sha": "2d1c8dd1b1425b2c994e3279828f292694701592",
+      "bytes": 8904,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_13_source_preview.png",
+      "sha": "6570547d04a0eacb6be192d6919043bff7fe0f10",
+      "bytes": 2272,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_14_source_preview.png",
+      "sha": "e2141fa886b286832ff37d14bf445d86d44b19ac",
+      "bytes": 2306,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_15_source_preview.png",
+      "sha": "5b68ce603b0a9511e407053dbb17a38e55390b2f",
+      "bytes": 2546,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_16_source_preview.png",
+      "sha": "1cd9f7d6f607d275dc2eef21b1d7806ea7e4eaa7",
+      "bytes": 2688,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_1_source_preview.png",
+      "sha": "8f3ff3c822e19f4655c1a11f19003ffbaf32af32",
+      "bytes": 4205,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_22_source_preview.png",
+      "sha": "f5b93d6fe6cdb67269cbf26309d0faea8eda49b2",
+      "bytes": 5705,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_2_source_preview.png",
+      "sha": "8f31f7cbbc346f491aef0b8a189f0c3ae99a63ea",
+      "bytes": 4104,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_3_source_preview.png",
+      "sha": "d091bc32c9f486ce32bbdc0431259550c1ad8fd8",
+      "bytes": 4210,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_4_source_preview.png",
+      "sha": "b2a7e2c2c8cb6d56f122e61b6aec6108b99ce3f0",
+      "bytes": 1516,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_5_source_preview.png",
+      "sha": "b6138123b2dc5e81b23d103c19965881ebd0852c",
+      "bytes": 1278,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_7_means_source.png",
+      "sha": "9514594ae33be2a8fd44370a07149c535d6ec964",
+      "bytes": 2923,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_8_source_preview.png",
+      "sha": "de72a537938a0f2cb2858a530dbba4ebd52baff7",
+      "bytes": 2235,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/figures/figure_6_9_source_preview.png",
+      "sha": "8f9013070b90096ce2bfd16e14770315953fcb9b",
+      "bytes": 1867,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_10_overlay.png",
+      "sha": "569a701ad2491e77b38409ee6465186c1f51bd81",
+      "bytes": 19049,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_10_overlay.svg",
+      "sha": "7e9eeb0488959cb973d7997d966312cf82521523",
+      "bytes": 16496,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_11_overlay.png",
+      "sha": "3f468b119bebb95d868de3d33293e3875a2280d1",
+      "bytes": 15800,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_11_overlay.svg",
+      "sha": "52037191efe75e0f1af6de3e2be030165bd16ce7",
+      "bytes": 13501,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_field_extrema_overlay.svg",
+      "sha": "523584d37bd41432604053f0b9015c153be2aa99",
+      "bytes": 14402,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "sha": "2ae072e4a3428f1ca0d832248addc40f7f4f5bce",
+      "bytes": 52158,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_overlay.svg",
+      "sha": "31eddb8fd0a76cdda10913d1360e12d5da0b254a",
+      "bytes": 55112,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_13_overlay.png",
+      "sha": "d192faa64573f24d5c71df0ac75c05b68c260231",
+      "bytes": 22132,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_13_overlay.svg",
+      "sha": "03e0e3923ef8ae47908d15b74fc319eb66a10a1b",
+      "bytes": 10238,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_14_overlay.png",
+      "sha": "29526a226d976d27797008c9e4b6b23fe41b1672",
+      "bytes": 22132,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_14_overlay.svg",
+      "sha": "3c74c46b4010986e53095b02e8b65474c9b39087",
+      "bytes": 19513,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_overlay.png",
+      "sha": "d0ffc297b5ff9b59ef3a15de80047805d3252741",
+      "bytes": 24716,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_overlay.svg",
+      "sha": "cf9215ec3471a81c0ea7ff2ab00adf621fb87bbd",
+      "bytes": 5531,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_reconstructed.svg",
+      "sha": "be012197412c3dbc792984194b465befa729616d",
+      "bytes": 5120,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_overlay.png",
+      "sha": "bd19f65fe105c81ddf9c17eb8dd981ca2a1f0275",
+      "bytes": 24716,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_overlay.svg",
+      "sha": "cf1cbf1721b50e0fc121c4b8cc47ad882478dfec",
+      "bytes": 5721,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_reconstructed.svg",
+      "sha": "334bb00a3e3343cf0dd12f5413cee3a2b433f7d3",
+      "bytes": 5379,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "sha": "196fd14d954bba90e7f9bebc9b1138852491a0a8",
+      "bytes": 40127,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_1_overlay.svg",
+      "sha": "ad0579a0148728332f18f1993114f69a7da9b581",
+      "bytes": 30021,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_21a_printed_means_reconstructed.svg",
+      "sha": "0c5c99afb7ef4f0d5de790399e2d0b7c17d2518a",
+      "bytes": 1692,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22_overlay.png",
+      "sha": "08e13d37382c8e38550115ac2241e67f11fcc659",
+      "bytes": 57113,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22_overlay.svg",
+      "sha": "5754e80586606d666e6c1f96ed4c02da8956478f",
+      "bytes": 12223,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22a_reconstructed.svg",
+      "sha": "22d2f7938677a3e851adc299ec47e04b2171f5e9",
+      "bytes": 7943,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22b_reconstructed.svg",
+      "sha": "db59f8f2eeadb222ddf9e79f6d05289d8eb55e36",
+      "bytes": 7953,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "sha": "15c40a1eb59da8ae7e48db742748d2d5e8b4de76",
+      "bytes": 40529,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_2_overlay.svg",
+      "sha": "37365e304f39bca4db3c45e93267fbbbc962920c",
+      "bytes": 28824,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_3_overlay.png",
+      "sha": "07bd80285aca43f2f3ff3d836604b7db77b76f79",
+      "bytes": 40328,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_3_overlay.svg",
+      "sha": "67c1b9efc7fecbb4c30f278519b18badc30e4067",
+      "bytes": 12670,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_4_overlay.png",
+      "sha": "cf28421cff71cda5a16a98c584490c1afd59dc4c",
+      "bytes": 21144,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_4_overlay.svg",
+      "sha": "946e6ac4a0ea8b752245f9c390510097539c950a",
+      "bytes": 2775,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_5_overlay.png",
+      "sha": "c2d99bd2d7ad27d57d4e604ea7d47cc46b1c057a",
+      "bytes": 15404,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_5_overlay.svg",
+      "sha": "4e095533c5c89ec936b88b106bf15120d12adc3e",
+      "bytes": 12788,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_8_overlay.png",
+      "sha": "0d42e0f9a54f54745166cdb4c0f054c92199a577",
+      "bytes": 17120,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_8_overlay.svg",
+      "sha": "43b222bf822bc931dff2c7f34ad1feb45b32838f",
+      "bytes": 42582,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_9_overlay.png",
+      "sha": "6e71f434311c8e0c7252b814bfe62ef2c7919d3c",
+      "bytes": 16346,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_9_overlay.svg",
+      "sha": "9dca180c4a8c7b3b0da4b7040532e0688027e18f",
+      "bytes": 26722,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/figures/figure_6a_source_preview.png",
+      "sha": "1c37ca548823200fa24455b5013afb5abc0423bf",
+      "bytes": 3398,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/figures/figure_7_source_preview.png",
+      "sha": "5c0d9f126b348b50642b63a9344f81bc2120162b",
+      "bytes": 1797,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/validation/figure_5a_reconstructed.svg",
+      "sha": "b8caa38354b327010614289027ddd0cf54fb5c55",
+      "bytes": 16211,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/validation/figure_6a_overlay.png",
+      "sha": "fb230e67190da45cd86b84d067bd0f802fa991c6",
+      "bytes": 46072,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/validation/figure_6a_overlay.svg",
+      "sha": "c37bff8d9cec17c2e0b56f7289ee876b105a8e2e",
+      "bytes": 6336,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/validation/figure_6a_reconstructed.svg",
+      "sha": "d71071673f09d409a219aca1ab63cbf8489cf9a8",
+      "bytes": 5960,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/validation/figure_6ab_crosscheck.svg",
+      "sha": "e31b214b26efba0c95369e9c1b78ff30baaf8f6f",
+      "bytes": 9218,
+      "kind": "other graphical evidence",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "sha": "dc95ce5883077072268e99c080a738bc70763cc0",
+      "bytes": 2059,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/figures/figure_18_source_preview.png",
+      "sha": "f0374d041f1007b474981410f7e40b47a5aa26c9",
+      "bytes": 4829,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "sha": "1cdb0c23e839a7d5e251ac8d509e18615da553ea",
+      "bytes": 42704,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_18_overlay.svg",
+      "sha": "bf0b64e0a700812ebaa22cbb05ec911eee300073",
+      "bytes": 12590,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_18a_reconstructed.svg",
+      "sha": "89799c12031d44c1e7e00820789d68745469dc67",
+      "bytes": 5636,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_18b_reconstructed.svg",
+      "sha": "f5a61444510faf3b3fe989342a8a7c88896a9521",
+      "bytes": 4150,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_18c_reconstructed.svg",
+      "sha": "f6ddff9b33fc2a8fc15b28cfd5c9c150608ba410",
+      "bytes": 4090,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_18d_reconstructed.svg",
+      "sha": "ebe6c099196769b8a9ccbce28da980af789a6ef9",
+      "bytes": 3807,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_19a_provisional_grid.svg",
+      "sha": "f6d2963f9a53ae702b4913073fd0d820094cf50e",
+      "bytes": 219872,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_19b_provisional_grid.svg",
+      "sha": "ab5814222aa9af18082c6985a20b50e9e14534a5",
+      "bytes": 247648,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_19c_provisional_grid.svg",
+      "sha": "5bed3a83170b76c779142aeb170cbb3c7daa0dd3",
+      "bytes": 225919,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_19d_provisional_grid.svg",
+      "sha": "f6e757acb2227f3203e368f1fd02344548bb743c",
+      "bytes": 229589,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_19e_provisional_grid.svg",
+      "sha": "f9768a8c519e36f6a5fc9256249997d7f897bc0b",
+      "bytes": 235879,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_19f_provisional_grid.svg",
+      "sha": "26a3e0fda4f989203dc403cf8997c05e369ddda4",
+      "bytes": 241782,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_20a_contour_reconstruction.svg",
+      "sha": "36db21d48aa34286359c4525378f762c3cf3576b",
+      "bytes": 15136,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_20b_contour_reconstruction.svg",
+      "sha": "9f50de088be3a09792de83db0164ad62cb25e242",
+      "bytes": 25865,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_21a_provisional_grid.svg",
+      "sha": "eb2663004c2b7fe50647b2034e877bae42019ce7",
+      "bytes": 221486,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_21b_provisional_grid.svg",
+      "sha": "33e208917957479f7cce1d23e37acebac4a4bf32",
+      "bytes": 210957,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_21c_provisional_grid.svg",
+      "sha": "7604b3ee49ef9e2b6e36ec8cf3600c152dc812b9",
+      "bytes": 244640,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_21d_provisional_grid.svg",
+      "sha": "5c4e3b02c286a48699b82f65d49e3a428e21156d",
+      "bytes": 214346,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_21e_provisional_grid.svg",
+      "sha": "d0fe8de9be95a3de5a28edfc334eed68c7d3cb13",
+      "bytes": 201073,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_21f_provisional_grid.svg",
+      "sha": "4f188c8f65970bb4daddbe32b6ae29af0c4679dd",
+      "bytes": 186839,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_22a_provisional_grid.svg",
+      "sha": "5091b25ca3acb1a59c624d617c2be428e49fdf29",
+      "bytes": 225412,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_22b_provisional_grid.svg",
+      "sha": "d6e78393b1523f2b8a3fadd0c0883bcf1a3ab49e",
+      "bytes": 211994,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_22c_provisional_grid.svg",
+      "sha": "a9f4805e69b9c8b78d0bf3f2288e8e428ca5a05a",
+      "bytes": 206757,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_22d_provisional_grid.svg",
+      "sha": "b05da210e319e13490bfdfc68d1427cf8ba110f3",
+      "bytes": 222466,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_23a_provisional_grid.svg",
+      "sha": "07ba990caf8b097050a358da2560b701c3552f76",
+      "bytes": 205580,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_23b_provisional_grid.svg",
+      "sha": "7259c3278f6cd77201df13ad0aace60d8c6e1a8a",
+      "bytes": 208141,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_23c_provisional_grid.svg",
+      "sha": "4dd3b0fa179bc9682a1cb43a1599ba5793cb19a5",
+      "bytes": 205929,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_23d_provisional_grid.svg",
+      "sha": "722be455660bc4eb1ca6daa88ab6b2cb0213eec7",
+      "bytes": 205628,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_23e_provisional_grid.svg",
+      "sha": "2c80e97d099d4dfa74dec46f92a0e636ea520fb1",
+      "bytes": 219607,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_23f_provisional_grid.svg",
+      "sha": "a3749d97d874ebdb37ef1929dad41d99cc1e1d36",
+      "bytes": 234093,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_24a_provisional_grid.svg",
+      "sha": "0797d9d8d15e2b200ffc776784a050f1ae41de6a",
+      "bytes": 216256,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_24b_provisional_grid.svg",
+      "sha": "31e24187409d22d6cefa5ea5d7da1a5ae9c2d80e",
+      "bytes": 204738,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_24c_provisional_grid.svg",
+      "sha": "d9b8838abd1eaf47f3e3730ec5cd1099cf6dee3f",
+      "bytes": 199270,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/validation/figure_24d_provisional_grid.svg",
+      "sha": "bcc24db3e3cc61bb98bd58726581287cb9d0d539",
+      "bytes": 240481,
+      "kind": "provisional spatial reconstruction",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/figures/figure_8a_source_preview.png",
+      "sha": "7e3f481fabd844a43ba2c93083e600e0f53662d3",
+      "bytes": 1430,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/figures/figure_8b_source_preview.png",
+      "sha": "9b2cb0c0e79c480b7f81c88185755608b3ef6243",
+      "bytes": 3008,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png",
+      "sha": "e43986c185d113c4b7568f4c6365e56e50850285",
+      "bytes": 38449,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_overlay.svg",
+      "sha": "6939ced062338e1c3b65cb224b481c7175c0aabc",
+      "bytes": 4557,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_reconstructed.svg",
+      "sha": "6120124d9ef91dcb4af240c549aa443d069094d4",
+      "bytes": 7989,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png",
+      "sha": "4c38d73eed3d7ed294f682408fb2d185d55ad411",
+      "bytes": 41958,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_overlay.svg",
+      "sha": "ebf860e9af9896732771e1ea987ba337025cbe5c",
+      "bytes": 9075,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_reconstructed.svg",
+      "sha": "cf80d6936a167c9663107102151cfc79e827a1e5",
+      "bytes": 14327,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/lopes_fonte_mangiarotti_2012/figures/figure_1_total_isobutane_partial_comparison.svg",
+      "sha": "a9545937885b201cc697de0245c8d1725b8010df",
+      "bytes": 8667,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/lopes_fonte_mangiarotti_2012/figures/figure_1_total_isobutane_source_crop.png",
+      "sha": "eb8e8bfdfea4adb656c0a7a541daa8afef483981",
+      "bytes": 2537,
+      "kind": "source crop",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/figures/figure_1_source_preview.png",
+      "sha": "a9a34adfd4b07697f11cf36a068eb32b57ecbe81",
+      "bytes": 3668,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_models_overlay.png",
+      "sha": "a9461304192bc31a8203d3f1284ea45a01519181",
+      "bytes": 43025,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_models_overlay.svg",
+      "sha": "abf4ef8df0d80a14da4c947d0abaa8de130f0863",
+      "bytes": 10592,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_overlay.png",
+      "sha": "c694516a682cf5e05717e7af9a1c40184b895d87",
+      "bytes": 43025,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_overlay.svg",
+      "sha": "27331d04c35f33ecb13399845431b194d6f3757b",
+      "bytes": 6492,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_reconstructed.svg",
+      "sha": "70a7bd04816b5f606d51557fce08f444b5305b00",
+      "bytes": 7342,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/naumann_et_al_2014/figures/figure_7_comparison.svg",
+      "sha": "dde137674935af0201a05cf42ff3f5c523960c93",
+      "bytes": 24150,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/naumann_et_al_2014/figures/figure_7_source_bitonal.png",
+      "sha": "684ef020b88353cad96965f933eb9f2e728c72d1",
+      "bytes": 4808,
+      "kind": "thresholded source derivative",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/figures/figure_10a_comparison.svg",
+      "sha": "969c4cea61575917400406728cf30c1acbaa8706",
+      "bytes": 369843,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/figures/figure_10a_source.jpg",
+      "sha": "c9ff0a0ba3859bce2a7229d62406bb432a0c6706",
+      "bytes": 274173,
+      "kind": "source image (check provenance)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/figures/figure_10b_comparison.svg",
+      "sha": "8d157ba2351100c41d053b1897feabe5f29d64d6",
+      "bytes": 4711,
+      "kind": "three-panel comparison (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/figures/figure_10b_crop_display.jpg",
+      "sha": "0a57c25a23282e764346533dd811c58d14aabb5a",
+      "bytes": 1953,
+      "kind": "re-encoded display crop",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/validation/figure_9_ionic_subset_reconstructed.svg",
+      "sha": "c260d737f097cea2d4666a99b958754d54e03570",
+      "bytes": 4730,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/rcc_2026/figures/figure_2_source_preview.png",
+      "sha": "04df39ff5b2a216691d04252de05afc3a8f12e2f",
+      "bytes": 4958,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/rcc_2026/validation/figure_17_ratio_of_means.svg",
+      "sha": "8c8897f5a744d2022b3c6408164ae63e2a12ee5e",
+      "bytes": 10444,
+      "kind": "other graphical evidence",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/rcc_2026/validation/figure_17a_reconstructed.svg",
+      "sha": "e03bcb62538fc3882e886596ef3269385d13426f",
+      "bytes": 6579,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/rcc_2026/validation/figure_17b_reconstructed.svg",
+      "sha": "dca357fc89681e85a06baa1a4bd3959e81a0b0c5",
+      "bytes": 6509,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/rcc_2026/validation/figure_2_electron_reconstructed.svg",
+      "sha": "288ab14e9ea311dfde132521f04a33b9de928430",
+      "bytes": 3680,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/rcc_2026/validation/figure_2_ion_reconstructed.svg",
+      "sha": "0e4ee19258121f574ec1797572325d9a16308112",
+      "bytes": 3693,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/rcc_2026/validation/figure_2_overlay.png",
+      "sha": "e480af25278c1d2d7e88be343ee9f1aecad32bc8",
+      "bytes": 71011,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/rcc_2026/validation/figure_2_overlay.svg",
+      "sha": "2b86ae47308d1f781093a7999b11e10f9108e107",
+      "bytes": 9081,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/rigoletti_et_al_2023/validation/table_2_avalanche_means_reconstructed.svg",
+      "sha": "f8bb08ea35d58a1a6227e43fab6f9b069956e733",
+      "bytes": 2586,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/figures/figure_2_polya_fit_boxes.png",
+      "sha": "4c41feccc3c725feb2f3c78a82d5bcfdfc61e856",
+      "bytes": 5288,
+      "kind": "other graphical evidence",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/figures/figure_3_source_preview.png",
+      "sha": "beae2129951bc23b02b9ebcb7061a0733977aaf4",
+      "bytes": 1599,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/validation/figure_3_charge_reconstructed.svg",
+      "sha": "67f821479ed705fd30cfb97a6af036f8a08fdf2e",
+      "bytes": 2304,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/validation/figure_3_gain_reconstructed.svg",
+      "sha": "a83549a2e2b17ca6e22415c24fe8fff81e608b97",
+      "bytes": 2297,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/validation/figure_3_overlay.png",
+      "sha": "9c8302f444aadb02b6fa2a856c3c3e4269f96772",
+      "bytes": 30392,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/validation/figure_3_overlay.svg",
+      "sha": "d43ad0927e1b2c750c9aca7041d9b7bafde5804d",
+      "bytes": 2854,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/figures/figure_3_source_preview.png",
+      "sha": "7174ee33541ef0993c4d419df1b0954903019a09",
+      "bytes": 3524,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/figures/figure_5_sst_source_preview.png",
+      "sha": "c35836ea862f9fecffb075d7be6a17c2c6608dde",
+      "bytes": 3366,
+      "kind": "source preview (fidelity unverified)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/validation/figure_2_reconstructed.svg",
+      "sha": "07276150f1a5fa75265b88d0a736e7694dfa1aa2",
+      "bytes": 4237,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/validation/figure_3_overlay.png",
+      "sha": "27f7ff6fd8d8327273b3ec349e17b8a63e9a7bcb",
+      "bytes": 37963,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/validation/figure_3_overlay.svg",
+      "sha": "de280fb0f2df44c0875dd2d944ffab677ea4db6a",
+      "bytes": 5465,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/validation/figure_3_reconstructed.svg",
+      "sha": "822cd8cbc511d340927231be8c408f3e1af9f1f5",
+      "bytes": 3992,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/validation/figure_4_reconstructed.svg",
+      "sha": "c615df35219d1b0614dce967505567c63bb0fbfd",
+      "bytes": 3765,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_overlay.png",
+      "sha": "359b59e8ba28979930d6f1346615722fc7d9044f",
+      "bytes": 29786,
+      "kind": "PNG overlay (inspect content)",
+      "direct_comparison": true
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_overlay.svg",
+      "sha": "b6c829cb77dc7d0fff772da1ed6c14e11d4df954",
+      "bytes": 5281,
+      "kind": "SVG overlay (inspect content)",
+      "direct_comparison": false
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_reconstructed.svg",
+      "sha": "09beddab1528186ed1b00155aedf780a1a5b906c",
+      "bytes": 4732,
+      "kind": "reconstruction (not an overlay)",
+      "direct_comparison": false
+    }
+  ],
+  "digitized_csv": [
+    {
+      "path": "experimental_data/aielli_et_al_2003/digitized/figure_1.csv",
+      "sha": "e1f62c616fdc29628dbced8bb9482504e225ca35",
+      "bytes": 4269
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/digitized/figure_1_raw.csv",
+      "sha": "db137b009366d83e9917ea53f45a877c6a6d284e",
+      "bytes": 1459
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/digitized/figure_2.csv",
+      "sha": "c61db9c7c04dfffaa0cb7b0e3f25b3db8e09d740",
+      "bytes": 1972
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/digitized/figure_2_raw.csv",
+      "sha": "25b60c2445e084df255b46199449bf133e24d6fe",
+      "bytes": 832
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/digitized/figure_7.csv",
+      "sha": "1fda0d0c1059a447fe1273e366b51678b608c774",
+      "bytes": 983
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2003/digitized/figure_7_raw.csv",
+      "sha": "a9df2ec4ca53885a41926b2a2b994ffa35dcfcdd",
+      "bytes": 361
+    },
+    {
+      "path": "experimental_data/aielli_et_al_2016/digitized/working_points.csv",
+      "sha": "897a6d021a772d84f8c6546f34427feb80d9ff49",
+      "bytes": 509
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_2_detection_probability.csv",
+      "sha": "28f9eb38d5b23248946a522e7cceedb128c7c874",
+      "bytes": 1237
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_3a.csv",
+      "sha": "bd49c93e9475e06d801ee8de3f35088ad956f447",
+      "bytes": 1546
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_3a_raw.csv",
+      "sha": "d3ffce97e1a50e0de6d17dd30dde635df90ba122",
+      "bytes": 560
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_3b.csv",
+      "sha": "a50a7e53e32cbab9c4dec559f7bbb4a8b9d4897a",
+      "bytes": 742
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_3b_raw.csv",
+      "sha": "263ebe1c6a6323df78290b0a12088e25b161c835",
+      "bytes": 315
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_4a.csv",
+      "sha": "b3623a4f8786f773f61bfe8f0ea646356f011d98",
+      "bytes": 885
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_4a_raw.csv",
+      "sha": "82cefef07f6776d22884d65fa7c1c6c9a174a0a1",
+      "bytes": 476
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_4b.csv",
+      "sha": "fe5ac21bb246de6f695d1d52e78a459b35e3fd71",
+      "bytes": 574
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_4b_raw.csv",
+      "sha": "489c118db86d2225117ca6f2d2098728a2226052",
+      "bytes": 296
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_5_data.csv",
+      "sha": "06156ef9380f8e1a43560363c3cd0c55abccba7e",
+      "bytes": 1708
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2002/digitized/figure_6_data.csv",
+      "sha": "8a06fc0194dd09129ac4795117705b621ba012b5",
+      "bytes": 1191
+    },
+    {
+      "path": "experimental_data/ammosov_et_al_2004_dhcal/digitized/printed_charge_summaries.csv",
+      "sha": "5fedeb03236455e9af626215407a7738e77f4c78",
+      "bytes": 853
+    },
+    {
+      "path": "experimental_data/atlas_2021/digitized/section_6_3_mean_charge.csv",
+      "sha": "c5561b37306f6c81a45e3d3107dbf146c042cb7b",
+      "bytes": 168
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/digitized/figure_2a_charge.csv",
+      "sha": "3ff02fe3c18a3bc4867fa26b1eaa875995e67e5a",
+      "bytes": 1171
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/digitized/figure_2a_charge_raw.csv",
+      "sha": "751cd578fe958ad53082a30bd12a965a28a36f64",
+      "bytes": 729
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/digitized/figure_2a_eff.csv",
+      "sha": "9893e25ad21cc479cef174ad1ec9e1ee1d257d5e",
+      "bytes": 1429
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/digitized/figure_2a_eff_raw.csv",
+      "sha": "5d3058b31e1f2c85c3efff15ca139651758c8b91",
+      "bytes": 863
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/digitized/figure_2b.csv",
+      "sha": "1c9ea5b467bee8e83efbc3ac9ce4be016c8ba040",
+      "bytes": 1246
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/digitized/figure_2b_raw.csv",
+      "sha": "cca7e8bc9eb61a2fdec1e2d77ab523f214b34520",
+      "bytes": 725
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/digitized/figure_2c_bins.csv",
+      "sha": "6fb369aeabab80f3422363e91c85decb8daed41f",
+      "bytes": 8403
+    },
+    {
+      "path": "experimental_data/blanco_fonte_lopes_2023/digitized/figure_2c_runs.csv",
+      "sha": "f096dcce0de46c598bbef6c251a705e094d0bb67",
+      "bytes": 7523
+    },
+    {
+      "path": "experimental_data/camarri_et_al_1998/digitized/section_3_full_efficiency_charge.csv",
+      "sha": "00ab5a8dcefe51b82b3ba28a0a48c209302e6f95",
+      "bytes": 183
+    },
+    {
+      "path": "experimental_data/camarri_et_al_1998/digitized/table_1_and_section_3_thresholds.csv",
+      "sha": "0cdd8cd6f4090d703a6435e763a95a2ffd1c00cc",
+      "bytes": 420
+    },
+    {
+      "path": "experimental_data/cardarelli_et_al_2013/digitized/table_3_working_points.csv",
+      "sha": "b44b0e1ac940421abdeb98e17aaea9d645274ef6",
+      "bytes": 340
+    },
+    {
+      "path": "experimental_data/chiodini_et_al_2009/digitized/section_2_laser_ionization_fit.csv",
+      "sha": "0e3f76ccf4edc1ba6210fef0c31c645abb82430a",
+      "bytes": 180
+    },
+    {
+      "path": "experimental_data/ecogas_2024/digitized/table_3_gas_compositions.csv",
+      "sha": "6f85ebc05331e7fd66731494f1a14060c5388cb6",
+      "bytes": 131
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/digitized/figure_5.csv",
+      "sha": "107a3e79fd8fd4e161b762feba0bfed45240485b",
+      "bytes": 2344
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/digitized/figure_5_raw.csv",
+      "sha": "d1788d855c7280af22956eb6787ad9c51c10af78",
+      "bytes": 1051
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/digitized/figure_7.csv",
+      "sha": "5aca52001f7a5e64a11a052a3a1f2a83c5ff70b7",
+      "bytes": 1332
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/digitized/figure_7_raw.csv",
+      "sha": "eb22b1f78d75db5483d1e5fc931f190ce8a8a5e8",
+      "bytes": 675
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/digitized/figure_8a.csv",
+      "sha": "f0f57a8e9f72a2654a938d168c39275226ecf438",
+      "bytes": 470
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/digitized/figure_8a_raw.csv",
+      "sha": "3d1006da646fc5c107115ea676e1c5573f56163e",
+      "bytes": 231
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/digitized/figure_8b.csv",
+      "sha": "9dc7ab55cf337de90075f1ec7d92cbceab9296ec",
+      "bytes": 914
+    },
+    {
+      "path": "experimental_data/fan_et_al_2022/digitized/figure_8b_raw.csv",
+      "sha": "40fbb2145de168f3dbfbdd94c157d7c514a01a70",
+      "bytes": 413
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_2_convolution.csv",
+      "sha": "6f05f05cc0d2f44d6310fa462a7b33aec0ccc797",
+      "bytes": 18404
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_2_observed.csv",
+      "sha": "9b6d710691ef292f804bc55ff4a0f2975da6507d",
+      "bytes": 5088
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_3_conditions.csv",
+      "sha": "ff9047897a8ca5ba120bbf4944e61ca0af62e01d",
+      "bytes": 583
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_3_raw.csv",
+      "sha": "67f9d558d80cfb83edaf8dbe92920732d64d6f15",
+      "bytes": 53217
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_3_trace_intervals.csv",
+      "sha": "6bbd370816cabce6e4a0cbdd92e5efbcf47f4a9a",
+      "bytes": 134042
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_5.csv",
+      "sha": "25f76fcae33e9ebf711728535f2cc9feed0bfbda",
+      "bytes": 4864
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_5_raw.csv",
+      "sha": "4335debbaa0de60024955bc4d9b8999741e80a8e",
+      "bytes": 1717
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_6_isobutane01.csv",
+      "sha": "4129396ef6ffa92ee422d20a0ee95456a8e53694",
+      "bytes": 27972
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_6_isobutane03.csv",
+      "sha": "bcf584f7c2c30f396cd131bed933fd0f94941030",
+      "bytes": 27354
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_6_methane01.csv",
+      "sha": "e5b72a8a674a15b5ee22f881ad06fb4b7a16b49c",
+      "bytes": 11119
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_6_methane03.csv",
+      "sha": "3bcfc0d5be5ea85a74486a00dcf28172585197a9",
+      "bytes": 14715
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_6_standard01.csv",
+      "sha": "985bd8edd3b7c41933c0c29c4a0671a34471969a",
+      "bytes": 23739
+    },
+    {
+      "path": "experimental_data/fonte_peskov_2002/digitized/figure_6_standard03.csv",
+      "sha": "08f2a8376da2c4cc971811478b13c3a5e7dd8b36",
+      "bytes": 35092
+    },
+    {
+      "path": "experimental_data/golovatyuk_et_al_2003/digitized/printed_fit_boxes.csv",
+      "sha": "fd38fd62dd4b2a8a7e87fa8dcaca39a8dfcec031",
+      "bytes": 658
+    },
+    {
+      "path": "experimental_data/ikram_et_al_2025/digitized/printed_charge_summaries.csv",
+      "sha": "59a66f5dea6680c78461b93b5a7fc02ada087f61",
+      "bytes": 697
+    },
+    {
+      "path": "experimental_data/lee_et_al_2012/digitized/mid_plateau_mean_charge.csv",
+      "sha": "5e30cc9423e30966de11e013bb6b389fd6a78dce",
+      "bytes": 308
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_10.csv",
+      "sha": "c743d594d9c656597d1ee3ce826548218b714840",
+      "bytes": 35174
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_10_raw.csv",
+      "sha": "8dbabd42ab4016743533c9544941d90de9c96dbf",
+      "bytes": 10386
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_11.csv",
+      "sha": "eb477091525b6d5a55d9739c3fab0abe2911d328",
+      "bytes": 24022
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_11_raw.csv",
+      "sha": "630643ac6bce96b559b7aa56dfe3a75d43aed831",
+      "bytes": 6760
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12a.csv",
+      "sha": "f21ba8c8ba25359100b55d6a10b9243b39be8623",
+      "bytes": 17906
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12a_full.csv",
+      "sha": "213a7141ceecbfc5a3832e1021ed8d0399503d65",
+      "bytes": 14212
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12a_raw.csv",
+      "sha": "3d72d539d08cf87d5ecc33c6fc7f035167e0d1ea",
+      "bytes": 2901
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12b.csv",
+      "sha": "2c740914fabd984fd3bd252261ae69e2d7e14630",
+      "bytes": 50201
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12b_full.csv",
+      "sha": "90b39e2fecb498694646574b071d077ebaf1074d",
+      "bytes": 50754
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12b_raw.csv",
+      "sha": "12716de9bb044af26b55c8613746a2237c790679",
+      "bytes": 8227
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12c.csv",
+      "sha": "d7d0a385eb1f0049f75c95aa8ef48ab7e4d06f17",
+      "bytes": 13141
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12c_full.csv",
+      "sha": "164e5d0aa925c60729a3d36b95bbfab0cc7914fc",
+      "bytes": 91196
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12c_raw.csv",
+      "sha": "73bdc3ad53ab6fff0bb23538fbe4c01f231f30a0",
+      "bytes": 2361
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12d.csv",
+      "sha": "c5b5e02b1339d7a623221d2ca0859a5c64ddc2d7",
+      "bytes": 14323
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12d_full.csv",
+      "sha": "3fc761ea898db5472be526eba33c52291773e641",
+      "bytes": 100783
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12d_raw.csv",
+      "sha": "c1e076905f8f84baa768b20431fa641b56c95b23",
+      "bytes": 2557
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12e.csv",
+      "sha": "ee5c997b25f053634a899609122699cb6196686c",
+      "bytes": 11518
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12e_full.csv",
+      "sha": "1cca003b5d1d1ec8fc25f1ca79aafed1d80dcaad",
+      "bytes": 110207
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12e_raw.csv",
+      "sha": "8fec3bd6b60759b485646e544afd39855f580f47",
+      "bytes": 2145
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12f.csv",
+      "sha": "9f74482356e08006900f5c83f9187c323dc78e63",
+      "bytes": 11069
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12f_full.csv",
+      "sha": "621ad55553c3293161b66f6efd695a3240913e1a",
+      "bytes": 113927
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12f_raw.csv",
+      "sha": "9248745f1da350a7f23c2f519ddd916c1c699efe",
+      "bytes": 2052
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12g.csv",
+      "sha": "d2dbb8ba22ebc2317c3d0c99f325e0b614e1c749",
+      "bytes": 12077
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12g_full.csv",
+      "sha": "512e7c297b6c7fd4eb885cb1764a23b4966449c0",
+      "bytes": 95848
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12g_raw.csv",
+      "sha": "c3ce984af510cec6a46657575daf8ca5d23339ce",
+      "bytes": 2179
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12h.csv",
+      "sha": "111a9277e9d3d09e2d76bfc20e110b40fe6e867a",
+      "bytes": 2531
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12h_full.csv",
+      "sha": "50e3b6d33cd61a1ea32603dcbe49fa1756aca1cf",
+      "bytes": 31756
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12h_raw.csv",
+      "sha": "cbdcbbd853999c09798c6fae4e3c7cc3de5cd133",
+      "bytes": 439
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_13.csv",
+      "sha": "a33f3669fcb0d08ed596778a1050f9c361ff4d68",
+      "bytes": 18973
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_13_printed_means.csv",
+      "sha": "32b2d0d55f741973f7698f86418b3e04e5546d55",
+      "bytes": 335
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_13_raw.csv",
+      "sha": "266112965285de530c58cada5dabf6188ccb1fb2",
+      "bytes": 4915
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_14.csv",
+      "sha": "29eb86835f4c4ff3a501ab24188accd5b5d15456",
+      "bytes": 44094
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_14_printed_means.csv",
+      "sha": "02b16b02de5b116e594e5bc3fdaacb4211872214",
+      "bytes": 395
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_14_raw.csv",
+      "sha": "5e83a891e4a2fc2c64a5864823a633ffa8c2026b",
+      "bytes": 11533
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_15.csv",
+      "sha": "8b7ff10aa9093a295d90176b5d7a5ea1dde6a733",
+      "bytes": 4450
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_15_raw.csv",
+      "sha": "f64c445735ebe8e8944db6227264ffbf52dd55fc",
+      "bytes": 1339
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_16.csv",
+      "sha": "d60fb4becbe7b7f87d50156b55e3984f99c2d5b6",
+      "bytes": 4527
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_16_raw.csv",
+      "sha": "79327c1e241b0c834e04104c917041c9c8fbe684",
+      "bytes": 1406
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_1_timing_statistics.csv",
+      "sha": "7597a1b349eb931bc706ee788b3f0f7bf6251dd5",
+      "bytes": 227
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_1a.csv",
+      "sha": "4da985f5b2da5dfe910134913b4e8a81e2bffe6c",
+      "bytes": 23820
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_1a_raw.csv",
+      "sha": "8911aaf15adc7040220b462c9872b1b9237dc3f4",
+      "bytes": 7016
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_1b.csv",
+      "sha": "bdfcfaab7beacdc8265819795040f8994d7e634c",
+      "bytes": 27442
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_1b_raw.csv",
+      "sha": "e4dd9071381d5e8ff87f7daa5525d2d0278bc012",
+      "bytes": 9553
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_21a_printed_means.csv",
+      "sha": "abc8e4541f22207476440b5c2dd6f396843a2b78",
+      "bytes": 132
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_22a.csv",
+      "sha": "fbd59a4be54883d79f295df45f1646c8c6e472f6",
+      "bytes": 4271
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_22a_raw.csv",
+      "sha": "3a7c1ac018cfd29179f7b3f826204cdd49debc17",
+      "bytes": 1506
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_22b.csv",
+      "sha": "f175779f0e432b58699a3db21413262555c025cd",
+      "bytes": 4269
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_22b_raw.csv",
+      "sha": "cc4ca6ca7c985ee7a8ba10edbc5b1a934b5dcfbe",
+      "bytes": 1468
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_2_timing_statistics.csv",
+      "sha": "0a75616f1a225d41237d0190e06789c7aaaf7f57",
+      "bytes": 226
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_2a.csv",
+      "sha": "7b05e04f4bf96f320772f0de66f2eacbee5b74c0",
+      "bytes": 25330
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_2a_raw.csv",
+      "sha": "0c5a078994d11ec87ad6dd2124429cb123324136",
+      "bytes": 7644
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_2b.csv",
+      "sha": "0b612042dad61c6596b2e999df8f2849fc6a86d0",
+      "bytes": 23404
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_2b_raw.csv",
+      "sha": "3aec2b51854ae66bb610d35cfe1f8cc75607e969",
+      "bytes": 8276
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_3a.csv",
+      "sha": "45c0055eb42d649647eeef0ebc7d1414f53e5395",
+      "bytes": 8647
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_3a_raw.csv",
+      "sha": "3a510574efadaf81b3eca5a2ffab62f6bb39b898",
+      "bytes": 3441
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_3b.csv",
+      "sha": "d182e1abf62a49631bcc59ef96d3d0e72b54aeb9",
+      "bytes": 5493
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_3b_raw.csv",
+      "sha": "6969c175c0b38cf7c1fb8501353ee28dab71fe7d",
+      "bytes": 2170
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_4_measurement.csv",
+      "sha": "acff78c8679fea99620011cfc72ddb9909d1260c",
+      "bytes": 782
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_4_measurement_raw.csv",
+      "sha": "17aa46c9cd9f236c6278ef9a5ea4fcb36b146790",
+      "bytes": 163
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_4_simulation.csv",
+      "sha": "d2f226cce43f7ceb40e22dc13edb68bdb6e405d7",
+      "bytes": 770
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_4_simulation_raw.csv",
+      "sha": "c481bf0bdd57a0c1a1242e76004215cdc734d71e",
+      "bytes": 161
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_5.csv",
+      "sha": "372449c6a83e49675991f9b37bd79f4c3edd81b0",
+      "bytes": 23889
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_5_printed_mean.csv",
+      "sha": "a8081ac0a99f6936c571b370b4e64f3db7af6b8e",
+      "bytes": 170
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_5_raw.csv",
+      "sha": "8a014ad13ff8ef4f83da4406955e84bb0d1290a3",
+      "bytes": 7258
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_7_means.csv",
+      "sha": "5f64d30863da15447430c92b5eda035ff028e155",
+      "bytes": 464
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_8a.csv",
+      "sha": "5f38d0ad26b3372f000f25d00ba2543cd4e753d9",
+      "bytes": 45939
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_8a_raw.csv",
+      "sha": "b1fc47c51da76ba9f97d556e118b824f28bb50f9",
+      "bytes": 12953
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_8b.csv",
+      "sha": "2ba6628ac6720567d345d8b71b8a1bc2eaea4bfe",
+      "bytes": 60860
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_8b_raw.csv",
+      "sha": "29bf092121bc1ba0021110fc19c3e5ab95e6f461",
+      "bytes": 14957
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_9a.csv",
+      "sha": "b447d6a1aface246259b6de6b26ad39c248be788",
+      "bytes": 31665
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_9a_raw.csv",
+      "sha": "8e9531807140202e3d641727bcf72ae7105c31ca",
+      "bytes": 9072
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_9b.csv",
+      "sha": "768b4e13ae999cfba7d049544b43cba318f22279",
+      "bytes": 33547
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_6_9b_raw.csv",
+      "sha": "08c3dac9cb42b3b5621f494a80e241bbcf9a9a2b",
+      "bytes": 8145
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/figure_7_9_cross_reference.csv",
+      "sha": "91186dde4dfd692e4fc7ce2c918b0e67d15844ff",
+      "bytes": 783
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/phase12_printed_means.csv",
+      "sha": "9a5195fe14e591a2eaeeb9d58f790b68daed69fd",
+      "bytes": 615
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/table_4_1.csv",
+      "sha": "a9e2c5ea5b60cbf995f52be46006126b17360e0b",
+      "bytes": 504
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/table_4_2.csv",
+      "sha": "9411fafc4f577011e40ad5a7d1293cc51a0cdbb3",
+      "bytes": 433
+    },
+    {
+      "path": "experimental_data/lippmann_2003_thesis/digitized/table_4_3.csv",
+      "sha": "bdfcb5667470ad37d786d779ab86cd0e02a7c783",
+      "bytes": 445
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_3a_profiles.csv",
+      "sha": "108d7d36e2024d4cbe7005c80aec045c448e59ec",
+      "bytes": 40445
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_3b_profiles.csv",
+      "sha": "cf941e9dd5dc7e7589bc22d0d0555797581c5920",
+      "bytes": 89490
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_3c_profiles.csv",
+      "sha": "70e5ed24d2a02a63cfc247338b78a6c5e7e2f34d",
+      "bytes": 105291
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_3d_profiles.csv",
+      "sha": "4df3929642979e31e020c8871b5f163d1267da75",
+      "bytes": 107351
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_3e_profiles.csv",
+      "sha": "ed49195adbee5d6ead1afc0086e1a68988f69d2f",
+      "bytes": 110125
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_3f_profiles.csv",
+      "sha": "923c9e8c08ae2b5a485303a9a5e4bd330a2079aa",
+      "bytes": 87771
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_4a_intervals.csv",
+      "sha": "f7c3971cc30f4858e0b6be525e6a44de667620e2",
+      "bytes": 7518
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_4b_intervals.csv",
+      "sha": "9104ea6ac3ded30a30968c45d1f72f34cb4ce42e",
+      "bytes": 18951
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_5a.csv",
+      "sha": "bd9ac34f44ab42f8c2a0b17e16bdabe8aa1bfed1",
+      "bytes": 11384
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_5a_full.csv",
+      "sha": "409834bddadfbf01bd86fa32206225e4b69bce12",
+      "bytes": 123251
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_5a_full_raw.csv",
+      "sha": "9b2fcd51dafa1cceb09312c21e13dd07725d7230",
+      "bytes": 84438
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_5a_raw.csv",
+      "sha": "50fda15e4baab45209d4f8efbcae5aafdda2cda0",
+      "bytes": 3758
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_5b_full.csv",
+      "sha": "d89d3cbfd777ad14c574b07a324f5eea5cc421e3",
+      "bytes": 68697
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_5b_full_raw.csv",
+      "sha": "d4844fe1d24babd3c503cbc30c94d3be7a39c6ff",
+      "bytes": 47135
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_6a.csv",
+      "sha": "728925e73b0f5c55d1dad8040a764ece48e01f45",
+      "bytes": 3954
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_6a_raw.csv",
+      "sha": "5a6681a6e29daded76ce8d44a783f7202fb45319",
+      "bytes": 1375
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_6b.csv",
+      "sha": "e8f606abe4a9467812e38a465ff06235fceb6f0f",
+      "bytes": 4545
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_7.csv",
+      "sha": "e604a6225d310ed83bc3794456d9a729f89cd553",
+      "bytes": 1940
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2003/digitized/figure_7_raw.csv",
+      "sha": "0951f44ee1d4c4a916f98afb7b0ba64319a5df42",
+      "bytes": 741
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_11a_alternate_markers.csv",
+      "sha": "f6a067e4a641e19f70404feba12de5e403016c14",
+      "bytes": 3459
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_11b_alternate_markers.csv",
+      "sha": "a5470c2c09c7ccd75bd9de26c7abf3a675e1e33b",
+      "bytes": 3545
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_13a_full.csv",
+      "sha": "2dfd937c2a93b93beca51338660c97e10fdbc349",
+      "bytes": 259859
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_13b_full.csv",
+      "sha": "df729f6032064ef4405428beca21de2379bd77ea",
+      "bytes": 106684
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_15_scatter.csv",
+      "sha": "9dfd380ff82e0fb2ea2718113ee531702428a008",
+      "bytes": 148774
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_16_scatter.csv",
+      "sha": "9d28dbd05a319ce066668a8284460496436b47cb",
+      "bytes": 212012
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_17_scatter.csv",
+      "sha": "710c68ec950681c5d5f5444d8b275da016e734cc",
+      "bytes": 355947
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18a.csv",
+      "sha": "5d636c840785c9fee6053485b9cbe98a3f90a4d7",
+      "bytes": 3436
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18a_full.csv",
+      "sha": "22858686c64fab7ff1777e82522e1079ea027a85",
+      "bytes": 76359
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18a_raw.csv",
+      "sha": "c008d6b49412136726e8c5faf7aefd1986069ff0",
+      "bytes": 1516
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18b.csv",
+      "sha": "9bb84656addd1110ce38098b66d8cfe1b47e4a04",
+      "bytes": 2041
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18b_full.csv",
+      "sha": "f347a80f402df66aaa8010014ded9001cb0ac0a5",
+      "bytes": 40725
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18b_raw.csv",
+      "sha": "f3f357034a30ac3a41fa083ae3c17a2719f66c67",
+      "bytes": 937
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18c.csv",
+      "sha": "2191c84aa7f79db81321f02fdf36ed06d2a5c924",
+      "bytes": 2097
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18c_full.csv",
+      "sha": "4f6b97616095ebd50c537cfa2b2e0d023d6af5a6",
+      "bytes": 42187
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18c_raw.csv",
+      "sha": "581819613a30ed70b471f8849692dfec40ad8224",
+      "bytes": 896
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18d.csv",
+      "sha": "430c2c6c7b6421f9b1469775844f2f3b80675e1e",
+      "bytes": 1826
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18d_full.csv",
+      "sha": "2f1de7bf14294dfad93c8c77a28dd68a4a68a9f8",
+      "bytes": 36349
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_18d_raw.csv",
+      "sha": "7b382c2080718248a12ae235a34f84f0c9ca087e",
+      "bytes": 806
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_19a_provisional_nodes.csv",
+      "sha": "dcafbdfa972b3d99419c1f8533fade77c36b966f",
+      "bytes": 109814
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_19b_provisional_nodes.csv",
+      "sha": "28e65aa97dc4da905b28b1ac7c5a5c38fff38df7",
+      "bytes": 125677
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_19c_provisional_nodes.csv",
+      "sha": "ed0f7321f39ddc8571b68ebb7549c8090f2cc33f",
+      "bytes": 116560
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_19d_provisional_nodes.csv",
+      "sha": "cf2b2cce21032170022a66c1440e5d72c0547275",
+      "bytes": 114879
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_19e_provisional_nodes.csv",
+      "sha": "f81d2bc122f4e3057df2ed95927da2a9bcbf5374",
+      "bytes": 116893
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_19f_provisional_nodes.csv",
+      "sha": "499422cbf1ddb4a801ec36ef8a87bbc7bc26c058",
+      "bytes": 121875
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_20_snapshot_populations.csv",
+      "sha": "85fff196ed70d7d228641526e726b18c5aff8817",
+      "bytes": 87
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_20a_contour_segments.csv",
+      "sha": "72b8dfb5c23023f8bbc9ea6a1a2fec57079bb92c",
+      "bytes": 37517
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_20b_contour_segments.csv",
+      "sha": "9b90f0d23ffd7d491a2ab5ac98d8a1be625e33e7",
+      "bytes": 66130
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_21a_provisional_nodes.csv",
+      "sha": "25779a0583cb7e4ee2599f2e2327003d9745d46b",
+      "bytes": 114479
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_21b_provisional_nodes.csv",
+      "sha": "d44456b38ea8e4396b0080136f3b729389652644",
+      "bytes": 107211
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_21c_provisional_nodes.csv",
+      "sha": "1e27a931fab1a9c3a45320940c8a59d3603174b6",
+      "bytes": 125381
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_21d_provisional_nodes.csv",
+      "sha": "18667d01cab445b9a7f994fa3ebbadb643075091",
+      "bytes": 103912
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_21e_provisional_nodes.csv",
+      "sha": "c1977f2878c5e1ca12f781643ac67cf6c5204486",
+      "bytes": 98412
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_21f_provisional_nodes.csv",
+      "sha": "92412bd221cff5fbbcd8f05475c2bac2e9f0a392",
+      "bytes": 91313
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_22a_provisional_nodes.csv",
+      "sha": "e7bee278e833b67f4d3d63b9b653e7fc0277bbe4",
+      "bytes": 112879
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_22b_provisional_nodes.csv",
+      "sha": "0b51923f8a82cf4ec11f8765a3bd35d40d8ccb95",
+      "bytes": 105725
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_22c_provisional_nodes.csv",
+      "sha": "45f9ae3f2b064358ca4c7d4e963743ba20da215a",
+      "bytes": 106444
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_22d_provisional_nodes.csv",
+      "sha": "04303b0c381380da19ecda2d2f3483b900b4beae",
+      "bytes": 107498
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_23_snapshots.csv",
+      "sha": "cd4ee49e52054c6558fbf829087e1fa4dcdbf525",
+      "bytes": 135
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_23a_provisional_nodes.csv",
+      "sha": "fe6ae2b838692bea6ea4ccd4e32abd926fb4ea55",
+      "bytes": 96753
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_23b_provisional_nodes.csv",
+      "sha": "a0eaa1c4d453bdad74833089d5d927f9de3cd1f0",
+      "bytes": 95389
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_23c_provisional_nodes.csv",
+      "sha": "9aa7379a5cd27f107a727d87ad24bef5577839c1",
+      "bytes": 96717
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_23d_provisional_nodes.csv",
+      "sha": "561429ba4411a388c28de08607ed74d9e865c6a5",
+      "bytes": 94392
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_23e_provisional_nodes.csv",
+      "sha": "8f58d63470ac76405ed56dd4f81b638f77aa5939",
+      "bytes": 104189
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_23f_provisional_nodes.csv",
+      "sha": "8bf46b85458819020baa0c188b20ff83498f6687",
+      "bytes": 107933
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_24a_provisional_nodes.csv",
+      "sha": "9acbff5d66a0d625fefad67e24bb3d83852ade30",
+      "bytes": 110561
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_24b_provisional_nodes.csv",
+      "sha": "1256a53c042171b09d47b90ffe920960a0bcf357",
+      "bytes": 102520
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_24c_provisional_nodes.csv",
+      "sha": "db937af56d2aca0f20b343d750edc2dbd72d2bdd",
+      "bytes": 102045
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_24d_provisional_nodes.csv",
+      "sha": "7cc4d041df48ec576a8c24bd9956268e5c04a5a8",
+      "bytes": 123544
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_3a_transport.csv",
+      "sha": "e3ca0e0db3b879a12194c6952d788ff2ad2ce4c6",
+      "bytes": 4516
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_3b_transport.csv",
+      "sha": "85ad5a7021a5fecb6c36497e99d1c674c7b09e53",
+      "bytes": 8237
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_4a_experimental_markers.csv",
+      "sha": "d0666d9c3940a6a7751986974f770f46f5269df6",
+      "bytes": 1768
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_4a_transport.csv",
+      "sha": "f486cfad1636517cb43d30655c3e4df5bdf0f759",
+      "bytes": 35204
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_4b_transport.csv",
+      "sha": "d72e79a3d637bd37cb0bb1cf5f9e002c7f087aec",
+      "bytes": 20060
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_6_convergence.csv",
+      "sha": "ef4cd99ea8b0462046e85e9b53be1d41edf0b528",
+      "bytes": 2180
+    },
+    {
+      "path": "experimental_data/lippmann_riegler_2004/digitized/figure_8_alternate_intervals.csv",
+      "sha": "bd8b2058e6fd70287d96995ec5358a9dc11367d2",
+      "bytes": 11607
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/digitized/figure_8a.csv",
+      "sha": "a1dc976eb9b459202b75f03ebe7a91c6783f43a3",
+      "bytes": 6175
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/digitized/figure_8a_raw.csv",
+      "sha": "c4461886268150c48b7fd648705e027d3c2818d6",
+      "bytes": 1830
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/digitized/figure_8b.csv",
+      "sha": "c905b1055bd56ec764c7abcbb697666cf5123f8f",
+      "bytes": 13196
+    },
+    {
+      "path": "experimental_data/lippmann_vincke_riegler_2009/digitized/figure_8b_raw.csv",
+      "sha": "7c82fd06246709acfb0900ff3fdc2350fa8b4ab7",
+      "bytes": 4320
+    },
+    {
+      "path": "experimental_data/lopes_fonte_mangiarotti_2012/digitized/figure_1_total_isobutane_partial.csv",
+      "sha": "21b82be3f30d658544fe5f0f9c06539e8b33f8fb",
+      "bytes": 1219
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/digitized/figure_1.csv",
+      "sha": "bb69defa477299d40995c40a292009ece1bbcf01",
+      "bytes": 2929
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/digitized/figure_1_models.csv",
+      "sha": "08e023594b140cb99adc6d3881f637e16fb113f7",
+      "bytes": 10878
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/digitized/figure_1_models_raw.csv",
+      "sha": "fd919f22c385ccc22021a82423f6cd19d7bc4375",
+      "bytes": 6250
+    },
+    {
+      "path": "experimental_data/mangiarotti_et_al_2006/digitized/figure_1_raw.csv",
+      "sha": "7c0c139a1a085a43a66cffcd0faf690c1eef3186",
+      "bytes": 751
+    },
+    {
+      "path": "experimental_data/naumann_et_al_2014/digitized/figure_7_charge_vs_focus.csv",
+      "sha": "82c517ccc20f35134898d4d7f74fb4451d7bc0e1",
+      "bytes": 1023
+    },
+    {
+      "path": "experimental_data/park_et_al_2016/digitized/conference_slide28_mean_charge.csv",
+      "sha": "7a7dab416cb880b8ae1f6789278c968eaad6a9dd",
+      "bytes": 419
+    },
+    {
+      "path": "experimental_data/park_et_al_2016/digitized/table_1_efficiency_working_points.csv",
+      "sha": "f3318784368966934d766056fe6eeb325edf3c7f",
+      "bytes": 293
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/digitized/figure_10a_partial.csv",
+      "sha": "8824cb37b4c7230acd82798d710e8722a820a72b",
+      "bytes": 1691
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/digitized/figure_10b_partial.csv",
+      "sha": "d16e05e87bff5d0cb460ca126b743cb054363dac",
+      "bytes": 602
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/digitized/figure_9_ionic_subset.csv",
+      "sha": "f081c21077792cdfd1e40135728f2ea58b4f1bbf",
+      "bytes": 2519
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/digitized/figure_9_ionic_subset_raw.csv",
+      "sha": "ff3dec83ff2485cf8c92abcc81d0f01ae22abcb1",
+      "bytes": 1042
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/digitized/tables_1_2.csv",
+      "sha": "84c0cf6b72b2aeeb6b2cdc1ac3f32b70992fb9c5",
+      "bytes": 408
+    },
+    {
+      "path": "experimental_data/proto_et_al_2022/digitized/tables_4_5.csv",
+      "sha": "ca53dfd18f639f981d7216c41373d3cccdef4937",
+      "bytes": 623
+    },
+    {
+      "path": "experimental_data/rcc_2026/digitized/figure_17a.csv",
+      "sha": "ae4555fed94feda3b37c63902d7a2b0eeb8957de",
+      "bytes": 3661
+    },
+    {
+      "path": "experimental_data/rcc_2026/digitized/figure_17a_raw.csv",
+      "sha": "cb6e2025de1a8968ead3ca6a83251f19e38acdf0",
+      "bytes": 1338
+    },
+    {
+      "path": "experimental_data/rcc_2026/digitized/figure_17b.csv",
+      "sha": "35b03cfc0bc8abd3b53e5df5823a339e390dd9d0",
+      "bytes": 3792
+    },
+    {
+      "path": "experimental_data/rcc_2026/digitized/figure_17b_raw.csv",
+      "sha": "05a12d741fa3780e7e5211564f28b5d44c0e0b9c",
+      "bytes": 1365
+    },
+    {
+      "path": "experimental_data/rcc_2026/digitized/figure_2_electron.csv",
+      "sha": "0ecde18dc13d76060da0286c826a3d90c9e4d938",
+      "bytes": 1451
+    },
+    {
+      "path": "experimental_data/rcc_2026/digitized/figure_2_electron_raw.csv",
+      "sha": "a2320263a249f56eec382b3abdb25cb3ec23a2a4",
+      "bytes": 298
+    },
+    {
+      "path": "experimental_data/rcc_2026/digitized/figure_2_ion.csv",
+      "sha": "ac50cd2470c42f88c67a586591855681b56b2366",
+      "bytes": 1499
+    },
+    {
+      "path": "experimental_data/rcc_2026/digitized/figure_2_ion_raw.csv",
+      "sha": "13182137dc2d3cc8132b0b9f13fb63e9b2ab06cd",
+      "bytes": 314
+    },
+    {
+      "path": "experimental_data/rcc_2026/digitized/preprint_v1_fig15_16_printed_stats.csv",
+      "sha": "2c8f801f86391f7c459d4fa9de98d5e937d11632",
+      "bytes": 347
+    },
+    {
+      "path": "experimental_data/rigoletti_et_al_2023/digitized/table_2.csv",
+      "sha": "c3b0d2940579237191939c12b29f1f8e4c1e2680",
+      "bytes": 504
+    },
+    {
+      "path": "experimental_data/rigoletti_et_al_2023/digitized/table_3.csv",
+      "sha": "504be8142b554f1b3f641402206e0bf7f84ae73e",
+      "bytes": 464
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/digitized/figure_2_polya_mean.csv",
+      "sha": "8686310bc3229b6c8735cdcf79018abcba644c7c",
+      "bytes": 156
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/digitized/figure_2_polya_parameters.csv",
+      "sha": "974094435e9dc8d688d4515e3ad4f7893e83448a",
+      "bytes": 454
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/digitized/figure_3_charge.csv",
+      "sha": "22e1226ef32bd253e8e66ecf4b49cbc681eb35c6",
+      "bytes": 413
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/digitized/figure_3_charge_raw.csv",
+      "sha": "4d097a0a2bcdfe176c161fa97adf715acc035390",
+      "bytes": 204
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/digitized/figure_3_gain.csv",
+      "sha": "8296c705f2e2957185f29c1cb58f9a524b06daab",
+      "bytes": 422
+    },
+    {
+      "path": "experimental_data/shiroya_et_al_2019/digitized/figure_3_gain_raw.csv",
+      "sha": "e0a2b2f0ced72a5b5e338d9b9117376b88f945b8",
+      "bytes": 199
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/digitized/figure_2.csv",
+      "sha": "4dc755574f9e99e24a57c8498a7009f4225bd9c7",
+      "bytes": 1378
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/digitized/figure_2_raw.csv",
+      "sha": "f5e21e52b58f9361ced49130c8f2776bd6fb1167",
+      "bytes": 931
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/digitized/figure_3.csv",
+      "sha": "58f2aa04bb6389d886337e4aed97e381e3449b2b",
+      "bytes": 1148
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/digitized/figure_3_raw.csv",
+      "sha": "f35064e43c22c431551a7524695ae7c178bc0939",
+      "bytes": 871
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/digitized/figure_4.csv",
+      "sha": "d93a74fd6f27b6e65a92e942cae677bf40c2dc4a",
+      "bytes": 1077
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/digitized/figure_4_raw.csv",
+      "sha": "4fc35ac2fd33d9f9885f1b4b2bcfcc200278746d",
+      "bytes": 775
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/digitized/figure_5_sst.csv",
+      "sha": "74b185ce4348dc17dcf8fef48f632350371c66a9",
+      "bytes": 1119
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2024/digitized/figure_5_sst_raw.csv",
+      "sha": "3b800bbe30b1c34f27d10c2cc455f492d4e4be1b",
+      "bytes": 693
+    },
+    {
+      "path": "experimental_data/stocco_et_al_2025/digitized/table_1_model_parameters.csv",
+      "sha": "a92deb8e9892fc8711aea80621dd74fb7edd66f9",
+      "bytes": 450
+    },
+    {
+      "path": "experimental_data/timing_rpc_gas_2014/digitized/section_3_2_cited_simulation_reference.csv",
+      "sha": "01c922a4d1fd60d078b83ac797ba670cb9adaecb",
+      "bytes": 217
+    },
+    {
+      "path": "experimental_data/timing_rpc_gas_2014/digitized/sections_3_1_3_2_printed_measurements.csv",
+      "sha": "1af7b8baf2c3cb00fb8a0d6f449fec70e461705b",
+      "bytes": 410
+    }
+  ]
+}

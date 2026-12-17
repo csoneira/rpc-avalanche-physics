@@ -1,0 +1,101 @@
+[
+  {
+    "filename": "2000_High_Resolution_TOF.pdf",
+    "pages": 12,
+    "sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+    "publication": "Fonte and Peskov, High-Resolution TOF with RPCs (2000 preprint LIP/00-04)",
+    "priority_note": "Compare to fonte_peskov_2002; Figs. 2, 6 outstanding; possible same campaign",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2000_High_resolution_timi.pdf",
+    "pages": 5,
+    "sha256": "d2a4883d9eef87f54142a6becda58d61df1ab11726a6f346aad825d87987d55e",
+    "publication": "Fonte, High-resolution timing of MIPs with RPCs: a model (2000)",
+    "priority_note": "Rational saturation; Figure 3 experimental/simulation comparison; possible shared experimental campaign",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2002_Study_of_the_avalanc.pdf",
+    "pages": 15,
+    "sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+    "publication": "Ammosov et al. (2002), arXiv hep-ex/0204026v1",
+    "priority_note": "ammosov_et_al_2002; Fig. 2 outstanding; Figs. 3, 4 already extracted",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2003_Detector_Physics_of.pdf",
+    "pages": 193,
+    "sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+    "publication": "Lippmann (2003) dissertation",
+    "priority_note": "Existing dissertation extraction; use for validation and correspondence, not independent evidence by default",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2003_Saturated_logistic_a.pdf",
+    "pages": 8,
+    "sha256": "462c5ecd8e4ff46048ed277a1fde14465233b9fc49ad587bf74206c07db16cec",
+    "publication": "Aielli et al. (2003), Saturated logistic avalanche model",
+    "priority_note": "aielli_et_al_2003; Fig. 6 outstanding; Figs. 1, 2, 7 extracted",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2003_Simulation_of_Space.pdf",
+    "pages": 5,
+    "sha256": "b11661d40e9318a5a525ddbf4e479d0f55e9f254fd4ac059a16df3afcfa3832e",
+    "publication": "Lippmann and Riegler, Simulation of Space Charge Effects in Resistive Plate Chambers",
+    "priority_note": "Compare simulation history to 2004 publication and dissertation before counting",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2004_Development_of_high.pdf",
+    "pages": 5,
+    "sha256": "f0551477780848ff296ea236689d766ba6f3cfa7521f349029820518eed47d50",
+    "publication": "Lopes et al. (2004), Development of high-rate timing RPCs",
+    "priority_note": "Current/rate data; potential aggregate charge proxy only",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2004_Space_charge_effects.pdf",
+    "pages": 23,
+    "sha256": "64beec75fa8b1faa16903187a430401c7d7ff459d2c18593c768ea2545fe98e7",
+    "publication": "Lippmann and Riegler (2004), Space charge effects in Resistive Plate Chambers",
+    "priority_note": "Existing extensive extraction; original-source validation priority",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2006_On_the_deterministic.pdf",
+    "pages": 5,
+    "sha256": "4b58c30eab52803ee17d1f1ac947a761d6872d912b62ea98b67f71ac71e549a2",
+    "publication": "Mangiarotti et al. (2006), On the deterministic and stochastic solutions of Space Charge models and their impact on high resolution timing",
+    "priority_note": "mangiarotti_et_al_2006; Fig. 1 already extracted; high-priority comparison validation",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2007_Accurate_timing_of_g.pdf",
+    "pages": 4,
+    "sha256": "2f3745608cc4575396965a196630165f13430900230e451d75eebf5ef0a265ef",
+    "publication": "Lopes et al. (2007), Accurate timing of gamma rays with high-rate Resistive Plate Chambers",
+    "priority_note": "Current/rate measurements, distinguish electrode voltage drop",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  },
+  {
+    "filename": "2009_Simulation_of_RPC_Pe.pdf",
+    "pages": 5,
+    "sha256": "b444b7e6b7a34d168d1d91bfc41873d66813da45761e7244b24662c352013923",
+    "publication": "Lippmann, Vincke and Riegler, Simulation of RPC Performance for 511 keV Photon Detection (preprint dated 2008)",
+    "priority_note": "lippmann_vincke_riegler_2009; Fig. 8 extracted; original image comparison",
+    "source": "user upload",
+    "original_archived_in_repo": false
+  }
+]

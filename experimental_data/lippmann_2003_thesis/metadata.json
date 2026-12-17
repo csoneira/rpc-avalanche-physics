@@ -1,0 +1,536 @@
+{
+  "schema_version": 1,
+  "paper_id": "lippmann_2003_thesis",
+  "citation_candidate": "Detector Physics of Resistive Plate Chambers",
+  "doi_url_candidate": null,
+  "proposed_source_class": "numerical",
+  "targets": [
+    {
+      "dataset_id": "lippmann_2003_thesis-6_15",
+      "figure": "6.15",
+      "observable": "mean_total_signal_charge_pC_vs_field_three_gaps",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_15"
+      ],
+      "extraction_note": "45 numerical markers, 13/15/17 by gap. Correlated total and induced observables. Eye guides excluded."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_16",
+      "figure": "6.16",
+      "observable": "mean_induced_charge_pC_vs_field_three_gaps",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_16"
+      ],
+      "extraction_note": "45 numerical markers, 13/15/17 by gap. Correlated total and induced observables. Eye guides excluded."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_22a",
+      "figure": "6.22a",
+      "observable": "electron_population_as_plotted_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_22a"
+      ],
+      "extraction_note": "52 selected vector vertices across four correlated trajectories. Time calibration and clipping caveats in manifest."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_22b",
+      "figure": "6.22b",
+      "observable": "maximum_axial_field_kV_mm_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_22b"
+      ],
+      "extraction_note": "51 selected vector vertices across four correlated trajectories. Time calibration and clipping caveats in manifest."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_7_means",
+      "figure": "6.7",
+      "observable": "mean_induced_charge_vs_voltage_anode_type",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Eight printed means, four voltages × two anode types. Histograms not extracted."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_3a",
+      "figure": "6.3a",
+      "observable": "induced_charge_threshold_crossing_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_3a"
+      ],
+      "extraction_note": "98 crossings; same ten histories in both panels. No extrapolation."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_3b",
+      "figure": "6.3b",
+      "observable": "induced_charge_threshold_crossing_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_3b"
+      ],
+      "extraction_note": "64 crossings; same ten histories in both panels. No extrapolation."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_4_simulation",
+      "figure": "6.4",
+      "observable": "effective_growth_rate_vs_field",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_4_simulation"
+      ],
+      "extraction_note": "Six solid markers; simulated 40/80 fC thresholds."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_4_measurement",
+      "figure": "6.4",
+      "observable": "effective_growth_rate_vs_field",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_4_measurement"
+      ],
+      "extraction_note": "Six open markers; measurement reported secondarily from workshop talk."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_8a",
+      "figure": "6.8a",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_8a"
+      ],
+      "extraction_note": "321 graphical intervals. Voltage labels matched to printed means."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_8b",
+      "figure": "6.8b",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_8b"
+      ],
+      "extraction_note": "370 graphical intervals. Secondary reproduction, linked to Fonte primary; pedestal segregated."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_9a",
+      "figure": "6.9a",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_9a"
+      ],
+      "extraction_note": "218 graphical intervals. Voltage labels matched to printed means."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_9b",
+      "figure": "6.9b",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_9b"
+      ],
+      "extraction_note": "202 graphical intervals. Secondary reproduction, linked to Fonte primary; pedestal segregated."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_10",
+      "figure": "6.10",
+      "observable": "total_signal_charge_spectrum_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_10"
+      ],
+      "extraction_note": "239 graphical intervals. Voltage labels matched to printed means."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-phase12_printed_means",
+      "figure": "6.8a;6.9a;6.10",
+      "observable": "printed_mean_total_signal_charge",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Nine printed means; derived graphical means are consistency checks only. Correlated with plotted spectra."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_1a",
+      "figure": "6.1a",
+      "observable": "average_induced_signal_charge_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_1a"
+      ],
+      "extraction_note": "230 vertices, space charge enabled/disabled."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_1b",
+      "figure": "6.1b",
+      "observable": "threshold_crossing_time_histogram_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_1b"
+      ],
+      "extraction_note": "245 displayed intervals, space charge enabled/disabled."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_2a",
+      "figure": "6.2a",
+      "observable": "average_induced_signal_charge_vs_time",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_2a"
+      ],
+      "extraction_note": "250 vertices, space charge enabled/disabled."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_2b",
+      "figure": "6.2b",
+      "observable": "threshold_crossing_time_histogram_displayed_intervals",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_2b"
+      ],
+      "extraction_note": "212 displayed intervals, space charge enabled/disabled."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_1_timing_statistics",
+      "figure": "6.1b",
+      "observable": "printed_threshold_crossing_time_statistics",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_1b"
+      ],
+      "extraction_note": "Two printed statistics rows; no assumed binning."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_2_timing_statistics",
+      "figure": "6.2b",
+      "observable": "printed_threshold_crossing_time_statistics",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_2b"
+      ],
+      "extraction_note": "Two printed statistics rows; no assumed binning."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_13",
+      "figure": "6.13",
+      "observable": "induced_charge_spectrum",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_13"
+      ],
+      "extraction_note": "120 intervals; assignment and selection caveats in manifest."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_13_printed_means",
+      "figure": "6.13",
+      "observable": "printed_mean_charge",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_13"
+      ],
+      "extraction_note": "Three exact printed means; diagnostic means not additional observations."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_14",
+      "figure": "6.14",
+      "observable": "total_signal_charge_spectrum",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_14"
+      ],
+      "extraction_note": "279 intervals; assignment and selection caveats in manifest."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_14_printed_means",
+      "figure": "6.14",
+      "observable": "printed_mean_charge",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_14"
+      ],
+      "extraction_note": "Three exact printed means; diagnostic means not additional observations."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_5",
+      "figure": "6.5",
+      "observable": "induced_charge_spectrum",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_5"
+      ],
+      "extraction_note": "187 intervals; unsuppressed_baseline."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_11",
+      "figure": "6.11",
+      "observable": "induced_charge_spectrum",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_11"
+      ],
+      "extraction_note": "177 intervals; derived_fourfold_convolution."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_5_printed_mean",
+      "figure": "6.5",
+      "observable": "printed_mean_induced_charge",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_5"
+      ],
+      "extraction_note": "Printed mean; visible diagnostic disagrees. Correlated with plotted spectrum."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12a",
+      "figure": "6.12a",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12a"
+      ],
+      "extraction_note": "All 138 vector vertices archived; 138 selected overlay vertices retained separately. Same numerical event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12b",
+      "figure": "6.12b",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12b"
+      ],
+      "extraction_note": "All 463 vector vertices archived; 378 selected overlay vertices retained separately. Same numerical event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12c",
+      "figure": "6.12c",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12c"
+      ],
+      "extraction_note": "All 813 vector vertices archived; 104 selected overlay vertices retained separately. Same numerical event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12d",
+      "figure": "6.12d",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12d"
+      ],
+      "extraction_note": "All 900 vector vertices archived; 113 selected overlay vertices retained separately. Same numerical event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12e",
+      "figure": "6.12e",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12e"
+      ],
+      "extraction_note": "All 969 vector vertices archived; 90 selected overlay vertices retained separately. Same numerical event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12f",
+      "figure": "6.12f",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12f"
+      ],
+      "extraction_note": "All 994 vector vertices archived; 86 selected overlay vertices retained separately. Same numerical event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12g",
+      "figure": "6.12g",
+      "observable": "charge_carrier_and_axial_field_profiles",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12g"
+      ],
+      "extraction_note": "All 848 vector vertices archived; 95 selected overlay vertices retained separately. Same numerical event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_12h",
+      "figure": "6.12h",
+      "observable": "induced_current_vs_printed_abscissa",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "6_12h"
+      ],
+      "extraction_note": "All 273 vector vertices archived; 18 selected overlay vertices retained separately. Same numerical event."
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-6_21a_printed_means",
+      "figure": "6.21a",
+      "observable": "mean_total_signal_charge_pure_isobutane",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase18_manifest.json"
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-7_9_crossref",
+      "figure": "7.9",
+      "observable": "duplicate_population_labels_and_local_alpha_bounds",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase18_manifest.json"
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-table4_1",
+      "figure": "Table 4.1",
+      "observable": "geometry_primary_ionization_threshold",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "numerical",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase23_manifest.json"
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-table4_2",
+      "figure": "Table 4.2",
+      "observable": "ionization_attachment_diffusion_input",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase23_manifest.json"
+    },
+    {
+      "dataset_id": "lippmann_2003_thesis-table4_3",
+      "figure": "Table 4.3",
+      "observable": "analytical_unsuppressed_efficiency_time_charge",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "analytical",
+      "review_status": "pending_source_image_and_independent_review",
+      "phase_manifest": "../phase23_manifest.json"
+    }
+  ],
+  "source_title_verified": "Detector Physics of Resistive Plate Chambers",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_version": "Doctoral dissertation, Frankfurt am Main, 2003",
+  "redistribution_status": "user_authorized",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "Dissertation.pdf",
+    "planned_repo_path": "experimental_data/lippmann_2003_thesis/original_paper.pdf",
+    "bytes": 7040420,
+    "pages": 193,
+    "git_blob_sha1": "45f0b20d4a6adb1e111504d757565ebb3a0c85fb",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

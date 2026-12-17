@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "paper_id": "stocco_et_al_2024",
+  "citation_candidate": "Stocco et al. (2024), Pulsed Townsend electron and ion swarm parameter measurements of the trigger RPC standard mixture",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2024.169441",
+  "access_url_candidate": "https://www.lxcat.net/ETHZ",
+  "proposed_source_class": "transport",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "0bd358bf289a2f6524655971eed3004710477e566289097085e494639306ff5c",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "stocco_et_al_2024-01",
+      "figure": null,
+      "observable": "original_swarm_data_preferred",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "transport",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "2",
+        "3",
+        "4",
+        "5_sst"
+      ],
+      "extraction_note": "13 SST points from Phase03; 38 further transport points from Phase04. Original numerical data preferred; remaining targets not claimed."
+    }
+  ],
+  "source_title_verified": "Pulsed Townsend electron and ion swarm parameter measurements of the trigger RPC standard mixture",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S016890022400367X-main.pdf",
+    "planned_repo_path": "experimental_data/stocco_et_al_2024/original_paper.pdf",
+    "bytes": 1169962,
+    "pages": 5,
+    "git_blob_sha1": "f75b7ca340ba7dd3378613b63aeb000df494e4aa",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

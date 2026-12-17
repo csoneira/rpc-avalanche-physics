@@ -1,0 +1,51 @@
+{
+  "paper_id": "lee_et_al_2012",
+  "dataset_id": "lee_et_al_2012-01",
+  "campaign": "four- and six-gap CMS prototype cosmic-muon study",
+  "gas": {
+    "C2H2F4": 95.7,
+    "iC4H10": 3.5,
+    "SF6": 0.5,
+    "H2O": 0.3
+  },
+  "gas_fraction_basis": "mass percent as explicitly reported; no mole conversion",
+  "gap_mm": [
+    1,
+    0.66
+  ],
+  "gap_count": [
+    4,
+    6
+  ],
+  "voltage_kV": null,
+  "field": null,
+  "primary": "cosmic muons, triple scintillator coincidence",
+  "threshold_fC": [
+    150,
+    100
+  ],
+  "efficiency": "middle of plateau; numerical efficiency not reported in summary",
+  "observable": "mean induced strip signal charge, streamer pulses excluded",
+  "measurement": "CAEN N412 x10 amplifier, LeCroy 2249 ADC and 2228 TDC",
+  "source_class": "experimental",
+  "provenance": [
+    "https://backoffice.biblio.ugent.be/download/8592794/8593628",
+    "https://doi.org/10.1088/1748-0221/7/10/P10009"
+  ],
+  "uncertainty": "approximate values; no error bars transcribed",
+  "duplication": "abstract, Section 4, conclusion and conference summaries repeat same two measurements; double-gap comparator is reference [9] and not counted; potential overlap of CMS prototype studies requires review",
+  "status": "extracted",
+  "validation": "pending",
+  "title": "Tests of multigap RPCs for high-η triggers in CMS",
+  "journal": "JINST 7 P10009 (2012)",
+  "doi": "10.1088/1748-0221/7/10/P10009",
+  "source_license": "CC BY 3.0 as stated in manuscript",
+  "source_locator": "Sections 2–4, printed pp. 2–4; abstract and conclusion corroborate means",
+  "source_sha256": null,
+  "pressure_reference_hPa": 1013,
+  "temperature_reference_K": 293,
+  "streamer_exclusion_pC": 10,
+  "figure_image_access": "failed institutional PDF screenshot; text accessible",
+  "geometry_note": "two separate gas volumes; each has two or three gaps; do not infer per-gap voltage from absent total voltage",
+  "selection_note": "no exact mid-plateau efficiency or voltage assigned; approximate detector charge not gas electron population"
+}

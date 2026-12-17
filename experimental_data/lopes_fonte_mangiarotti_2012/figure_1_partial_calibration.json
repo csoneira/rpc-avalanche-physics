@@ -1,0 +1,65 @@
+{
+  "source_filename": "2012_Systematic_study_of.pdf",
+  "pdf_sha256": "b094435d1dabbab7ff960c8ac613ea1a8415dcac6df3d47320d00c9c088c884f",
+  "page_index": 1,
+  "printed_page": "S195",
+  "figure": 1,
+  "panel": "bottom: total charge",
+  "image_xref": 16,
+  "native_image_dimensions_px": [
+    690,
+    887
+  ],
+  "native_jpeg_sha256": "219e82cb2d079d41ff173376d6f8d89d5eba79281b3118816baa5d3dfd92965c",
+  "coordinate_system": "native JPEG image pixel coordinates, zero-based origin at upper left",
+  "x_axis": {
+    "scale": "linear",
+    "anchors": [
+      [
+        86,
+        0
+      ],
+      [
+        675,
+        50
+      ]
+    ],
+    "unit": "pC"
+  },
+  "y_axis": {
+    "scale": "log10",
+    "anchors": [
+      [
+        819,
+        1
+      ],
+      [
+        462,
+        1000
+      ]
+    ],
+    "unit": "displayed Events",
+    "intermediate_tick_reading_px": [
+      [
+        582,
+        100
+      ],
+      [
+        700,
+        10
+      ]
+    ]
+  },
+  "crop_px": [
+    365,
+    620,
+    505,
+    690
+  ],
+  "crop_sha256": "25dd54c6a681e3fb048098009ccc12dec813f6e4a50ab441845413ded386cb67",
+  "crop_git_blob": "eb8e8bfdfea4adb656c0a7a541daa8afef483981",
+  "coordinate_allowance_px": 1.5,
+  "allowance_note": "analyst-assigned manual trace allowance; not statistical uncertainty",
+  "selection": "thin black pure-isobutane total-charge trace only, 372 <= x <= 496.5; remaining overlapping spectra unresolved",
+  "processing": "native JPEG decoded to grayscale; crop only, no geometric resize or threshold"
+}

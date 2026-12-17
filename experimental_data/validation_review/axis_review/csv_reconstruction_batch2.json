@@ -1,0 +1,388 @@
+{
+  "entries": [
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_13_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_13.csv",
+      "sha": "a33f3669fcb0d08ed596778a1050f9c361ff4d68",
+      "rows": 120,
+      "plotted": 120,
+      "configuration": {
+        "x": "q_left_pC",
+        "right": "q_right_pC",
+        "y": "displayed_level",
+        "group": "series_id",
+        "mode": "interval",
+        "ylog": true,
+        "xlabel": "Charge (pC)",
+        "ylabel": "Displayed level",
+        "title": "Lippmann (2003) Figure 6.13 — voltage assignments provisional"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_14_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_14.csv",
+      "sha": "29eb86835f4c4ff3a501ab24188accd5b5d15456",
+      "rows": 279,
+      "plotted": 279,
+      "configuration": {
+        "x": "q_left_pC",
+        "right": "q_right_pC",
+        "y": "displayed_level",
+        "group": "series_id",
+        "mode": "interval",
+        "ylog": true,
+        "xlabel": "Charge (pC)",
+        "ylabel": "Displayed level",
+        "title": "Lippmann (2003) Figure 6.14 — voltage assignments provisional"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_riegler_2003/figure_7_csv_axes.svg",
+      "csv": "experimental_data/lippmann_riegler_2003/digitized/figure_7.csv",
+      "sha": "e604a6225d310ed83bc3794456d9a729f89cd553",
+      "rows": 16,
+      "plotted": 16,
+      "configuration": {
+        "x": "applied_field_kV_mm",
+        "y": "alpha_Qind_over_Qtot_mm_inv",
+        "mode": "points",
+        "xlabel": "Applied field (kV/mm)",
+        "ylabel": "α Qind / Qtot (mm⁻¹)",
+        "title": "Lippmann and Riegler (2003), Figure 7"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/mangiarotti_et_al_2006/figure_1_models_csv_axes.svg",
+      "csv": "experimental_data/mangiarotti_et_al_2006/digitized/figure_1_models.csv",
+      "sha": "08e023594b140cb99adc6d3881f637e16fb113f7",
+      "rows": 128,
+      "plotted": 128,
+      "configuration": {
+        "x": "multiplication_electrons",
+        "y": "probability_density_per_electron",
+        "group": "series_id",
+        "mode": "line",
+        "xlabel": "Multiplication (electrons)",
+        "ylabel": "Probability density (per electron)",
+        "title": "Mangiarotti et al. (2006), Figure 1 — published models"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12_field_extrema_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_extrema.csv",
+      "sha": "c554b604d6fa91f7e5afee12afd196e50031a403",
+      "rows": 14,
+      "plotted": 14,
+      "configuration": {
+        "x": "time_ns",
+        "y": "field_kV_mm",
+        "group": "extremum",
+        "mode": "points",
+        "xlabel": "Snapshot time (ns)",
+        "ylabel": "Axial field extrema (kV/mm)",
+        "title": "Lippmann (2003), Figure 6.12 — extrema summary (not a spatial plot)",
+        "derived_from": "axial_field rows; minimum/maximum reshaped as two series"
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12a_charges_step_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12a.csv",
+      "sha": "f21ba8c8ba25359100b55d6a10b9243b39be8623",
+      "rows": 136,
+      "plotted": 136,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (charges/step)",
+        "title": "Lippmann (2003), Figure 6.12a — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "charges/step"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12a_kV_mm_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12a.csv",
+      "sha": "f21ba8c8ba25359100b55d6a10b9243b39be8623",
+      "rows": 2,
+      "plotted": 2,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (kV/mm)",
+        "title": "Lippmann (2003), Figure 6.12a — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "kV/mm"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12b_charges_step_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12b.csv",
+      "sha": "2c740914fabd984fd3bd252261ae69e2d7e14630",
+      "rows": 376,
+      "plotted": 376,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (charges/step)",
+        "title": "Lippmann (2003), Figure 6.12b — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "charges/step"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12b_kV_mm_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12b.csv",
+      "sha": "2c740914fabd984fd3bd252261ae69e2d7e14630",
+      "rows": 2,
+      "plotted": 2,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (kV/mm)",
+        "title": "Lippmann (2003), Figure 6.12b — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "kV/mm"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12c_charges_step_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12c.csv",
+      "sha": "d7d0a385eb1f0049f75c95aa8ef48ab7e4d06f17",
+      "rows": 91,
+      "plotted": 91,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (charges/step)",
+        "title": "Lippmann (2003), Figure 6.12c — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "charges/step"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12c_kV_mm_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12c.csv",
+      "sha": "d7d0a385eb1f0049f75c95aa8ef48ab7e4d06f17",
+      "rows": 13,
+      "plotted": 13,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (kV/mm)",
+        "title": "Lippmann (2003), Figure 6.12c — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "kV/mm"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12d_charges_step_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12d.csv",
+      "sha": "c5b5e02b1339d7a623221d2ca0859a5c64ddc2d7",
+      "rows": 82,
+      "plotted": 82,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (charges/step)",
+        "title": "Lippmann (2003), Figure 6.12d — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "charges/step"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12d_kV_mm_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12d.csv",
+      "sha": "c5b5e02b1339d7a623221d2ca0859a5c64ddc2d7",
+      "rows": 31,
+      "plotted": 31,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (kV/mm)",
+        "title": "Lippmann (2003), Figure 6.12d — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "kV/mm"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12e_charges_step_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12e.csv",
+      "sha": "ee5c997b25f053634a899609122699cb6196686c",
+      "rows": 62,
+      "plotted": 62,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (charges/step)",
+        "title": "Lippmann (2003), Figure 6.12e — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "charges/step"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12e_kV_mm_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12e.csv",
+      "sha": "ee5c997b25f053634a899609122699cb6196686c",
+      "rows": 28,
+      "plotted": 28,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (kV/mm)",
+        "title": "Lippmann (2003), Figure 6.12e — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "kV/mm"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12f_charges_step_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12f.csv",
+      "sha": "9f74482356e08006900f5c83f9187c323dc78e63",
+      "rows": 54,
+      "plotted": 54,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (charges/step)",
+        "title": "Lippmann (2003), Figure 6.12f — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "charges/step"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12f_kV_mm_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12f.csv",
+      "sha": "9f74482356e08006900f5c83f9187c323dc78e63",
+      "rows": 32,
+      "plotted": 32,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (kV/mm)",
+        "title": "Lippmann (2003), Figure 6.12f — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "kV/mm"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12g_charges_step_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12g.csv",
+      "sha": "d2dbb8ba22ebc2317c3d0c99f325e0b614e1c749",
+      "rows": 52,
+      "plotted": 52,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (charges/step)",
+        "title": "Lippmann (2003), Figure 6.12g — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "charges/step"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12g_kV_mm_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12g.csv",
+      "sha": "d2dbb8ba22ebc2317c3d0c99f325e0b614e1c749",
+      "rows": 43,
+      "plotted": 43,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (mm)",
+        "ylabel": "Displayed value (kV/mm)",
+        "title": "Lippmann (2003), Figure 6.12g — selected overlay vertices",
+        "filter": {
+          "x_unit": "mm",
+          "y_unit": "kV/mm"
+        }
+      }
+    },
+    {
+      "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12h_mA_csv_axes.svg",
+      "csv": "experimental_data/lippmann_2003_thesis/digitized/figure_6_12h.csv",
+      "sha": "111a9277e9d3d09e2d76bfc20e110b40fe6e867a",
+      "rows": 18,
+      "plotted": 18,
+      "configuration": {
+        "x": "x_value",
+        "y": "y_value",
+        "group": "observable",
+        "mode": "points",
+        "xlabel": "Abscissa (as_printed_mm)",
+        "ylabel": "Displayed value (mA)",
+        "title": "Lippmann (2003), Figure 6.12h — selected overlay vertices",
+        "filter": {
+          "x_unit": "as_printed_mm",
+          "y_unit": "mA"
+        }
+      }
+    }
+  ]
+}

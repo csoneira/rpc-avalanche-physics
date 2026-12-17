@@ -1,0 +1,245 @@
+{
+  "phase": 30,
+  "date": "2026-12-16",
+  "base_commit": "4baadf41c8c45d364f3916f4b8cc7988608c1df9",
+  "policy": "extraction first; no scientific acceptance; no model fitting",
+  "sources": {
+    "ammosov_et_al_2004_dhcal": {
+      "citation": "V. Ammosov et al., RPC as a detector for high granularity digital hadron calorimetry, DESY-04-057 (2004), preprint dated 27 February 2004.",
+      "url": "https://lss.fnal.gov/archive/other1/desy-04-057.pdf",
+      "version": "DESY preprint, Table 1, printed p.5",
+      "doi": null,
+      "related_publication": "10.1016/j.nima.2004.07.015 (related journal title; exact version equivalence not established)",
+      "source_sha256": null,
+      "rights": "Not established; numerical facts only",
+      "method": "Direct transcription of published table from accessible PDF text; screenshot retrieval failed.",
+      "context": {
+        "gaps": 1,
+        "gap_mm": 1.2,
+        "cathode_glass_mm": 1,
+        "anode_glass_mm": 0.67,
+        "charge_readout": "7 x 7 cm2 cathode-side pad",
+        "test_particles": "5 GeV/c positive hadron beam and cosmic rays in study; specific Table 1 event sample not identified",
+        "pressure_mbar": null,
+        "temperature_K": null,
+        "charge_integration_window_ns": null
+      }
+    },
+    "ikram_et_al_2025": {
+      "citation": "S. Ikram et al., Development and performance analysis of glass-based gas-tight RPCs for muography applications, J. Appl. Phys. 138, 174502 (2025).",
+      "url": "https://doi.org/10.1063/5.0275200",
+      "version": "Publisher full-text HTML, sections II.B and III.B, Fig. 6 caption",
+      "doi": "10.1063/5.0275200",
+      "source_sha256": null,
+      "rights": "CC BY 4.0",
+      "method": "Direct transcription of approximately stated Gaussian fitted mean from text and caption; histogram bins not recovered.",
+      "context": {
+        "gaps": 1,
+        "gap_mm": 2,
+        "charge_readout": "one readout strip, 50 ohm signal line, Tektronix MDO3024",
+        "test_particles": "cosmic muons",
+        "pressure": "atmospheric",
+        "pressure_mbar": null,
+        "temperature_K": null,
+        "charge_integration_window_ns": null,
+        "related_publication": "Abhishek et al., NIM A 1075 (2025) 170399, DOI 10.1016/j.nima.2025.170399; probably same data, no second numerical row"
+      }
+    }
+  },
+  "records": [
+    {
+      "paper_id": "ammosov_et_al_2004_dhcal",
+      "dataset_id": "ammosov_et_al_2004_dhcal-01",
+      "series_id": "saturated_avalanche",
+      "source_locator": "Table 1",
+      "mode": "saturated_avalanche",
+      "gap_mm": 1.2,
+      "voltage_kV": 7.4,
+      "voltage_as_printed": "~7.4",
+      "voltage_kind": "approximate working point",
+      "charge_pC": 3.4,
+      "charge_as_printed": "3.4",
+      "charge_statistic": "induced charge as tabulated",
+      "relative_charge_width": 0.9,
+      "threshold_mV": 2,
+      "efficiency_percent": 98,
+      "r134a_percent": 93,
+      "hfo_percent": 0,
+      "co2_percent": 0,
+      "isobutane_percent": 5,
+      "sf6_percent": 2,
+      "argon_percent": 0,
+      "source_class": "experimental",
+      "use": "provisional avalanche benchmark",
+      "duplicate_group": "dhcal_2004_table1"
+    },
+    {
+      "paper_id": "ammosov_et_al_2004_dhcal",
+      "dataset_id": "ammosov_et_al_2004_dhcal-01",
+      "series_id": "streamer",
+      "source_locator": "Table 1",
+      "mode": "streamer",
+      "gap_mm": 1.2,
+      "voltage_kV": 7.4,
+      "voltage_as_printed": "~7.4",
+      "voltage_kind": "approximate working point",
+      "charge_pC": 400,
+      "charge_as_printed": "400",
+      "charge_statistic": "induced charge as tabulated",
+      "relative_charge_width": 0.6,
+      "threshold_mV": 300,
+      "efficiency_percent": 95,
+      "r134a_percent": 80,
+      "hfo_percent": 0,
+      "co2_percent": 0,
+      "isobutane_percent": 10,
+      "sf6_percent": 0,
+      "argon_percent": 10,
+      "source_class": "experimental",
+      "use": "streamer comparator only; exclude from avalanche fitting",
+      "duplicate_group": "dhcal_2004_table1"
+    },
+    {
+      "paper_id": "ikram_et_al_2025",
+      "dataset_id": "ikram_et_al_2025-01",
+      "series_id": "prototype_B",
+      "source_locator": "Section III.B and Fig. 6 caption",
+      "mode": "not explicitly stated in cited paragraph",
+      "gap_mm": 2,
+      "voltage_kV": 10.4,
+      "voltage_as_printed": "10.4",
+      "voltage_kind": "applied",
+      "charge_pC": 1.8,
+      "charge_as_printed": "~1.8",
+      "charge_statistic": "Gaussian fitted mean of strip induced charge",
+      "relative_charge_width": null,
+      "threshold_mV": null,
+      "efficiency_percent": 95,
+      "r134a_percent": 95.2,
+      "hfo_percent": 0,
+      "co2_percent": 0,
+      "isobutane_percent": 4.5,
+      "sf6_percent": 0.3,
+      "argon_percent": 0,
+      "source_class": "experimental",
+      "use": "provisional; streamer rejection and integration window not stated; ~95% efficiency",
+      "duplicate_group": "niser_2025_prototypeB_possible_duplicate"
+    }
+  ],
+  "additional_context": {
+    "ecogas_2024": {
+      "source": "https://link.springer.com/article/10.1140/epjc/s10052-024-12545-8/tables/3",
+      "source_locator": "Table 3; gas volume fractions",
+      "gas_columns": [
+        "mixture",
+        "r134a_percent",
+        "hfo_percent",
+        "co2_percent",
+        "isobutane_percent",
+        "sf6_percent"
+      ],
+      "gas_rows": [
+        [
+          "STD",
+          95.2,
+          0,
+          0,
+          4.5,
+          0.3
+        ],
+        [
+          "ECO2",
+          0,
+          35,
+          60,
+          4,
+          1
+        ],
+        [
+          "ECO3",
+          0,
+          25,
+          69,
+          5,
+          1
+        ]
+      ],
+      "count_policy": "metadata only; not counted as primary representation or derived charge observations",
+      "zero_note": "Empty table composition entries interpreted as absent components, consistent with mixture totals."
+    }
+  },
+  "leads": [
+    {
+      "title": "Precision measurement of timing RPC gas mixtures with laser-beam induced electrons",
+      "source": "https://inspirehep.net/files/f12ffc98245079d6b684b9e778532248",
+      "target": "Naumann 2014 Figs.6–9, particularly Fig.7 induced charge vs drift distance",
+      "status": "source_verified; screenshots of PDF pages 6–8 (zero based) failed; three printed transport estimates already in Phase23; do not recount"
+    },
+    {
+      "title": "High-rate tests on resistive plate chambers operated with eco-friendly gas mixtures",
+      "source": "https://doi.org/10.1140/epjc/s10052-024-12545-8",
+      "target": "Fig.5 ATLAS strip induced-charge histograms STD/ECO2/ECO3 at HV_knee",
+      "status": "source_verified; publisher figure page and PNG retrieval failed; Table 4 excludes ATLAS, so cannot assign those voltages to spectra"
+    },
+    {
+      "title": "High-resolution TOF with RPCs",
+      "source": "https://cds.cern.ch/record/491918/files/0103057.pdf",
+      "target": "Fonte & Peskov 2002 remaining charge distributions/correlations",
+      "status": "source lead recovered; remaining extraction not completed in this phase"
+    },
+    {
+      "title": "Studies of electron drift velocity and charge spectra in RPC by a UV laser source",
+      "source": "https://www.le.infn.it/~chiodini/allow_listing/pdf/14.pdf",
+      "target": "Chiodini et al., NIM A 602 (2009) 757–760; controlled laser-induced avalanches and charge spectra",
+      "status": "candidate; inspect panels and selection before digitization"
+    },
+    {
+      "title": "Laser beam studies of RPC behaviour in avalanche mode",
+      "source": "https://citeseerx.ist.psu.edu/document?doi=c55027214b42859024615bd6780447d4aff6414f&repid=rep1&type=pdf",
+      "target": "Golovatyuk et al., NIM A 508 (2003) 29–33; laser controlled charge multiplication",
+      "status": "candidate; source version and figure data pending"
+    },
+    {
+      "title": "Direct measurement of the avalanche charge in a resistive plate chambers detector",
+      "source": "https://research.manchester.ac.uk/en/publications/direct-measurement-of-the-avalanche-charge-in-a-resistive-plate-c/",
+      "target": "NIM A 533 (2004) 159–162; direct charge, 2 mm gap",
+      "status": "candidate; accessible abstract only, full figure extraction pending"
+    },
+    {
+      "title": "Development of eco-friendly gas mixtures for Resistive Plate Chambers",
+      "source": "https://iris.unito.it/retrieve/c8f7131d-c9cc-4b69-9ee7-402d65d02f2d/lucaPhDThesis.pdf",
+      "target": "Figs.4.58–4.59 mean charge inferred from current vs cluster rate",
+      "status": "source text available; screenshot failed; compare overlap with ECOgas/Rigoletti before counting"
+    },
+    {
+      "title": "Performance of thin-RPC detectors for high rate applications with eco-friendly gas mixtures",
+      "source": "https://doi.org/10.1140/epjc/s10052-024-12907-2",
+      "target": "1.6 mm single-gap RPC; Figs.4–6 cluster rates and Figs.16–18 absorbed current",
+      "status": "candidate for matched J/rate analysis, not direct induced charge spectra; distinguish extrapolated high-rate current"
+    },
+    {
+      "title": "Sealed (zero gas flow) resistive plate chambers",
+      "source": "https://doi.org/10.1140/epjp/s13360-023-04647-1",
+      "target": "Fig.2 efficiency, mean charge, streamer fraction vs HV/gap",
+      "status": "candidate; figure digitization and overlap assessment pending"
+    }
+  ],
+  "counts": {
+    "new_primary_representation_rows": 3,
+    "cumulative_primary_representation_rows": 38402,
+    "alternate_source_rows": 210,
+    "additional_derived_rows": 107,
+    "graphical_records": 99,
+    "existing_png_comparisons": 56,
+    "accepted_datasets": 0,
+    "new_avalanche_relevant_charge_summaries": 2,
+    "new_streamer_comparators": 1
+  },
+  "limitations": [
+    "Source PDF byte hashes not available for public text transcriptions; source table PNG absent; no acceptance.",
+    "No event-level samples recovered. Three summaries are not three individual avalanches or proof of three independent campaigns. Related muography publication treated as possible duplicate.",
+    "Nominal field = 10*voltage_kV/gap_mm; not corrected for resistive drops or pressure; approximate working point preserved.",
+    "No uncertainty for mean charge supplied; relative charge width is a distribution width, not standard error.",
+    "No new spectrum bins recovered; no figures counted as newly digitized."
+  ]
+}

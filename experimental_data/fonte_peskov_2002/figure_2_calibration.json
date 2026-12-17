@@ -1,0 +1,64 @@
+{
+  "source_pdf_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+  "page_index": 7,
+  "printed_page": 8,
+  "figure": 2,
+  "x_axis": [
+    [
+      159.12,
+      0
+    ],
+    [
+      483.84,
+      4
+    ]
+  ],
+  "y_axis": [
+    [
+      295.04,
+      0
+    ],
+    [
+      102.56,
+      700
+    ]
+  ],
+  "crop_pt": [
+    103,
+    91,
+    493,
+    334
+  ],
+  "grid_step_pt": 0.24,
+  "y_offset_pt": 0.08,
+  "coordinate_allowance_pt": 0.5,
+  "printed_ordinate": "Events/20 fC",
+  "x_ticks_pt": [
+    159.12,
+    199.68,
+    240.24,
+    280.56,
+    321.84,
+    362.4,
+    402.96,
+    443.28,
+    483.84
+  ],
+  "y_ticks_pt": [
+    295.04,
+    267.44,
+    240.32,
+    212.72,
+    184.88,
+    157.28,
+    130.16,
+    102.56
+  ],
+  "source_render": {
+    "width": 390,
+    "height": 243,
+    "dpi": 72,
+    "sha256": "8a64b08946a074d4438d79bdb17fed7fe6cf37edb7cb7ea6773312296408f652",
+    "git_blob": "883b96e2493c65a4ae728c9ec13758c874659c09"
+  }
+}

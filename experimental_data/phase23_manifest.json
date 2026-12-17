@@ -1,0 +1,614 @@
+{
+  "source_commit": "2d68eec9bc44f2c0e0627a39883081dca957f97e",
+  "status": "extracted_pending_visual_and_independent_review",
+  "validation_policy": "User requested extraction campaign first; comprehensive visual/scientific validation deferred. Basic structural checks and source-coordinate guards remain mandatory.",
+  "figure18": {
+    "source_path": "CONVERSATION/files/172-1-s2.0-S0168900203026421-main.pdf",
+    "source_git_blob_sha1": "ff64e430a66546e10912e0fba8e80cb8eb6dde5d",
+    "source_bytes": 1326536,
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0168900203026421",
+    "source_version": "Archived publisher PDF in CONVERSATION; not identical blob of Phase 06 input, sampled raw coordinates correspond within 0.002 pt.",
+    "pdf_page_1based": 14,
+    "page_object": 110,
+    "contents_object": 113,
+    "media_box_height_used_for_calibration_pt": 742,
+    "coordinate_convention": "Bottom-origin stream coordinates; top-origin ordinate 742-y, as used in Phase 06 calibration.",
+    "specs": [
+      {
+        "panel": "18a",
+        "axis_x": [
+          142.578,
+          260.306,
+          0,
+          2
+        ],
+        "axis_y": [
+          439.218,
+          319.977,
+          -1,
+          8
+        ],
+        "log_y": true,
+        "quantity": "electron_population",
+        "path_indices": [
+          13,
+          14
+        ],
+        "stream_offsets": [
+          12209,
+          18415
+        ],
+        "vertex_counts": [
+          346,
+          378
+        ],
+        "previous_count": 52,
+        "previous_raw_csv": "lippmann_riegler_2004/digitized/figure_18a_raw.csv"
+      },
+      {
+        "panel": "18b",
+        "axis_x": [
+          303.245,
+          420.971,
+          0,
+          2
+        ],
+        "axis_y": [
+          439.354,
+          320.115,
+          0,
+          70000000
+        ],
+        "log_y": false,
+        "quantity": "electron_population",
+        "path_indices": [
+          17,
+          18
+        ],
+        "stream_offsets": [
+          28734,
+          32111
+        ],
+        "vertex_counts": [
+          187,
+          199
+        ],
+        "previous_count": 31,
+        "previous_raw_csv": "lippmann_riegler_2004/digitized/figure_18b_raw.csv"
+      },
+      {
+        "panel": "18c",
+        "axis_x": [
+          143.302,
+          254.739,
+          0,
+          2
+        ],
+        "axis_y": [
+          590.492,
+          472.218,
+          0,
+          2.2
+        ],
+        "log_y": false,
+        "quantity": "induced_current_mA",
+        "path_indices": [
+          23,
+          24
+        ],
+        "stream_offsets": [
+          39821,
+          43246
+        ],
+        "vertex_counts": [
+          187,
+          196
+        ],
+        "previous_count": 30,
+        "previous_raw_csv": "lippmann_riegler_2004/digitized/figure_18c_raw.csv"
+      },
+      {
+        "panel": "18d",
+        "axis_x": [
+          303.724,
+          415.877,
+          0,
+          2
+        ],
+        "axis_y": [
+          591.17,
+          482.925,
+          0,
+          0.5
+        ],
+        "log_y": false,
+        "quantity": "induced_charge_pC",
+        "path_indices": [
+          27,
+          28
+        ],
+        "stream_offsets": [
+          49375,
+          52368
+        ],
+        "vertex_counts": [
+          166,
+          163
+        ],
+        "previous_count": 26,
+        "previous_raw_csv": "lippmann_riegler_2004/digitized/figure_18d_raw.csv"
+      }
+    ],
+    "previous_raw_csv_git_sha1": {
+      "lippmann_riegler_2004/digitized/figure_18a_raw.csv": "c008d6b49412136726e8c5faf7aefd1986069ff0",
+      "lippmann_riegler_2004/digitized/figure_18b_raw.csv": "f3f357034a30ac3a41fa083ae3c17a2719f66c67",
+      "lippmann_riegler_2004/digitized/figure_18c_raw.csv": "581819613a30ed70b471f8849692dfec40ad8224",
+      "lippmann_riegler_2004/digitized/figure_18d_raw.csv": "7b382c2080718248a12ae235a34f84f0c9ca087e"
+    },
+    "max_prior_sample_coordinate_difference_pt": 0.000040000000012696546,
+    "summary": [
+      {
+        "panel": "18a",
+        "quantity": "electron_population",
+        "rows": 724,
+        "series": [
+          {
+            "series_id": "1.5D",
+            "vertices": 346,
+            "max_as_plotted": 22146702.9172607,
+            "time_of_max_ns": 1.1296378091872794,
+            "end_as_plotted": 0.1,
+            "end_time_ns": 1.962948491437891
+          },
+          {
+            "series_id": "2D",
+            "vertices": 378,
+            "max_as_plotted": 65008031.64316328,
+            "time_of_max_ns": 1.1145861647186739,
+            "end_as_plotted": 0.9946269001896539,
+            "end_time_ns": 2.0648273987496606
+          }
+        ]
+      },
+      {
+        "panel": "18b",
+        "quantity": "electron_population",
+        "rows": 386,
+        "series": [
+          {
+            "series_id": "1.5D",
+            "vertices": 187,
+            "max_as_plotted": 22187790.907337345,
+            "time_of_max_ns": 1.1296230229515993,
+            "end_as_plotted": 0,
+            "end_time_ns": 2.064794522875151
+          },
+          {
+            "series_id": "2D",
+            "vertices": 199,
+            "max_as_plotted": 65190248.15706271,
+            "time_of_max_ns": 1.1250021235750811,
+            "end_as_plotted": 0,
+            "end_time_ns": 2.064794522875151
+          }
+        ]
+      },
+      {
+        "panel": "18c",
+        "quantity": "induced_current_mA",
+        "rows": 383,
+        "series": [
+          {
+            "series_id": "1.5D",
+            "vertices": 187,
+            "max_as_plotted": 0.9501141417386743,
+            "time_of_max_ns": 1.1303606522070766,
+            "end_as_plotted": 0,
+            "end_time_ns": 2.0654899180702992
+          },
+          {
+            "series_id": "2D",
+            "vertices": 196,
+            "max_as_plotted": 2.0335779630349866,
+            "time_of_max_ns": 1.090355985893375,
+            "end_as_plotted": 0,
+            "end_time_ns": 2.0654899180702992
+          }
+        ]
+      },
+      {
+        "panel": "18d",
+        "quantity": "induced_charge_pC",
+        "rows": 329,
+        "series": [
+          {
+            "series_id": "1.5D",
+            "vertices": 166,
+            "max_as_plotted": 0.2723867153217237,
+            "time_of_max_ns": 1.5354738615997783,
+            "end_as_plotted": 0.2723867153217237,
+            "end_time_ns": 2.0654819755155898
+          },
+          {
+            "series_id": "2D",
+            "vertices": 163,
+            "max_as_plotted": 0.5149106194281492,
+            "time_of_max_ns": 1.5451748950094961,
+            "end_as_plotted": 0.5149106194281492,
+            "end_time_ns": 2.0654819755155898
+          }
+        ]
+      }
+    ],
+    "gas_percent": {
+      "C2H2F4": 85,
+      "iC4H10": 5,
+      "SF6": 10
+    },
+    "gap_mm": 0.3,
+    "voltage_kV": 2.8,
+    "temperature_K": 296.15,
+    "pressure_mbar": 1013,
+    "initial_electrons": 1,
+    "initial_position": "cathode",
+    "notes": "Four panels, eight polylines, same N(t) represented logarithmically and linearly. Current/charge correspond to respective histories; 1.5D and 2D different stochastic events. All selected source vertices, not solver steps; log floor flagged, no interpolation. Old sampled files retained, 139 rows excluded from cumulative total. Source PDF remains in existing archive; no new binary copy."
+  },
+  "thesis_tables": {
+    "source_url": "https://web-docs.gsi.de/~lippmann/files/Dissertation.pdf",
+    "archived_pdf_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+    "live_pdf_sha256": null,
+    "method": "Printed table transcription from indexed PDF text; screenshot access failed.",
+    "tables": [
+      {
+        "id": "4.1",
+        "pdf_page_1based": 103,
+        "printed_page": 89,
+        "kind": "simulation_input_geometry_primary_ionization_threshold"
+      },
+      {
+        "id": "4.2",
+        "pdf_page_1based": 103,
+        "printed_page": 89,
+        "kind": "simulation_input_gas_transport"
+      },
+      {
+        "id": "4.3",
+        "pdf_page_1based": 104,
+        "printed_page": 90,
+        "kind": "analytical_expectations_without_space_charge"
+      }
+    ],
+    "notes": "Configuration IDs added for cross-reference, gap sizes from tables 4.1 and 4.3. Table 4.2 alpha and eta separate coefficients, diffusion units sqrt(mm) as printed. No pressure or temperature inferred for individual table rows. Table 4.3 analytical, not measured or space-charge simulation. Five linked configurations, 15 table rows, not independent samples."
+  },
+  "naumann": {
+    "citation": "L. Naumann et al., JINST 9 (2014) C10009, DOI 10.1088/1748-0221/9/10/C10009",
+    "source_url": "https://inspirehep.net/files/f12ffc98245079d6b684b9e778532248",
+    "pdf_sha256": null,
+    "method": "Printed text sections 3.1–3.2, PDF pages 7–8 including cover; screenshots inaccessible.",
+    "gas_percent": {
+      "C2H2F4": 85,
+      "iC4H10": 5,
+      "SF6": 10
+    },
+    "gap_mm": 0.3,
+    "field_kV_cm": 100,
+    "pressure": "atmospheric as reported; exact numeric pressure not given",
+    "room_temperature_C": 22,
+    "notes": "Drift velocity 202±18 um/ns, electrode unspecified in reported example. Effective Townsend coefficients inferred from exponential fits of induced charge versus drift distance, not independent measurements of alpha and eta. Float glass undisturbed spectra at 1 Hz, ceramics about 100 Hz; exact acquisition rate for each fitted value not explicit. Printed uncertainties preserved without assigning confidence level. Reported 110/mm Magboltz comparison is a cited numerical reference, excluded from new count. No graph points inferred, no fit."
+  },
+  "transcription": {
+    "table_4_1": {
+      "columns": [
+        "configuration_id",
+        "rpc_type",
+        "gas_label_as_printed",
+        "resistive_plate_thickness_mm",
+        "gap_mm",
+        "epsilon_r",
+        "weighting_field_mm_inv",
+        "primary_ionization_mean_free_path_mm",
+        "mean_electrons_per_cluster",
+        "threshold_pC"
+      ],
+      "rows": [
+        [
+          "timing_85_5_10_0p3",
+          "Timing",
+          "85/5/10",
+          2,
+          0.3,
+          8,
+          1.25,
+          0.11,
+          2.6,
+          0.02
+        ],
+        [
+          "timing_85_5_10_0p1",
+          "Timing",
+          "85/5/10",
+          2,
+          0.1,
+          8,
+          1.67,
+          0.11,
+          2.6,
+          0.02
+        ],
+        [
+          "timing_85_5_10_0p2",
+          "Timing",
+          "85/5/10",
+          2,
+          0.2,
+          8,
+          1.43,
+          0.11,
+          2.6,
+          0.02
+        ],
+        [
+          "timing_isobutane_0p3",
+          "Timing",
+          "i-C4H10",
+          2,
+          0.3,
+          8,
+          1.25,
+          0.11,
+          1.9,
+          0.02
+        ],
+        [
+          "trigger_96p7_3_0p3",
+          "Trigger",
+          "96.7/3/0.3",
+          2,
+          2,
+          10,
+          0.417,
+          0.104,
+          2.8,
+          0.1
+        ]
+      ]
+    },
+    "table_4_2": {
+      "columns": [
+        "configuration_id",
+        "rpc_type",
+        "gas_label_as_printed",
+        "voltage_kV",
+        "alpha_mm_inv",
+        "eta_mm_inv",
+        "longitudinal_diffusion_sqrt_mm",
+        "transverse_diffusion_sqrt_mm"
+      ],
+      "rows": [
+        [
+          "timing_85_5_10_0p3",
+          "Timing",
+          "85/5/10",
+          3,
+          123,
+          10.5,
+          0.033,
+          0.027
+        ],
+        [
+          "timing_85_5_10_0p1",
+          "Timing",
+          "85/5/10",
+          1.6,
+          278,
+          5.5,
+          0.033,
+          0.027
+        ],
+        [
+          "timing_85_5_10_0p2",
+          "Timing",
+          "85/5/10",
+          2.1,
+          135,
+          10,
+          0.033,
+          0.027
+        ],
+        [
+          "timing_isobutane_0p3",
+          "Timing",
+          "i-C4H10",
+          2.8,
+          87,
+          0,
+          0.028,
+          0.023
+        ],
+        [
+          "trigger_96p7_3_0p3",
+          "Trigger",
+          "96.7/3/0.3",
+          10,
+          13.3,
+          3.5,
+          0.027,
+          0.032
+        ]
+      ]
+    },
+    "table_4_3": {
+      "columns": [
+        "configuration_id",
+        "rpc_type",
+        "gas_label_as_printed",
+        "gap_mm",
+        "voltage_kV",
+        "efficiency_percent",
+        "time_resolution_ps",
+        "mean_total_signal_charge_pC",
+        "mean_induced_charge_pC"
+      ],
+      "rows": [
+        [
+          "timing_85_5_10_0p3",
+          "Timing",
+          "85/5/10",
+          0.3,
+          3,
+          76,
+          54,
+          18000000,
+          190000
+        ],
+        [
+          "timing_85_5_10_0p1",
+          "Timing",
+          "85/5/10",
+          0.1,
+          1.6,
+          31,
+          16,
+          11000,
+          64
+        ],
+        [
+          "timing_85_5_10_0p2",
+          "Timing",
+          "85/5/10",
+          0.2,
+          2.1,
+          48,
+          47,
+          2600,
+          27
+        ],
+        [
+          "timing_isobutane_0p3",
+          "Timing",
+          "i-C4H10",
+          0.3,
+          2.8,
+          74,
+          117,
+          7600,
+          110
+        ],
+        [
+          "trigger_96p7_3_0p3",
+          "Trigger",
+          "96.7/3/0.3",
+          2,
+          10,
+          90,
+          950,
+          200,
+          6
+        ]
+      ]
+    },
+    "naumann_measurements": {
+      "columns": [
+        "observable",
+        "electrode_material",
+        "field_kV_cm",
+        "gap_mm",
+        "value",
+        "plusminus_as_printed",
+        "unit",
+        "evidence_kind",
+        "source_section",
+        "source_pdf_page_1based"
+      ],
+      "rows": [
+        [
+          "electron_drift_velocity",
+          "not_specified_in_text",
+          100,
+          0.3,
+          202,
+          18,
+          "um/ns",
+          "experimental",
+          "3.1",
+          7
+        ],
+        [
+          "effective_Townsend_from_charge_growth",
+          "float_glass",
+          100,
+          0.3,
+          25.4,
+          1.1,
+          "mm^-1",
+          "experimental",
+          "3.2",
+          8
+        ],
+        [
+          "effective_Townsend_from_charge_growth",
+          "Si3N4/SiC_ceramics",
+          100,
+          0.3,
+          20.7,
+          1.1,
+          "mm^-1",
+          "experimental",
+          "3.2",
+          8
+        ]
+      ]
+    },
+    "naumann_reference": {
+      "columns": [
+        "observable",
+        "field_kV_cm",
+        "value",
+        "unit",
+        "evidence_kind",
+        "source_section",
+        "count_policy"
+      ],
+      "rows": [
+        [
+          "effective_Townsend_MAGBOLTZ_cited_reference",
+          100,
+          110,
+          "mm^-1",
+          "numerical_reference_reported_by_Naumann",
+          "3.2",
+          "excluded_from_new_representation_count"
+        ]
+      ]
+    }
+  },
+  "source_recovery": {
+    "additional_2004_copy": {
+      "path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+      "git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+      "bytes": 1208226,
+      "notes": "Accessible, apparently re-rendered 23-page PDF; use publisher copy above first."
+    },
+    "priority_next": [
+      "Digitize further 2004 publisher PDF panels not yet archived, especially measured/simulated charge distributions; use full source paths.",
+      "Lippmann thesis Fig.2.8 field-dependent transport and Fig.2.4 drift velocity: source image retrieval blocked.",
+      "Naumann Figs.6–9: original graphics pending.",
+      "Lopes et al. 2012 original raster spectra still blocked."
+    ]
+  },
+  "counts": {
+    "prior": 20770,
+    "figure18_full_vertices": 1822,
+    "previous_sample_rows_excluded": 139,
+    "net_new_figure18_rows": 1683,
+    "thesis_table_rows": 15,
+    "naumann_experimental_rows": 3,
+    "naumann_cited_reference_excluded": 1,
+    "new_representation_rows": 1701,
+    "current": 22471,
+    "additional_derived_phase17": 45,
+    "graphical_records": 78,
+    "covered_png_records": 56,
+    "independent_new_experimental_summary_rows": 3
+  }
+}

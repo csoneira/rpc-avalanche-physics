@@ -1,0 +1,1 @@
+Six electron populations and times transcribed directly from original Figure 23 subplot titles, PDF page 20. The spatial effective Townsend coefficient surfaces are not digitized. Do not equate spatial extrema with population-weighted effective coefficients. Source PNG pending online transfer. Provisional.

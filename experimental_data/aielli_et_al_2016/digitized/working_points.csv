@@ -1,0 +1,7 @@
+gap_mm,efficiency_percent,readout,voltage_V,nominal_field_kV_cm,mean_prompt_plus_ionic_pC,table2_input_prompt_pC,table2_input_amplitude_mV,table2_output_amplitude_mV,source_locator
+2,90,unamplified,10040,50.2,19.6,,,,journal_table3
+2,90,amplified,9660,48.3,6.5,0.4,1.6,640,journal_tables2_3
+1,90,unamplified,6260,62.6,9.3,,,,journal_table3
+1,90,amplified,6010,60.1,4.9,0.2,2,440,journal_tables2_3
+0.5,77,unamplified,4000,80,4.3,,,,journal_table3
+0.5,77,amplified,3780,75.6,3.05,0.11,2.5,260,journal_tables2_3

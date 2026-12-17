@@ -1,0 +1,163 @@
+dataset_id,paper_id,proposed_source_class,figure,observable,priority,initial_order,status,evidence_kind
+"fonte_peskov_2002-01","fonte_peskov_2002","experimental","5","mean_charge_vs_field","P1","1","extracted",
+"fonte_peskov_2002-02","fonte_peskov_2002","experimental","3","charge_spectra","P1","9","extracted","experimental"
+"fonte_peskov_2002-03","fonte_peskov_2002","experimental","6","fast_vs_total_charge","P1","11","extracted","experimental"
+"fonte_peskov_2002-04","fonte_peskov_2002","experimental","2","multigap_charge_spectrum","P2",,"extracted","mixed"
+"lippmann_vincke_riegler_2009-01","lippmann_vincke_riegler_2009","numerical","8","effective_townsend_vs_population","P1","2","extracted",
+"lippmann_riegler_2003-01","lippmann_riegler_2003","numerical","5(a)","electron_population_vs_time","P1","3","extracted","numerical"
+"lippmann_riegler_2003-02","lippmann_riegler_2003","numerical","6(a,b)","total_and_induced_charge_vs_field","P1","4","extracted",
+"lippmann_riegler_2003-03","lippmann_riegler_2003","numerical","4(b)","charge_spectrum","P2",,"extracted",numerical
+"lippmann_riegler_2003-04","lippmann_riegler_2003","numerical","7","normalized_induced_to_total_charge_ratio","P2",,"extracted",numerical
+"aielli_et_al_2003-01","aielli_et_al_2003","mixed","2","total_charge_vs_voltage","P1","5","extracted","experimental"
+"aielli_et_al_2003-02","aielli_et_al_2003","mixed","1","prompt_charge_vs_voltage","P1","6","extracted","experimental"
+"aielli_et_al_2003-03","aielli_et_al_2003","mixed","7","charge_ratio_vs_voltage","P1","7","extracted","experimental"
+"aielli_et_al_2003-04","aielli_et_al_2003","mixed","6","charge_correlations","P2",,"candidate_unverified",
+"ammosov_et_al_2002-01","ammosov_et_al_2002","experimental","3(a)","mean_induced_charge_vs_voltage","P1","8","extracted",
+"ammosov_et_al_2002-02","ammosov_et_al_2002","experimental","3(b)","streamer_probability_vs_voltage","P2",,"extracted",
+"ammosov_et_al_2002-03","ammosov_et_al_2002","experimental","4(a,b)","mean_charge_vs_laser_intensity","P2",,"extracted","experimental"
+"ammosov_et_al_2002-04","ammosov_et_al_2002","experimental","2","detection_probability_vs_laser_intensity","P2",,"extracted","experimental"
+"lippmann_riegler_2004-01","lippmann_riegler_2004","numerical","23","effective_multiplication_evolution","P1",,"extracted","numerical"
+"rcc_2026-01","rcc_2026","mixed","17","total_and_induced_charge_vs_field_cross_gap","P1","10","extracted","numerical"
+"rcc_2026-02","rcc_2026","numerical","2","electron_front_population_and_positive_ion_profile","P1",,"extracted","numerical"
+"rcc_2026-03","rcc_2026","mixed","15","charge_spectra","P2",,"candidate_unverified",
+"rcc_2026-04","rcc_2026","mixed","16","charge_ratio_and_correlations","P2",,"candidate_unverified",
+"rcc_2026-05","rcc_2026","mixed","18","charge_ratio_and_efficiency_vs_field","P2",,"candidate_unverified",
+"proto_et_al_2022-01","proto_et_al_2022","experimental","9","ionic_charge_vs_shifted_voltage","P2",,"extracted","experimental"
+"proto_et_al_2022-02","proto_et_al_2022","experimental","10","ionic_to_prompt_charge_ratio_distributions_by_signal_class","P2",,"extracted","experimental"
+"proto_et_al_2022-03","proto_et_al_2022","experimental","14","prompt_charge_spectra","P2",,"candidate_unverified",
+"proto_et_al_2022-04","proto_et_al_2022","experimental","7","efficiency_and_streamer_probability","P2",,"candidate_unverified",
+"proto_et_al_2022-05","proto_et_al_2022","experimental","13","ionic_charge_vs_efficiency","P2",,"candidate_unverified",
+"proto_et_al_2022-06","proto_et_al_2022","experimental","Tables 1–2","tabulated_charge_data","P2",,"extracted","experimental"
+"lopes_fonte_mangiarotti_2012-01","lopes_fonte_mangiarotti_2012","experimental","1","charge_spectra_and_gas_mixture_scan","P1",,"extracted","experimental"
+"lopes_et_al_2007-01","lopes_et_al_2007","experimental",,"monogap_charge_measurements_if_available","P2",,"candidate_unverified",
+"lopes_et_al_2013-01","lopes_et_al_2013","experimental",,"charge_spectra_and_voltage_scan","P2",,"candidate_unverified",
+"blanco_fonte_lopes_2023-01","blanco_fonte_lopes_2023","experimental","2(a–c)","charge_spectra_and_voltage_scan","P2",,"extracted","experimental"
+"rigoletti_et_al_2023-01","rigoletti_et_al_2023","experimental","8","charge_spectra","P2",,"candidate_unverified",
+"rigoletti_et_al_2023-02","rigoletti_et_al_2023","experimental","Table 3","avalanche_and_streamer_charges","P2",,"extracted","experimental"
+"ecogas_2024-01","ecogas_2024","experimental","5","charge_spectra","P2",,"source_verified",
+"stocco_et_al_2024-01","stocco_et_al_2024","transport",,"original_swarm_data_preferred","P1",,"extracted","transport"
+"fan_et_al_2022-01","fan_et_al_2022","transport","7, 8a, 8b","townsend_coefficient_and_drift_velocity","P1",,"extracted","transport"
+"timing_rpc_gas_2014-01","timing_rpc_gas_2014","transport",,"transport_parameters","P2",,"extracted",experimental
+"proto_et_al_2022-07","proto_et_al_2022","experimental","Tables 4–5","charge_and_streamer_transition_fraction_vs_efficiency","P2",,"extracted","experimental"
+"fan_et_al_2022-02","fan_et_al_2022","transport","5","integrated_signal_charge_vs_drift_length","P1",,"extracted","experimental"
+"shiroya_et_al_2019-01","shiroya_et_al_2019","experimental","2(a–e), 3","polya_fit_mean_charge_and_calculated_gain_vs_voltage","P1",,"extracted","experimental"
+"lippmann_riegler_2004-phase06-18","lippmann_riegler_2004","numerical","18(a–d)","electron_population_current_charge_vs_time","P1",,"extracted","numerical"
+"lippmann_riegler_2004-phase06-23","lippmann_riegler_2004","numerical","23","printed_population_at_spatial_townsend_snapshots","P1",,"extracted","numerical"
+"mangiarotti_et_al_2006-01","mangiarotti_et_al_2006","mixed","1","normalized_fixed_length_single_avalanche_multiplication_spectrum","P1",,"extracted","experimental"
+"mangiarotti_et_al_2006-02","mangiarotti_et_al_2006","mixed","1","published_analytical_saturation_model_density_comparison","P1",,"extracted","analytical"
+"lippmann_2003_thesis-6_15","lippmann_2003_thesis","numerical","6.15","mean_total_signal_charge_pC_vs_field_three_gaps","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_16","lippmann_2003_thesis","numerical","6.16","mean_induced_charge_pC_vs_field_three_gaps","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_22a","lippmann_2003_thesis","numerical","6.22a","electron_population_as_plotted_vs_time","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_22b","lippmann_2003_thesis","numerical","6.22b","maximum_axial_field_kV_mm_vs_time","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_7_means","lippmann_2003_thesis","numerical","6.7","mean_induced_charge_vs_voltage_anode_type","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_3a","lippmann_2003_thesis","numerical","6.3a","induced_charge_threshold_crossing_time","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_3b","lippmann_2003_thesis","numerical","6.3b","induced_charge_threshold_crossing_time","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_4_simulation","lippmann_2003_thesis","mixed","6.4","effective_growth_rate_vs_field","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_4_measurement","lippmann_2003_thesis","mixed","6.4","effective_growth_rate_vs_field","P1",,"extracted","experimental"
+"lippmann_2003_thesis-6_8a","lippmann_2003_thesis","numerical","6.8a","total_signal_charge_spectrum_displayed_intervals","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_8b","lippmann_2003_thesis","experimental","6.8b","total_signal_charge_spectrum_displayed_intervals","P1",,"extracted","experimental"
+"lippmann_2003_thesis-6_9a","lippmann_2003_thesis","numerical","6.9a","total_signal_charge_spectrum_displayed_intervals","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_9b","lippmann_2003_thesis","experimental","6.9b","total_signal_charge_spectrum_displayed_intervals","P1",,"extracted","experimental"
+"lippmann_2003_thesis-6_10","lippmann_2003_thesis","numerical","6.10","total_signal_charge_spectrum_displayed_intervals","P1",,"extracted","numerical"
+"lippmann_2003_thesis-phase12_printed_means","lippmann_2003_thesis","numerical","6.8a;6.9a;6.10","printed_mean_total_signal_charge","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_1a","lippmann_2003_thesis","numerical","6.1a","average_induced_signal_charge_vs_time","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_1b","lippmann_2003_thesis","numerical","6.1b","threshold_crossing_time_histogram_displayed_intervals","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_2a","lippmann_2003_thesis","numerical","6.2a","average_induced_signal_charge_vs_time","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_2b","lippmann_2003_thesis","numerical","6.2b","threshold_crossing_time_histogram_displayed_intervals","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_1_timing_statistics","lippmann_2003_thesis","numerical","6.1b","printed_threshold_crossing_time_statistics","P1",,"extracted","numerical"
+"lippmann_2003_thesis-6_2_timing_statistics","lippmann_2003_thesis","numerical","6.2b","printed_threshold_crossing_time_statistics","P1",,"extracted","numerical"
+lippmann_2003_thesis-6_13,lippmann_2003_thesis,numerical,6.13,induced_charge_spectrum,P1,,extracted,numerical
+lippmann_2003_thesis-6_13_printed_means,lippmann_2003_thesis,numerical,6.13,printed_mean_charge,P1,,extracted,numerical
+lippmann_2003_thesis-6_14,lippmann_2003_thesis,numerical,6.14,total_signal_charge_spectrum,P1,,extracted,numerical
+lippmann_2003_thesis-6_14_printed_means,lippmann_2003_thesis,numerical,6.14,printed_mean_charge,P1,,extracted,numerical
+lippmann_2003_thesis-6_5,lippmann_2003_thesis,numerical,6.5,induced_charge_spectrum,P1,,extracted,numerical
+lippmann_2003_thesis-6_11,lippmann_2003_thesis,numerical,6.11,induced_charge_spectrum,P1,,extracted,numerical
+lippmann_2003_thesis-6_5_printed_mean,lippmann_2003_thesis,numerical,6.5,printed_mean_induced_charge,P1,,extracted,numerical
+lippmann_2003_thesis-6_12a,lippmann_2003_thesis,numerical,6.12a,charge_carrier_and_axial_field_profiles,P1,,extracted,numerical
+lippmann_2003_thesis-6_12b,lippmann_2003_thesis,numerical,6.12b,charge_carrier_and_axial_field_profiles,P1,,extracted,numerical
+lippmann_2003_thesis-6_12c,lippmann_2003_thesis,numerical,6.12c,charge_carrier_and_axial_field_profiles,P1,,extracted,numerical
+lippmann_2003_thesis-6_12d,lippmann_2003_thesis,numerical,6.12d,charge_carrier_and_axial_field_profiles,P1,,extracted,numerical
+lippmann_2003_thesis-6_12e,lippmann_2003_thesis,numerical,6.12e,charge_carrier_and_axial_field_profiles,P1,,extracted,numerical
+lippmann_2003_thesis-6_12f,lippmann_2003_thesis,numerical,6.12f,charge_carrier_and_axial_field_profiles,P1,,extracted,numerical
+lippmann_2003_thesis-6_12g,lippmann_2003_thesis,numerical,6.12g,charge_carrier_and_axial_field_profiles,P1,,extracted,numerical
+lippmann_2003_thesis-6_12h,lippmann_2003_thesis,numerical,6.12h,induced_current_vs_printed_abscissa,P1,,extracted,numerical
+rigoletti_et_al_2023-03,rigoletti_et_al_2023,experimental,Table 2,mean_avalanche_and_streamer_charge_vs_co2_at_working_point,P1,,extracted,experimental
+lippmann_2003_thesis-6_21a_printed_means,lippmann_2003_thesis,numerical,6.21a,mean_total_signal_charge_pure_isobutane,P1,,extracted,numerical
+lippmann_2003_thesis-7_9_crossref,lippmann_2003_thesis,numerical,7.9,duplicate_population_labels_and_local_alpha_bounds,P1,,extracted,numerical
+rcc_2026-preprint_v1-15_16_stats,rcc_2026,numerical,15;16,preprint_printed_charge_and_ratio_statistics,P1,,extracted,numerical
+lippmann_riegler_2003-01b,lippmann_riegler_2003,numerical,5(b),maximum_electric_field_vs_time,P1,,extracted,numerical
+lippmann_riegler_2003-05,lippmann_riegler_2003,numerical,3,spatial_field_and_charge_per_step_snapshots,P1,,extracted,numerical
+lippmann_riegler_2003-06,lippmann_riegler_2003,numerical,4(a),unsuppressed_charge_spectrum,P2,,extracted,numerical
+lippmann_2003_thesis-table4_1,lippmann_2003_thesis,numerical,Table 4.1,geometry_primary_ionization_threshold,P1,,extracted,numerical
+lippmann_2003_thesis-table4_2,lippmann_2003_thesis,transport,Table 4.2,ionization_attachment_diffusion_input,P1,,extracted,transport
+lippmann_2003_thesis-table4_3,lippmann_2003_thesis,analytical,Table 4.3,analytical_unsuppressed_efficiency_time_charge,P1,,extracted,analytical
+lippmann_riegler_2004-transport-3a,lippmann_riegler_2004,transport,3a,coefficient_mm_inv,P1,,extracted,transport
+lippmann_riegler_2004-transport-3b,lippmann_riegler_2004,transport,3b,coefficient_mm_inv,P1,,extracted,transport
+lippmann_riegler_2004-transport-4a,lippmann_riegler_2004,transport,4a,drift_velocity_axis_value,P1,,extracted,transport
+lippmann_riegler_2004-transport-4b,lippmann_riegler_2004,transport,4b,diffusion_axis_value,P1,,extracted,transport
+lippmann_riegler_2004-transport-4a-experimental,lippmann_riegler_2004,experimental,4a,secondary_drift_velocity_measurements,P1,,extracted,experimental
+lippmann_riegler_2004-scatter-15,lippmann_riegler_2004,numerical,15,charge_pC_as_axis_label_vs_threshold_crossing_time_ns,P1,,extracted,numerical
+lippmann_riegler_2004-scatter-16,lippmann_riegler_2004,numerical,16,leading_cluster_position_step_as_plotted_vs_total_signal_charge_pC,P1,,extracted,numerical
+lippmann_riegler_2004-scatter-17,lippmann_riegler_2004,numerical,17,total_signal_charge_pC_vs_time_ns_as_plotted,P1,,extracted,numerical
+lippmann_riegler_2004-phase26-6,lippmann_riegler_2004,numerical,6,mean_charge_vs_spatial_steps,P1,,extracted,numerical
+lippmann_riegler_2004-phase26-8,lippmann_riegler_2004,numerical,8,induced_charge_spectrum_alternate,P1,,extracted,numerical
+lippmann_riegler_2004-phase26-11a,lippmann_riegler_2004,numerical,11a,mean_total_signal_charge_vs_field_alternate,P1,,extracted,numerical
+lippmann_riegler_2004-phase26-11b,lippmann_riegler_2004,numerical,11b,mean_induced_charge_vs_field_alternate,P1,,extracted,numerical
+lippmann_riegler_2004-phase27-13a,lippmann_riegler_2004,numerical,13a,induced_charge_vs_time_unshifted,P1,,extracted,numerical
+lippmann_riegler_2004-phase27-13b,lippmann_riegler_2004,numerical,13b,induced_charge_vs_time_shifted_to_common_20fC_threshold,P1,,extracted,numerical
+lippmann_riegler_2004-phase28-20a,lippmann_riegler_2004,numerical,20a,electron_density_contour_geometry_unknown_levels,P1,,extracted,numerical
+lippmann_riegler_2004-phase28-20b,lippmann_riegler_2004,numerical,20b,electron_density_contour_geometry_unknown_levels,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23a,lippmann_riegler_2004,numerical,23a,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23b,lippmann_riegler_2004,numerical,23b,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23c,lippmann_riegler_2004,numerical,23c,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23d,lippmann_riegler_2004,numerical,23d,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23e,lippmann_riegler_2004,numerical,23e,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase29-23f,lippmann_riegler_2004,numerical,23f,effective_townsend_coefficient_provisional_plotting_nodes,P1,,extracted,numerical
+ammosov_et_al_2004_dhcal-01,ammosov_et_al_2004_dhcal,experimental,Table 1,printed_induced_charge_summary,P1,,extracted,experimental
+ikram_et_al_2025-01,ikram_et_al_2025,experimental,Fig.6 caption,printed_gaussian_mean_strip_induced_charge,P1,,extracted,experimental
+cardarelli_et_al_2013-01,cardarelli_et_al_2013,experimental,Table 3,total_and_half_prompt_charge_at_working_points,P1,,extracted,experimental
+camarri_et_al_1998-01,camarri_et_al_1998,experimental,Table 1 / Section 3,sf6_dependent_efficiency_and_streamer_threshold_charge,P1,,extracted,experimental
+camarri_et_al_1998-02,camarri_et_al_1998,experimental,Section 3,full_efficiency_mean_avalanche_charge,P1,,extracted,experimental
+camarri_et_al_1998-03,camarri_et_al_1998,experimental,8,charge_spectra_vs_voltage,P1,,source_verified,experimental
+camarri_et_al_1998-04,camarri_et_al_1998,experimental,9,mean_avalanche_and_total_signal_charge_vs_voltage,P1,,source_verified,experimental
+golovatyuk_et_al_2003-01,golovatyuk_et_al_2003,experimental,3/5/6/7 fit boxes,printed_fit_parameters_provisional,P1,,extracted,experimental
+golovatyuk_et_al_2003-02,golovatyuk_et_al_2003,experimental,2/3,single_electron_spectra_and_amplitude_vs_voltage,P1,,source_verified,experimental
+chiodini_et_al_2009-01,chiodini_et_al_2009,experimental,3 discussion,laser_primary_ionization_fit,P1,,extracted,experimental
+chiodini_et_al_2009-02,chiodini_et_al_2009,experimental,5,pulse_height_spectra_vs_voltage,P1,,source_verified,experimental
+chiodini_et_al_2009-03,chiodini_et_al_2009,experimental,6,effective_townsend_coefficient_vs_field,P1,,source_verified,experimental
+stocco_et_al_2025-01,stocco_et_al_2025,numerical,Table 1 / Section 4,fitted_gamma_charge_model_parameters_auxiliary,P1,,extracted,numerical
+aielli_et_al_2016-01,aielli_et_al_2016,experimental,Tables 2/3,cross_gap_working_point_charges,P1,,extracted,experimental
+aielli_et_al_2016-02,aielli_et_al_2016,experimental,5/6/7/9/10,efficiency_prompt_ionic_and_charge_ratios_vs_field,P1,,source_verified,experimental
+lippmann_riegler_2004-phase33-22a,lippmann_riegler_2004,numerical,22a,signed_field_as_plotted_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase33-22b,lippmann_riegler_2004,numerical,22b,signed_field_as_plotted_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase33-22c,lippmann_riegler_2004,numerical,22c,signed_field_as_plotted_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase33-22d,lippmann_riegler_2004,numerical,22d,signed_field_as_plotted_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase34-24a,lippmann_riegler_2004,numerical,24a,radial_space_charge_field_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase34-24b,lippmann_riegler_2004,numerical,24b,radial_space_charge_field_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase34-24c,lippmann_riegler_2004,numerical,24c,radial_space_charge_field_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase34-24d,lippmann_riegler_2004,numerical,24d,radial_space_charge_field_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase35-19a,lippmann_riegler_2004,numerical,19a,electron_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase35-19b,lippmann_riegler_2004,numerical,19b,electron_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase35-19c,lippmann_riegler_2004,numerical,19c,electron_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase35-19d,lippmann_riegler_2004,numerical,19d,electron_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase35-19e,lippmann_riegler_2004,numerical,19e,electron_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase35-19f,lippmann_riegler_2004,numerical,19f,electron_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase36-21a,lippmann_riegler_2004,numerical,21a,net_ion_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase36-21b,lippmann_riegler_2004,numerical,21b,net_ion_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase36-21c,lippmann_riegler_2004,numerical,21c,net_ion_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase36-21d,lippmann_riegler_2004,numerical,21d,net_ion_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase36-21e,lippmann_riegler_2004,numerical,21e,net_ion_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+lippmann_riegler_2004-phase36-21f,lippmann_riegler_2004,numerical,21f,net_ion_density_arbitrary_units_provisional_nodes,P1,,extracted,numerical
+park_et_al_2016-01,park_et_al_2016,experimental,Table 1,cross_gap_efficiency_working_points,P1,,extracted,experimental
+park_et_al_2016-02,park_et_al_2016,experimental,Figures 7–9 / Table 2,charge_spectra_and_mean_charge_vs_voltage,P1,,source_verified,experimental
+atlas_2021-01,atlas_2021,experimental,Section 6.3 / Fig.34a,mean_current_per_count,P2,,extracted,experimental
+atlas_2021-02,atlas_2021,experimental,34a,module_average_charge_distribution,P2,,source_verified,experimental
+lee_et_al_2012-01,lee_et_al_2012,experimental,Section 4 / Fig. 3,mid_plateau_mean_induced_strip_charge,P1,,extracted,experimental
+lee_et_al_2012-02,lee_et_al_2012,experimental,Figures 3–6,mean_charge_and_spectra_vs_voltage_and_background,P1,,source_verified,experimental
+lee_et_al_2012-03,lee_et_al_2012,experimental,Figure 7,gamma_current_vs_count_rate,P2,,source_verified,experimental
+park_et_al_2016-03,park_et_al_2016,experimental,Conference slide 28,mean_pickup_charge_vs_gap_at_working_efficiency,P1,,extracted,experimental
+park_et_al_2016-04,park_et_al_2016,analytical,Conference slides 22–27,published_empirical_voltage_charge_fit,P2,,extracted,analytical
+naumann_et_al_2014-01,naumann_et_al_2014,experimental,7,induced_charge_vs_laser_focus_position,P1,,extracted,experimental
+naumann_et_al_2014-02,naumann_et_al_2014,mixed,Section 3.2,reported_effective_Townsend_coefficients_auxiliary,P1,,extracted,mixed
+ammosov_et_al_2002-05,ammosov_et_al_2002,experimental,5,mean_induced_charge_by_signal_class_vs_voltage,P2,,extracted,experimental
+ammosov_et_al_2002-06,ammosov_et_al_2002,experimental,6,streamer_probability_by_class_vs_voltage,P2,,extracted,experimental

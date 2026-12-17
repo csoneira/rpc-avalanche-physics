@@ -1,0 +1,5 @@
+# Phase 04: controlled avalanche path length and gas transport
+
+Seven panels, 103 measured plotted points. Fan Fig. 5: 37 signal-charge-equivalent electron counts versus distance at 100 kV/cm. Fig. 7: 14 measured effective coefficients (10 timing + 4 clear trigger subset); overlapping low-field markers excluded. Fig. 8a/b: 4/10 measured drift velocities. Stocco Fig. 2/3/4: 14 rate coefficient magnitudes with signs, 13 bulk velocities, 11 longitudinal diffusion measurements. No simulations or fit curves extracted. Do not equate Fig.5 charge-equivalent electron units with instantaneous electron population. Fan's high-field fitted alpha is not automatically unsuppressed. Stocco's Fig.2 rate units and sign retained; density normalization and bulk/flux distinction matter. All provisional; no fitting.
+
+[Manifest](phase04_manifest.json). Actual source crops and red overlays in local evidence archive. [Visual index](VISUAL_REVIEW.md). Cumulative plotted/tabulated rows: 2291 (not independent events).

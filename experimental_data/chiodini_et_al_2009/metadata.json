@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "paper_id": "chiodini_et_al_2009",
+  "citation": "G. Chiodini et al., Studies of electron drift velocity and charge spectra in RPC by a UV laser source, NIM A 602 (2009) 757–760",
+  "doi": "10.1016/j.nima.2008.12.132",
+  "url": "https://www.le.infn.it/~chiodini/allow_listing/pdf/14.pdf",
+  "locator": "printed pp.758–760, Eq.1 and Fig.3 discussion; Figs.5–6",
+  "context": {
+    "gaps": 1,
+    "gap_mm": 2,
+    "electrode_thickness_mm": 2,
+    "electrode_material": "linseed-oil-treated bakelite",
+    "prototype": "RPC II",
+    "resistivity_ohm_cm": 17000000000,
+    "gas_percent": {
+      "r134a": 94.7,
+      "isobutane": 5,
+      "sf6": 0.3
+    },
+    "reference_pressure_mbar": 1013,
+    "reference_temperature_C": 20,
+    "readout": "amplified peak voltage, gain 100, 50 ohm input",
+    "peak_to_estimated_total_avalanche_charge_pC_per_V_as_reported": 4,
+    "assumed_drift_velocity_um_ns": 145,
+    "k_factor": 0.7,
+    "calibration_note": "Use explicitly reported approximate conversion, not a reconstruction from imperfect PDF equation text; no assumption that this equals integrated prompt charge.",
+    "laser_rate_Hz_for_drift_measurements": 1,
+    "filter_transmission_for_drift_measurements": 0.1,
+    "figure5_start_distance_from_anode_mm": 1.5,
+    "figure6_selection": "exponential-like pulse height spectra only; absolute spot uncertainty ±0.1 mm excluded from plotted statistical error",
+    "overlap": "Golovatyuk 2003 prototype I is potentially related to RPC I in this study; RPC II distinct resistivity. Do not equate transport observations without cross-check."
+  },
+  "source_pdf_sha256": null,
+  "source_status": "public_source_text_accessible_image_unavailable",
+  "targets": [
+    {
+      "dataset_id": "chiodini_et_al_2009-01",
+      "figure": "3 discussion",
+      "observable": "laser_primary_ionization_fit",
+      "source_class": "experimental",
+      "status": "extracted",
+      "review_status": "pending_independent_review",
+      "data": [
+        "digitized/section_2_laser_ionization_fit.csv"
+      ]
+    },
+    {
+      "dataset_id": "chiodini_et_al_2009-02",
+      "figure": "5",
+      "observable": "pulse_height_spectra_vs_voltage",
+      "source_class": "experimental",
+      "status": "source_verified",
+      "review_status": "pending_independent_review",
+      "data": []
+    },
+    {
+      "dataset_id": "chiodini_et_al_2009-03",
+      "figure": "6",
+      "observable": "effective_townsend_coefficient_vs_field",
+      "source_class": "experimental",
+      "status": "source_verified",
+      "review_status": "pending_independent_review",
+      "data": []
+    }
+  ]
+}

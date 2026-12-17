@@ -1,0 +1,30 @@
+{
+  "paper_id": "shiroya_et_al_2019",
+  "figure": "3_gain",
+  "pdf_page_1based": 6,
+  "source_filename": "Shiroya_2019_J._Inst._14_P08007.pdf",
+  "source_sha256": "52032472ff580e13131b710b7ef9018f5ac5bda776c0c035c69f756a15e27ce6",
+  "status": "extracted_pending_independent_review",
+  "crop_pdf_points": null,
+  "xref": 98,
+  "axis_x": [
+    131,
+    504,
+    8200,
+    9000
+  ],
+  "axis_y": [
+    390,
+    72,
+    6.4,
+    7.2
+  ],
+  "log_x": false,
+  "log_y": false,
+  "x_quantity": "voltage_V",
+  "y_quantity": "gain_1e7",
+  "coordinate_bound": 1,
+  "method": "manual marker centres in native embedded raster",
+  "point_count": 5,
+  "notes": "Gain is calculated from charge and authors primary ionization estimate, not independent. Anomalous 8800 V drop reported by authors; retained."
+}

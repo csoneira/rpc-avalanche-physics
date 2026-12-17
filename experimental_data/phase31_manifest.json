@@ -1,0 +1,463 @@
+{
+  "phase": 31,
+  "base_commit": "d6f5baeb17ff07bc9abc3c1e2e710ebe97590292",
+  "date": "2026-12-16",
+  "status": "extracted_pending_source_image_and_independent_review",
+  "sources": {
+    "cardarelli_et_al_2013": {
+      "citation": "R. Cardarelli et al., Performance of RPCs and diamond detectors using a new very fast low noise preamplifier, JINST 8 P01003 (2013)",
+      "doi": "10.1088/1748-0221/8/01/P01003",
+      "url": "https://project-cms-rpc-endcap.web.cern.ch/rpc/UpscopeHighEta/RPCDevelopements/Korea/Korea/NewChamber10May2017/Documents/papier-Atlas_electronices.pdf",
+      "locator": "PDF page 7 (one-based), printed p.5, Table 3; preceding section 2.2",
+      "context": {
+        "gap_mm": 1,
+        "gaps": 1,
+        "strip_impedance_ohm": 50,
+        "gas_mixture": null,
+        "pressure_mbar": null,
+        "temperature_K": null,
+        "charge_selection": "working points at 90% efficiency; Fig.4 total gas charge curve cites Ref.6 PoS(RPC2012)069",
+        "possible_overlap": "Ref.6 and later presentations of the same electronics working points; not separate campaigns",
+        "charge_definitions": "Total charge per count in gas; half-prompt charge delivered to preamplifier; not the same observable",
+        "threshold_discrepancy": "Table 3 gives 4,14,26 fC (SiGe,Si,oscilloscope); Fig.3 discussion gives 4,10,100 fC. Preserve both, do not reconcile."
+      },
+      "source_pdf_sha256": null,
+      "method": "explicit published table/prose/fit box transcription; no inferred graphical point positions",
+      "rights": "not established for reproducing image; only numerical facts archived"
+    },
+    "camarri_et_al_1998": {
+      "citation": "P. Camarri, R. Cardarelli, A. Di Ciaccio, R. Santonico, Streamer suppression with SF6 in RPCs operated in avalanche mode, NIM A 414 (1998) 317–324",
+      "doi": "10.1016/S0168-9002(98)00576-2",
+      "url": "https://art.torvergata.it/retrieve/e291c0d4-885d-cddb-e053-3a05fe0aa144/NIMA_414_2-3_317.pdf",
+      "locator": "printed p.320 Table 1 and p.321 discussion of Fig.9; p.322 Figs.8–9",
+      "context": {
+        "gaps": 1,
+        "gap_mm": 2,
+        "electrode_material": "bakelite",
+        "electrode_thickness_mm": 2,
+        "source": "cosmic ray telescope",
+        "base_gas_ratio": "C2H2F4/C4H10=97/3, SF6 additions as labelled; final normalized fractions not inferred",
+        "reference_pressure_mbar": 1010,
+        "reference_temperature_C": 20,
+        "voltage_kind": "operating voltage rescaled to reference P,T",
+        "charge_definition": "fast avalanche signal from recombined three strip waveforms, charge integration in pulse interval; not total gas transported charge",
+        "streamer_threshold_definition": "1% streamers",
+        "waveform_count_per_voltage": "100–200",
+        "charge_precision": "approximate values stated in prose; no uncertainty given"
+      },
+      "source_pdf_sha256": null,
+      "method": "explicit published table/prose/fit box transcription; no inferred graphical point positions",
+      "rights": "not established for reproducing image; only numerical facts archived"
+    },
+    "golovatyuk_et_al_2003": {
+      "citation": "V. Golovatyuk, F. Grancagnolo, R. Perrino, Laser beam studies of RPC behaviour in avalanche mode, NIM A 508 (2003) 29–33",
+      "doi": "10.1016/S0168-9002(03)01272-5",
+      "url": "https://citeseerx.ist.psu.edu/document?doi=c55027214b42859024615bd6780447d4aff6414f&repid=rep1&type=pdf",
+      "locator": "printed pp.31–32, Figs.3,5,6,7 fit boxes",
+      "context": {
+        "gap_mm": 2,
+        "gaps": 1,
+        "electrode_thickness_mm": 2,
+        "electrode_material": "linseed-oil-treated bakelite",
+        "gas_as_printed": "97% C2H2F4, 3% isobutane, 0.1% SF6; sums to 100.1%, not normalized",
+        "excitation": "337 nm pulsed N2 laser; impurity-mediated ionization",
+        "readout": "central strip, voltage amplifier gain 1000",
+        "figure3": "single-electron signal amplitude versus voltage; linear trend described by text",
+        "figure5": "drift time vs position, E/p=84.2 (V/cm)/mmHg",
+        "figures6_7": "irradiation at 5 Hz; electrode/rate degradation, not instantaneous avalanche-population suppression",
+        "fit_caveat": "P1..P5 and adjacent printed errors retained; exact fit-box attribution provisional due to interleaved PDF text; do not infer double-exponential parameter formula or units without image."
+      },
+      "source_pdf_sha256": null,
+      "method": "explicit published table/prose/fit box transcription; no inferred graphical point positions",
+      "rights": "not established for reproducing image; only numerical facts archived"
+    },
+    "chiodini_et_al_2009": {
+      "citation": "G. Chiodini et al., Studies of electron drift velocity and charge spectra in RPC by a UV laser source, NIM A 602 (2009) 757–760",
+      "doi": "10.1016/j.nima.2008.12.132",
+      "url": "https://www.le.infn.it/~chiodini/allow_listing/pdf/14.pdf",
+      "locator": "printed pp.758–760, Eq.1 and Fig.3 discussion; Figs.5–6",
+      "context": {
+        "gaps": 1,
+        "gap_mm": 2,
+        "electrode_thickness_mm": 2,
+        "electrode_material": "linseed-oil-treated bakelite",
+        "prototype": "RPC II",
+        "resistivity_ohm_cm": 17000000000,
+        "gas_percent": {
+          "r134a": 94.7,
+          "isobutane": 5,
+          "sf6": 0.3
+        },
+        "reference_pressure_mbar": 1013,
+        "reference_temperature_C": 20,
+        "readout": "amplified peak voltage, gain 100, 50 ohm input",
+        "peak_to_estimated_total_avalanche_charge_pC_per_V_as_reported": 4,
+        "assumed_drift_velocity_um_ns": 145,
+        "k_factor": 0.7,
+        "calibration_note": "Use explicitly reported approximate conversion, not a reconstruction from imperfect PDF equation text; no assumption that this equals integrated prompt charge.",
+        "laser_rate_Hz_for_drift_measurements": 1,
+        "filter_transmission_for_drift_measurements": 0.1,
+        "figure5_start_distance_from_anode_mm": 1.5,
+        "figure6_selection": "exponential-like pulse height spectra only; absolute spot uncertainty ±0.1 mm excluded from plotted statistical error",
+        "overlap": "Golovatyuk 2003 prototype I is potentially related to RPC I in this study; RPC II distinct resistivity. Do not equate transport observations without cross-check."
+      },
+      "source_pdf_sha256": null,
+      "method": "explicit published table/prose/fit box transcription; no inferred graphical point positions",
+      "rights": "not established for reproducing image; only numerical facts archived"
+    },
+    "stocco_et_al_2025": {
+      "citation": "D. Stocco, M. Pulver, C.M. Franck, Markov modeling of performance deterioration in irradiated resistive plate chambers, EPJC 85 (2025) 1381",
+      "doi": "10.1140/epjc/s10052-025-15105-w",
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-025-15105-w",
+      "locator": "Section 4, Eq.30 and Table 1",
+      "context": {
+        "gap_mm": 1.6,
+        "gaps": 1,
+        "electrode_thickness_mm": 1.6,
+        "gas": "standard mixture as described; numeric fractions not assumed",
+        "excitation": "662 keV Cs-137 gammas",
+        "classification": "model parameters fitted to efficiency curves, not direct measured charge",
+        "erratum": "https://doi.org/10.1140/epjc/s10052-025-15172-z; notice located; parameter review pending"
+      },
+      "source_pdf_sha256": null,
+      "method": "explicit published table/prose/fit box transcription; no inferred graphical point positions",
+      "rights": "not established for reproducing image; only numerical facts archived"
+    }
+  },
+  "tables": [
+    {
+      "path": "cardarelli_et_al_2013/digitized/table_3_working_points.csv",
+      "id": "cardarelli_et_al_2013-01",
+      "class": "experimental",
+      "count": "primary",
+      "columns": [
+        "front_end",
+        "gap_mm",
+        "voltage_V",
+        "nominal_field_kV_cm",
+        "efficiency_percent",
+        "mean_total_gas_charge_fC",
+        "mean_half_prompt_charge_fC",
+        "threshold_table_fC",
+        "threshold_text_fC",
+        "mean_total_gas_charge_pC",
+        "mean_half_prompt_charge_pC"
+      ],
+      "rows": [
+        [
+          "SiGe",
+          1,
+          5800,
+          58,
+          90,
+          2000,
+          35,
+          4,
+          4,
+          2,
+          0.035
+        ],
+        [
+          "Si",
+          1,
+          6050,
+          60.5,
+          90,
+          4500,
+          125,
+          14,
+          10,
+          4.5,
+          0.125
+        ],
+        [
+          "oscilloscope",
+          1,
+          6300,
+          63,
+          90,
+          8500,
+          225,
+          26,
+          100,
+          8.5,
+          0.225
+        ]
+      ]
+    },
+    {
+      "path": "camarri_et_al_1998/digitized/table_1_and_section_3_thresholds.csv",
+      "id": "camarri_et_al_1998-01",
+      "class": "experimental",
+      "count": "primary",
+      "columns": [
+        "sf6_percent_as_labelled",
+        "gap_mm",
+        "V50_V",
+        "V95_V",
+        "V98_V",
+        "V_streamer_1pct_V",
+        "nominal_streamer_field_kV_cm",
+        "mean_avalanche_signal_charge_at_streamer_threshold_pC_approx",
+        "charge_source",
+        "charge_uncertainty_pC"
+      ],
+      "rows": [
+        [
+          0,
+          2,
+          8300,
+          8700,
+          8800,
+          9000,
+          45,
+          1,
+          "Sec.3 prose; Fig.9",
+          null
+        ],
+        [
+          1,
+          2,
+          8700,
+          9200,
+          9400,
+          10300,
+          51.5,
+          3,
+          "Sec.3 grouped prose; Fig.9",
+          null
+        ],
+        [
+          2,
+          2,
+          8950,
+          9400,
+          9600,
+          10600,
+          53,
+          3,
+          "Sec.3 grouped prose; Fig.9",
+          null
+        ],
+        [
+          5,
+          2,
+          9600,
+          10000,
+          10300,
+          11200,
+          56,
+          3,
+          "Sec.3 grouped prose; Fig.9",
+          null
+        ]
+      ]
+    },
+    {
+      "path": "camarri_et_al_1998/digitized/section_3_full_efficiency_charge.csv",
+      "id": "camarri_et_al_1998-02",
+      "class": "experimental",
+      "count": "primary",
+      "columns": [
+        "sf6_group_percent_as_labelled",
+        "gap_mm",
+        "efficiency_condition_as_reported",
+        "voltage_V",
+        "mean_avalanche_signal_charge_pC_approx",
+        "charge_uncertainty_pC"
+      ],
+      "rows": [
+        [
+          "0;1;2;5",
+          2,
+          "full detection efficiency",
+          null,
+          0.6,
+          null
+        ]
+      ]
+    },
+    {
+      "path": "golovatyuk_et_al_2003/digitized/printed_fit_boxes.csv",
+      "id": "golovatyuk_et_al_2003-01",
+      "class": "experimental",
+      "count": "primary",
+      "columns": [
+        "figure",
+        "observable",
+        "chi2_as_printed",
+        "ndf_as_printed",
+        "P1",
+        "P1_adjacent_error",
+        "P2",
+        "P2_adjacent_error",
+        "P3",
+        "P3_adjacent_error",
+        "P4",
+        "P4_adjacent_error",
+        "P5",
+        "P5_adjacent_error",
+        "attribution_status"
+      ],
+      "rows": [
+        [
+          "3",
+          "single electron amplitude vs HV",
+          20.89,
+          12,
+          -6.153,
+          0.06723,
+          0.548,
+          0.005561,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "provisional text fit box"
+        ],
+        [
+          "5",
+          "drift time vs position",
+          4.539,
+          5,
+          22.16,
+          0.01657,
+          91.29,
+          0.2926,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "provisional text fit box"
+        ],
+        [
+          "6",
+          "signal amplitude vs irradiation time",
+          381.1,
+          243,
+          0.3864,
+          0.001242,
+          0.6616,
+          0.009722,
+          -10,
+          0.02048,
+          1.743,
+          0.1412,
+          -0.7741,
+          0.05857,
+          "provisional text fit box"
+        ],
+        [
+          "7",
+          "signal delay vs irradiation time",
+          300.1,
+          243,
+          30.18,
+          0.03156,
+          -0.3891,
+          0.02876,
+          -4.024,
+          0.6235,
+          -0.4533,
+          0.01449,
+          -45.74,
+          8.482,
+          "provisional text fit box"
+        ]
+      ]
+    },
+    {
+      "path": "chiodini_et_al_2009/digitized/section_2_laser_ionization_fit.csv",
+      "id": "chiodini_et_al_2009-01",
+      "class": "experimental",
+      "count": "primary",
+      "columns": [
+        "prototype",
+        "gap_mm",
+        "voltage_V",
+        "distance_from_anode_mm",
+        "mean_primary_ionizations_per_pulse_full_transmission",
+        "printed_plus_minus",
+        "source_locator"
+      ],
+      "rows": [
+        [
+          "RPC II",
+          2,
+          10500,
+          1.5,
+          115,
+          20,
+          "Fig.3 discussion"
+        ]
+      ]
+    },
+    {
+      "path": "stocco_et_al_2025/digitized/table_1_model_parameters.csv",
+      "id": "stocco_et_al_2025-01",
+      "class": "numerical",
+      "count": "auxiliary_model",
+      "columns": [
+        "gap_mm",
+        "resistivity_ohm_cm_fitted",
+        "cell_area_mm2_fitted",
+        "mean_charge_slope_below_streamer_pC_per_kV_fitted",
+        "mean_charge_slope_above_streamer_pC_per_kV_fitted",
+        "hit_rate_ABS22_3m_Hz_cm2_fitted",
+        "hit_rate_ABS22_6m_Hz_cm2_fitted",
+        "turnon_voltage_V_fixed",
+        "streamer_voltage_V_fixed",
+        "streamer_charge_at_onset_pC_fixed",
+        "streamer_charge_slope_pC_per_kV_fixed",
+        "avalanche_gamma_theta_fixed",
+        "streamer_gamma_theta_fixed"
+      ],
+      "rows": [
+        [
+          1.6,
+          86200000000,
+          37.2,
+          5.4,
+          30,
+          373,
+          105,
+          7350,
+          8000,
+          110,
+          50,
+          1,
+          5
+        ]
+      ]
+    }
+  ],
+  "derived": {
+    "path": "cardarelli_et_al_2013/derived/table_3_charge_ratios.csv",
+    "rows": 3,
+    "formula": "ratio of means, total/(half prompt) and total/(2*half prompt); second assumes authors' stated symmetric split; not event-wise ratio"
+  },
+  "blockers": [
+    "Naumann 2014 pp.6–7, Fonte/Peskov 2002 Figs.2/6, Chiodini 2009, Golovatyuk 2003, Cardarelli 2013 and Camarri 1998: public PDF text accessible; screenshot retrieval failed. No source-image gate satisfied.",
+    "Fonte Figure 3 18 printed condition rows already archived; not counted again. Figs.2/6 source-verified only; Fig.2 histogram and convolution have different printed bin scales; Fig.6 fast-charge ordinate arbitrary units.",
+    "Stocco 2025 parameter set fitted to existing ECOgas efficiencies; auxiliary numerical model record only; no independent measured charge. Erratum content not yet independently reviewed.",
+    "Cardarelli gas composition not explicitly established in inspected section; possible data reuse from cited Ref.6. Source thresholds differ between table and text.",
+    "Golovatyuk fit box mapping provisional due to text interleaving; no curve regeneration from unknown function; no individual experimental points claimed.",
+    "Chiodini 2009 no pulse-height bins or transport graph coordinates recovered. Reported calibration and initial ionization estimate preserved. No new saturation model fit."
+  ],
+  "counts": {
+    "prior_primary_representation_rows": 38402,
+    "new_primary_representation_rows": 13,
+    "cumulative_primary_representation_rows": 38415,
+    "new_derived_rows": 3,
+    "additional_derived_rows": 110,
+    "alternate_source_rows": 210,
+    "auxiliary_model_parameter_sets_added": 1,
+    "graphical_records": 99,
+    "existing_png_comparisons": 56,
+    "accepted_datasets": 0
+  }
+}

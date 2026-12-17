@@ -1,0 +1,35 @@
+{
+  "paper_id": "blanco_fonte_lopes_2023",
+  "figure": "2a_eff",
+  "pdf_page_1based": 3,
+  "source_filename": "s13360-023-04647-1.pdf",
+  "source_sha256": "be18aae93338f47d1f81d2b5c67857f7067a2dbe66491f1d75235edb985a59b4",
+  "status": "extracted_pending_independent_review",
+  "crop_pdf_points": [
+    50,
+    56,
+    223,
+    221
+  ],
+  "xref": null,
+  "axis_x": [
+    70.3775,
+    202.46,
+    5000,
+    6600
+  ],
+  "axis_y": [
+    202.323,
+    64.502,
+    0,
+    1
+  ],
+  "log_x": false,
+  "log_y": false,
+  "x_quantity": "voltage_per_gap_V",
+  "y_quantity": "efficiency_fraction",
+  "coordinate_bound": 0.5,
+  "method": "vector marker bounding-box midpoint",
+  "point_count": 18,
+  "notes": "Two 1 mm gaps; 97.5% R134a, 2.5% SF6; cosmic-ray muon trigger. Repeated voltages retained. Mean temperature 20.3 C, pressure 1001 mbar."
+}

@@ -1,0 +1,99 @@
+{
+  "pdf_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+  "source_file": "2000_High_Resolution_TOF.pdf",
+  "page_index": 11,
+  "printed_page": 12,
+  "figure": 6,
+  "grid_step_pt": 0.12,
+  "y_grid_offset_pt": 0.08,
+  "coordinate_allowance_pt": 0.4,
+  "panels": {
+    "methane01": {
+      "gas": "Methane",
+      "gap_mm": 0.1,
+      "path_range": [
+        12,
+        899
+      ],
+      "min_grid": [
+        1064,
+        1010
+      ],
+      "unique": 183,
+      "paths": 887,
+      "x": [
+        127.8,
+        222.36
+      ],
+      "y": [
+        230.72,
+        139.76
+      ],
+      "x_ticks": [
+        127.8,
+        175.08,
+        222.36
+      ],
+      "y_ticks": [
+        230.72,
+        212.36,
+        194.48,
+        176,
+        157.64,
+        139.76
+      ],
+      "crop": [
+        102,
+        92,
+        245,
+        251
+      ],
+      "sha256": "c2252687c7b921aba3c9ec6222e01a296503e6cb4b35e77566c22f4044e7c150",
+      "blob": "e0846a4e18fe6f0de364718adb7c42ab5af4f580"
+    },
+    "standard01": {
+      "gas": "Standard RPC mixture",
+      "gap_mm": 0.1,
+      "path_range": [
+        1879,
+        2852
+      ],
+      "min_grid": [
+        3289,
+        1048
+      ],
+      "unique": 387,
+      "paths": 973,
+      "x": [
+        394.8,
+        488.04
+      ],
+      "y": [
+        229.76,
+        139.28
+      ],
+      "x_ticks": [
+        394.8,
+        441.24,
+        488.04
+      ],
+      "y_ticks": [
+        229.76,
+        211.4,
+        193.52,
+        175.64,
+        157.64,
+        139.28
+      ],
+      "crop": [
+        369,
+        82,
+        502,
+        251
+      ],
+      "sha256": "603795b8ee211afcedcdc6a5bc6cf9b4c9634a23db89fe3961844c937e14be24",
+      "blob": "abf4567767ef9988e97fbd180475c45c7198f006"
+    }
+  },
+  "coordinate_allowance_note": "Conservative analyst-assigned coordinate allowance covering observed intermediate tick residuals (max 0.312 pt); not a statistical uncertainty or independently verified digitization error."
+}

@@ -1,0 +1,53 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_5",
+  "figure": "6.5",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_filename": "Dissertation.pdf",
+  "pdf_page_1based": 117,
+  "printed_page": 103,
+  "evidence_kind": "numerical",
+  "source_role": "unsuppressed_baseline",
+  "independent_of_figure_6_7": null,
+  "temperature_K": 296.15,
+  "pressure_mbar": 970,
+  "observable": "induced_charge_spectrum",
+  "axis_x": [
+    188.4194793701172,
+    398.0135498046875,
+    0,
+    1000000000
+  ],
+  "axis_y": [
+    281.94384765625,
+    143.986083984375,
+    0,
+    3
+  ],
+  "log_y": true,
+  "log_floor_pt": 309.5585021972656,
+  "coordinate_bound_pt": 0.5,
+  "crop_pdf_points": [
+    157,
+    102,
+    423,
+    339
+  ],
+  "point_count": 187,
+  "series": [
+    {
+      "series_id": "path_5_4",
+      "path": 5,
+      "start": 4,
+      "end": 377,
+      "point_count": 187,
+      "floor_count": 48,
+      "voltage_kV": 3,
+      "voltage_assignment": "caption",
+      "diagnostic_visible_mean_pC": 32212630.600216057
+    }
+  ],
+  "status": "extracted_pending_independent_review",
+  "notes": "Lippmann (2003) dissertation, Fig. 6.5, printed p.103, PDF p.117. Numerical timing RPC at 3 kV, space charge disabled, T=296.15 K, p=970 mbar. Charge abscissa includes factor 10^8; plotted range 0 to 10^9 pC. Printed mean induced charge 5.0e7 pC; visible-width diagnostic mean approximately 3.22e7 pC. Unresolved discrepancy: displayed range may omit tail/overflow; full spectrum unavailable. Do not equate diagnostic mean with author mean, or infer missing counts. Log floor marked separately; no assumed counts there. This is an intentionally unphysical unsuppressed numerical baseline, not a measured avalanche charge. Graphical sensitivity +/-0.5 PDF point, not statistical error.",
+  "method": "Positive-width horizontal vector intervals; exact segment indices; endpoints rounded to 0.001 PDF point."
+}

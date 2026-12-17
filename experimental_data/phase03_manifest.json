@@ -1,0 +1,47 @@
+{
+  "phase": 3,
+  "source_records": [
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": 3,
+      "page": 9,
+      "trace_intervals": 1634,
+      "series": 18,
+      "condition_labels": 18,
+      "status": "extracted",
+      "calibration": "experimental_data/fonte_peskov_2002/scripts/figure_3_calibration.json"
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "figure": 5,
+      "page": 3,
+      "points": 13,
+      "status": "extracted",
+      "series": "SST"
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "tables": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "pages": [
+        5,
+        17
+      ],
+      "rows": 29,
+      "duplicate_reference": 1,
+      "status": "extracted"
+    },
+    {
+      "paper": "lopes_fonte_mangiarotti_2012",
+      "figure": 1,
+      "page": 2,
+      "status": "source_inspected_raster_overlaps_not_digitized"
+    }
+  ],
+  "visual_evidence": "Actual high-resolution crops and overlays in local phase03 archive. GitHub has reconstructed SVGs, not source overlays for these new panels.",
+  "acceptance": "pending independent review; no model fitting"
+}

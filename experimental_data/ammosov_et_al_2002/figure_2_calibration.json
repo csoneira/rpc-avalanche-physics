@@ -1,0 +1,110 @@
+{
+  "source_filename": "2002_Study_of_the_avalanc.pdf",
+  "pdf_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+  "page_index": 8,
+  "printed_page": 9,
+  "figure": 2,
+  "source_class": "experimental",
+  "coordinate_system": "PyMuPDF page points; origin top left",
+  "x_axis": {
+    "scale": "log10",
+    "anchors": [
+      [
+        267.68377685546875,
+        0.1
+      ],
+      [
+        458.2728576660156,
+        1
+      ]
+    ],
+    "path_indices": [
+      52,
+      65
+    ]
+  },
+  "y_axis": {
+    "scale": "log10",
+    "anchors": [
+      [
+        290.36865234375,
+        1
+      ],
+      [
+        491.5452880859375,
+        0.001
+      ]
+    ],
+    "path_indices": [
+      41,
+      2
+    ],
+    "additional_ticks": [
+      [
+        357.42791748046875,
+        0.1
+      ],
+      [
+        424.4871826171875,
+        0.01
+      ]
+    ]
+  },
+  "plot_bounds_pt": [
+    168.13682556152344,
+    270.18597412109375,
+    479.78314208984375,
+    491.5452880859375
+  ],
+  "marker_path_indices": [
+    96,
+    95,
+    94,
+    93,
+    92,
+    91,
+    90,
+    89,
+    88
+  ],
+  "guide_path_index": 87,
+  "guide_vertices": [
+    [
+      210.40652465820312,
+      481.7802734375
+    ],
+    [
+      295.44647216796875,
+      329.75799560546875
+    ],
+    [
+      311.4542541503906,
+      296.2283935546875
+    ],
+    [
+      320.7090759277344,
+      290.36865234375
+    ],
+    [
+      458.2728576660156,
+      290.36865234375
+    ]
+  ],
+  "boundary_snap_pt": 0.01,
+  "coordinate_allowance_pt": 0.25,
+  "coordinate_allowance_note": "analyst-assigned graphical allowance, not statistical error; conservative relative to marker center / guide differences",
+  "source_render": {
+    "crop_pt": [
+      112,
+      263,
+      488,
+      542
+    ],
+    "dpi": 72,
+    "width_px": 376,
+    "height_px": 279,
+    "colorspace": "grayscale, black-only vector source; antialias preserved; no threshold or subsequent resize",
+    "sha256": "95a066e05a3b3307c4a2293f022d6e74227f073beb8b953b7e8a02a56df5a450",
+    "git_blob": "dc44695bd94e009c5b71a327449cb9981bb42b4d"
+  }
+}

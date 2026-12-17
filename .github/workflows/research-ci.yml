@@ -33,5 +33,7 @@ jobs:
           python -m unittest discover -s DOCUMENTATION/COLLABORATION -p "test_check_handoff.py"
       - name: Verify preserved evidence
         run: python tools/verify_evidence.py
+      - name: Verify frozen scalar and literature evidence
+        run: python tools/verify_freeze_evidence.py
       - name: Focused software and model regressions
         run: python -m pytest -q -p no:cacheprovider fonte1996/tests

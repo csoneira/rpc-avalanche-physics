@@ -1,0 +1,5 @@
+series_id,point_index,pdf_path_index,pdf_x_pt,pdf_y_pt,error_top_pt,error_bottom_pt
+streamer_A_fraction,0,314,324.21,582.522,577.123,587.697
+streamer_A_fraction,1,317,346.471,495.014,486.016,503.788
+streamer_A_fraction,2,320,390.991,468.244,453.848,482.417
+streamer_A_fraction,3,323,435.512,450.248,436.076,464.646

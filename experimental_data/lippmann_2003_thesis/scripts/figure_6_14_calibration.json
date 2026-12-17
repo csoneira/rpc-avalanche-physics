@@ -1,0 +1,72 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_14",
+  "figure": "6.14",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_filename": "Dissertation.pdf",
+  "pdf_page_1based": 126,
+  "printed_page": 112,
+  "gap_mm": 2,
+  "evidence_kind": "numerical",
+  "observable": "total_signal_charge_spectrum",
+  "axis_x": [
+    221.97705,
+    399.052,
+    0,
+    80
+  ],
+  "axis_y": [
+    645.405273,
+    441.379,
+    0,
+    140
+  ],
+  "log_y": false,
+  "log_floor_pt": null,
+  "coordinate_bound_pt": 0.5,
+  "crop_pdf_points": [
+    177,
+    422,
+    441,
+    677
+  ],
+  "point_count": 279,
+  "series": [
+    {
+      "series_id": "path_16_4",
+      "path": 16,
+      "start": 4,
+      "end": 103,
+      "point_count": 50,
+      "candidate_voltage_kV": 9.5,
+      "assignment_status": "inferred_from_printed_mean",
+      "printed_mean_pC": 5.24,
+      "diagnostic_visible_mean_pC": 5.245892034421374
+    },
+    {
+      "series_id": "path_18_0",
+      "path": 18,
+      "start": 0,
+      "end": 176,
+      "point_count": 88,
+      "candidate_voltage_kV": 9.75,
+      "assignment_status": "inferred_from_printed_mean",
+      "printed_mean_pC": 16.3,
+      "diagnostic_visible_mean_pC": 16.306783571056116
+    },
+    {
+      "series_id": "path_18_176",
+      "path": 18,
+      "start": 176,
+      "end": 458,
+      "point_count": 141,
+      "candidate_voltage_kV": 10,
+      "assignment_status": "inferred_from_printed_mean",
+      "printed_mean_pC": 33.6,
+      "diagnostic_visible_mean_pC": 33.57028211768174
+    }
+  ],
+  "status": "extracted_pending_independent_review",
+  "notes": "Lippmann (2003) dissertation, printed p.112, PDF p.126, section 6.2.4. Numerical 1.5-D simulation of a 2 mm single-gap trigger RPC, 500 steps, gas C2F4H2/i-C4H10/SF6 96.7/3/0.3%. At 10 kV and above, some events with unstable electric field were stopped and skipped; author warns mean charge at 10 kV may be underestimated because skipped events tend to be large. Not experimental evidence. Preserve printed means separately from the digitized graphical intervals. No independent exact bin counts reconstructed. Graphical bound ±0.5 PDF point on both axes, not physical error. Total signal charge: printed means include inefficient events. Axis printed counts/50 fC, but adjacent graphical step widths are approximately 0.5 pC (factor ten discrepancy). Do not reinterpret as per-bin counts or density. Second and third paths have a clipped interval near the left side (top-frame crossings; absent horizontal segment). No reconstruction of missing counts. Diagnostic means use visible horizontal segments only, agreeing with printed values; voltage assignment inferred, not proof of normalization or completeness.",
+  "method": "Positive-width horizontal vector intervals; exact segment indices; endpoints rounded to 0.001 PDF point."
+}

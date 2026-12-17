@@ -1,0 +1,4 @@
+figure,voltage_kV,printed_mean_pC,selection,candidate_series_id,voltage_assignment_status,diagnostic_visible_mean_pC
+6.13,9.5,0.46,Q>0.1 pC,path_5_4,tentative_by_elimination,0.17190097312
+6.13,9.75,1.17,Q>0.1 pC,path_10_0,inferred_from_printed_mean,1.1750782342
+6.13,10,2.25,Q>0.1 pC,path_10_87,inferred_from_printed_mean,2.2506505411

@@ -1,0 +1,38 @@
+{
+  "dataset_id": "park_et_al_2016-03",
+  "paper_id": "park_et_al_2016",
+  "source_class": "experimental",
+  "source_version": "Sung Park, RPC2016 conference presentation, slides 22–28",
+  "source_url": "https://indico.ugent.be/event/1/contributions/37/attachments/29/32/SungParkRPC2016-cms-Feb13.pdf",
+  "pdf_sha256": null,
+  "method": "direct transcription of printed PDF text layer; not graphical digitization",
+  "gap_count": 2,
+  "gap_mm": [
+    1,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2
+  ],
+  "gas_percent": {
+    "C2H2F4": 95.2,
+    "iC4H10": 4.5,
+    "SF6": 0.3
+  },
+  "gas_provenance": "associated Park journal campaign metadata from Phase 37; conference slides inspected do not independently establish gas composition",
+  "primary_ionization": "cosmic muons, associated journal campaign; conference confirmation pending",
+  "threshold_mV": 1,
+  "observable": "mean pickup signal charge, not transported charge or electron population",
+  "uncertainty": "printed +/-; definition unverified",
+  "selection": "95% efficiency nominally, 94% for 1.2 mm; slide 28 threshold 1 mV",
+  "voltage": "HV as printed, not asserted environmental normalization for conference values",
+  "pressure_temperature": null,
+  "rate_hz_cm2": null,
+  "duplication": "same six-gap campaign as Phase 37, different observable; journal Table 2 counterpart not yet recovered; do not treat as independent of efficiency or fit parameters",
+  "status": "extracted",
+  "validation": "source table image, source PDF hash and independent review pending",
+  "auxiliary_dataset": "park_et_al_2016-04",
+  "auxiliary_class": "published empirical fit to experimental pickup charge, not independent observations",
+  "rights": "numerical facts only; no PDF archived"
+}

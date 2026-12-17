@@ -1,0 +1,34 @@
+{
+  "paper_id": "aielli_et_al_2003",
+  "source_filename": "1-s2.0-S0168900203012683-main.pdf",
+  "source_sha256": "462c5ecd8e4ff46048ed277a1fde14465233b9fc49ad587bf74206c07db16cec",
+  "pdf_page_1based": 2,
+  "figure": "2",
+  "dataset_id": "aielli_et_al_2003-01",
+  "axis_calibration": [
+    324.895,
+    452.122,
+    9000,
+    11000,
+    215.742,
+    106.537,
+    0,
+    80
+  ],
+  "y_log10": false,
+  "crop_pdf_points": [
+    282,
+    85,
+    500,
+    242
+  ],
+  "x_quantity": "gas_voltage_V",
+  "y_quantity": "total_avalanche_charge_pC",
+  "evidence_kind": "experimental",
+  "notes": "60Co gamma irradiation; gas voltage, not applied voltage. Experimental markers only, excluding authors logistic fit. Error endpoints from cap centers; statistical meaning not established.",
+  "point_count": 15,
+  "x_bound_pt": 0.5,
+  "y_bound_pt": 0.5,
+  "status": "extracted_pending_independent_review",
+  "method": "PDF vector marker centres or explicitly selected curve vertices; see raw path indices and reproduction script"
+}

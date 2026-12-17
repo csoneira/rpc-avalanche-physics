@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "paper_id": "ammosov_et_al_2004_dhcal",
+  "citation": "V. Ammosov et al., RPC as a detector for high granularity digital hadron calorimetry, DESY-04-057 (2004), preprint dated 27 February 2004.",
+  "url": "https://lss.fnal.gov/archive/other1/desy-04-057.pdf",
+  "version": "DESY preprint, Table 1, printed p.5",
+  "doi": null,
+  "related_publication": "10.1016/j.nima.2004.07.015 (related journal title; exact version equivalence not established)",
+  "source_sha256": null,
+  "rights": "Not established; numerical facts only",
+  "method": "Direct transcription of published table from accessible PDF text; screenshot retrieval failed.",
+  "context": {
+    "gaps": 1,
+    "gap_mm": 1.2,
+    "cathode_glass_mm": 1,
+    "anode_glass_mm": 0.67,
+    "charge_readout": "7 x 7 cm2 cathode-side pad",
+    "test_particles": "5 GeV/c positive hadron beam and cosmic rays in study; specific Table 1 event sample not identified",
+    "pressure_mbar": null,
+    "temperature_K": null,
+    "charge_integration_window_ns": null
+  },
+  "source_status": "public_source_text_verified_not_byte_hashed",
+  "targets": [
+    {
+      "dataset_id": "ammosov_et_al_2004_dhcal-01",
+      "figure": "Table 1",
+      "observable": "printed_induced_charge_summary",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "data": "digitized/printed_charge_summaries.csv"
+    }
+  ]
+}
