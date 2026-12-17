@@ -109,8 +109,16 @@ def main():
             require(not d["scientifically_accepted"], "Dataset acceptance changed")
             refs.extend((e["path"], e["sha"]) for e in d["evidence"])
     require(len(refs) == 110 and len(axis["records"]) == axis["paired_overlay_count"] == 51
-            and axis["axis_approved"] == axis["scientifically_accepted"] == 0, "Axis review scope")
-    for v in axis["records"]:
+            and axis["axis_approved"] == 51 and axis["scientifically_accepted"] == 0, "Axis review scope")
+    approval = decisions["axis_gallery_approval"]
+    require(decisions["axis_approved_overlay_views"] == approval["approved_count"] == 51
+            and approval["reconstruction_count"] == 78 and not approval["scientifically_accepted"]
+            and axis["approval"]["reviewed_gallery_commit"] == approval["reviewed_gallery_commit"]
+            and len(approval["records"]) == 51, "User axis approval scope")
+    for v, approved in zip(axis["records"], approval["records"]):
+        require(v["axis_review_status"] == approved["axis_review_status"] == "approved_by_user"
+                and all(v[k] == approved[k] for k in ("overlay_path", "overlay_sha", "source_path",
+                                                        "source_sha", "reconstructions")), "Axis approval evidence changed")
         refs.extend([(v["overlay_path"], v["overlay_sha"]), (v["source_path"], v["source_sha"])])
         refs.extend((e["path"], e["sha"]) for e in v["reconstructions"])
     require(len(refs) == 290, "Axis reference count")
@@ -120,7 +128,7 @@ def main():
     for path, digest in sorted(set(refs)):
         check_blob(path, digest)
     print(f"Literature evidence PASS: {len(refs)} references ({len(set(refs))} unique), "
-          "51 approved overlay views, 51 axis-review entries, zero scientifically accepted")
+          "51 approved overlay views, 51 user-approved axis-review entries, zero scientifically accepted")
     print("No external source/physical validation claim.")
 
 

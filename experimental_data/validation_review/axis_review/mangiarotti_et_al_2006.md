@@ -2,11 +2,11 @@
 
 [Return to axis review](README.md) · [Overlay-only gallery](../mangiarotti_et_al_2006.md)
 
-Compare left and right: check physical quantities, units, numerical values, log/linear scales, axis ranges and series identities. Existing graphical approvals are unchanged.
+Compare left and right: check physical quantities, units, numerical values, log/linear scales, axis ranges and series identities. Both graphical and numerical-axis reviews approved by user on 2026-12-17; scientific acceptance remains pending.
 
 #### figure 1 models
 
-Reconstruction: new CSV plot. Axis review: **pending**.
+Reconstruction: new CSV plot. Axis review: **approved by user**.
 
 Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.
 
@@ -16,7 +16,7 @@ Review axes derived from archived numerical values; limits and scale must be com
 
 #### figure 1
 
-Reconstruction: existing reconstruction. Axis review: **pending**.
+Reconstruction: existing reconstruction. Axis review: **approved by user**.
 
 | Approved overlay (left) | Numerical reconstruction (right) |
 |---|---|

@@ -4,7 +4,7 @@
   "stage": "numerical-axis review",
   "overlay_count": 51,
   "paired_overlay_count": 51,
-  "axis_approved": 0,
+  "axis_approved": 51,
   "scientifically_accepted": 0,
   "records": [
     {
@@ -21,8 +21,9 @@
           "sha": "4676fc506be12b495457cae48e30c1192d987d5e"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "aielli_et_al_2003",
@@ -38,8 +39,9 @@
           "sha": "9ddd772221af356b64db020a800fe8093b6bf86c"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "aielli_et_al_2003",
@@ -55,8 +57,9 @@
           "sha": "77dd75404f3ee7777d9a0e5888db8f360d696427"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "ammosov_et_al_2002",
@@ -72,8 +75,9 @@
           "sha": "d21af8e498c0114b189223da4b70455925f142e1"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "ammosov_et_al_2002",
@@ -89,8 +93,9 @@
           "sha": "d35d2f3eed48a02557379612f50ca3ed60e7f3b2"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "ammosov_et_al_2002",
@@ -106,8 +111,9 @@
           "sha": "c4d4c61375ed5dc18146e6cfe252c92afa90aa7e"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "ammosov_et_al_2002",
@@ -123,8 +129,9 @@
           "sha": "49ddf1ca6bc27f1824649846469ec71aa80786b7"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "ammosov_et_al_2002",
@@ -140,8 +147,9 @@
           "sha": "099903ab34e6ccdbcbd3284027871f66d958f000"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "blanco_fonte_lopes_2023",
@@ -157,8 +165,9 @@
           "sha": "a2ef4d223bd2afb9fff2ff0c2abfc2dd1d535ed1"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fan_et_al_2022",
@@ -174,8 +183,9 @@
           "sha": "85316e1f8f06779f5ab54fe2b18145d061b408ec"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fan_et_al_2022",
@@ -195,8 +205,9 @@
           "sha": "f396bb163256cf5e23df93728e827be128a01bd5"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fonte_peskov_2002",
@@ -212,8 +223,9 @@
           "sha": "d2b2611178cb834b0ca4209c8ae45b23a60e8154"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fonte_peskov_2002",
@@ -229,8 +241,9 @@
           "sha": "e1e963d57723e2c8174a0c8b930000bbb1a08186"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fonte_peskov_2002",
@@ -246,8 +259,9 @@
           "sha": "e8caf2172750e108131be8a37ff293b0d001a854"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fonte_peskov_2002",
@@ -263,8 +277,9 @@
           "sha": "d35a2ccbfdf4dc3d4d579fdd29552ba6e7e1c72b"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fonte_peskov_2002",
@@ -280,8 +295,9 @@
           "sha": "272b7f4ef147551c56e7a45e69081a316df4aed7"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fonte_peskov_2002",
@@ -297,8 +313,9 @@
           "sha": "e953222303cfd6f07f96a4ca9d5dd493c0ab2e5f"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fonte_peskov_2002",
@@ -314,8 +331,9 @@
           "sha": "7306b54641b304f1aeaadd1b4063118d8da5c060"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fonte_peskov_2002",
@@ -331,8 +349,9 @@
           "sha": "52820393bde4d123e6ac45eb2b513c4cba52b9f3"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "fonte_peskov_2002",
@@ -348,8 +367,9 @@
           "sha": "255604112bdfbb953dc31867cf3074e82a473999"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -369,10 +389,11 @@
           "sha": "ddebbd519a4c487ce3ad05fc55fd30970833a7a7"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -392,10 +413,11 @@
           "sha": "0b38f72055df7ecffd5d128b663f3e3cc952e0d2"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -415,10 +437,11 @@
           "sha": "4c03a5326fd3b0a5961a1d743e33fc71e58ec734"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -438,10 +461,11 @@
           "sha": "1b7579aec991fe2de3d0e429714dd65483e324ac"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -457,11 +481,12 @@
           "sha": "6b367263bdd0027b4b32482f2f756d8677c21ca9"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
         "Very large archived pC values require unit/calibration review; no rescaling applied."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -481,10 +506,11 @@
           "sha": "29ae724f95462774c73f1deb344b6cd684a9ba67"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -504,10 +530,11 @@
           "sha": "086e319dacde2ea32b8963eaef66356b18f99d5f"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -523,10 +550,11 @@
           "sha": "916baaf508377b1cb7a96af2f38c1ec3086cf87b"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -542,11 +570,12 @@
           "sha": "dddeea0267b6203063c37e6a5cb21357779f1b49"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
         "171/177 intervals plotted on log y; six nonpositive ordinates excluded, retained in CSV."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -562,11 +591,12 @@
           "sha": "05f07061b837d6f3b2f4911bb18d183380a582ed"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
         "Right: extrema versus snapshot time, not the spatial profiles on the left."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -638,11 +668,12 @@
           "sha": "15a2f6253ec63ea2cbfd6761eeb7bdf60692aebf"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
         "Selected overlay vertices, split by physical units; panel h uses abscissa as printed."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -658,10 +689,11 @@
           "sha": "332170c21bed6964848a9cb7e44e30b2630d929c"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -677,10 +709,11 @@
           "sha": "e4312eb11313d27dba4708e565e70b3193c9ab1e"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -696,8 +729,9 @@
           "sha": "be012197412c3dbc792984194b465befa729616d"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -713,8 +747,9 @@
           "sha": "334bb00a3e3343cf0dd12f5413cee3a2b433f7d3"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_2003_thesis",
@@ -734,8 +769,9 @@
           "sha": "db59f8f2eeadb222ddf9e79f6d05289d8eb55e36"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_riegler_2003",
@@ -751,8 +787,9 @@
           "sha": "d71071673f09d409a219aca1ab63cbf8489cf9a8"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_riegler_2003",
@@ -768,10 +805,11 @@
           "sha": "aa86a1e5c749948f209299aac1c21798ffbf7d32"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_riegler_2004",
@@ -799,8 +837,9 @@
           "sha": "ebe6c099196769b8a9ccbce28da980af789a6ef9"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_vincke_riegler_2009",
@@ -816,8 +855,9 @@
           "sha": "6120124d9ef91dcb4af240c549aa443d069094d4"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lippmann_vincke_riegler_2009",
@@ -833,8 +873,9 @@
           "sha": "cf80d6936a167c9663107102151cfc79e827a1e5"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "lopes_fonte_mangiarotti_2012",
@@ -850,10 +891,11 @@
           "sha": "6eacadcca1f478265c049524dc3913c491c37db0"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Source crop lacks original axis labels; numerical axes can be inspected but full source-axis verification is pending."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "mangiarotti_et_al_2006",
@@ -869,10 +911,11 @@
           "sha": "870bbd8523154943c28a384436a09ebb6819a538"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "mangiarotti_et_al_2006",
@@ -888,8 +931,9 @@
           "sha": "70a7bd04816b5f606d51557fce08f444b5305b00"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "naumann_et_al_2014",
@@ -905,10 +949,11 @@
           "sha": "f8b33c2457da8d858596331a1645440c7278d1c5"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Thresholded source derivative; full-fidelity source remains pending."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "proto_et_al_2022",
@@ -924,8 +969,9 @@
           "sha": "a35db71778252adf168806333ff630bdc38e78b8"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "proto_et_al_2022",
@@ -941,11 +987,12 @@
           "sha": "cd2512255414c78f543d5ac042442927e55fc4f5"
         }
       ],
-      "axis_review_status": "pending",
+      "axis_review_status": "approved_by_user",
       "notes": [
         "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
         "Source crop lacks original axis labels; numerical axes can be inspected but full source-axis verification is pending."
-      ]
+      ],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "rcc_2026",
@@ -965,8 +1012,9 @@
           "sha": "0e4ee19258121f574ec1797572325d9a16308112"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "shiroya_et_al_2019",
@@ -986,8 +1034,9 @@
           "sha": "a83549a2e2b17ca6e22415c24fe8fff81e608b97"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "stocco_et_al_2024",
@@ -1003,8 +1052,9 @@
           "sha": "822cd8cbc511d340927231be8c408f3e1af9f1f5"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     },
     {
       "paper": "stocco_et_al_2024",
@@ -1020,8 +1070,20 @@
           "sha": "09beddab1528186ed1b00155aedf780a1a5b906c"
         }
       ],
-      "axis_review_status": "pending",
-      "notes": []
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
     }
-  ]
+  ],
+  "approval": {
+    "date": "2026-12-17",
+    "reviewer": "user",
+    "statement": "all of them are perfect. Great job.",
+    "scope": "All 51 displayed side-by-side numerical-axis comparisons (78 reconstruction references). User visual approval only, including disclosed limitations; does not establish independent source audit or dataset scientific acceptance.",
+    "reviewed_gallery_commit": "fff1fa7ca407cf5935362cc1947abf2fc4782aab",
+    "reviewed_gallery_blob": "936e517b90d21e152983ff802b61ee9e52ecbadf",
+    "reviewed_manifest_blob": "95f857e69db8c42592e3ae09311cbfb369430f73",
+    "integrated_base": "5527b620cc770fe78601bf39188200f22326ad18",
+    "scientifically_accepted": false
+  }
 }

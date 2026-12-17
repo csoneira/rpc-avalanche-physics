@@ -5,7 +5,7 @@ Long-term goal: a computationally efficient, physically justified avalanche mode
 | Stage | Objective | Dependency and exit evidence |
 | --- | --- | --- |
 | A1 | Recover existing scalar frozen geometry, exact fit evaluations and charge history through 43 ns | Optional, lowest-cost. Use historical AXISYM-046 as specification only; reauthorize new packet if desired. Verify exact source hashes, publish CSV/JSON and SVG; no new solver. |
-| A2 | Complete literature scientific acceptance | Review paired axes, source identities, units, charge definition, uncertainty, gap/field/gas, selection and source class; resolve missing overlay/source issues. Accept series independently; graphical approval is not enough. |
+| A2 | Complete literature scientific acceptance | Both displayed graphical and numerical-axis galleries have user approval. Complete independent source identity, unit/calibration, charge definition, uncertainty, gap/field/gas, selection and source-class checks; resolve missing overlay/source issues as appropriate. Accept series independently; graphical approval is not enough. |
 | A3 | Define compatible benchmark subsets | Predeclare calibration, validation and holdout sets, avoid duplicate data, match weighting, electronics, geometry and charge observables. |
 | B1 (C2) | Finish reference electron collection | Optional after resources and explicit authorization. Preserve 43 ns checkpoint, require measured host gates. Collection N/peak<=1e-6 and Qe_rem/abs(Qe)<=1e-5 with losses/residuals; do not equate projection stability with final charge. |
 | B2 (C3) | Quantify numerical convergence of integrated charges | Complete B1; targeted axial/radial/time/domain controls and exact final-charge comparison; quantify uncertainty. |
