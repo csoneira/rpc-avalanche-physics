@@ -268,3 +268,7 @@ User requested only source-overlaid digitization figures in the validation repor
 ### Phase 51 — complete gallery user approval (2026-12-17)
 
 User reviewed the overlay-only gallery at `b7f422342d848fb2e81fcead1669f457d5765eec` and stated: “truly all the figures are excellent.” All 51 displayed overlay views across 16 publications are graphically approved (43 additional views, 8 reaffirmed). The decision register records every displayed and original evidence blob SHA. No automatic dataset-level promotion from grouped views, no new extraction, no scientific acceptance; missing overlays and partial extraction limitations remain. [Register](validation_review/decisions.json).
+
+### Phase 52 — side-by-side numerical-axis review
+
+User requested approved overlay on left and numerical reconstruction on right. Added [axis review gallery](validation_review/axis_review/README.md), 51 paired overlay entries, independent of the completed overlay-only review. Reused existing numerical reconstructions, isolated the numerical panel of existing three-panel comparisons, generated additional CSV-axis plots with explicit configurations and recorded exact source and reconstruction blob IDs. New plots use data-derived review limits; source scale and units remain for review. Six nonpositive intervals in Lippmann thesis Fig. 6.11 are excluded from log display but retained numerically. No numerical changes, new acceptance or inferred missing data.
