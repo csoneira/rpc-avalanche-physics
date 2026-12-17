@@ -2,7 +2,7 @@
 
 [Return to overlay gallery](README.md) · [Supporting evidence directory](../aielli_et_al_2003/)
 
-Only source-superimposed digitization figures are displayed. Standalone originals, reconstructions, numerical tables and spatial grids remain in the evidence directory.
+**All displayed overlays approved by the user on 2026-12-17.** Only source-superimposed digitization figures are displayed. Standalone originals, reconstructions, numerical tables and spatial grids remain in the evidence directory.
 
 **figure 1** · **Validated by user**
 

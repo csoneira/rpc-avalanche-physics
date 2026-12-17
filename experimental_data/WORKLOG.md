@@ -264,3 +264,7 @@ User assessment: excellent. Five source comparisons (2, 3a, 3b, 5, 6) approved; 
 ### Phase 51 — overlay-only human review (2026-12-16)
 
 User requested only source-overlaid digitization figures in the validation report. Gallery and publication review pages now display 36 existing PNG overlays, 14 overlay-only SVG views extracted from the right-hand comparison panel without changing source pixels or overlay geometry, and one additional field-extrema SVG overlay. All original artifacts are preserved. Eight approved views remain approved; 51 views total. The additional view does not resolve the historical comparison count. No new extraction or scientific acceptance. [Overlay gallery](validation_review/README.md).
+
+### Phase 51 — complete gallery user approval (2026-12-17)
+
+User reviewed the overlay-only gallery at `b7f422342d848fb2e81fcead1669f457d5765eec` and stated: “truly all the figures are excellent.” All 51 displayed overlay views across 16 publications are graphically approved (43 additional views, 8 reaffirmed). The decision register records every displayed and original evidence blob SHA. No automatic dataset-level promotion from grouped views, no new extraction, no scientific acceptance; missing overlays and partial extraction limitations remain. [Register](validation_review/decisions.json).
