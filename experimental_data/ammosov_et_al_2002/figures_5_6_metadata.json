@@ -1,0 +1,26 @@
+{
+  "paper_id": "ammosov_et_al_2002",
+  "source_pdf_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+  "source_version": "arXiv:hep-ex/0204026v1",
+  "source_class": "experimental",
+  "gas_composition_percent": {
+    "Ar": 54,
+    "iC4H10": 36,
+    "CF3Br": 10
+  },
+  "gap_mm": 2,
+  "laser_wavelength_nm": 337,
+  "laser_pulse_duration_ns": 8,
+  "relative_laser_intensity": "approximately 1",
+  "primary_electron_count": null,
+  "pressure": null,
+  "temperature": null,
+  "observable_by_figure": {
+    "5": "mean induced charge by signal class; avalanche and two streamer types",
+    "6": "probability of each streamer class; not mutually exclusive by assumption"
+  },
+  "error_note": "visible vertical line endpoints only; missing endpoints not inferred; statistical meaning not established; one-sided recorded endpoints may be hidden by marker",
+  "dependencies": "same experimental campaign as Figures 2–4; figures 5 and 6 share scan conditions, event pairing not established; do not fit streamer charge as avalanche multiplication",
+  "rights": "user authorized limited figure crop archival; independent license not established",
+  "validation": "extracted with source crop and CSV-based comparison; independent review pending"
+}

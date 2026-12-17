@@ -1,0 +1,22 @@
+# AXISYM-005: isolate artificial radial-wall sensitivity
+
+Owner CODEX. One objective: measure the effect of moving the outer radial wall from 1 to 2 mm at unchanged radial and axial cell widths, using the accepted AXISYM-004 48x250 synthetic collection case as baseline. No solver changes, dependency installs, new cases beyond the one prescribed trajectory and tiny software test, earlier trajectory reruns, physical claims, or promotions. The unresolved axial peak sensitivity remains separate.
+
+1. Confirm principal checkout ~/REPOSITORIES/rpc-avalanche-physics, clean state, upstream origin/develop, no competing writer. Fetch explicit develop/test/main without pruning or force, pin remote develop; read AGENTS, adapter and CONTINUATION from it. Require Sequence 12 READY AXISYM-005, descendant of 11867f6adad519330c421fa1e1d8dcb1eabc94ae; main 821087811e8ba9247712fbac53985287dea85b49 and test a61ef06934a28258513746d2131ecce25281f83f. Fast-forward only. Inspect exact-source push/PR CI; stop if failed. Verify exact solver, transport, analyzer, legacy tests and input hashes against AXISYM-004 report; driver now accepts a keyword radius (default unchanged), record new driver/launcher/test SHA-256. Use existing Python/dependencies. Before expensive run, verify stored baseline analysis and manifest identities from docs/research_log/2026-12-15_14-27-59_codex_axisym_004.md and referenced NPZ checksum; baseline is collection_both2 in AXISYM-004-20261215T141949 under registered axisym-evidence. If unavailable or invalid, report BLOCKED, do not rerun.
+
+2. Run once with single-thread environment and plugin autoload disabled:
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+export PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 MPLBACKEND=Agg
+python3 -B -m pytest -q -p no:cacheprovider fonte1996/tests/test_axisymmetric.py fonte1996/tests/test_axisymmetric_charge.py fonte1996/tests/test_axisymmetric_mesh_plan.py fonte1996/tests/test_axisymmetric_domain_plan.py
+```
+If 18 tests pass, run one driver and one independent persisted-data analysis:
+```bash
+python3 -B fonte1996/software/run_axisymmetric_domain_check.py --output "$OUTPUT"
+python3 -B fonte1996/software/analyze_axisymmetric_charge.py --input "$OUTPUT" --output "$ANALYSIS"
+```
+OUTPUT is a new absolute external directory under registered axisym-evidence; ANALYSIS is a new absolute external file. >=200 MB free; 20,000 step budget, one 96x250 case, radius 2 mm, gap 2.5 mm, 85 ns, 2.5 ns saves, CFL .4, MUSCL. Preserve stdout/stderr, timing, manifests and raw histories outside Git. Target 3 min agent work, review/stop by 5 min; if still running preserve bounded durable job with exclusive lock, log and PID/start identity and publish RUNNING; never terminate a writer merely for timing. No extra cases or retries.
+
+3. Verify exact case inventory, accepted horizon, manifest and payload hashes, source/input identity and finite metrics. Require normalized signed-charge, moment and eventual-count residuals <1e-10, final N/peak <1e-6 and Ca>0. Compare with verified 48x250 baseline (1 mm radius, dr=20.833333 um, dz=10 um). Report Qe, Qtot, ratio, sampled peak N, anode/cathode/radial escapes, first sampled completion, and N/R_rms/centroid at 10,25,47.5 ns where both N/peak>1e-6; absolute and relative differences for nonzero quantities, absolute for near-zero escapes. Use percentage = 100*(new-old)/old; 1% relative endpoint sensitivity is a provisional diagnostic, not pass/fail. Also report maximum population difference across common saved times normalized by baseline sampled peak; shape comparisons only when both populations exceed cutoff. No new field calculations required. Negligible radial escape does not bound electrostatic wall error; this comparison tests combined artificial Dirichlet and absorbing-wall sensitivity at low gain only. Report timings, steps, source and payload hashes, inherited PCHIP warning, limitations and any failure. No extrapolation to high gain, formal convergence or dielectric/ion waveform claims.
+
+4. Publish one timestamped exchange record and replacement CONTINUATION, Sequence 13, actual status and Owner CHATGPT (or RUNNING owner CODEX if durable job active), Base exact fetched head, packet/evidence links and actual offset-aware time. Validate shared checker with previous/expected base and proposed tree. Expected-parent push, verify changed paths (only report and handover), remote/local SHA, main/test unchanged. No source fixes or next READY from Codex. End common two-line footer, last line actual time. Stop.

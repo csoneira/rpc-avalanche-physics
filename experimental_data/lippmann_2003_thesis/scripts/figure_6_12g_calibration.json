@@ -1,0 +1,111 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_12g",
+  "figure": "6.12g",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_filename": "Dissertation.pdf",
+  "pdf_page_1based": 125,
+  "printed_page": 111,
+  "evidence_kind": "numerical",
+  "gap_mm": 2,
+  "voltage_kV": 10,
+  "simulation_steps": 500,
+  "snapshot_time_ns": 15.48,
+  "point_count": 95,
+  "full_vertex_count": 848,
+  "series": [
+    {
+      "path": 36,
+      "observable": "electrons",
+      "axis_x": [
+        164.51467895507812,
+        263.1820068359375,
+        0,
+        2
+      ],
+      "axis_y": [
+        633.95458984375,
+        543.010437,
+        0,
+        4000000
+      ],
+      "x_unit": "mm",
+      "y_unit": "charges/step",
+      "full_vertex_count": 2,
+      "selected_vertex_count": 2
+    },
+    {
+      "path": 35,
+      "observable": "positive_ions",
+      "axis_x": [
+        164.51467895507812,
+        263.1820068359375,
+        0,
+        2
+      ],
+      "axis_y": [
+        633.95458984375,
+        543.010437,
+        0,
+        4000000
+      ],
+      "x_unit": "mm",
+      "y_unit": "charges/step",
+      "full_vertex_count": 275,
+      "selected_vertex_count": 15
+    },
+    {
+      "path": 37,
+      "observable": "negative_ions",
+      "axis_x": [
+        164.51467895507812,
+        263.1820068359375,
+        0,
+        2
+      ],
+      "axis_y": [
+        633.95458984375,
+        543.010437,
+        0,
+        4000000
+      ],
+      "x_unit": "mm",
+      "y_unit": "charges/step",
+      "full_vertex_count": 176,
+      "selected_vertex_count": 35
+    },
+    {
+      "path": 40,
+      "observable": "axial_field",
+      "axis_x": [
+        164.51467895507812,
+        263.1820068359375,
+        0,
+        2
+      ],
+      "axis_y": [
+        633.95458984375,
+        541.052185,
+        0,
+        9
+      ],
+      "x_unit": "mm",
+      "y_unit": "kV/mm",
+      "full_vertex_count": 395,
+      "selected_vertex_count": 43
+    }
+  ],
+  "crop_pdf_points": [
+    137,
+    105,
+    446,
+    658
+  ],
+  "coordinate_bound_pt": 0.5,
+  "simplification_tolerance_pt": 0.35,
+  "status": "extracted_pending_independent_review",
+  "notes": "Lippmann (2003) dissertation, Fig. 6.12, PDF p.125, printed p.111; explanatory text PDF p.124. One numerical event, 2 mm single-gap trigger RPC at 10 kV, 500 simulation steps, 120 GeV muon generates 20 primary clusters with 1–3 electron-ion pairs per cluster at t=0. Electrons drift towards anode at z=2 mm. Panels a–g: spatial profiles of electrons, positive ions, negative ions in charges/step (not charge density and not total population) and axial electric field in kV/mm (right ordinate). All axes linear; distinct charge multipliers by panel. Panel h: induced current in mA, horizontal axis printed 't [mm]' despite signal-time interpretation in context. Keep as-printed coordinate, do not assert independently verified ns conversion. 29 continuous vector paths, all 5398 available vertices recoverable from PDF. The full-resolution CSV archives retain all 5398 available vector vertices and original floating-point PDF coordinates. The companion compact CSVs retain 1022 selected vertices with exact source vertex IDs, rounded to 0.001 PDF pt; all initial species vertices in panel a and electron vertices in b; remaining paths simplified by Ramer-Douglas-Peucker tolerance 0.35 PDF pt plus extrema. Includes endpoints; do not treat as uniform spatial samples or as original 500 solver steps. For integration or detailed profile comparisons use the full vertex archives; the reproduction script verifies the extraction against the PDF. Nominal coordinate sensitivity ±0.5 pt each axis, not physical or statistical uncertainty. All profiles correlated within one event; not independent avalanche measurements. No fitting or scientific acceptance.",
+  "full_csv": "lippmann_2003_thesis/digitized/figure_6_12g_full.csv",
+  "full_csv_git_sha": "512e7c297b6c7fd4eb885cb1764a23b4966449c0",
+  "full_archive_status": "published"
+}

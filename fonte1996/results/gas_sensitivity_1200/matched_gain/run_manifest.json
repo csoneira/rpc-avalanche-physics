@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "proposal_id": "gas_sensitivity_1200",
+  "points": [
+    {
+      "point_id": "inverse_q4-000",
+      "physical": {
+        "law_id": "inverse_q4",
+        "q": 4,
+        "r": -1,
+        "matched_reference_field_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "inverse_q4-001",
+      "physical": {
+        "law_id": "inverse_q4",
+        "q": 4,
+        "r": -1,
+        "matched_reference_field_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "inverse_q4-002",
+      "physical": {
+        "law_id": "inverse_q4",
+        "q": 4,
+        "r": -1,
+        "matched_reference_field_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "power_q2-000",
+      "physical": {
+        "law_id": "power_q2",
+        "q": 2,
+        "r": 0,
+        "matched_reference_field_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "power_q2-001",
+      "physical": {
+        "law_id": "power_q2",
+        "q": 2,
+        "r": 0,
+        "matched_reference_field_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "power_q2-002",
+      "physical": {
+        "law_id": "power_q2",
+        "q": 2,
+        "r": 0,
+        "matched_reference_field_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "power_q6-000",
+      "physical": {
+        "law_id": "power_q6",
+        "q": 6,
+        "r": 0,
+        "matched_reference_field_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "power_q6-001",
+      "physical": {
+        "law_id": "power_q6",
+        "q": 6,
+        "r": 0,
+        "matched_reference_field_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "power_q6-002",
+      "physical": {
+        "law_id": "power_q6",
+        "q": 6,
+        "r": 0,
+        "matched_reference_field_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "exponential_q4-000",
+      "physical": {
+        "law_id": "exponential_q4",
+        "q": 4,
+        "r": 1,
+        "matched_reference_field_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "exponential_q4-001",
+      "physical": {
+        "law_id": "exponential_q4",
+        "q": 4,
+        "r": 1,
+        "matched_reference_field_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    },
+    {
+      "point_id": "exponential_q4-002",
+      "physical": {
+        "law_id": "exponential_q4",
+        "q": 4,
+        "r": 1,
+        "matched_reference_field_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      }
+    }
+  ],
+  "run_id": "matched_gain",
+  "state": "incomplete",
+  "executions": [
+    {
+      "point_id": "inverse_q4-000",
+      "physical": {
+        "law_id": "inverse_q4",
+        "q": 4,
+        "r": -1,
+        "matched_reference_field_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 4,
+        "r": -1
+      },
+      "E_V_m": 700000.0,
+      "alpha0_per_m": 2855.9528026129838,
+      "gain": 91474.1054305144,
+      "slope_m_V": 6.122448979591836e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/inverse_q4-000/result.npz",
+      "sha256": "7367138403ae25448a3b39a5aa0e3563b59fcef5a4e3ec9709cff562b34ae9ec"
+    },
+    {
+      "point_id": "inverse_q4-001",
+      "physical": {
+        "law_id": "inverse_q4",
+        "q": 4,
+        "r": -1,
+        "matched_reference_field_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 4,
+        "r": -1
+      },
+      "E_V_m": 775000.0000000001,
+      "alpha0_per_m": 4323.875309083054,
+      "gain": 32459419.499688204,
+      "slope_m_V": 4.994797086368365e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/inverse_q4-001/result.npz",
+      "sha256": "36c1a3031a1c2005ec38ca417a358263f30041f79d01c9187a89e3c1ceb98445"
+    },
+    {
+      "point_id": "inverse_q4-002",
+      "physical": {
+        "law_id": "inverse_q4",
+        "q": 4,
+        "r": -1,
+        "matched_reference_field_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 4,
+        "r": -1
+      },
+      "E_V_m": 850000.0,
+      "alpha0_per_m": 6084.2778337636255,
+      "gain": 37108479376.00602,
+      "slope_m_V": 4.152249134948097e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/inverse_q4-002/result.npz",
+      "sha256": "50f374c51f21ae4a8bf4a311934c15d50cb5d3844dfdb933f65e48d03160dd22"
+    },
+    {
+      "point_id": "power_q2-000",
+      "physical": {
+        "law_id": "power_q2",
+        "q": 2,
+        "r": 0,
+        "matched_reference_field_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 2,
+        "r": 0
+      },
+      "E_V_m": 650158.4248126362,
+      "alpha0_per_m": 2855.9528026129838,
+      "gain": 91474.1054305144,
+      "slope_m_V": 3.0761733197202878e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/power_q2-000/result.npz",
+      "sha256": "91db619cd2445c10feac0c39cff03956bc7602d2f1234d326975868cbb9cde29"
+    },
+    {
+      "point_id": "power_q2-001",
+      "physical": {
+        "law_id": "power_q2",
+        "q": 2,
+        "r": 0,
+        "matched_reference_field_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 2,
+        "r": 0
+      },
+      "E_V_m": 799982.0865163108,
+      "alpha0_per_m": 4323.875309083054,
+      "gain": 32459419.499688204,
+      "slope_m_V": 2.500055980890045e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/power_q2-001/result.npz",
+      "sha256": "c84b0412fbafcca6d854f7487ae1b7dea7eed584a7d754023acd73d1da166b94"
+    },
+    {
+      "point_id": "power_q2-002",
+      "physical": {
+        "law_id": "power_q2",
+        "q": 2,
+        "r": 0,
+        "matched_reference_field_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 2,
+        "r": 0
+      },
+      "E_V_m": 948960.641579735,
+      "alpha0_per_m": 6084.2778337636255,
+      "gain": 37108479376.00602,
+      "slope_m_V": 2.107568967950662e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/power_q2-002/result.npz",
+      "sha256": "a3d3192584b514e363edfddf008eb987c2ff3c60018213b85686bfa3ee50a837"
+    },
+    {
+      "point_id": "power_q6-000",
+      "physical": {
+        "law_id": "power_q6",
+        "q": 6,
+        "r": 0,
+        "matched_reference_field_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 6,
+        "r": 0
+      },
+      "E_V_m": 715122.7161251076,
+      "alpha0_per_m": 2855.9528026129838,
+      "gain": 91474.1054305144,
+      "slope_m_V": 8.390168379087438e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/power_q6-000/result.npz",
+      "sha256": "6078bb3b4849e28db879aac40638e576e58fbcd337dd53c8d5d04574b23c5f7b"
+    },
+    {
+      "point_id": "power_q6-001",
+      "physical": {
+        "law_id": "power_q6",
+        "q": 6,
+        "r": 0,
+        "matched_reference_field_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 6,
+        "r": 0
+      },
+      "E_V_m": 766303.7126543951,
+      "alpha0_per_m": 4323.875309083054,
+      "gain": 32459419.499688204,
+      "slope_m_V": 7.829793723974837e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/power_q6-001/result.npz",
+      "sha256": "0b7729877065d271eeef1f9b781800bfff3ea8d0fb24c3c83b2be22b4fd333d7"
+    },
+    {
+      "point_id": "power_q6-002",
+      "physical": {
+        "law_id": "power_q6",
+        "q": 6,
+        "r": 0,
+        "matched_reference_field_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 6,
+        "r": 0
+      },
+      "E_V_m": 811191.8444328783,
+      "alpha0_per_m": 6084.2778337636255,
+      "gain": 37108479376.00602,
+      "slope_m_V": 7.396524066627826e-06,
+      "status": "stopped: extreme density or step size",
+      "last_ns": 64.74151921449247,
+      "steps": 3662,
+      "raw": "raw/power_q6-002/result.npz",
+      "sha256": "8feee99da8cc9c7b3c988fa0efa96e01b8e92e5897a0c6be4960eba97ef5caad"
+    },
+    {
+      "point_id": "exponential_q4-000",
+      "physical": {
+        "law_id": "exponential_q4",
+        "q": 4,
+        "r": 1,
+        "matched_reference_field_V_m": 700000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 4,
+        "r": 1
+      },
+      "E_V_m": 696428.5714285715,
+      "alpha0_per_m": 2855.9528026129838,
+      "gain": 91474.1054305144,
+      "slope_m_V": 5.333333333333334e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/exponential_q4-000/result.npz",
+      "sha256": "c3b7037c7eb6ad2461be0826e32a91849a0495e8f4306691d09b20c04b973dab"
+    },
+    {
+      "point_id": "exponential_q4-001",
+      "physical": {
+        "law_id": "exponential_q4",
+        "q": 4,
+        "r": 1,
+        "matched_reference_field_V_m": 775000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 4,
+        "r": 1
+      },
+      "E_V_m": 774193.548387097,
+      "alpha0_per_m": 4323.875309083054,
+      "gain": 32459419.499688204,
+      "slope_m_V": 5.333333333333334e-06,
+      "status": "completed",
+      "last_ns": 70.0,
+      "steps": 3010,
+      "raw": "raw/exponential_q4-001/result.npz",
+      "sha256": "9bd052addf4c0d1cd689a557705c319d4a92985403f8a8747002de6e980ef7b5"
+    },
+    {
+      "point_id": "exponential_q4-002",
+      "physical": {
+        "law_id": "exponential_q4",
+        "q": 4,
+        "r": 1,
+        "matched_reference_field_V_m": 850000,
+        "photo": "signed",
+        "space": true,
+        "M": 1e-06
+      },
+      "computational": {
+        "n": 1200,
+        "duration_ns": 70,
+        "cfl": 0.35
+      },
+      "gas": {
+        "gap_m": 0.004,
+        "radius_m": 0.0003,
+        "sigma_m": 0.0003,
+        "x0_m": -0.0009,
+        "ne0": 100.0,
+        "vmax_m_s": 50000.0,
+        "ev_V_m": 30000.0,
+        "reference_E_V_m": 750000.0,
+        "reference_gain": 4000000.0,
+        "townsend_C_V_m": 3000000.0,
+        "photon_lambda_m": 0.0005
+      },
+      "law": {
+        "q": 4,
+        "r": 1
+      },
+      "E_V_m": 838235.2941176471,
+      "alpha0_per_m": 6084.2778337636255,
+      "gain": 37108479376.00602,
+      "slope_m_V": 5.333333333333334e-06,
+      "status": "stopped: extreme density or step size",
+      "last_ns": 64.17416127162353,
+      "steps": 4411,
+      "raw": "raw/exponential_q4-002/result.npz",
+      "sha256": "607f07eef9645fcd00a6f4a5ded7fcb6cb4c2752577fa8e83f94ada1a032453d"
+    }
+  ],
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "source_sha256": {
+    "run_gas_sensitivity.py": "0c59696e1c32b807b1735932637bfc5f257696853ecd9cd2124c1c5832d79e18",
+    "fonte_sim_fft.py": "231e196b1ad5df9f3f169db112f1fb39ca275da59f941c7c55a24b0338b8318f",
+    "gas_law.py": "86120ddd004263b77c648ce542eaad62eb3b4611cc564577b5fbf8155d91152b"
+  }
+}

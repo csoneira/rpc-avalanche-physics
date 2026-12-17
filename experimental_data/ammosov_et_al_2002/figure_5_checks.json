@@ -1,0 +1,14 @@
+{
+  "markers": 13,
+  "series_counts": {
+    "avalanche": 3,
+    "streamer_B": 8,
+    "streamer_A": 2
+  },
+  "visible_upper_endpoints": 7,
+  "visible_lower_endpoints": 9,
+  "roundtrip_residual_pt": 8.875001071828592e-7,
+  "x_tick_residual_pt": 0.18862500000017235,
+  "y_tick_residual_pt": 0.07490000000001373,
+  "independent_review": false
+}

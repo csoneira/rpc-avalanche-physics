@@ -1,0 +1,9 @@
+# Phase 19: exact PDF-vector digitization of Lippmann & Riegler Figure 7
+
+Recovered the original PDF already present in GitHub. All 16 plotted square-marker centres extracted from the original form object; calibrated axes, raw byte offsets, source hashes and coordinate sensitivity recorded. Compared against the historical 13-row extraction: 12 matches within 0.02 kV/mm, maximum matched ordinate difference 0.0372 mm^-1. Historical records remain immutable. The new 16 rows are distinct plotted markers in this benchmark collection, not independent of Figure 6 or the historical archive. The author identifies a proportional-mode weighting-field reference of 1.25/mm and a departure near 7.5 kV/mm. The digitization recovers the marked increase, up to 35.866 mm^-1 at 11.334 kV/mm. Do not equate this normalized charge observable to the effective multiplication coefficient.
+
+Published two original-form PNG previews (Helvetica substitute for Arial, exact original geometry, inspected overlay), complete raw and calibrated CSVs, historical comparison, and script. The PDF public screenshot service failed, but the archived original source form was recovered. Python extraction/rendering was executed in the ChatGPT environment; the standalone reproduction script is supplied but has not been run against the full PDF locally because binary transfer from the GitHub connector to the Python environment was not available. No model fitting or acceptance.
+
+Cumulative 12041 representation rows, 68 graphical records, 56 with online comparisons. The 12 previously missing graphical comparisons remain pending; this is a newly digitized figure. No changes outside experimental_data/.
+
+[Manifest](phase19_manifest.json) · [Review](lippmann_riegler_2003/validation/figure_7_review.md) · [CSV](lippmann_riegler_2003/digitized/figure_7.csv) · [Overlay](lippmann_riegler_2003/validation/figure_7_overlay.png) · [Script](lippmann_riegler_2003/scripts/reproduce_figure_7.py).

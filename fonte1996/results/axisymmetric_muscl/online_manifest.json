@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "data_kind": "synthetic_test",
+  "diffusion": "isotropic D_T=D_L",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "transport_sha256": {
+    "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+    "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153"
+  },
+  "source_sha256": {
+    "axisymmetric.py": "f6750a7a0c351f1dde493e322f3b9dc691e399c78a8266c1565b39645c73a938",
+    "run_axisymmetric_smoke.py": "a99aa55357da0e2634d850db87e8eacb3b9583674b8a2f1911468c1a64be74b2",
+    "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2",
+    "run_axisymmetric_transport_check.py": "2b807a116ae5c4a3238a4ab73ab648b5edd473e6f48814fc095a6f624f7d7d7d"
+  },
+  "Eapp_V_m": 750000.0,
+  "gap_m": 0.0025,
+  "outer_radius_m": 0.001,
+  "seed_N": 100.0,
+  "seed_z_m": 0.0002,
+  "seed_sigma_r_m": 5e-05,
+  "seed_sigma_z_m": 5e-05,
+  "cfl": 0.4,
+  "space": true,
+  "cases": [
+    {
+      "file": "case_00.npz",
+      "sha256": "e1d09fa1fb089729eed02c3402f7a2d8a268c66c972bd55d1e15d392c4647b69",
+      "nr": 40,
+      "nz": 250,
+      "advection": "upwind",
+      "duration_s": 2e-09,
+      "save_interval_s": 2e-09,
+      "actual_s": 2e-09,
+      "steps": 67,
+      "status": "completed",
+      "setup_s": 0.001898683999570494,
+      "integration_s": 0.4896929070000624,
+      "ms_per_step": 7.308849358209887,
+      "N": 146.23299892060854,
+      "R_rms_m": 7.14622931266146e-05,
+      "z_centroid_m": 0.0002999983035476834,
+      "sigma_z_m": 6.027572365312887e-05,
+      "losses_e": [
+        1.654265807341042e-07,
+        0.0,
+        7.628337712757553e-68
+      ],
+      "charge_residual_e": 2.4353155413112937e-14,
+      "relative_charge_residual": 1.5433747362860377e-16
+    },
+    {
+      "file": "case_01.npz",
+      "sha256": "537504f594be3be6a3ffb7c80008d959861fd5a910fdd107d49c7444a715fb8b",
+      "nr": 40,
+      "nz": 250,
+      "advection": "muscl",
+      "duration_s": 2e-09,
+      "save_interval_s": 2e-09,
+      "actual_s": 2e-09,
+      "steps": 92,
+      "status": "completed",
+      "setup_s": 0.0006739330001437338,
+      "integration_s": 0.8180511990003652,
+      "ms_per_step": 8.891860858699621,
+      "N": 146.2330054161492,
+      "R_rms_m": 7.146227983174526e-05,
+      "z_centroid_m": 0.00030000224367730046,
+      "sigma_z_m": 5.247227790238593e-05,
+      "losses_e": [
+        2.7735332969961846e-08,
+        0.0,
+        1.2985955543374855e-67
+      ],
+      "charge_residual_e": -4.268805764811172e-15,
+      "relative_charge_residual": 2.7053436647160008e-17
+    },
+    {
+      "file": "case_02.npz",
+      "sha256": "b069a10959d4e443c8185e5a75b322323ca8f58ed637258c3bce727b918e633e",
+      "nr": 80,
+      "nz": 500,
+      "advection": "upwind",
+      "duration_s": 2e-09,
+      "save_interval_s": 2e-09,
+      "actual_s": 2e-09,
+      "steps": 170,
+      "status": "completed",
+      "setup_s": 0.0006532239995067357,
+      "integration_s": 4.281065058999957,
+      "ms_per_step": 25.182735641176215,
+      "N": 146.23319170921684,
+      "R_rms_m": 7.167644851307299e-05,
+      "z_centroid_m": 0.0002999997273494194,
+      "sigma_z_m": 5.5976977153455915e-05,
+      "losses_e": [
+        3.7404406416155737e-10,
+        0.0,
+        1.545679352058468e-112
+      ],
+      "charge_residual_e": 7.731526913116973e-15,
+      "relative_charge_residual": 4.8998266698611834e-17
+    },
+    {
+      "file": "case_03.npz",
+      "sha256": "b537b7b6f79ffa69030444d7259ab3b65561bc21bff61e825bbb550c668aa66b",
+      "nr": 80,
+      "nz": 500,
+      "advection": "muscl",
+      "duration_s": 2e-09,
+      "save_interval_s": 2e-09,
+      "actual_s": 2e-09,
+      "steps": 220,
+      "status": "completed",
+      "setup_s": 0.0011779830001614755,
+      "integration_s": 6.351506982999126,
+      "ms_per_step": 28.870486286359665,
+      "N": 146.233132205845,
+      "R_rms_m": 7.167642930872856e-05,
+      "z_centroid_m": 0.00030000096438027624,
+      "sigma_z_m": 5.1598310528994916e-05,
+      "losses_e": [
+        1.5692633780300365e-11,
+        0.0,
+        2.6609946804718006e-112
+      ],
+      "charge_residual_e": 5.057387392150357e-15,
+      "relative_charge_residual": 3.2051018038972025e-17
+    }
+  ]
+}

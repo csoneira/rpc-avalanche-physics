@@ -1,0 +1,104 @@
+{
+  "base_commit": "dd16ccde518b0ab32792e5a33ad9841889006dee",
+  "entries": [
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_2_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/ammosov_et_al_2002/figure_2_axes.svg",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_2_comparison.svg",
+      "source_sha": "7970914db4a3fd6e74910736e941b6efa7c72e67",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_5_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/ammosov_et_al_2002/figure_5_axes.svg",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_5_comparison.svg",
+      "source_sha": "aade0012a760380ad2250d7f7021368548fa4a1e",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_6_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/ammosov_et_al_2002/figure_6_axes.svg",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_6_comparison.svg",
+      "source_sha": "20c2a93a08a92c9deac832ad0f5d1f6c45d9362a",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_2_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_2_axes.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_2_comparison.svg",
+      "source_sha": "46aebb2bbc5dae8ca9cbef654f62474ffbe5d062",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane01_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_isobutane01_axes.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane01_comparison.svg",
+      "source_sha": "90a38d7bdd6202341a2071c7083a6c6b1404f5a5",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane03_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_isobutane03_axes.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane03_comparison.svg",
+      "source_sha": "f5c5e0372aaf9aab6a97ef477ff25da283ff4301",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_methane01_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_methane01_axes.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane01_comparison.svg",
+      "source_sha": "6ca583e056a6debd60a7d389e434abb338fd4777",
+      "axis_status": "axis labels added verbatim from original comparison caption"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_methane03_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_methane03_axes.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane03_comparison.svg",
+      "source_sha": "9a5e33106cfa10485f1201900f214d87acb91bfe",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_standard01_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_standard01_axes.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard01_comparison.svg",
+      "source_sha": "ef98edd030738d1bb1d2a6da48fbbbacb383af49",
+      "axis_status": "axis labels added verbatim from original comparison caption"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_standard03_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_standard03_axes.svg",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard03_comparison.svg",
+      "source_sha": "dd23079b7e3286e44515db18d98c9ac168b6c500",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/lopes_fonte_mangiarotti_2012/figure_1_total_isobutane_partial_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/lopes_fonte_mangiarotti_2012/figure_1_total_isobutane_partial_axes.svg",
+      "source_path": "experimental_data/lopes_fonte_mangiarotti_2012/figures/figure_1_total_isobutane_partial_comparison.svg",
+      "source_sha": "a9545937885b201cc697de0245c8d1725b8010df",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/naumann_et_al_2014/figure_7_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/naumann_et_al_2014/figure_7_axes.svg",
+      "source_path": "experimental_data/naumann_et_al_2014/figures/figure_7_comparison.svg",
+      "source_sha": "dde137674935af0201a05cf42ff3f5c523960c93",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/proto_et_al_2022/figure_10a_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/proto_et_al_2022/figure_10a_axes.svg",
+      "source_path": "experimental_data/proto_et_al_2022/figures/figure_10a_comparison.svg",
+      "source_sha": "969c4cea61575917400406728cf30c1acbaa8706",
+      "axis_status": "existing numerical axes, not re-audited"
+    },
+    {
+      "display_path": "experimental_data/validation_review/overlay_views/proto_et_al_2022/figure_10b_overlay_only.svg",
+      "reconstruction_path": "experimental_data/validation_review/axis_review/reconstructions/proto_et_al_2022/figure_10b_axes.svg",
+      "source_path": "experimental_data/proto_et_al_2022/figures/figure_10b_comparison.svg",
+      "source_sha": "8d157ba2351100c41d053b1897feabe5f29d64d6",
+      "axis_status": "new physical-axis reconstruction from six final CSV rows; original overlay crop lacks axes",
+      "csv_sha": "d16e05e87bff5d0cb460ca126b743cb054363dac"
+    }
+  ]
+}

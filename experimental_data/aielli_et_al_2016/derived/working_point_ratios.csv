@@ -1,0 +1,4 @@
+gap_mm,efficiency_percent,voltage_unamplified_V,voltage_amplified_V,voltage_reduction_V,mean_total_unamplified_over_amplified,mean_total_over_reported_input_prompt_amplified
+2,90,10040,9660,380,3.01538462,16.25
+1,90,6260,6010,250,1.89795918,24.5
+0.5,77,4000,3780,220,1.40983607,27.72727273

@@ -1,0 +1,319 @@
+{
+  "pdf_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+  "page_index": 11,
+  "printed_page": 12,
+  "figure": 6,
+  "source_filename": "2000_High_Resolution_TOF.pdf",
+  "grid_step_pt": 0.12,
+  "y_grid_offset_pt": 0.08,
+  "panels": {
+    "isobutane01": {
+      "gas": "Isobutane",
+      "gap_mm": 0.1,
+      "path_range": [
+        911,
+        1867
+      ],
+      "min_grid": [
+        2201,
+        1010
+      ],
+      "unique": 449,
+      "paths": 956,
+      "x_ticks": [
+        [
+          261,
+          0
+        ],
+        [
+          307.92,
+          0.5
+        ],
+        [
+          355.2,
+          1
+        ]
+      ],
+      "y_ticks": [
+        [
+          230.72,
+          0
+        ],
+        [
+          212.36,
+          0.2
+        ],
+        [
+          194.48,
+          0.4
+        ],
+        [
+          176,
+          0.6
+        ],
+        [
+          157.64,
+          0.8
+        ],
+        [
+          139.76,
+          1
+        ]
+      ],
+      "crop": [
+        241,
+        92,
+        370,
+        251
+      ],
+      "axis_paths": [
+        902,
+        905,
+        905,
+        911
+      ],
+      "coordinate_allowance_pt": 0.43,
+      "max_grid_residual_pt": 0.00007446289062500167,
+      "x_tick_residual_pt": 0.18000000000000682,
+      "y_tick_residual_pt": 0.3120000000000118,
+      "png_sha256": "eabf7a40ba957913369cfcafa1b2e0a43a869cf45b276a2a4b5ff3ad9d3fa77b",
+      "png_git_blob": "82e33bcce5db2c498e95b8108b4e4c8b34d74ed6",
+      "csv_git_blob": "4129396ef6ffa92ee422d20a0ee95456a8e53694"
+    },
+    "isobutane03": {
+      "gas": "Isobutane",
+      "gap_mm": 0.3,
+      "path_range": [
+        2866,
+        3824
+      ],
+      "min_grid": [
+        2182,
+        2537
+      ],
+      "unique": 439,
+      "paths": 958,
+      "x_ticks": [
+        [
+          261.96,
+          0
+        ],
+        [
+          293.28,
+          2
+        ],
+        [
+          324,
+          4
+        ],
+        [
+          355.2,
+          6
+        ]
+      ],
+      "y_ticks": [
+        [
+          390.56,
+          0
+        ],
+        [
+          372.2,
+          1
+        ],
+        [
+          353.36,
+          2
+        ],
+        [
+          335,
+          3
+        ],
+        [
+          316.64,
+          4
+        ],
+        [
+          297.8,
+          5
+        ],
+        [
+          279.44,
+          6
+        ]
+      ],
+      "crop": [
+        241,
+        252,
+        370,
+        420
+      ],
+      "axis_paths": [
+        2855,
+        2859,
+        2859,
+        2866
+      ],
+      "coordinate_allowance_pt": 0.4,
+      "max_grid_residual_pt": 0.000014648437497724598,
+      "x_tick_residual_pt": 0.2400000000000091,
+      "y_tick_residual_pt": 0.15999999999996817,
+      "png_sha256": "0651db7bcdd30c03f44638bd7bd1beec720270d1b2a4c8f822d5171a06d971d6",
+      "png_git_blob": "53ff310e7d635f6d8bc2c5bf8c37670bd36f85d9",
+      "csv_git_blob": "bcf584f7c2c30f396cd131bed933fd0f94941030"
+    },
+    "standard03": {
+      "gas": "Standard RPC mixture",
+      "gap_mm": 0.3,
+      "path_range": [
+        3836,
+        4808
+      ],
+      "min_grid": [
+        3319,
+        2342
+      ],
+      "unique": 572,
+      "paths": 972,
+      "x_ticks": [
+        [
+          395.28,
+          0
+        ],
+        [
+          426.6,
+          2
+        ],
+        [
+          457.2,
+          4
+        ],
+        [
+          488.04,
+          6
+        ]
+      ],
+      "y_ticks": [
+        [
+          388.76,
+          0
+        ],
+        [
+          361.76,
+          0.5
+        ],
+        [
+          334.04,
+          1
+        ],
+        [
+          306.92,
+          1.5
+        ],
+        [
+          279.44,
+          2
+        ]
+      ],
+      "crop": [
+        374,
+        250,
+        506,
+        420
+      ],
+      "axis_paths": [
+        3827,
+        3831,
+        3831,
+        3836
+      ],
+      "coordinate_allowance_pt": 0.52,
+      "max_grid_residual_pt": 0.000015869140652283176,
+      "x_tick_residual_pt": 0.4000000000000341,
+      "y_tick_residual_pt": 0.3299999999999841,
+      "png_sha256": "8894ff69cf949e6f515ad6e1e83b033aa903ff7eddcd316ceb5f89ceba276114",
+      "png_git_blob": "8d20e2c952293e1391de06b52d9069aefeb170b5",
+      "csv_git_blob": "08f2a8376da2c4cc971811478b13c3a5e7dd8b36"
+    },
+    "methane03": {
+      "gas": "Methane",
+      "gap_mm": 0.3,
+      "path_range": [
+        4822,
+        5757
+      ],
+      "min_grid": [
+        1079,
+        2353
+      ],
+      "unique": 243,
+      "paths": 935,
+      "x_ticks": [
+        [
+          129.6,
+          0
+        ],
+        [
+          160.8,
+          2
+        ],
+        [
+          191.64,
+          4
+        ],
+        [
+          222.36,
+          6
+        ]
+      ],
+      "y_ticks": [
+        [
+          386.84,
+          0
+        ],
+        [
+          368.96,
+          0.5
+        ],
+        [
+          351.08,
+          1
+        ],
+        [
+          333.2,
+          1.5
+        ],
+        [
+          315.2,
+          2
+        ],
+        [
+          297.32,
+          2.5
+        ],
+        [
+          279.44,
+          3
+        ]
+      ],
+      "crop": [
+        101,
+        252,
+        241,
+        420
+      ],
+      "axis_paths": [
+        4811,
+        4815,
+        4815,
+        4822
+      ],
+      "coordinate_allowance_pt": 0.4,
+      "max_grid_residual_pt": 0.00001831054687954914,
+      "x_tick_residual_pt": 0.28000000000000114,
+      "y_tick_residual_pt": 0.060000000000002274,
+      "png_sha256": "c306ec0d639467aa53c532a013e377740d73ce3f1311013632a1be702a13f55b",
+      "png_git_blob": "b3c75189912803633a6f2e9a5e8ba096cb0ff4cc",
+      "csv_git_blob": "3bcfc0d5be5ea85a74486a00dcf28172585197a9"
+    }
+  }
+}

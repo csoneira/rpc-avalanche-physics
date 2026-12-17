@@ -1,0 +1,7 @@
+series,span_index,left_px,right_px,top_px,edge_status
+avalanche,0,326,346,429.5,visible_step_edges
+avalanche,1,346,366,485.5,visible_step_edges
+avalanche,2,366,386,508.5,visible_step_edges
+avalanche,3,386,406,525.5,visible_step_edges
+avalanche,4,406,426,536.5,visible_step_edges
+avalanche,5,426,445.5,548.5,visible_step_edges

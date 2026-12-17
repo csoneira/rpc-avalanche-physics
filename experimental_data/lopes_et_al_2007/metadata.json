@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "paper_id": "lopes_et_al_2007",
+  "citation_candidate": "Lopes et al. (2007), Accurate timing of gamma rays with high-rate Resistive Plate Chambers",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2006.10.245",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "2f3745608cc4575396965a196630165f13430900230e451d75eebf5ef0a265ef",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "lopes_et_al_2007-01",
+      "figure": null,
+      "observable": "monogap_charge_measurements_if_available",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "candidate_unverified",
+      "evidence_kind": null
+    }
+  ],
+  "source_title_verified": "Accurate timing of gamma rays with high-rate Resistive Plate Chambers",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900206021723-main.pdf",
+    "planned_repo_path": "experimental_data/lopes_et_al_2007/original_paper.pdf",
+    "bytes": 215903,
+    "pages": 4,
+    "git_blob_sha1": "b0d9419cae2c205beb121f211ea2d63b52cf51b7",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

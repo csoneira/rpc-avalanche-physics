@@ -1,0 +1,1089 @@
+{
+  "schema_version": 1,
+  "base_commit": "dd16ccde518b0ab32792e5a33ad9841889006dee",
+  "stage": "numerical-axis review",
+  "overlay_count": 51,
+  "paired_overlay_count": 51,
+  "axis_approved": 51,
+  "scientifically_accepted": 0,
+  "records": [
+    {
+      "paper": "aielli_et_al_2003",
+      "figure": "figure_1",
+      "overlay_path": "experimental_data/aielli_et_al_2003/validation/figure_1_overlay.png",
+      "overlay_sha": "caf57df196cfefa62998f12106e366c80e25353b",
+      "source_path": "experimental_data/aielli_et_al_2003/validation/figure_1_overlay.png",
+      "source_sha": "caf57df196cfefa62998f12106e366c80e25353b",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/aielli_et_al_2003/validation/figure_1_reconstructed.svg",
+          "sha": "4676fc506be12b495457cae48e30c1192d987d5e"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "aielli_et_al_2003",
+      "figure": "figure_2",
+      "overlay_path": "experimental_data/aielli_et_al_2003/validation/figure_2_overlay.png",
+      "overlay_sha": "b8d56272c9e6c21b5134bae077190a7941b6e8a0",
+      "source_path": "experimental_data/aielli_et_al_2003/validation/figure_2_overlay.png",
+      "source_sha": "b8d56272c9e6c21b5134bae077190a7941b6e8a0",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/aielli_et_al_2003/validation/figure_2_reconstructed.svg",
+          "sha": "9ddd772221af356b64db020a800fe8093b6bf86c"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "aielli_et_al_2003",
+      "figure": "figure_7",
+      "overlay_path": "experimental_data/aielli_et_al_2003/validation/figure_7_overlay.png",
+      "overlay_sha": "5e234f607596b7375755f0fe80daf20948d83a99",
+      "source_path": "experimental_data/aielli_et_al_2003/validation/figure_7_overlay.png",
+      "source_sha": "5e234f607596b7375755f0fe80daf20948d83a99",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/aielli_et_al_2003/validation/figure_7_reconstructed.svg",
+          "sha": "77dd75404f3ee7777d9a0e5888db8f360d696427"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "figure": "figure_2",
+      "overlay_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_2_overlay_only.svg",
+      "overlay_sha": "54ce785b7ce42034633ed66cc1b5eb86638388ab",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_2_comparison.svg",
+      "source_sha": "7970914db4a3fd6e74910736e941b6efa7c72e67",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/ammosov_et_al_2002/figure_2_axes.svg",
+          "sha": "d21af8e498c0114b189223da4b70455925f142e1"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "figure": "figure_3a",
+      "overlay_path": "experimental_data/ammosov_et_al_2002/validation/figure_3a_overlay.png",
+      "overlay_sha": "89d08bcbfc011f0ebe8404b949b53390d5265835",
+      "source_path": "experimental_data/ammosov_et_al_2002/validation/figure_3a_overlay.png",
+      "source_sha": "89d08bcbfc011f0ebe8404b949b53390d5265835",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/ammosov_et_al_2002/validation/figure_3a_reconstructed.svg",
+          "sha": "d35d2f3eed48a02557379612f50ca3ed60e7f3b2"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "figure": "figure_3b",
+      "overlay_path": "experimental_data/ammosov_et_al_2002/validation/figure_3b_overlay.png",
+      "overlay_sha": "e582371bf7d7470dcbdce5bb0e484d7a77e8c1c8",
+      "source_path": "experimental_data/ammosov_et_al_2002/validation/figure_3b_overlay.png",
+      "source_sha": "e582371bf7d7470dcbdce5bb0e484d7a77e8c1c8",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/ammosov_et_al_2002/validation/figure_3b_reconstructed.svg",
+          "sha": "c4d4c61375ed5dc18146e6cfe252c92afa90aa7e"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "figure": "figure_5",
+      "overlay_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_5_overlay_only.svg",
+      "overlay_sha": "caefad63454ccefe9883ee9ce917224ffa23fe84",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_5_comparison.svg",
+      "source_sha": "aade0012a760380ad2250d7f7021368548fa4a1e",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/ammosov_et_al_2002/figure_5_axes.svg",
+          "sha": "49ddf1ca6bc27f1824649846469ec71aa80786b7"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "figure": "figure_6",
+      "overlay_path": "experimental_data/validation_review/overlay_views/ammosov_et_al_2002/figure_6_overlay_only.svg",
+      "overlay_sha": "583d5ae6daf9a8ae82fe24407fc4770fd4923103",
+      "source_path": "experimental_data/ammosov_et_al_2002/figures/figure_6_comparison.svg",
+      "source_sha": "20c2a93a08a92c9deac832ad0f5d1f6c45d9362a",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/ammosov_et_al_2002/figure_6_axes.svg",
+          "sha": "099903ab34e6ccdbcbd3284027871f66d958f000"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "blanco_fonte_lopes_2023",
+      "figure": "figure_2c",
+      "overlay_path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_overlay.png",
+      "overlay_sha": "dd04c064078d7beb236978812522b3b05b67632d",
+      "source_path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_overlay.png",
+      "source_sha": "dd04c064078d7beb236978812522b3b05b67632d",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/blanco_fonte_lopes_2023/validation/figure_2c_reconstructed.svg",
+          "sha": "a2ef4d223bd2afb9fff2ff0c2abfc2dd1d535ed1"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fan_et_al_2022",
+      "figure": "figure_5",
+      "overlay_path": "experimental_data/fan_et_al_2022/validation/figure_5_overlay.png",
+      "overlay_sha": "489e6b09a03a0f11e28f4a7b258e1d1f8d1b4ed7",
+      "source_path": "experimental_data/fan_et_al_2022/validation/figure_5_overlay.png",
+      "source_sha": "489e6b09a03a0f11e28f4a7b258e1d1f8d1b4ed7",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/fan_et_al_2022/validation/figure_5_reconstructed.svg",
+          "sha": "85316e1f8f06779f5ab54fe2b18145d061b408ec"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fan_et_al_2022",
+      "figure": "figure_8",
+      "overlay_path": "experimental_data/fan_et_al_2022/validation/figure_8_overlay.png",
+      "overlay_sha": "2c783d72c09064a655144414fcbaeb869754b6dd",
+      "source_path": "experimental_data/fan_et_al_2022/validation/figure_8_overlay.png",
+      "source_sha": "2c783d72c09064a655144414fcbaeb869754b6dd",
+      "reconstruction_kind": "existing panel reconstructions",
+      "reconstructions": [
+        {
+          "path": "experimental_data/fan_et_al_2022/validation/figure_8a_reconstructed.svg",
+          "sha": "9665a739701f10a0c9101e469552e66026801364"
+        },
+        {
+          "path": "experimental_data/fan_et_al_2022/validation/figure_8b_reconstructed.svg",
+          "sha": "f396bb163256cf5e23df93728e827be128a01bd5"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "figure_2",
+      "overlay_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_2_overlay_only.svg",
+      "overlay_sha": "bec69048f6b91220041dcc4e1e15dcf5ac9801e1",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_2_comparison.svg",
+      "source_sha": "46aebb2bbc5dae8ca9cbef654f62474ffbe5d062",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_2_axes.svg",
+          "sha": "d2b2611178cb834b0ca4209c8ae45b23a60e8154"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "figure_3",
+      "overlay_path": "experimental_data/fonte_peskov_2002/validation/figure_3_overlay.png",
+      "overlay_sha": "50aeecd2403998c39972b9d199e936ce80f5ccac",
+      "source_path": "experimental_data/fonte_peskov_2002/validation/figure_3_overlay.png",
+      "source_sha": "50aeecd2403998c39972b9d199e936ce80f5ccac",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/fonte_peskov_2002/validation/figure_3_reconstructed.svg",
+          "sha": "e1e963d57723e2c8174a0c8b930000bbb1a08186"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "figure_5",
+      "overlay_path": "experimental_data/fonte_peskov_2002/validation/figure_5_overlay.png",
+      "overlay_sha": "e7ba71eac27ae587bd9d7ebbb25b9f2ce1b8c2cc",
+      "source_path": "experimental_data/fonte_peskov_2002/validation/figure_5_overlay.png",
+      "source_sha": "e7ba71eac27ae587bd9d7ebbb25b9f2ce1b8c2cc",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/fonte_peskov_2002/validation/figure_5_reconstructed.svg",
+          "sha": "e8caf2172750e108131be8a37ff293b0d001a854"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "figure_6_isobutane01",
+      "overlay_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane01_overlay_only.svg",
+      "overlay_sha": "16f8c54a1f42bebd5ea9339c050960f1cc8e5d83",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane01_comparison.svg",
+      "source_sha": "90a38d7bdd6202341a2071c7083a6c6b1404f5a5",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_isobutane01_axes.svg",
+          "sha": "d35a2ccbfdf4dc3d4d579fdd29552ba6e7e1c72b"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "figure_6_isobutane03",
+      "overlay_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_isobutane03_overlay_only.svg",
+      "overlay_sha": "75c974d3c9d97c8d6bb482342a72864d9d610a0d",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_isobutane03_comparison.svg",
+      "source_sha": "f5c5e0372aaf9aab6a97ef477ff25da283ff4301",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_isobutane03_axes.svg",
+          "sha": "272b7f4ef147551c56e7a45e69081a316df4aed7"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "figure_6_methane01",
+      "overlay_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_methane01_overlay_only.svg",
+      "overlay_sha": "206280cf459d422acf3c52cd2fa2bccf141a9540",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane01_comparison.svg",
+      "source_sha": "6ca583e056a6debd60a7d389e434abb338fd4777",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_methane01_axes.svg",
+          "sha": "e953222303cfd6f07f96a4ca9d5dd493c0ab2e5f"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "figure_6_methane03",
+      "overlay_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_methane03_overlay_only.svg",
+      "overlay_sha": "5580af16fbcaf6d27b7a21bfda506e40f8e21aff",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_methane03_comparison.svg",
+      "source_sha": "9a5e33106cfa10485f1201900f214d87acb91bfe",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_methane03_axes.svg",
+          "sha": "7306b54641b304f1aeaadd1b4063118d8da5c060"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "figure_6_standard01",
+      "overlay_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_standard01_overlay_only.svg",
+      "overlay_sha": "85d4ea93fd40ea136a63868466706b10d9264039",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard01_comparison.svg",
+      "source_sha": "ef98edd030738d1bb1d2a6da48fbbbacb383af49",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_standard01_axes.svg",
+          "sha": "52820393bde4d123e6ac45eb2b513c4cba52b9f3"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "figure_6_standard03",
+      "overlay_path": "experimental_data/validation_review/overlay_views/fonte_peskov_2002/figure_6_standard03_overlay_only.svg",
+      "overlay_sha": "059742d1cbc394e2deb56acf22f9b9f2dca9b630",
+      "source_path": "experimental_data/fonte_peskov_2002/figures/figure_6_standard03_comparison.svg",
+      "source_sha": "dd23079b7e3286e44515db18d98c9ac168b6c500",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/fonte_peskov_2002/figure_6_standard03_axes.svg",
+          "sha": "255604112bdfbb953dc31867cf3074e82a473999"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_1",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "overlay_sha": "196fd14d954bba90e7f9bebc9b1138852491a0a8",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "source_sha": "196fd14d954bba90e7f9bebc9b1138852491a0a8",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_1a_csv_axes.svg",
+          "sha": "8d3b9ed1263826999a3a1cd4938e9ffe2402210d"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_1b_csv_axes.svg",
+          "sha": "ddebbd519a4c487ce3ad05fc55fd30970833a7a7"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_2",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "overlay_sha": "15c40a1eb59da8ae7e48db742748d2d5e8b4de76",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "source_sha": "15c40a1eb59da8ae7e48db742748d2d5e8b4de76",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_2a_csv_axes.svg",
+          "sha": "3a05eaa352d8baf23eb41a4eeaaad4f391206273"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_2b_csv_axes.svg",
+          "sha": "0b38f72055df7ecffd5d128b663f3e3cc952e0d2"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_3",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_3_overlay.png",
+      "overlay_sha": "07bd80285aca43f2f3ff3d836604b7db77b76f79",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_3_overlay.png",
+      "source_sha": "07bd80285aca43f2f3ff3d836604b7db77b76f79",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_3a_csv_axes.svg",
+          "sha": "58f96f9c9ba3e3fd4e551f8b0d2d6ce05978c199"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_3b_csv_axes.svg",
+          "sha": "4c03a5326fd3b0a5961a1d743e33fc71e58ec734"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_4",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_4_overlay.png",
+      "overlay_sha": "cf28421cff71cda5a16a98c584490c1afd59dc4c",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_4_overlay.png",
+      "source_sha": "cf28421cff71cda5a16a98c584490c1afd59dc4c",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_4_measurement_csv_axes.svg",
+          "sha": "9de88dd11856b02591ce67683437a42c42f0a47b"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_4_simulation_csv_axes.svg",
+          "sha": "1b7579aec991fe2de3d0e429714dd65483e324ac"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_5",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_5_overlay.png",
+      "overlay_sha": "c2d99bd2d7ad27d57d4e604ea7d47cc46b1c057a",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_5_overlay.png",
+      "source_sha": "c2d99bd2d7ad27d57d4e604ea7d47cc46b1c057a",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_5_csv_axes.svg",
+          "sha": "6b367263bdd0027b4b32482f2f756d8677c21ca9"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
+        "Very large archived pC values require unit/calibration review; no rescaling applied."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_8",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_8_overlay.png",
+      "overlay_sha": "0d42e0f9a54f54745166cdb4c0f054c92199a577",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_8_overlay.png",
+      "source_sha": "0d42e0f9a54f54745166cdb4c0f054c92199a577",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_8a_csv_axes.svg",
+          "sha": "0392df5e319d1ea2b7b507e6d1244514d38c6403"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_8b_csv_axes.svg",
+          "sha": "29ae724f95462774c73f1deb344b6cd684a9ba67"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_9",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_9_overlay.png",
+      "overlay_sha": "6e71f434311c8e0c7252b814bfe62ef2c7919d3c",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_9_overlay.png",
+      "source_sha": "6e71f434311c8e0c7252b814bfe62ef2c7919d3c",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_9a_csv_axes.svg",
+          "sha": "af4c0a109c55469653f2152f1696000581f15153"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_9b_csv_axes.svg",
+          "sha": "086e319dacde2ea32b8963eaef66356b18f99d5f"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_10",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_10_overlay.png",
+      "overlay_sha": "569a701ad2491e77b38409ee6465186c1f51bd81",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_10_overlay.png",
+      "source_sha": "569a701ad2491e77b38409ee6465186c1f51bd81",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_10_csv_axes.svg",
+          "sha": "916baaf508377b1cb7a96af2f38c1ec3086cf87b"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_11",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_11_overlay.png",
+      "overlay_sha": "3f468b119bebb95d868de3d33293e3875a2280d1",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_11_overlay.png",
+      "source_sha": "3f468b119bebb95d868de3d33293e3875a2280d1",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_11_csv_axes.svg",
+          "sha": "dddeea0267b6203063c37e6a5cb21357779f1b49"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
+        "171/177 intervals plotted on log y; six nonpositive ordinates excluded, retained in CSV."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_12_field_extrema",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_field_extrema_overlay.svg",
+      "overlay_sha": "523584d37bd41432604053f0b9015c153be2aa99",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_field_extrema_overlay.svg",
+      "source_sha": "523584d37bd41432604053f0b9015c153be2aa99",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12_field_extrema_csv_axes.svg",
+          "sha": "05f07061b837d6f3b2f4911bb18d183380a582ed"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
+        "Right: extrema versus snapshot time, not the spatial profiles on the left."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_12",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "overlay_sha": "2ae072e4a3428f1ca0d832248addc40f7f4f5bce",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "source_sha": "2ae072e4a3428f1ca0d832248addc40f7f4f5bce",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12a_charges_step_csv_axes.svg",
+          "sha": "7d7e9cefcc41451a1a4aea920448cb96bab16f37"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12a_kV_mm_csv_axes.svg",
+          "sha": "1273d23adc14ca24d5c221786fd6b5db3f5d06d6"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12b_charges_step_csv_axes.svg",
+          "sha": "247310b13af8ac2a7abc54cdde2c5e293b2cd49a"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12b_kV_mm_csv_axes.svg",
+          "sha": "39663e0b3a933443410ac3617407a5838204fe68"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12c_charges_step_csv_axes.svg",
+          "sha": "2898b0418e98a919c8691419640a2c1718e47060"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12c_kV_mm_csv_axes.svg",
+          "sha": "f57fd410a053005b3dbe7dd4650ac89ed8beed1c"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12d_charges_step_csv_axes.svg",
+          "sha": "5a599ad8e91265f9710cc750f9362f7e98a207db"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12d_kV_mm_csv_axes.svg",
+          "sha": "9aa2d6a43ee6ffd170bc0975ac41cbb03a3b7d13"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12e_charges_step_csv_axes.svg",
+          "sha": "1b71a778fc4033d01467b5339884677e828536b7"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12e_kV_mm_csv_axes.svg",
+          "sha": "8edec9c546d2f1edf6acd0917c6e2fbb66f527a3"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12f_charges_step_csv_axes.svg",
+          "sha": "4bd134f0d3e2afe0a0167aad3613d0da0c97fc80"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12f_kV_mm_csv_axes.svg",
+          "sha": "3615e7ca954af82043a60b2916dfd1e035a60f9d"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12g_charges_step_csv_axes.svg",
+          "sha": "436e3ec6f9104dc14580a8372e71459ce9fddeb0"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12g_kV_mm_csv_axes.svg",
+          "sha": "b2450cba8f0183a13bf8e293f0457376fc05adfa"
+        },
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_12h_mA_csv_axes.svg",
+          "sha": "15a2f6253ec63ea2cbfd6761eeb7bdf60692aebf"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
+        "Selected overlay vertices, split by physical units; panel h uses abscissa as printed."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_13",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_13_overlay.png",
+      "overlay_sha": "d192faa64573f24d5c71df0ac75c05b68c260231",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_13_overlay.png",
+      "source_sha": "d192faa64573f24d5c71df0ac75c05b68c260231",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_13_csv_axes.svg",
+          "sha": "332170c21bed6964848a9cb7e44e30b2630d929c"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_14",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_14_overlay.png",
+      "overlay_sha": "29526a226d976d27797008c9e4b6b23fe41b1672",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_14_overlay.png",
+      "source_sha": "29526a226d976d27797008c9e4b6b23fe41b1672",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_2003_thesis/figure_6_14_csv_axes.svg",
+          "sha": "e4312eb11313d27dba4708e565e70b3193c9ab1e"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_15",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_overlay.png",
+      "overlay_sha": "d0ffc297b5ff9b59ef3a15de80047805d3252741",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_overlay.png",
+      "source_sha": "d0ffc297b5ff9b59ef3a15de80047805d3252741",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_15_reconstructed.svg",
+          "sha": "be012197412c3dbc792984194b465befa729616d"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_16",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_overlay.png",
+      "overlay_sha": "bd19f65fe105c81ddf9c17eb8dd981ca2a1f0275",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_overlay.png",
+      "source_sha": "bd19f65fe105c81ddf9c17eb8dd981ca2a1f0275",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_16_reconstructed.svg",
+          "sha": "334bb00a3e3343cf0dd12f5413cee3a2b433f7d3"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "figure_6_22",
+      "overlay_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22_overlay.png",
+      "overlay_sha": "08e13d37382c8e38550115ac2241e67f11fcc659",
+      "source_path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22_overlay.png",
+      "source_sha": "08e13d37382c8e38550115ac2241e67f11fcc659",
+      "reconstruction_kind": "existing panel reconstructions",
+      "reconstructions": [
+        {
+          "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22a_reconstructed.svg",
+          "sha": "22d2f7938677a3e851adc299ec47e04b2171f5e9"
+        },
+        {
+          "path": "experimental_data/lippmann_2003_thesis/validation/figure_6_22b_reconstructed.svg",
+          "sha": "db59f8f2eeadb222ddf9e79f6d05289d8eb55e36"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "figure_6a",
+      "overlay_path": "experimental_data/lippmann_riegler_2003/validation/figure_6a_overlay.png",
+      "overlay_sha": "fb230e67190da45cd86b84d067bd0f802fa991c6",
+      "source_path": "experimental_data/lippmann_riegler_2003/validation/figure_6a_overlay.png",
+      "source_sha": "fb230e67190da45cd86b84d067bd0f802fa991c6",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/lippmann_riegler_2003/validation/figure_6a_reconstructed.svg",
+          "sha": "d71071673f09d409a219aca1ab63cbf8489cf9a8"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "figure_7",
+      "overlay_path": "experimental_data/lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "overlay_sha": "dc95ce5883077072268e99c080a738bc70763cc0",
+      "source_path": "experimental_data/lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "source_sha": "dc95ce5883077072268e99c080a738bc70763cc0",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lippmann_riegler_2003/figure_7_csv_axes.svg",
+          "sha": "aa86a1e5c749948f209299aac1c21798ffbf7d32"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "figure_18",
+      "overlay_path": "experimental_data/lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "overlay_sha": "1cdb0c23e839a7d5e251ac8d509e18615da553ea",
+      "source_path": "experimental_data/lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "source_sha": "1cdb0c23e839a7d5e251ac8d509e18615da553ea",
+      "reconstruction_kind": "existing panel reconstructions",
+      "reconstructions": [
+        {
+          "path": "experimental_data/lippmann_riegler_2004/validation/figure_18a_reconstructed.svg",
+          "sha": "89799c12031d44c1e7e00820789d68745469dc67"
+        },
+        {
+          "path": "experimental_data/lippmann_riegler_2004/validation/figure_18b_reconstructed.svg",
+          "sha": "f5a61444510faf3b3fe989342a8a7c88896a9521"
+        },
+        {
+          "path": "experimental_data/lippmann_riegler_2004/validation/figure_18c_reconstructed.svg",
+          "sha": "f6ddff9b33fc2a8fc15b28cfd5c9c150608ba410"
+        },
+        {
+          "path": "experimental_data/lippmann_riegler_2004/validation/figure_18d_reconstructed.svg",
+          "sha": "ebe6c099196769b8a9ccbce28da980af789a6ef9"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_vincke_riegler_2009",
+      "figure": "figure_8a",
+      "overlay_path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png",
+      "overlay_sha": "e43986c185d113c4b7568f4c6365e56e50850285",
+      "source_path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png",
+      "source_sha": "e43986c185d113c4b7568f4c6365e56e50850285",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8a_reconstructed.svg",
+          "sha": "6120124d9ef91dcb4af240c549aa443d069094d4"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lippmann_vincke_riegler_2009",
+      "figure": "figure_8b",
+      "overlay_path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png",
+      "overlay_sha": "4c38d73eed3d7ed294f682408fb2d185d55ad411",
+      "source_path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png",
+      "source_sha": "4c38d73eed3d7ed294f682408fb2d185d55ad411",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/lippmann_vincke_riegler_2009/validation/figure_8b_reconstructed.svg",
+          "sha": "cf80d6936a167c9663107102151cfc79e827a1e5"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "lopes_fonte_mangiarotti_2012",
+      "figure": "figure_1_total_isobutane_partial",
+      "overlay_path": "experimental_data/validation_review/overlay_views/lopes_fonte_mangiarotti_2012/figure_1_total_isobutane_partial_overlay_only.svg",
+      "overlay_sha": "aabe6f9aad3b94f9424f8dc314481d6909bb13ad",
+      "source_path": "experimental_data/lopes_fonte_mangiarotti_2012/figures/figure_1_total_isobutane_partial_comparison.svg",
+      "source_sha": "a9545937885b201cc697de0245c8d1725b8010df",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/lopes_fonte_mangiarotti_2012/figure_1_total_isobutane_partial_axes.svg",
+          "sha": "6eacadcca1f478265c049524dc3913c491c37db0"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Source crop lacks original axis labels; numerical axes can be inspected but full source-axis verification is pending."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "mangiarotti_et_al_2006",
+      "figure": "figure_1_models",
+      "overlay_path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_models_overlay.png",
+      "overlay_sha": "a9461304192bc31a8203d3f1284ea45a01519181",
+      "source_path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_models_overlay.png",
+      "source_sha": "a9461304192bc31a8203d3f1284ea45a01519181",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/mangiarotti_et_al_2006/figure_1_models_csv_axes.svg",
+          "sha": "870bbd8523154943c28a384436a09ebb6819a538"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "mangiarotti_et_al_2006",
+      "figure": "figure_1",
+      "overlay_path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_overlay.png",
+      "overlay_sha": "c694516a682cf5e05717e7af9a1c40184b895d87",
+      "source_path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_overlay.png",
+      "source_sha": "c694516a682cf5e05717e7af9a1c40184b895d87",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/mangiarotti_et_al_2006/validation/figure_1_reconstructed.svg",
+          "sha": "70a7bd04816b5f606d51557fce08f444b5305b00"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "naumann_et_al_2014",
+      "figure": "figure_7",
+      "overlay_path": "experimental_data/validation_review/overlay_views/naumann_et_al_2014/figure_7_overlay_only.svg",
+      "overlay_sha": "61abff66a636397e6ee8b8f7786ea4fe6c8102f4",
+      "source_path": "experimental_data/naumann_et_al_2014/figures/figure_7_comparison.svg",
+      "source_sha": "dde137674935af0201a05cf42ff3f5c523960c93",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/naumann_et_al_2014/figure_7_axes.svg",
+          "sha": "f8b33c2457da8d858596331a1645440c7278d1c5"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Thresholded source derivative; full-fidelity source remains pending."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "figure": "figure_10a",
+      "overlay_path": "experimental_data/validation_review/overlay_views/proto_et_al_2022/figure_10a_overlay_only.svg",
+      "overlay_sha": "f807c7750f0f904f5ff25146042f0f4a0b67d485",
+      "source_path": "experimental_data/proto_et_al_2022/figures/figure_10a_comparison.svg",
+      "source_sha": "969c4cea61575917400406728cf30c1acbaa8706",
+      "reconstruction_kind": "existing comparison reconstruction isolated",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/proto_et_al_2022/figure_10a_axes.svg",
+          "sha": "a35db71778252adf168806333ff630bdc38e78b8"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "figure": "figure_10b",
+      "overlay_path": "experimental_data/validation_review/overlay_views/proto_et_al_2022/figure_10b_overlay_only.svg",
+      "overlay_sha": "d66a2cfa77cf48587b8d1bb607c4cc5e43f116a7",
+      "source_path": "experimental_data/proto_et_al_2022/figures/figure_10b_comparison.svg",
+      "source_sha": "8d157ba2351100c41d053b1897feabe5f29d64d6",
+      "reconstruction_kind": "new CSV plot",
+      "reconstructions": [
+        {
+          "path": "experimental_data/validation_review/axis_review/reconstructions/proto_et_al_2022/figure_10b_axes.svg",
+          "sha": "cd2512255414c78f543d5ac042442927e55fc4f5"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [
+        "Review axes derived from archived numerical values; limits and scale must be compared with the source, not assumed identical.",
+        "Source crop lacks original axis labels; numerical axes can be inspected but full source-axis verification is pending."
+      ],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "rcc_2026",
+      "figure": "figure_2",
+      "overlay_path": "experimental_data/rcc_2026/validation/figure_2_overlay.png",
+      "overlay_sha": "e480af25278c1d2d7e88be343ee9f1aecad32bc8",
+      "source_path": "experimental_data/rcc_2026/validation/figure_2_overlay.png",
+      "source_sha": "e480af25278c1d2d7e88be343ee9f1aecad32bc8",
+      "reconstruction_kind": "existing panel reconstructions",
+      "reconstructions": [
+        {
+          "path": "experimental_data/rcc_2026/validation/figure_2_electron_reconstructed.svg",
+          "sha": "288ab14e9ea311dfde132521f04a33b9de928430"
+        },
+        {
+          "path": "experimental_data/rcc_2026/validation/figure_2_ion_reconstructed.svg",
+          "sha": "0e4ee19258121f574ec1797572325d9a16308112"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "shiroya_et_al_2019",
+      "figure": "figure_3",
+      "overlay_path": "experimental_data/shiroya_et_al_2019/validation/figure_3_overlay.png",
+      "overlay_sha": "9c8302f444aadb02b6fa2a856c3c3e4269f96772",
+      "source_path": "experimental_data/shiroya_et_al_2019/validation/figure_3_overlay.png",
+      "source_sha": "9c8302f444aadb02b6fa2a856c3c3e4269f96772",
+      "reconstruction_kind": "existing panel reconstructions",
+      "reconstructions": [
+        {
+          "path": "experimental_data/shiroya_et_al_2019/validation/figure_3_charge_reconstructed.svg",
+          "sha": "67f821479ed705fd30cfb97a6af036f8a08fdf2e"
+        },
+        {
+          "path": "experimental_data/shiroya_et_al_2019/validation/figure_3_gain_reconstructed.svg",
+          "sha": "a83549a2e2b17ca6e22415c24fe8fff81e608b97"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "figure": "figure_3",
+      "overlay_path": "experimental_data/stocco_et_al_2024/validation/figure_3_overlay.png",
+      "overlay_sha": "27f7ff6fd8d8327273b3ec349e17b8a63e9a7bcb",
+      "source_path": "experimental_data/stocco_et_al_2024/validation/figure_3_overlay.png",
+      "source_sha": "27f7ff6fd8d8327273b3ec349e17b8a63e9a7bcb",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/stocco_et_al_2024/validation/figure_3_reconstructed.svg",
+          "sha": "822cd8cbc511d340927231be8c408f3e1af9f1f5"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "figure": "figure_5_sst",
+      "overlay_path": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_overlay.png",
+      "overlay_sha": "359b59e8ba28979930d6f1346615722fc7d9044f",
+      "source_path": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_overlay.png",
+      "source_sha": "359b59e8ba28979930d6f1346615722fc7d9044f",
+      "reconstruction_kind": "existing reconstruction",
+      "reconstructions": [
+        {
+          "path": "experimental_data/stocco_et_al_2024/validation/figure_5_sst_reconstructed.svg",
+          "sha": "09beddab1528186ed1b00155aedf780a1a5b906c"
+        }
+      ],
+      "axis_review_status": "approved_by_user",
+      "notes": [],
+      "axis_review_date": "2026-12-17"
+    }
+  ],
+  "approval": {
+    "date": "2026-12-17",
+    "reviewer": "user",
+    "statement": "all of them are perfect. Great job.",
+    "scope": "All 51 displayed side-by-side numerical-axis comparisons (78 reconstruction references). User visual approval only, including disclosed limitations; does not establish independent source audit or dataset scientific acceptance.",
+    "reviewed_gallery_commit": "fff1fa7ca407cf5935362cc1947abf2fc4782aab",
+    "reviewed_gallery_blob": "936e517b90d21e152983ff802b61ee9e52ecbadf",
+    "reviewed_manifest_blob": "95f857e69db8c42592e3ae09311cbfb369430f73",
+    "integrated_base": "5527b620cc770fe78601bf39188200f22326ad18",
+    "scientifically_accepted": false
+  }
+}

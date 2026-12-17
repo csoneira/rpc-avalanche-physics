@@ -1,0 +1,36 @@
+{
+  "source_sha256": "9017e887f6f474f1f49b12721a641309ca814608bd324b84bb86861ed546c6f9",
+  "page_index": 7,
+  "image_xref": 108,
+  "native_size_px": [
+    626,
+    460
+  ],
+  "x_calibration": [
+    [
+      73.5,
+      0.1
+    ],
+    [
+      580,
+      0.2
+    ]
+  ],
+  "y_calibration": [
+    [
+      387,
+      0
+    ],
+    [
+      10.5,
+      1100
+    ]
+  ],
+  "graphical_allowance_px": 1.5,
+  "allowance_note": "manual coordinate allowance, not statistical uncertainty",
+  "artifacts_sha256": {
+    "figure_7_source.png": "2d9b577b2a406cf1b5679369e3e1690a7460153471a25c66763585c6038dccf2",
+    "figure_7_overlay.png": "4ff875fcb17a84921fe4c83a1b92083d0dc0493c9c7b2f1c6dd409008e484863",
+    "figure_7_charge_vs_focus.csv": "8237ef1f4f9265b31a7495be1679cf65af8d4fdfb90752a68198338bde2ae4f9"
+  }
+}

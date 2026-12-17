@@ -1,0 +1,7 @@
+dataset_id,gap_mm,hv_kV_as_printed,efficiency_percent_as_reported,threshold_mV,mean_pickup_charge_pC,reported_plus_minus_pC,source_slide
+park_et_al_2016-03,1,5.66,95,1,1.423,0.079,28
+park_et_al_2016-03,1.2,6.5,94,1,1.448,0.049,28
+park_et_al_2016-03,1.4,7.21,95,1,1.473,0.069,28
+park_et_al_2016-03,1.6,7.99,95,1,1.607,0.08,28
+park_et_al_2016-03,1.8,8.77,95,1,1.621,0.072,28
+park_et_al_2016-03,2,9.39,95,1,1.658,0.108,28

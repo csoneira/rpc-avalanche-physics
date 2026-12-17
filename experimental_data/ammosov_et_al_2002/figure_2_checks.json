@@ -1,0 +1,8 @@
+{
+  "marker_count": 9,
+  "unit_plateau_count": 6,
+  "max_guide_distance_pt": 0.0017881517636136554,
+  "max_coordinate_roundtrip_pt": 0.0016633437500104264,
+  "intermediate_tick_residual_pt": 0.000773111979128771,
+  "statistical_errors_reported": false
+}

@@ -1,0 +1,1 @@
+{"transport_csv":"transport.csv","transport_metadata":"transport.json","simulation":{"gap_m":0.004,"radius_m":0.0003,"E_V_m":1000000,"n":200,"duration_ns":2,"seed_N":100,"seed_center_m":0.001,"seed_sigma_m":0.0001,"space":true}}

@@ -1,0 +1,35 @@
+{
+  "paper_id": "blanco_fonte_lopes_2023",
+  "figure": "2b",
+  "pdf_page_1based": 3,
+  "source_filename": "s13360-023-04647-1.pdf",
+  "source_sha256": "be18aae93338f47d1f81d2b5c67857f7067a2dbe66491f1d75235edb985a59b4",
+  "status": "extracted_pending_independent_review",
+  "crop_pdf_points": [
+    229,
+    56,
+    387,
+    221
+  ],
+  "xref": null,
+  "axis_x": [
+    249.875,
+    382.221,
+    5000,
+    6600
+  ],
+  "axis_y": [
+    202.323,
+    64.502,
+    0,
+    0.14
+  ],
+  "log_x": false,
+  "log_y": false,
+  "x_quantity": "voltage_per_gap_V",
+  "y_quantity": "streamer_fraction",
+  "coordinate_bound": 0.5,
+  "method": "vector marker bounding-box midpoint",
+  "point_count": 15,
+  "notes": "Axis label Streamers % but numerical axis is fractional according to text (0.5% at 6200 V); retain displayed values as fractions. Streamer defined by charge >100 A.U. Repeated voltage retained; tiny numerical deviations at zero are graphical."
+}

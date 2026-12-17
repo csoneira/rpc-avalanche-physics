@@ -1,0 +1,1232 @@
+{
+  "schema_version": 1,
+  "publication_names": {
+    "aielli_et_al_2003": "Aielli et al. (2003)",
+    "ammosov_et_al_2002": "Ammosov et al. (2002)",
+    "blanco_fonte_lopes_2023": "Blanco, Fonte & Lopes (2023)",
+    "fan_et_al_2022": "Fan et al. (2022)",
+    "fonte_peskov_2002": "Fonte & Peskov (2002)",
+    "lippmann_2003_thesis": "Lippmann (2003), doctoral dissertation",
+    "lippmann_riegler_2003": "Lippmann & Riegler (2003)",
+    "lippmann_riegler_2004": "Lippmann & Riegler (2004)",
+    "lippmann_vincke_riegler_2009": "Lippmann, Vincke & Riegler (2009)",
+    "mangiarotti_et_al_2006": "Mangiarotti et al. (2006)",
+    "proto_et_al_2022": "Proto et al. (2022)",
+    "rcc_2026": "RCC simulation (2026)",
+    "rigoletti_et_al_2023": "Rigoletti et al. (2023)",
+    "shiroya_et_al_2019": "Shiroya et al. (2019)",
+    "stocco_et_al_2024": "Stocco et al. (2024)"
+  },
+  "graphical_records": [
+    {
+      "paper": "aielli_et_al_2003",
+      "figure": "1",
+      "group": "1",
+      "data": "aielli_et_al_2003/digitized/figure_1.csv",
+      "additional_data": [],
+      "source": "aielli_et_al_2003/figures/figure_1_source_preview.png",
+      "overlay": "aielli_et_al_2003/validation/figure_1_overlay.png",
+      "reconstruction": "aielli_et_al_2003/validation/figure_1_reconstructed.svg",
+      "review": "aielli_et_al_2003/validation/figure_1_review.md"
+    },
+    {
+      "paper": "aielli_et_al_2003",
+      "figure": "2",
+      "group": "2",
+      "data": "aielli_et_al_2003/digitized/figure_2.csv",
+      "additional_data": [],
+      "source": "aielli_et_al_2003/figures/figure_2_source_preview.png",
+      "overlay": "aielli_et_al_2003/validation/figure_2_overlay.png",
+      "reconstruction": "aielli_et_al_2003/validation/figure_2_reconstructed.svg",
+      "review": "aielli_et_al_2003/validation/figure_2_review.md"
+    },
+    {
+      "paper": "aielli_et_al_2003",
+      "figure": "7",
+      "group": "7",
+      "data": "aielli_et_al_2003/digitized/figure_7.csv",
+      "additional_data": [],
+      "source": "aielli_et_al_2003/figures/figure_7_source_preview.png",
+      "overlay": "aielli_et_al_2003/validation/figure_7_overlay.png",
+      "reconstruction": "aielli_et_al_2003/validation/figure_7_reconstructed.svg",
+      "review": "aielli_et_al_2003/validation/figure_7_review.md"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "figure": "3a",
+      "group": "3a",
+      "data": "ammosov_et_al_2002/digitized/figure_3a.csv",
+      "additional_data": [],
+      "source": "ammosov_et_al_2002/figures/figure_3a_source_preview.png",
+      "overlay": "ammosov_et_al_2002/validation/figure_3a_overlay.png",
+      "reconstruction": "ammosov_et_al_2002/validation/figure_3a_reconstructed.svg",
+      "review": "ammosov_et_al_2002/validation/figure_3a_review.md"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "figure": "3b",
+      "group": "3b",
+      "data": "ammosov_et_al_2002/digitized/figure_3b.csv",
+      "additional_data": [],
+      "source": "ammosov_et_al_2002/figures/figure_3b_source_preview.png",
+      "overlay": "ammosov_et_al_2002/validation/figure_3b_overlay.png",
+      "reconstruction": "ammosov_et_al_2002/validation/figure_3b_reconstructed.svg",
+      "review": "ammosov_et_al_2002/validation/figure_3b_review.md"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "figure": "4a",
+      "group": "4a",
+      "data": "ammosov_et_al_2002/digitized/figure_4a.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "ammosov_et_al_2002/validation/figure_4a_reconstructed.svg",
+      "review": "ammosov_et_al_2002/validation/figure_4a_review.md"
+    },
+    {
+      "paper": "ammosov_et_al_2002",
+      "figure": "4b",
+      "group": "4b",
+      "data": "ammosov_et_al_2002/digitized/figure_4b.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "ammosov_et_al_2002/validation/figure_4b_reconstructed.svg",
+      "review": "ammosov_et_al_2002/validation/figure_4b_review.md"
+    },
+    {
+      "paper": "blanco_fonte_lopes_2023",
+      "figure": "2a_charge",
+      "group": "2a",
+      "data": "blanco_fonte_lopes_2023/digitized/figure_2a_charge.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "blanco_fonte_lopes_2023/validation/figure_2a_charge_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "blanco_fonte_lopes_2023",
+      "figure": "2a_eff",
+      "group": "2a",
+      "data": "blanco_fonte_lopes_2023/digitized/figure_2a_eff.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "blanco_fonte_lopes_2023/validation/figure_2a_eff_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "blanco_fonte_lopes_2023",
+      "figure": "2b",
+      "group": "2b",
+      "data": "blanco_fonte_lopes_2023/digitized/figure_2b.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "blanco_fonte_lopes_2023/validation/figure_2b_reconstructed.svg",
+      "review": "blanco_fonte_lopes_2023/validation/figure_2b_review.md"
+    },
+    {
+      "paper": "blanco_fonte_lopes_2023",
+      "figure": "2c_bins",
+      "group": "2c",
+      "data": "blanco_fonte_lopes_2023/digitized/figure_2c_bins.csv",
+      "additional_data": [
+        "blanco_fonte_lopes_2023/digitized/figure_2c_runs.csv"
+      ],
+      "source": "blanco_fonte_lopes_2023/figures/figure_2c_source_preview.png",
+      "overlay": "blanco_fonte_lopes_2023/validation/figure_2c_overlay.png",
+      "reconstruction": null,
+      "review": "blanco_fonte_lopes_2023/validation/figure_2c_review.md"
+    },
+    {
+      "paper": "fan_et_al_2022",
+      "figure": "5",
+      "group": "5",
+      "data": "fan_et_al_2022/digitized/figure_5.csv",
+      "additional_data": [],
+      "source": "fan_et_al_2022/figures/figure_5_source_preview.png",
+      "overlay": "fan_et_al_2022/validation/figure_5_overlay.png",
+      "reconstruction": "fan_et_al_2022/validation/figure_5_reconstructed.svg",
+      "review": "fan_et_al_2022/validation/figure_5_review.md"
+    },
+    {
+      "paper": "fan_et_al_2022",
+      "figure": "7",
+      "group": "7",
+      "data": "fan_et_al_2022/digitized/figure_7.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "fan_et_al_2022/validation/figure_7_reconstructed.svg",
+      "review": "fan_et_al_2022/validation/figure_7_review.md"
+    },
+    {
+      "paper": "fan_et_al_2022",
+      "figure": "8a",
+      "group": "8",
+      "data": "fan_et_al_2022/digitized/figure_8a.csv",
+      "additional_data": [],
+      "source": "fan_et_al_2022/figures/figure_8_source_preview.png",
+      "overlay": "fan_et_al_2022/validation/figure_8_overlay.png",
+      "reconstruction": "fan_et_al_2022/validation/figure_8a_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "fan_et_al_2022",
+      "figure": "8b",
+      "group": "8",
+      "data": "fan_et_al_2022/digitized/figure_8b.csv",
+      "additional_data": [],
+      "source": "fan_et_al_2022/figures/figure_8_source_preview.png",
+      "overlay": "fan_et_al_2022/validation/figure_8_overlay.png",
+      "reconstruction": "fan_et_al_2022/validation/figure_8b_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "3_trace_intervals",
+      "group": "3",
+      "data": "fonte_peskov_2002/digitized/figure_3_trace_intervals.csv",
+      "additional_data": [],
+      "source": "fonte_peskov_2002/figures/figure_3_source_preview.png",
+      "overlay": "fonte_peskov_2002/validation/figure_3_overlay.png",
+      "reconstruction": null,
+      "review": "fonte_peskov_2002/validation/figure_3_review.md"
+    },
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "5",
+      "group": "5",
+      "data": "fonte_peskov_2002/digitized/figure_5.csv",
+      "additional_data": [],
+      "source": "fonte_peskov_2002/figures/figure_5_source_preview.png",
+      "overlay": "fonte_peskov_2002/validation/figure_5_overlay.png",
+      "reconstruction": "fonte_peskov_2002/validation/figure_5_reconstructed.svg",
+      "review": "fonte_peskov_2002/validation/figure_5_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.1a",
+      "group": "6_1",
+      "data": "lippmann_2003_thesis/digitized/figure_6_1a.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_1_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_1_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.1b",
+      "group": "6_1",
+      "data": "lippmann_2003_thesis/digitized/figure_6_1b.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_1_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_1_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_1_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.2a",
+      "group": "6_2",
+      "data": "lippmann_2003_thesis/digitized/figure_6_2a.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_2_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_2_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.2b",
+      "group": "6_2",
+      "data": "lippmann_2003_thesis/digitized/figure_6_2b.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_2_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_2_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_2_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.3a",
+      "group": "6_3",
+      "data": "lippmann_2003_thesis/digitized/figure_6_3a.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_3_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_3_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_3_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.3b",
+      "group": "6_3",
+      "data": "lippmann_2003_thesis/digitized/figure_6_3b.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_3_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_3_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_3_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.4_measurement",
+      "group": "6_4",
+      "data": "lippmann_2003_thesis/digitized/figure_6_4_measurement.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_4_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_4_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_4_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.4_simulation",
+      "group": "6_4",
+      "data": "lippmann_2003_thesis/digitized/figure_6_4_simulation.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_4_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_4_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_4_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.5",
+      "group": "6_5",
+      "data": "lippmann_2003_thesis/digitized/figure_6_5.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_5_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_5_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_5_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.8a",
+      "group": "6_8",
+      "data": "lippmann_2003_thesis/digitized/figure_6_8a.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_8_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_8_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_8_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.8b",
+      "group": "6_8",
+      "data": "lippmann_2003_thesis/digitized/figure_6_8b.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_8_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_8_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_8_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.9a",
+      "group": "6_9",
+      "data": "lippmann_2003_thesis/digitized/figure_6_9a.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_9_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_9_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_9_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.9b",
+      "group": "6_9",
+      "data": "lippmann_2003_thesis/digitized/figure_6_9b.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_9_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_9_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_9_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.10",
+      "group": "6_10",
+      "data": "lippmann_2003_thesis/digitized/figure_6_10.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_10_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_10_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_10_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.11",
+      "group": "6_11",
+      "data": "lippmann_2003_thesis/digitized/figure_6_11.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_11_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_11_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_11_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.12a",
+      "group": "6_12",
+      "data": "lippmann_2003_thesis/digitized/figure_6_12a_full.csv",
+      "additional_data": [
+        "lippmann_2003_thesis/digitized/figure_6_12a.csv"
+      ],
+      "source": "lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_12_review.md",
+      "data_label": "All vertices",
+      "additional_data_label": "Overlay sample"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.12b",
+      "group": "6_12",
+      "data": "lippmann_2003_thesis/digitized/figure_6_12b_full.csv",
+      "additional_data": [
+        "lippmann_2003_thesis/digitized/figure_6_12b.csv"
+      ],
+      "source": "lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_12_review.md",
+      "data_label": "All vertices",
+      "additional_data_label": "Overlay sample"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.12c",
+      "group": "6_12",
+      "data": "lippmann_2003_thesis/digitized/figure_6_12c_full.csv",
+      "additional_data": [
+        "lippmann_2003_thesis/digitized/figure_6_12c.csv"
+      ],
+      "source": "lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_12_review.md",
+      "data_label": "All vertices",
+      "additional_data_label": "Overlay sample"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.12d",
+      "group": "6_12",
+      "data": "lippmann_2003_thesis/digitized/figure_6_12d_full.csv",
+      "additional_data": [
+        "lippmann_2003_thesis/digitized/figure_6_12d.csv"
+      ],
+      "source": "lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_12_review.md",
+      "data_label": "All vertices",
+      "additional_data_label": "Overlay sample"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.12e",
+      "group": "6_12",
+      "data": "lippmann_2003_thesis/digitized/figure_6_12e_full.csv",
+      "additional_data": [
+        "lippmann_2003_thesis/digitized/figure_6_12e.csv"
+      ],
+      "source": "lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_12_review.md",
+      "data_label": "All vertices",
+      "additional_data_label": "Overlay sample"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.12f",
+      "group": "6_12",
+      "data": "lippmann_2003_thesis/digitized/figure_6_12f_full.csv",
+      "additional_data": [
+        "lippmann_2003_thesis/digitized/figure_6_12f.csv"
+      ],
+      "source": "lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_12_review.md",
+      "data_label": "All vertices",
+      "additional_data_label": "Overlay sample"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.12g",
+      "group": "6_12",
+      "data": "lippmann_2003_thesis/digitized/figure_6_12g_full.csv",
+      "additional_data": [
+        "lippmann_2003_thesis/digitized/figure_6_12g.csv"
+      ],
+      "source": "lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_12_review.md",
+      "data_label": "All vertices",
+      "additional_data_label": "Overlay sample"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.12h",
+      "group": "6_12",
+      "data": "lippmann_2003_thesis/digitized/figure_6_12h_full.csv",
+      "additional_data": [
+        "lippmann_2003_thesis/digitized/figure_6_12h.csv"
+      ],
+      "source": "lippmann_2003_thesis/figures/figure_6_12_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_12_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_12_review.md",
+      "data_label": "All vertices",
+      "additional_data_label": "Overlay sample"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.13",
+      "group": "6_13",
+      "data": "lippmann_2003_thesis/digitized/figure_6_13.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_13_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_13_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_13_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.14",
+      "group": "6_14",
+      "data": "lippmann_2003_thesis/digitized/figure_6_14.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_14_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_14_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_2003_thesis/validation/figure_6_14_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.15",
+      "group": "6_15",
+      "data": "lippmann_2003_thesis/digitized/figure_6_15.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_15_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_15_overlay.png",
+      "reconstruction": "lippmann_2003_thesis/validation/figure_6_15_reconstructed.svg",
+      "review": "lippmann_2003_thesis/validation/figure_6_15_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.16",
+      "group": "6_16",
+      "data": "lippmann_2003_thesis/digitized/figure_6_16.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_16_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_16_overlay.png",
+      "reconstruction": "lippmann_2003_thesis/validation/figure_6_16_reconstructed.svg",
+      "review": "lippmann_2003_thesis/validation/figure_6_16_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.22a",
+      "group": "6_22",
+      "data": "lippmann_2003_thesis/digitized/figure_6_22a.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_22_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_22_overlay.png",
+      "reconstruction": "lippmann_2003_thesis/validation/figure_6_22a_reconstructed.svg",
+      "review": "lippmann_2003_thesis/validation/figure_6_22_review.md"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.22b",
+      "group": "6_22",
+      "data": "lippmann_2003_thesis/digitized/figure_6_22b.csv",
+      "additional_data": [],
+      "source": "lippmann_2003_thesis/figures/figure_6_22_source_preview.png",
+      "overlay": "lippmann_2003_thesis/validation/figure_6_22_overlay.png",
+      "reconstruction": "lippmann_2003_thesis/validation/figure_6_22b_reconstructed.svg",
+      "review": "lippmann_2003_thesis/validation/figure_6_22_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "5a",
+      "group": "5a",
+      "data": "lippmann_riegler_2003/digitized/figure_5a.csv",
+      "additional_data": [
+        "lippmann_riegler_2003/digitized/figure_5a_full.csv"
+      ],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "lippmann_riegler_2003/validation/figure_5a_reconstructed.svg",
+      "review": "lippmann_riegler_2003/validation/figure_5a_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "6a",
+      "group": "6a",
+      "data": "lippmann_riegler_2003/digitized/figure_6a.csv",
+      "additional_data": [],
+      "source": "lippmann_riegler_2003/figures/figure_6a_source_preview.png",
+      "overlay": "lippmann_riegler_2003/validation/figure_6a_overlay.png",
+      "reconstruction": "lippmann_riegler_2003/validation/figure_6a_reconstructed.svg",
+      "review": "lippmann_riegler_2003/validation/figure_6a_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "18a",
+      "group": "18",
+      "data": "lippmann_riegler_2004/digitized/figure_18a.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_18a_full.csv"
+      ],
+      "source": "lippmann_riegler_2004/figures/figure_18_source_preview.png",
+      "overlay": "lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "reconstruction": "lippmann_riegler_2004/validation/figure_18a_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "18b",
+      "group": "18",
+      "data": "lippmann_riegler_2004/digitized/figure_18b.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_18b_full.csv"
+      ],
+      "source": "lippmann_riegler_2004/figures/figure_18_source_preview.png",
+      "overlay": "lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "reconstruction": "lippmann_riegler_2004/validation/figure_18b_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "18c",
+      "group": "18",
+      "data": "lippmann_riegler_2004/digitized/figure_18c.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_18c_full.csv"
+      ],
+      "source": "lippmann_riegler_2004/figures/figure_18_source_preview.png",
+      "overlay": "lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "reconstruction": "lippmann_riegler_2004/validation/figure_18c_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "18d",
+      "group": "18",
+      "data": "lippmann_riegler_2004/digitized/figure_18d.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_18d_full.csv"
+      ],
+      "source": "lippmann_riegler_2004/figures/figure_18_source_preview.png",
+      "overlay": "lippmann_riegler_2004/validation/figure_18_overlay.png",
+      "reconstruction": "lippmann_riegler_2004/validation/figure_18d_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "lippmann_vincke_riegler_2009",
+      "figure": "8a",
+      "group": "8a",
+      "data": "lippmann_vincke_riegler_2009/digitized/figure_8a.csv",
+      "additional_data": [],
+      "source": "lippmann_vincke_riegler_2009/figures/figure_8a_source_preview.png",
+      "overlay": "lippmann_vincke_riegler_2009/validation/figure_8a_overlay.png",
+      "reconstruction": "lippmann_vincke_riegler_2009/validation/figure_8a_reconstructed.svg",
+      "review": "lippmann_vincke_riegler_2009/validation/figure_8a_review.md"
+    },
+    {
+      "paper": "lippmann_vincke_riegler_2009",
+      "figure": "8b",
+      "group": "8b",
+      "data": "lippmann_vincke_riegler_2009/digitized/figure_8b.csv",
+      "additional_data": [],
+      "source": "lippmann_vincke_riegler_2009/figures/figure_8b_source_preview.png",
+      "overlay": "lippmann_vincke_riegler_2009/validation/figure_8b_overlay.png",
+      "reconstruction": "lippmann_vincke_riegler_2009/validation/figure_8b_reconstructed.svg",
+      "review": "lippmann_vincke_riegler_2009/validation/figure_8b_review.md"
+    },
+    {
+      "paper": "mangiarotti_et_al_2006",
+      "figure": "1",
+      "group": "1",
+      "data": "mangiarotti_et_al_2006/digitized/figure_1.csv",
+      "additional_data": [],
+      "source": "mangiarotti_et_al_2006/figures/figure_1_source_preview.png",
+      "overlay": "mangiarotti_et_al_2006/validation/figure_1_overlay.png",
+      "reconstruction": "mangiarotti_et_al_2006/validation/figure_1_reconstructed.svg",
+      "review": "mangiarotti_et_al_2006/validation/figure_1_review.md"
+    },
+    {
+      "paper": "mangiarotti_et_al_2006",
+      "figure": "1_models",
+      "group": "1",
+      "data": "mangiarotti_et_al_2006/digitized/figure_1_models.csv",
+      "additional_data": [],
+      "source": "mangiarotti_et_al_2006/figures/figure_1_source_preview.png",
+      "overlay": "mangiarotti_et_al_2006/validation/figure_1_models_overlay.png",
+      "reconstruction": null,
+      "review": "mangiarotti_et_al_2006/validation/figure_1_review.md"
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "figure": "9_ionic_subset",
+      "group": "9_ionic_subset",
+      "data": "proto_et_al_2022/digitized/figure_9_ionic_subset.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "proto_et_al_2022/validation/figure_9_ionic_subset_reconstructed.svg",
+      "review": "proto_et_al_2022/validation/figure_9_ionic_subset_review.md"
+    },
+    {
+      "paper": "rcc_2026",
+      "figure": "2_electron",
+      "group": "2",
+      "data": "rcc_2026/digitized/figure_2_electron.csv",
+      "additional_data": [],
+      "source": "rcc_2026/figures/figure_2_source_preview.png",
+      "overlay": "rcc_2026/validation/figure_2_overlay.png",
+      "reconstruction": "rcc_2026/validation/figure_2_electron_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "rcc_2026",
+      "figure": "2_ion",
+      "group": "2",
+      "data": "rcc_2026/digitized/figure_2_ion.csv",
+      "additional_data": [],
+      "source": "rcc_2026/figures/figure_2_source_preview.png",
+      "overlay": "rcc_2026/validation/figure_2_overlay.png",
+      "reconstruction": "rcc_2026/validation/figure_2_ion_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "rcc_2026",
+      "figure": "17a",
+      "group": "17a",
+      "data": "rcc_2026/digitized/figure_17a.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "rcc_2026/validation/figure_17a_reconstructed.svg",
+      "review": "rcc_2026/validation/figure_17a_review.md"
+    },
+    {
+      "paper": "rcc_2026",
+      "figure": "17b",
+      "group": "17b",
+      "data": "rcc_2026/digitized/figure_17b.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "rcc_2026/validation/figure_17b_reconstructed.svg",
+      "review": "rcc_2026/validation/figure_17b_review.md"
+    },
+    {
+      "paper": "shiroya_et_al_2019",
+      "figure": "3_charge",
+      "group": "3",
+      "data": "shiroya_et_al_2019/digitized/figure_3_charge.csv",
+      "additional_data": [],
+      "source": "shiroya_et_al_2019/figures/figure_3_source_preview.png",
+      "overlay": "shiroya_et_al_2019/validation/figure_3_overlay.png",
+      "reconstruction": "shiroya_et_al_2019/validation/figure_3_charge_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "shiroya_et_al_2019",
+      "figure": "3_gain",
+      "group": "3",
+      "data": "shiroya_et_al_2019/digitized/figure_3_gain.csv",
+      "additional_data": [],
+      "source": "shiroya_et_al_2019/figures/figure_3_source_preview.png",
+      "overlay": "shiroya_et_al_2019/validation/figure_3_overlay.png",
+      "reconstruction": "shiroya_et_al_2019/validation/figure_3_gain_reconstructed.svg",
+      "review": null
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "figure": "2",
+      "group": "2",
+      "data": "stocco_et_al_2024/digitized/figure_2.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "stocco_et_al_2024/validation/figure_2_reconstructed.svg",
+      "review": "stocco_et_al_2024/validation/figure_2_review.md"
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "figure": "3",
+      "group": "3",
+      "data": "stocco_et_al_2024/digitized/figure_3.csv",
+      "additional_data": [],
+      "source": "stocco_et_al_2024/figures/figure_3_source_preview.png",
+      "overlay": "stocco_et_al_2024/validation/figure_3_overlay.png",
+      "reconstruction": "stocco_et_al_2024/validation/figure_3_reconstructed.svg",
+      "review": "stocco_et_al_2024/validation/figure_3_review.md"
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "figure": "4",
+      "group": "4",
+      "data": "stocco_et_al_2024/digitized/figure_4.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "stocco_et_al_2024/validation/figure_4_reconstructed.svg",
+      "review": "stocco_et_al_2024/validation/figure_4_review.md"
+    },
+    {
+      "paper": "stocco_et_al_2024",
+      "figure": "5_sst",
+      "group": "5_sst",
+      "data": "stocco_et_al_2024/digitized/figure_5_sst.csv",
+      "additional_data": [],
+      "source": "stocco_et_al_2024/figures/figure_5_sst_source_preview.png",
+      "overlay": "stocco_et_al_2024/validation/figure_5_sst_overlay.png",
+      "reconstruction": "stocco_et_al_2024/validation/figure_5_sst_reconstructed.svg",
+      "review": "stocco_et_al_2024/validation/figure_5_sst_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "7",
+      "group": "7",
+      "data": "lippmann_riegler_2003/digitized/figure_7.csv",
+      "additional_data": [],
+      "source": "lippmann_riegler_2003/figures/figure_7_source_preview.png",
+      "overlay": "lippmann_riegler_2003/validation/figure_7_overlay.png",
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/figure_7_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "5b",
+      "group": "5b",
+      "data": "lippmann_riegler_2003/digitized/figure_5b_full.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase20_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "4b",
+      "group": "4b",
+      "data": "lippmann_riegler_2003/digitized/figure_4b_intervals.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase20_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "3a",
+      "group": "3",
+      "data": "lippmann_riegler_2003/digitized/figure_3a_profiles.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase21_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "3b",
+      "group": "3",
+      "data": "lippmann_riegler_2003/digitized/figure_3b_profiles.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase21_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "3c",
+      "group": "3",
+      "data": "lippmann_riegler_2003/digitized/figure_3c_profiles.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase21_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "3d",
+      "group": "3",
+      "data": "lippmann_riegler_2003/digitized/figure_3d_profiles.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase21_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "3e",
+      "group": "3",
+      "data": "lippmann_riegler_2003/digitized/figure_3e_profiles.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase21_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "3f",
+      "group": "3",
+      "data": "lippmann_riegler_2003/digitized/figure_3f_profiles.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase21_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "4a",
+      "group": "4a",
+      "data": "lippmann_riegler_2003/digitized/figure_4a_intervals.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2003/validation/phase21_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2003",
+      "figure": "6b",
+      "group": "6b",
+      "data": "lippmann_riegler_2003/digitized/figure_6b.csv",
+      "additional_data": [
+        "lippmann_riegler_2003/validation/figure_6ab_crosscheck.csv",
+        "lippmann_riegler_2003/validation/figure_6a_original_form_audit.csv"
+      ],
+      "source": null,
+      "overlay": null,
+      "reconstruction": "lippmann_riegler_2003/validation/figure_6ab_crosscheck.svg",
+      "review": "lippmann_riegler_2003/validation/phase22_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "3a",
+      "group": "3",
+      "data": "lippmann_riegler_2004/digitized/figure_3a_transport.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase24_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "3b",
+      "group": "3",
+      "data": "lippmann_riegler_2004/digitized/figure_3b_transport.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase24_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "4a",
+      "group": "4",
+      "data": "lippmann_riegler_2004/digitized/figure_4a_transport.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/digitized/figure_4a_experimental_markers.csv"
+      ],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase24_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "4b",
+      "group": "4",
+      "data": "lippmann_riegler_2004/digitized/figure_4b_transport.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase24_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "15",
+      "group": "15",
+      "data": "lippmann_riegler_2004/digitized/figure_15_scatter.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase25_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "16",
+      "group": "16",
+      "data": "lippmann_riegler_2004/digitized/figure_16_scatter.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase25_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "17",
+      "group": "17",
+      "data": "lippmann_riegler_2004/digitized/figure_17_scatter.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase25_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "6",
+      "group": "6",
+      "data": "lippmann_riegler_2004/digitized/figure_6_convergence.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase26_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "8",
+      "group": "8",
+      "data": "lippmann_riegler_2004/digitized/figure_8_alternate_intervals.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase26_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "11a",
+      "group": "11",
+      "data": "lippmann_riegler_2004/digitized/figure_11a_alternate_markers.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase26_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "11b",
+      "group": "11",
+      "data": "lippmann_riegler_2004/digitized/figure_11b_alternate_markers.csv",
+      "additional_data": [],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase26_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "13a",
+      "group": "13",
+      "data": "lippmann_riegler_2004/digitized/figure_13a_full.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/derived/figure_13a_threshold_crossings.csv"
+      ],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase27_review.md"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "13b",
+      "group": "13",
+      "data": "lippmann_riegler_2004/digitized/figure_13b_full.csv",
+      "additional_data": [
+        "lippmann_riegler_2004/derived/figure_13b_threshold_crossings.csv"
+      ],
+      "source": null,
+      "overlay": null,
+      "reconstruction": null,
+      "review": "lippmann_riegler_2004/validation/phase27_review.md"
+    }
+  ],
+  "transcription_records": [
+    {
+      "paper": "fonte_peskov_2002",
+      "figure": "3",
+      "description": "Printed operating conditions",
+      "data": "fonte_peskov_2002/digitized/figure_3_conditions.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.1b",
+      "description": "Printed timing entries, mean and RMS",
+      "data": "lippmann_2003_thesis/digitized/figure_6_1_timing_statistics.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_1_source_preview.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.2b",
+      "description": "Printed timing entries, mean and RMS",
+      "data": "lippmann_2003_thesis/digitized/figure_6_2_timing_statistics.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_2_source_preview.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.5",
+      "description": "Printed unsuppressed mean charge",
+      "data": "lippmann_2003_thesis/digitized/figure_6_5_printed_mean.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_5_source_preview.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.7",
+      "description": "Printed means",
+      "data": "lippmann_2003_thesis/digitized/figure_6_7_means.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_7_means_source.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.8–6.10",
+      "description": "Printed means",
+      "data": "lippmann_2003_thesis/digitized/phase12_printed_means.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_8_source_preview.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.13",
+      "description": "Printed mean charges (distinct event selection)",
+      "data": "lippmann_2003_thesis/digitized/figure_6_13_printed_means.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_13_source_preview.png"
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.14",
+      "description": "Printed mean charges (distinct event selection)",
+      "data": "lippmann_2003_thesis/digitized/figure_6_14_printed_means.csv",
+      "source": "lippmann_2003_thesis/figures/figure_6_14_source_preview.png"
+    },
+    {
+      "paper": "lippmann_riegler_2004",
+      "figure": "23",
+      "description": "Printed snapshot values",
+      "data": "lippmann_riegler_2004/digitized/figure_23_snapshots.csv",
+      "source": null
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "figure": "Tables 1–2",
+      "description": "Tabulated values",
+      "data": "proto_et_al_2022/digitized/tables_1_2.csv",
+      "source": null
+    },
+    {
+      "paper": "proto_et_al_2022",
+      "figure": "Tables 4–5",
+      "description": "Tabulated values",
+      "data": "proto_et_al_2022/digitized/tables_4_5.csv",
+      "source": null
+    },
+    {
+      "paper": "rigoletti_et_al_2023",
+      "figure": "Table 3",
+      "description": "Tabulated values",
+      "data": "rigoletti_et_al_2023/digitized/table_3.csv",
+      "source": null
+    },
+    {
+      "paper": "shiroya_et_al_2019",
+      "figure": "2",
+      "description": "Printed Polya means",
+      "data": "shiroya_et_al_2019/digitized/figure_2_polya_mean.csv",
+      "source": "shiroya_et_al_2019/figures/figure_2_polya_fit_boxes.png"
+    },
+    {
+      "paper": "shiroya_et_al_2019",
+      "figure": "2",
+      "description": "Printed Polya parameters (includes means)",
+      "data": "shiroya_et_al_2019/digitized/figure_2_polya_parameters.csv",
+      "source": "shiroya_et_al_2019/figures/figure_2_polya_fit_boxes.png"
+    },
+    {
+      "paper": "rigoletti_et_al_2023",
+      "figure": "Table 2",
+      "description": "Printed gas-mixture working-point values (standard reference repeated)",
+      "data": "rigoletti_et_al_2023/digitized/table_2.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "6.21a",
+      "description": "Printed pure-isobutane mean charges",
+      "data": "lippmann_2003_thesis/digitized/figure_6_21a_printed_means.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "7.9",
+      "description": "Duplicate population labels and local alpha bounds",
+      "data": "lippmann_2003_thesis/digitized/figure_7_9_cross_reference.csv",
+      "source": null
+    },
+    {
+      "paper": "rcc_2026",
+      "figure": "15;16 (preprint v1)",
+      "description": "Printed distribution statistics",
+      "data": "rcc_2026/digitized/preprint_v1_fig15_16_printed_stats.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "Table 4.1",
+      "description": "Printed detector and primary-ionization inputs",
+      "data": "lippmann_2003_thesis/digitized/table_4_1.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "Table 4.2",
+      "description": "Printed gas transport inputs",
+      "data": "lippmann_2003_thesis/digitized/table_4_2.csv",
+      "source": null
+    },
+    {
+      "paper": "lippmann_2003_thesis",
+      "figure": "Table 4.3",
+      "description": "Printed analytical unsuppressed expectations",
+      "data": "lippmann_2003_thesis/digitized/table_4_3.csv",
+      "source": null
+    },
+    {
+      "paper": "timing_rpc_gas_2014",
+      "figure": "Sections 3.1–3.2",
+      "description": "Printed laser drift and effective Townsend estimates",
+      "data": "timing_rpc_gas_2014/digitized/sections_3_1_3_2_printed_measurements.csv",
+      "source": null
+    }
+  ]
+}

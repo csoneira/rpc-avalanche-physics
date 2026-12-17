@@ -1,0 +1,4 @@
+dataset_id,source_class,electrode_or_method,field_kV_cm,alpha_eff_mm_minus1,reported_plus_minus_mm_minus1,relationship
+naumann_et_al_2014-02,experimental,glass,100,25.4,1.1,fit_to_Figure_7
+naumann_et_al_2014-02,experimental,ceramic,100,20.7,1.1,separate_configuration
+naumann_et_al_2014-02,numerical,Magboltz_reference_7,100,110,,referenced_prediction

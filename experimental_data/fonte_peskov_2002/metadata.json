@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "paper_id": "fonte_peskov_2002",
+  "citation_candidate": "Fonte & Peskov (2002), High-resolution TOF with RPCs",
+  "doi_url_candidate": "https://doi.org/10.1016/S0168-9002(01)01914-3",
+  "access_url_candidate": "https://cds.cern.ch/record/491918/files/0103057.pdf",
+  "proposed_source_class": "experimental",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+  "source_version": "arXiv:physics/0103057v1; LIP/00-04 preprint dated 2000, published 2002",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "fonte_peskov_2002-01",
+      "figure": 5,
+      "observable": "mean_charge_vs_field",
+      "priority": "P1",
+      "initial_order": 1,
+      "status": "extracted",
+      "evidence_kind": null,
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "5"
+      ]
+    },
+    {
+      "dataset_id": "fonte_peskov_2002-02",
+      "figure": 3,
+      "observable": "charge_spectra",
+      "priority": "P1",
+      "initial_order": 9,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "3"
+      ],
+      "extraction_note": "1634 displayed intervals across 18 vector paths; voltage mapping and bin widths unresolved."
+    },
+    {
+      "dataset_id": "fonte_peskov_2002-03",
+      "figure": 6,
+      "observable": "fast_vs_total_charge",
+      "priority": "P1",
+      "initial_order": 11,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phases 44–45: all 6 panels, 2273 distinct graphical coordinates representing 5681 vector paths; multiplicities retained. Source crops and comparisons archived. See figure_6_inventory.json.",
+      "extracted_panels": [
+        "methane_0.1mm",
+        "isobutane_0.1mm",
+        "standard_mixture_0.1mm",
+        "methane_0.3mm",
+        "isobutane_0.3mm",
+        "standard_mixture_0.3mm"
+      ]
+    },
+    {
+      "dataset_id": "fonte_peskov_2002-04",
+      "figure": 2,
+      "observable": "multigap_charge_spectrum",
+      "priority": "P2",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental_with_published_prediction",
+      "review_status": "pending_independent_review",
+      "extraction_note": "Phase 46: 68 observed-spectrum displayed intervals and 236 published convolution intervals; separate CSVs, source crop, comparison. Printed ordinate Events/20 fC; original binning not verified.",
+      "extracted_panels": [
+        "2"
+      ]
+    }
+  ],
+  "source_title_verified": "High-Resolution TOF with RPCs",
+  "pdf_intake": {
+    "batch": "02",
+    "original_upload_name": "0103057v1.pdf",
+    "planned_repo_path": "experimental_data/fonte_peskov_2002/original_paper.pdf",
+    "bytes": 278177,
+    "pages": 12,
+    "git_blob_sha1": "9079ae0ae8fdd595adb255ff9119d9186d95c73f",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

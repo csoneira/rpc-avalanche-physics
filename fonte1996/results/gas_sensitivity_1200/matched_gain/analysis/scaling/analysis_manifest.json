@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "results/gas_sensitivity_1200/matched_gain": "7f3f6391a197f0d7c70ff3d93b91219fcae334f9335389fb3342b1a30c0d6f9d",
+    "results/gas_sensitivity_2400/matched_gain": "e09ae376211672ae8cb37c2400dd8075d8dcdac2216ac271a427b0c070c7dc50"
+  },
+  "analysis_sha256": "afdeb81b2e95c9b57caa00f1aec1402c27a037f60ace50f479e6d45cd1ef7907",
+  "cutoff_mm": 2.8,
+  "boundary_collection_fraction_max": 0.01,
+  "training": "common log-N support; leave one complete law out",
+  "notes": "Controlled positive analytic laws only; incomplete runs use eligible contiguous interval."
+}

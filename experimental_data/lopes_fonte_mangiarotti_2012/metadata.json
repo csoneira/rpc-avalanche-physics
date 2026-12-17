@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "paper_id": "lopes_fonte_mangiarotti_2012",
+  "citation_candidate": "Lopes, Fonte & Mangiarotti (2012), Systematic study of gas mixtures for timing RPCs",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nima.2010.08.073",
+  "access_url_candidate": null,
+  "proposed_source_class": "experimental",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "b094435d1dabbab7ff960c8ac613ea1a8415dcac6df3d47320d00c9c088c884f",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
+  "targets": [
+    {
+      "dataset_id": "lopes_fonte_mangiarotti_2012-01",
+      "figure": "1",
+      "observable": "charge_spectra_and_gas_mixture_scan",
+      "priority": "P1",
+      "initial_order": null,
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "partial_raster_extraction_pending_independent_review",
+      "extraction_note": "Phase 47: 20 intervals from unambiguous pure-isobutane total-charge trace (24.28–34.85 pC), all above streamer boundary. Other traces and portions remain unresolved; no prompt spectrum extracted."
+    }
+  ],
+  "source_title_verified": "Systematic study of gas mixtures for timing RPCs",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900210018474-main.pdf",
+    "planned_repo_path": "experimental_data/lopes_fonte_mangiarotti_2012/original_paper.pdf",
+    "bytes": 556876,
+    "pages": 4,
+    "git_blob_sha1": "2d521f188ae9a9e7c034d814db92abf49936cdcf",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

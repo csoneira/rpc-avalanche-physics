@@ -1,0 +1,35 @@
+{
+  "paper_id": "ammosov_et_al_2002",
+  "figure": "4a",
+  "pdf_page_1based": 11,
+  "source_filename": "0204026v1.pdf",
+  "source_sha256": "bf71a0654da151cc41edf86d2345d443cf79e0b29508e0dcd67481e81fa7c6de",
+  "status": "extracted_pending_independent_review",
+  "crop_pdf_points": [
+    116,
+    180,
+    485,
+    400
+  ],
+  "xref": null,
+  "axis_x": [
+    168.136,
+    439.262,
+    -2,
+    0
+  ],
+  "axis_y": [
+    365.44,
+    296.829,
+    -1,
+    0
+  ],
+  "log_x": true,
+  "log_y": true,
+  "x_quantity": "relative_laser_intensity",
+  "y_quantity": "mean_induced_charge_pC",
+  "coordinate_bound": 2,
+  "method": "vector marker bounding-box midpoint",
+  "point_count": 12,
+  "notes": "7.8 kV, 2 mm gap, Ar/isobutane/CF3Br 54/36/10. Relative laser intensity is not calibrated primary electron count. Visible bars not yet digitized. Triangle midpoint convention is approximate."
+}

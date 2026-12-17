@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "paper_id": "mangiarotti_et_al_2006",
+  "citation_candidate": "On the deterministic and stochastic solutions of Space Charge models and their impact on high resolution timing",
+  "doi_url_candidate": "https://doi.org/10.1016/j.nuclphysbps.2006.07.024",
+  "proposed_source_class": "mixed",
+  "targets": [
+    {
+      "dataset_id": "mangiarotti_et_al_2006-01",
+      "figure": "1",
+      "observable": "normalized_fixed_length_single_avalanche_multiplication_spectrum",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "experimental",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "1"
+      ],
+      "extraction_note": "32 measured density markers; no original bin widths or errors."
+    },
+    {
+      "dataset_id": "mangiarotti_et_al_2006-02",
+      "figure": "1",
+      "observable": "published_analytical_saturation_model_density_comparison",
+      "priority": "P1",
+      "status": "extracted",
+      "evidence_kind": "analytical",
+      "review_status": "pending_independent_review",
+      "extracted_panels": [
+        "1"
+      ],
+      "extraction_note": "Four model curves sampled at 32 experimental marker positions; not independent data."
+    }
+  ],
+  "source_title_verified": "On the deterministic and stochastic solutions of Space Charge models and their impact on high resolution timing",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "4b58c30eab52803ee17d1f1ac947a761d6872d912b62ea98b67f71ac71e549a2",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0920563206004361-main.pdf",
+    "planned_repo_path": "experimental_data/mangiarotti_et_al_2006/original_paper.pdf",
+    "bytes": 248995,
+    "pages": 5,
+    "git_blob_sha1": "70021993cf01cf07ba69dba885b88e433ac0d951",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

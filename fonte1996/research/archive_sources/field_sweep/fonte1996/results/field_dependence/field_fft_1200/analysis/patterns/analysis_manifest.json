@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "results/field_dependence/field_fft_1200": "ca1f0fd3bda8b4f5597eeea1dbe200b6a5f1ef8e1509f23b65f1f695d8353f64",
+    "results/field_dependence_mesh_check/field_fft_2400": "babc0c98d3c8e2e939d30569abc26c7231d54943c6b07d7582830c07a7bb9321",
+    "results/field_dependence_mesh_check/field_fft_2400_high": "f10f0785652750367ff1477783689282b9843bd113e1210fc7630970d3bd0a6c"
+  },
+  "source_sha256": "12a06cba0fcc2f8a4b9c483896fb79dcd0154944d3a5287d9cfc32773b92cc6a",
+  "common_region_centroid_max_mm": 2.8,
+  "notes": "Stopped run restricted to valid pre-collection snapshots; shared support in log N; no new transport executed.",
+  "metadata_correction": "Interrupted-run state correction; raw data and analyses unchanged."
+}

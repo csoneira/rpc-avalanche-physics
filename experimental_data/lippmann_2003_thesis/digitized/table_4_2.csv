@@ -1,0 +1,6 @@
+configuration_id,rpc_type,gas_label_as_printed,voltage_kV,alpha_mm_inv,eta_mm_inv,longitudinal_diffusion_sqrt_mm,transverse_diffusion_sqrt_mm
+timing_85_5_10_0p3,Timing,85/5/10,3,123,10.5,0.033,0.027
+timing_85_5_10_0p1,Timing,85/5/10,1.6,278,5.5,0.033,0.027
+timing_85_5_10_0p2,Timing,85/5/10,2.1,135,10,0.033,0.027
+timing_isobutane_0p3,Timing,i-C4H10,2.8,87,0,0.028,0.023
+trigger_96p7_3_0p3,Trigger,96.7/3/0.3,10,13.3,3.5,0.027,0.032

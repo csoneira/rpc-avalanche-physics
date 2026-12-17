@@ -1,0 +1,46 @@
+{
+  "dataset_id": "naumann_et_al_2014-01",
+  "citation": "L. Naumann et al., Precision measurement of timing RPC gas mixtures with laser-beam induced electrons, JINST 9 C10009 (2014)",
+  "doi": "10.1088/1748-0221/9/10/C10009",
+  "license": "CC BY 3.0",
+  "source_filename": "2014_Precision_measuremen.pdf",
+  "pdf_sha256": "9017e887f6f474f1f49b12721a641309ca814608bd324b84bb86861ed546c6f9",
+  "source_page_index": 7,
+  "printed_page": 6,
+  "figure": 7,
+  "source_class": "experimental",
+  "gap_count": 1,
+  "gap_mm": 0.3,
+  "electrode": "float glass, inferred from 1 Hz and 25.4 mm^-1 annotation matching Section 3.2",
+  "field_kV_cm": 100,
+  "gas_percent": {
+    "C2H2F4": 85,
+    "SF6": 10,
+    "iC4H10": 5
+  },
+  "gas_fraction_basis": null,
+  "pressure": "atmospheric",
+  "temperature_C": 22,
+  "temperature_note": "laboratory setup, not per-point measurement",
+  "primary_ionization": "focused UV laser, multiphoton ionization; absolute initial population not reported for this scan",
+  "laser_repetition_Hz": 1,
+  "observable": "influenced (induced) signal charge vs focus position Y, as labelled; not anode-collected charge",
+  "measurement": "native raster digitization of black square marker centers and error caps",
+  "reported_error_definition": null,
+  "first_point_error": "not distinguishable from marker; leave missing",
+  "validation": "Phase 41: native-resolution thresholded source derivative and CSV reconstruction/overlay committed; full-fidelity source and previous overlay retained locally, independent graphical review pending.",
+  "status": "extracted",
+  "duplicate": "same HZDR facility as Fan 2022, upgraded later; potential correlation must be reviewed, not assumed same data",
+  "limitations": [
+    "do not identify focus coordinate with exact avalanche drift length without origin verification",
+    "not a direct unsuppressed Townsend coefficient measurement without checking space charge and initial charge",
+    "reported fit values not new fits; glass fit derived from same measured series"
+  ],
+  "comparison": "figures/figure_7_comparison.svg",
+  "source_derivative": {
+    "path": "figures/figure_7_source_bitonal.png",
+    "sha256": "77461e015effd0a1bf3fdfa02dc0338e34d332729ec93f3c1ad11a5071e585b7",
+    "git_blob": "684ef020b88353cad96965f933eb9f2e728c72d1",
+    "processing": "Pillow grayscale threshold >180; no resize; original retained locally"
+  }
+}

@@ -1,0 +1,5 @@
+figure,observable,chi2_as_printed,ndf_as_printed,P1,P1_adjacent_error,P2,P2_adjacent_error,P3,P3_adjacent_error,P4,P4_adjacent_error,P5,P5_adjacent_error,attribution_status
+3,single electron amplitude vs HV,20.89,12,-6.153,0.06723,0.548,0.005561,,,,,,,provisional text fit box
+5,drift time vs position,4.539,5,22.16,0.01657,91.29,0.2926,,,,,,,provisional text fit box
+6,signal amplitude vs irradiation time,381.1,243,0.3864,0.001242,0.6616,0.009722,-10,0.02048,1.743,0.1412,-0.7741,0.05857,provisional text fit box
+7,signal delay vs irradiation time,300.1,243,30.18,0.03156,-0.3891,0.02876,-4.024,0.6235,-0.4533,0.01449,-45.74,8.482,provisional text fit box

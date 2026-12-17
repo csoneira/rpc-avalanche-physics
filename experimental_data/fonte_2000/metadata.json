@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "paper_id": "fonte_2000",
+  "citation_candidate": "High-resolution timing of MIPs with RPCs - a model",
+  "doi_url_candidate": "https://doi.org/10.1016/S0168-9002(00)00953-0",
+  "proposed_source_class": "mixed",
+  "targets": [],
+  "source_title_verified": "High-resolution timing of MIPs with RPCs - a model",
+  "source_status": "received_online_not_uploaded",
+  "source_sha256": "d2a4883d9eef87f54142a6becda58d61df1ab11726a6f346aad825d87987d55e",
+  "source_version": "publisher PDF",
+  "redistribution_status": "user_authorized",
+  "pdf_intake": {
+    "batch": "01",
+    "original_upload_name": "1-s2.0-S0168900200009530-main.pdf",
+    "planned_repo_path": "experimental_data/fonte_2000/original_paper.pdf",
+    "bytes": 182721,
+    "pages": 5,
+    "git_blob_sha1": "c309b1a063dd2123a0cd8116e3310779d39800ec",
+    "remote_pdf_verified": false,
+    "blocker": "GitHub connector cannot directly access mounted binary PDF bytes; upload pending."
+  }
+}

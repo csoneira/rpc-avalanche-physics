@@ -1,0 +1,17 @@
+{
+  "source": "Synthetic controlled law anchored to reconstructed Fonte reference; not measured or Magboltz RPC data",
+  "mixture": "synthetic",
+  "pressure_Pa": 101325,
+  "temperature_K": 293.15,
+  "data_kind": "synthetic_test",
+  "convention": "flux_temporal",
+  "B_T": 0,
+  "law": {
+    "Eref_V_m": 750000,
+    "alpha_ref_m_inv": 3800.451229771041,
+    "v": "50000*u**0.6",
+    "D_L": "0.05*(0.7+0.3*u)",
+    "nu_i": "v*1.25*alpha_ref*exp(4*(1-1/u))",
+    "nu_a": "v*0.25*alpha_ref"
+  }
+}

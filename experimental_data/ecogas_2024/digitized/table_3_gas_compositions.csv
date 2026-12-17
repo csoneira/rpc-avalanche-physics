@@ -1,0 +1,4 @@
+mixture,r134a_percent,hfo_percent,co2_percent,isobutane_percent,sf6_percent
+STD,95.2,0,0,4.5,0.3
+ECO2,0,35,60,4,1
+ECO3,0,25,69,5,1

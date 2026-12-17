@@ -1,0 +1,61 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_3a",
+  "figure": "6.3a",
+  "pdf_page_1based": 115,
+  "printed_page": 101,
+  "source_filename": "Dissertation.pdf",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "axis_x": [
+    120.322174,
+    284.629852,
+    0,
+    0.8
+  ],
+  "axis_y": [
+    273.404358,
+    116.524,
+    -9,
+    -1
+  ],
+  "x_quantity": "time_ns",
+  "y_quantity": "induced_charge_pC",
+  "log_y": true,
+  "charge_grid_pC": [
+    1e-8,
+    1e-7,
+    0.000001,
+    0.00001,
+    0.0001,
+    0.001,
+    0.004,
+    0.01,
+    0.02,
+    0.04,
+    0.08
+  ],
+  "path_indices": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "point_count": 98,
+  "evidence_kind": "numerical",
+  "status": "extracted_pending_independent_review",
+  "method": "First upward crossing on original PDF vector segment, interpolated in plot coordinates; no extrapolation",
+  "coordinate_bound_pt": 0.5,
+  "crop_pdf_points": [
+    90,
+    104,
+    493,
+    306
+  ],
+  "notes": "Figure 6.3, PDF page 115, printed page 101. Ten simulated timing-RPC avalanches, each initiated by one electron at the same step. Panel a shows unshifted induced electron signal charge, panel b shows the same ten histories time-shifted to coincide at 20 fC. Panel b axis begins at 1 fC, although the caption describes a region above 10 fC; retain the displayed axis. Extract first upward crossing of each selected charge by linear interpolation of PDF polyline segments in graphical log10(charge) coordinates. No extrapolation: unavailable thresholds remain absent. Paths have panel-local IDs, no inferred event pairing between panels. Sampling thresholds and shifted histories are not independent simulations. Graphical coordinate allowance +/-0.5 PDF point per axis is not statistical uncertainty; the x bound alone is about 2.43 ps (a) or 1.22 ps (b), and log charge axis sensitivity can also affect inferred threshold times. Residual spreads after alignment are comparable to graphical sensitivity and not physical timing resolutions. No exact gas, field, or pressure inferred from this figure."
+}

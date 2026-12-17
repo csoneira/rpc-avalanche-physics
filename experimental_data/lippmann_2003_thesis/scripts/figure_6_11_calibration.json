@@ -1,0 +1,75 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_11",
+  "figure": "6.11",
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_filename": "Dissertation.pdf",
+  "pdf_page_1based": 123,
+  "printed_page": 109,
+  "evidence_kind": "numerical",
+  "source_role": "derived_fourfold_convolution",
+  "independent_of_figure_6_7": false,
+  "temperature_K": 296.15,
+  "pressure_mbar": 970,
+  "observable": "induced_charge_spectrum",
+  "axis_x": [
+    197.58966064453125,
+    412.63934326171875,
+    0,
+    3.5
+  ],
+  "axis_y": [
+    319.04779052734375,
+    113.71920776367188,
+    0,
+    240
+  ],
+  "log_y": false,
+  "log_floor_pt": null,
+  "coordinate_bound_pt": 0.5,
+  "crop_pdf_points": [
+    157,
+    103,
+    424,
+    347
+  ],
+  "point_count": 177,
+  "series": [
+    {
+      "series_id": "path_5_0",
+      "path": 5,
+      "start": 0,
+      "end": 87,
+      "point_count": 44,
+      "floor_count": 0,
+      "voltage_kV": 5.6,
+      "voltage_assignment": "legend dash pattern",
+      "diagnostic_visible_mean_pC": 0.5376932867999884
+    },
+    {
+      "series_id": "path_8_0",
+      "path": 8,
+      "start": 0,
+      "end": 117,
+      "point_count": 59,
+      "floor_count": 0,
+      "voltage_kV": 6,
+      "voltage_assignment": "legend dash pattern",
+      "diagnostic_visible_mean_pC": 0.7766006322022386
+    },
+    {
+      "series_id": "path_9_0",
+      "path": 9,
+      "start": 0,
+      "end": 147,
+      "point_count": 74,
+      "floor_count": 0,
+      "voltage_kV": 6.4,
+      "voltage_assignment": "legend dash pattern",
+      "diagnostic_visible_mean_pC": 1.0492064489166137
+    }
+  ],
+  "status": "extracted_pending_independent_review",
+  "notes": "Lippmann (2003) dissertation, Fig. 6.11, printed p.109, PDF p.123. Quad-gap timing RPC, T=296.15 K, p=970 mbar. Voltage mapping from exact PDF dash patterns matched to legend: solid 5.6 kV, dash-dot 6.0 kV, dashed 6.4 kV. Text on printed p.110 (PDF p.124) specifies fourfold self-convolution of single-gap spectra from Fig. 6.7. Derived numerical spectra, not independent multigap simulations or measurements. Counts/35 fC as printed; intervals are graphical runs, not recovered original event bins. Diagnostic means are width-weighted over the displayed range only. No assumed gap width, gas mixture, independent event counts or event selection beyond the source. Weighting-field changes must be considered. Graphical sensitivity +/-0.5 PDF point, not statistical error.",
+  "method": "Positive-width horizontal vector intervals; exact segment indices; endpoints rounded to 0.001 PDF point."
+}

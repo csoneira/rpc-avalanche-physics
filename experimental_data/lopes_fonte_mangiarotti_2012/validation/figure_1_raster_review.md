@@ -1,0 +1,3 @@
+# Figure 1: extraction assessment
+
+Supplied PDF page 2 contains an embedded 690 x 887 pixel grayscale raster image (xref 16) with overlapping fast and total charge traces for five gas mixtures. No separate histogram vector paths. Do not infer hidden or overlapping bins from the visible image or assign a unique E/N to all mixtures: the highest measured field with streamer fraction close to 10% was selected separately for each. The 10 pC cut applies to total charge. High-resolution crop retained locally. Numerical digitization deferred; obtaining original histograms from collaborators is preferable.

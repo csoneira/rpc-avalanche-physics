@@ -1,0 +1,30 @@
+{
+  "paper_id": "proto_et_al_2022",
+  "figure": "9_ionic_subset",
+  "pdf_page_1based": 14,
+  "source_filename": "2112.02659v2.pdf",
+  "source_sha256": "ef0549aa0e1dfb230d652fd5667e60115eedd049a17e44d9b124e04e5579161a",
+  "status": "extracted_pending_independent_review",
+  "crop_pdf_points": null,
+  "xref": 234,
+  "axis_x": [
+    103,
+    656,
+    -600,
+    1400
+  ],
+  "axis_y": [
+    398,
+    33,
+    0,
+    100
+  ],
+  "log_x": false,
+  "log_y": false,
+  "x_quantity": "voltage_minus_HV50_V",
+  "y_quantity": "mean_ionic_charge_pC",
+  "coordinate_bound": 2,
+  "method": "manual marker centres in native embedded raster",
+  "point_count": 39,
+  "notes": "39 clearly distinguishable ionic-charge square-marker subset only; efficiency circles excluded. Horizontal axis shifted individually by HV50; absolute field not recoverable from this plot alone. Charge axis divided by 100 in original; here pC. Streamer/transition events may contribute. Error bars not extracted, overlap and partial coverage preclude fitting."
+}

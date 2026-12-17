@@ -1,19 +1,12 @@
-# Historical branch redirect — no execution authority
+# Research agent instructions
 
-**STOP: this file on main is not a live handover or agent protocol. Remote develop is the sole coordination authority under the shared ChatGPT–Codex protocol v2.0.0.** Main is a stable-release branch, not a task-dispatch or handover-publication branch. Do not execute historical packets, infer ownership from this branch, publish a handover to main, or repeat a completed computation.
+Read root CONTINUATION.md, this file and [project adapter](DOCUMENTATION/COLLABORATION/PROJECT.md) from the same fetched origin/develop revision. Follow the [common v2 protocol](DOCUMENTATION/COLLABORATION/README.md) initially/on version change and [development policy](docs/coordination/DEVELOPMENT.md); read the linked current packet or result only. Consult longer documentation when relevant, not historical archives by default.
 
-For every `continue`, even in a long-lived session or a checkout on main/test, discard stale coordination context and fetch the actual remote develop ref before deciding ownership. From the existing repository (read-only with respect to the checkout):
+- `continue` is enough after repository identification. Follow remote ownership and state, not chat memory or stale local files. One writer; wrong actor reads only and directs the user to the owner.
+- ChatGPT leads science, design, code, tests and review. Codex is a low-cost executor of one bounded, prepared packet; no discretionary redesign. Target 3 minutes agent work, review/stop by 5; do not kill a writer. Preserve actual timings, failures and limitations.
+- Replace CONTINUATION; max 100 whitespace-separated words AND 2000 UTF-8 bytes; exact nine fields. Increment Sequence, record actual Europe/Bucharest ISO timestamp with offset, explicit owner, state, base and evidence. Run the shared checker with previous handover and expected parent before publication. Publish and verify even partial/blocked outcomes; no new READY from Codex. End every user-visible response with the common two-line footer with project, sequence, verified SHA and actual UTC completion time.
+- Use develop → test → main. No force/reset/clean, concurrent writes, unauthorized promotion/release or new scientific work outside the user's objective. Preserve local-only work and data; use principal checkout when safe.
+- Each substantive user prompt and answer (pure no-op is read-only) gets its own append-only `docs/research_log/YYYY-MM-DD_HH-MM-SS_short_topic.md` record. Codex also archives each exchange separately. Defer records while another agent owns writes. Verify remote presence or disclose publication failure. Follow [log rules](docs/research_log/README.md).
+- Preserve Paulo Fonte's scientific credit ([NOTICE](fonte1996/NOTICE.md), [citation](fonte1996/CITATION.bib)), historical solver hashes, raw evidence and provenance. Do not overwrite or invent results. Simulation advances physics; analysis consumes saved results only. Read relevant module README and scientific notes before scientific work. Do not assign licenses or imply original authorship or endorsement.
 
-```bash
-git fetch --no-tags origin refs/heads/develop:refs/remotes/origin/develop &&
-snapshot=$(git rev-parse --verify refs/remotes/origin/develop) &&
-git show "$snapshot:AGENTS.md" &&
-git show "$snapshot:DOCUMENTATION/COLLABORATION/PROJECT.md" &&
-git show "$snapshot:CONTINUATION.md"
-```
-
-Read the project-specific rules and single active packet identified by those files from the same snapshot. Check the shared protocol initially or on version change. If any fetch/read fails, stop and report remote verification failure; never fall back to main, test, a stale local copy or conversation memory. Follow the live Owner and Sequence fields. Preserve project constraints, local changes and production data; no checkout switch or scientific execution is authorized by this redirect. Publish only to develop under its live protocol. Use the common two-line response footer.
-
-ChatGPT via GitHub: explicitly select the remote develop revision, not the default branch. The current [bootstrap](https://github.com/csoneira/rpc-avalanche-physics/blob/develop/AGENTS.md), [project adapter](https://github.com/csoneira/rpc-avalanche-physics/blob/develop/DOCUMENTATION/COLLABORATION/PROJECT.md), [shared protocol](https://github.com/csoneira/rpc-avalanche-physics/blob/develop/DOCUMENTATION/COLLABORATION/README.md) and [sole live handover](https://github.com/csoneira/rpc-avalanche-physics/blob/develop/CONTINUATION.md) are on develop.
-
-This is a compatibility safety redirect, not a second handover or new release. No scientific source, data, tags, validation candidate or active task is changed by this file.
+The last line of every ChatGPT and Codex response is exclusively the actual response-completion timestamp in UTC, exactly `YYYY-MM-DD HH:MM:SS UTC` (24-hour clock, seconds, no prefix, bullets, code fences, bold, local time or trailing text). Obtain it after remote verification; Codex uses `date -u '+%Y-%m-%d %H:%M:%S UTC'`; ChatGPT uses an actual clock and converts to UTC. If unavailable, use `Completion time unavailable` alone. This is a display rule: retain existing offset-aware Handoff fields and archive timestamp conventions; do not rewrite history.

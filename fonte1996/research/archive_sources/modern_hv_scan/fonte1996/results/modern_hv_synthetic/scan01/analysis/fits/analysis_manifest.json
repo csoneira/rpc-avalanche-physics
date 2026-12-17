@@ -1,0 +1,26 @@
+{
+  "campaign_manifest_sha256": "b1e5f2dc02375ecf2bd55f8670a2c1645170e7c67844e18eff50c306df6dc79d",
+  "analysis_sha256": "d8697d0396f3cc576b071fd015b25d980ea80addba39a40b552bfd15a3e4017b",
+  "data_kind": "synthetic_test",
+  "train_fields_kV_cm": [
+    7,
+    7.25,
+    7.5,
+    7.75,
+    8
+  ],
+  "held_out_fields_kV_cm": [
+    8.25,
+    8.5
+  ],
+  "cuts_mm": [
+    2.4,
+    2.8,
+    3.0
+  ],
+  "N_min": 10000.0,
+  "min_centroid_mm": 1,
+  "head99_max_mm": 3.4,
+  "boundary_loss_limit": 0.01,
+  "common_log_N_samples": 100
+}

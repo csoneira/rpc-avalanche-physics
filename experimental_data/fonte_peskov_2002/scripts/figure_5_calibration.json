@@ -1,0 +1,36 @@
+{
+  "paper_id": "fonte_peskov_2002",
+  "dataset_id": "fonte_peskov_2002-01",
+  "figure": "5",
+  "source_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+  "source_filename": "0103057v1.pdf",
+  "pdf_page_1based": 11,
+  "axis_calibration": [
+    145.2,
+    525.84,
+    0,
+    180,
+    352.4,
+    97.28,
+    -4,
+    2
+  ],
+  "y_log10": true,
+  "x_quantity": "applied_field_kV_cm",
+  "y_quantity": "average_total_signal_charge_pC",
+  "coordinate_system": "PyMuPDF points, origin top left",
+  "method": "PDF vector marker bounding-box centers, rounded to 0.001 pt",
+  "crop_pdf_points": [
+    80,
+    85,
+    550,
+    400
+  ],
+  "x_bound_pt": 0.5,
+  "y_bound_pt": 0.5,
+  "status": "extracted_pending_independent_review",
+  "notes": "Measured mean of spectra in Fig. 3; retain repeated/overlapping symbols, do not treat as statistically independent. Methane 0.1 mm candidate series provisional. Additional overprinted star components excluded. Exact event selection requires review.",
+  "point_count": 44,
+  "validation": "Visual overlay inspected online; independent review not completed; PNG evidence retained in downloadable local archive.",
+  "error_bar_semantics": "Visible plotted endpoints only; statistical interpretation not established."
+}

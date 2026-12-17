@@ -1,0 +1,12 @@
+stage,ratio_pct_7.5kV_cm,ratio_pct_8.0kV_cm,ratio_pct_8.5kV_cm,status
+0.1g,,,,starts beyond checkpoint
+0.2g,3.081915,2.910238,2.732544,reached
+0.3g,6.538805,5.620399,4.805792,reached
+0.4g,7.716890,6.304130,5.174995,reached
+0.5g,8.152029,6.488983,5.246023,reached
+0.6g,8.317949,6.542014,5.269623,reached
+0.7g,8.383146,6.564826,5.323398,reached
+0.8g,8.411847,6.598539,5.535034,reached
+0.9g,8.430013,6.681129,5.955286,reached
+1.0g,,,,not reached
+collection complete,8.485793,7.246822,8.295737,reached

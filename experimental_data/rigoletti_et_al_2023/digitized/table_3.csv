@@ -1,0 +1,5 @@
+gas_mixture_label,time_resolution_ns,cluster_size_2p5cm,time_over_threshold_ns,tot_error_ns,streamer_pct,streamer_error_pct,mean_avalanche_charge_pC,avalanche_charge_error_pC,mean_streamer_charge_pC,streamer_charge_error_pC
+standard,1.8,1.3,13.3,0.3,0.8,0.1,1.9,0.01,70.4,0.4
+30pct_CO2_0.6pct_SF6,1.6,1.4,26.3,0.7,3.9,0.2,2.4,0.01,102.5,1.1
+30pct_CO2_0.9pct_SF6,1.6,1.3,24.6,0.7,2.9,0.2,2.4,0.01,99.9,0.9
+40pct_CO2_0.9pct_SF6,1.6,1.3,23.5,0.6,3,0.2,2.1,0.1,86,0.8

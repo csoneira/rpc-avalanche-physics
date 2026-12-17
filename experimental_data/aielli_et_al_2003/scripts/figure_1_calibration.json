@@ -1,0 +1,34 @@
+{
+  "paper_id": "aielli_et_al_2003",
+  "source_filename": "1-s2.0-S0168900203012683-main.pdf",
+  "source_sha256": "462c5ecd8e4ff46048ed277a1fde14465233b9fc49ad587bf74206c07db16cec",
+  "pdf_page_1based": 2,
+  "figure": "1",
+  "dataset_id": "aielli_et_al_2003-02",
+  "axis_calibration": [
+    70.925,
+    248.899,
+    8,
+    12,
+    609.258,
+    502.956,
+    0,
+    7
+  ],
+  "y_log10": false,
+  "crop_pdf_points": [
+    45,
+    490,
+    260,
+    635
+  ],
+  "x_quantity": "applied_voltage_kV",
+  "y_quantity": "prompt_charge_pC",
+  "evidence_kind": "experimental",
+  "notes": "Reproduced from earlier experimental work; do not count twice. Markers only; tiny values near zero have large relative digitization uncertainty.",
+  "point_count": 40,
+  "x_bound_pt": 0.5,
+  "y_bound_pt": 0.5,
+  "status": "extracted_pending_independent_review",
+  "method": "PDF vector marker centres or explicitly selected curve vertices; see raw path indices and reproduction script"
+}

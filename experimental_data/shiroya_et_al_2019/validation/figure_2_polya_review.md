@@ -1,0 +1,1 @@
+Exact printed Polya parameter a and fit uncertainty transcribed from Figure 2(a–e), page 5. Figure 3 reproduces these same charge estimates and calculates gain from them. Prefer printed values for fitting; uncertainty is fit uncertainty, not full systematic uncertainty. The anomalous 8800 V point is retained. The complete raster histograms are not yet digitized.

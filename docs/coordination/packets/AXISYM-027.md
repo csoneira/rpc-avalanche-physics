@@ -1,0 +1,5 @@
+# AXISYM-027: hosted scalar continuation budget review
+
+Owner CHATGPT. Review only. No local execution, private-data import, scientific trajectory, extra workflow dispatch, dependency changes or promotion. Existing hosted CI automatically tests new code.
+
+Verify actual push/PR logs, expected 82 tests (78 prior plus four). New analyzer merges the pinned AXISYM-021 coarse scalar prefix and verified in-memory checkpoint_history suffix, checks anchor continuity and cumulative accounting, retains one shared state, recomputes collection status and common-observed-endpoint temporal budgets. Unknown historical step counts remain null. Tests cover seam equality, common denominator, partial horizon, mismatches and unpinned prefix rejection. No raw-data access or actual restart proof. Review guarded-driver and resource-envelope prerequisites next; local 2 GiB and independent OS-cap gates remain binding. No high-gain execution until separately authorized. Publish review and next handover per shared standard.

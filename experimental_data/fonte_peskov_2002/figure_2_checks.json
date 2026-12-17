@@ -1,0 +1,27 @@
+{
+  "series": {
+    "observed": {
+      "intervals": 68,
+      "ordinate_min": 0,
+      "ordinate_max": 665.087281796,
+      "negative_ordinate_intervals": 0
+    },
+    "convolution": {
+      "intervals": 236,
+      "ordinate_min": -0.872817955,
+      "ordinate_max": 647.630922693,
+      "negative_ordinate_intervals": 2
+    }
+  },
+  "roundtrip_pt": 4.055999625052209e-8,
+  "x_tick_residual_pt": 0.3599999999999568,
+  "y_tick_residual_pt": 0.2742857142857247,
+  "coordinate_allowance_pt": 0.5,
+  "independent_review": false,
+  "local_grid_residual_pt": 0.00002929687501136702,
+  "csv_git_blobs": {
+    "observed": "9b6d710691ef292f804bc55ff4a0f2975da6507d",
+    "convolution": "6f05f05cc0d2f44d6310fa462a7b33aec0ccc797"
+  },
+  "source_blob_verified": true
+}

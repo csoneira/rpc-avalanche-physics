@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "proposal_id": "field_dependence_mesh_check",
+  "abstract_experiments": {
+    "field": {
+      "physical_setup": "../shared/physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "n": 2400,
+        "duration_ns": 85
+      },
+      "axes": {
+        "E_V_m": [
+          700000,
+          725000,
+          750000,
+          775000,
+          800000
+        ]
+      }
+    }
+  }
+}

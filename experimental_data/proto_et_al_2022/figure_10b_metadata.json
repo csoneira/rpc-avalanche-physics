@@ -1,0 +1,28 @@
+{
+  "dataset_id": "proto_et_al_2022-02",
+  "source": "Proto et al. (2022), Figure 10(b), arXiv:2112.02659v2, printed p.14",
+  "source_pdf_sha256": "ef0549aa0e1dfb230d652fd5667e60115eedd049a17e44d9b124e04e5579161a",
+  "gas_gap_mm": 2,
+  "electrode_thickness_mm": 1.8,
+  "primary_ionization": "cosmic-ray trigger",
+  "gas_mixture_percent_as_in_section_4_1": {
+    "F_HFO": 15,
+    "iC4H10": 7,
+    "CO2": 76,
+    "Cl_HFO": 1
+  },
+  "composition_note": "Section 4.1 mixture sequence totals 99%; no renormalization. Other sections use a distinct stated composition; no reconciliation assumed.",
+  "operating_voltage_kV": null,
+  "figure_specific_event_selection": null,
+  "ionic_integration_window_us": 100,
+  "total_prompt_integration_window_ns": 170,
+  "single_avalanche_prompt_integration_window_ns": 10,
+  "ratio_denominator_window_for_classes": null,
+  "observable": "ionic-to-prompt charge ratio; selected avalanche displayed ordinate spans",
+  "recovered_spans": 6,
+  "missing": "All other red spans, black transition, blue streamer, and panels c-d remain unresolved; no zero imputation.",
+  "uncertainty": "3 px graphical allowance, not statistical uncertainty",
+  "dependency": "same campaign as Figure 10a and other Proto charge and efficiency observables; no event pairing established",
+  "rights": "user authorized figure archival; independent redistribution license not established",
+  "status": "partial extraction; source display derivative, independent review pending"
+}

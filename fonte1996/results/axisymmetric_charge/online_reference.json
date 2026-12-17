@@ -1,0 +1,225 @@
+{
+  "simulation": {
+    "schema_version": 1,
+    "data_kind": "synthetic_test",
+    "weighting": "ideal planar z/g",
+    "diffusion": "isotropic D_T=D_L",
+    "advection": "muscl",
+    "space": true,
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "gap_m": 0.0025,
+    "outer_radius_m": 0.001,
+    "seed_N": 100.0,
+    "seed_z_m": 0.0002,
+    "seed_sigma_r_m": 5e-05,
+    "seed_sigma_z_m": 5e-05,
+    "max_steps": 20000,
+    "transport_sha256": {
+      "transport.csv": "2831167f3d125369629be32e916399b54d38e8cd81a97957fd8f6825c9ecba31",
+      "transport.json": "5b666f8e026d221bf75bee21e0152489b590f4780bb8f4d7afc9a50e9a32e153"
+    },
+    "source_sha256": {
+      "axisymmetric.py": "31eabe568856e7b6faf195ce4fced3d025804651068f14fbec281e3bc1966a83",
+      "modern_transport.py": "6be36ab83f0ef1435d9c06b5f86cf92a6b1b193b4bc8f400b6085192c3d6ade2",
+      "run_axisymmetric_smoke.py": "a99aa55357da0e2634d850db87e8eacb3b9583674b8a2f1911468c1a64be74b2",
+      "run_axisymmetric_charge_check.py": "f8b6aa1ccc76a966293137159c1814134dee823d1b945589895e32028a0ee5c2"
+    },
+    "planned_cases": [
+      {
+        "name": "growth_cfl04",
+        "nr": 32,
+        "nz": 200,
+        "Eapp_V_m": 750000.0,
+        "cfl": 0.4,
+        "duration_ns": 10.0,
+        "save_ns": 2.0
+      },
+      {
+        "name": "growth_cfl02",
+        "nr": 32,
+        "nz": 200,
+        "Eapp_V_m": 750000.0,
+        "cfl": 0.2,
+        "duration_ns": 10.0,
+        "save_ns": 2.0
+      },
+      {
+        "name": "collection",
+        "nr": 24,
+        "nz": 125,
+        "Eapp_V_m": 600000.0,
+        "cfl": 0.4,
+        "duration_ns": 85.0,
+        "save_ns": 2.5
+      }
+    ],
+    "cases": [
+      {
+        "name": "growth_cfl04",
+        "nr": 32,
+        "nz": 200,
+        "Eapp_V_m": 750000.0,
+        "cfl": 0.4,
+        "duration_ns": 10.0,
+        "save_ns": 2.0,
+        "file": "growth_cfl04.npz",
+        "sha256": "41589d5f4da9bc0647af68e7ebeef4b2f1a6106841cb026f7038b68263b98409",
+        "status": "completed",
+        "steps": 355,
+        "integration_s": 2.0530165229993145,
+        "actual_s": 1e-08
+      },
+      {
+        "name": "growth_cfl02",
+        "nr": 32,
+        "nz": 200,
+        "Eapp_V_m": 750000.0,
+        "cfl": 0.2,
+        "duration_ns": 10.0,
+        "save_ns": 2.0,
+        "file": "growth_cfl02.npz",
+        "sha256": "d29d074f1b9804ea6836fe68f90634d7357c1ab5fda73ead1ada2f11c8daced6",
+        "status": "completed",
+        "steps": 715,
+        "integration_s": 3.6582897379994392,
+        "actual_s": 1e-08
+      },
+      {
+        "name": "collection",
+        "nr": 24,
+        "nz": 125,
+        "Eapp_V_m": 600000.0,
+        "cfl": 0.4,
+        "duration_ns": 85.0,
+        "save_ns": 2.5,
+        "file": "collection.npz",
+        "sha256": "3f9fbd74aa99c6d415c9d4db728b52abd4e8551d29987c0d679f9d021785c3c7",
+        "status": "completed",
+        "steps": 1377,
+        "integration_s": 4.276428146999933,
+        "actual_s": 8.500000000000001e-08
+      }
+    ]
+  },
+  "analysis_sha256": "15ecbae42202c82024cc2fc89111c1b1faa86a2b83401a02a7664aa6ff7de1e9",
+  "analysis_source_sha256": {
+    "analyze_axisymmetric_charge.py": "4cb0378df2d25e0829ddaef93fac049f97f55094aac70348975673c76edf5f11",
+    "axisymmetric_charge.py": "3a414d239431236f230379149589eca6cc348b07785ff91f9adb1379ef66ff1a",
+    "axisymmetric.py": "31eabe568856e7b6faf195ce4fced3d025804651068f14fbec281e3bc1966a83",
+    "run_axisymmetric_smoke.py": "a99aa55357da0e2634d850db87e8eacb3b9583674b8a2f1911468c1a64be74b2"
+  },
+  "test_sha256": {
+    "test_axisymmetric_charge.py": "d46171c3dcb5b0a149a4690721a92551157adb0e645e9241f6430ae118822d7b",
+    "test_axisymmetric.py": "7d518a87dc7c5c32dcf8b62c30e3333cba0cb974a0ff1a79c97a9c15793167a1"
+  },
+  "analysis_complete": true,
+  "online_cases": [
+    {
+      "name": "growth_cfl04",
+      "status": "completed",
+      "steps": 355,
+      "integration_s": 2.0530165229993145,
+      "sampled_peak_N": 668.6548779165237,
+      "final_to_sampled_peak": 1.0,
+      "max_relative_charge_residual": 9.175358669661388e-17,
+      "max_relative_moment_residual": 2.5999383206804146e-17,
+      "max_relative_eventual_residual": 2.0799506565443317e-16,
+      "final": {
+        "t_ns": 10.0,
+        "N": 668.6548779165237,
+        "Npositive": 810.8278135650997,
+        "Nnegative": 142.17293544126716,
+        "R_rms_m": 8.213669132796143e-05,
+        "z_centroid_m": 0.0006999373279642288,
+        "losses_e": [
+          2.073089096432678e-07,
+          2.0457373327592646e-83,
+          1.0552763412086542e-36
+        ],
+        "radial_weighted_loss_e": 2.877720374718693e-37,
+        "relative_charge_residual": 6.8505789742256684e-18,
+        "relative_moment_residual": 1.7526353286672305e-17,
+        "relative_eventual_residual": 0.0,
+        "Qe_C": 9.588860954258445e-18,
+        "Qe_moment_C": 9.588860954258443e-18,
+        "Qtotal_eventual_C": 1.2990893767591657e-16,
+        "Qtotal_count_C": 1.2990893767591657e-16,
+        "Qe_over_Qtotal": 0.07381217278660032,
+        "moment_residual_e": 1.4210854715202004e-14,
+        "eventual_residual_e": 0.0
+      }
+    },
+    {
+      "name": "growth_cfl02",
+      "status": "completed",
+      "steps": 715,
+      "integration_s": 3.6582897379994392,
+      "sampled_peak_N": 668.6595513742689,
+      "final_to_sampled_peak": 1.0,
+      "max_relative_charge_residual": 1.868479173503055e-16,
+      "max_relative_moment_residual": 5.199846264119946e-17,
+      "max_relative_eventual_residual": 4.1598770112959567e-16,
+      "final": {
+        "t_ns": 10.0,
+        "N": 668.6595513742689,
+        "Npositive": 810.8336537429133,
+        "Nnegative": 142.17410216136292,
+        "R_rms_m": 8.213682334681056e-05,
+        "z_centroid_m": 0.0006999403316200514,
+        "losses_e": [
+          2.0728129312760273e-07,
+          6.279208790459387e-82,
+          1.0776279594256595e-36
+        ],
+        "radial_weighted_loss_e": 2.9434074399859594e-37,
+        "relative_charge_residual": 1.0991638608762539e-16,
+        "relative_moment_residual": 2.6289340574856857e-17,
+        "relative_eventual_residual": 1.4020981639923658e-16,
+        "Qe_C": 9.588889348679978e-18,
+        "Qe_moment_C": 9.588889348679974e-18,
+        "Qtotal_eventual_C": 1.2990987337556411e-16,
+        "Qtotal_count_C": 1.299098733755641e-16,
+        "Qe_over_Qtotal": 0.07381185971106978,
+        "moment_residual_e": 2.1316282072803006e-14,
+        "eventual_residual_e": 1.1368683772161603e-13
+      }
+    },
+    {
+      "name": "collection",
+      "status": "completed",
+      "steps": 1377,
+      "integration_s": 4.276428146999933,
+      "sampled_peak_N": 510.58550828051267,
+      "final_to_sampled_peak": 2.032090548465463e-14,
+      "max_relative_charge_residual": 7.215095546252918e-16,
+      "max_relative_moment_residual": 2.255844635226706e-16,
+      "max_relative_eventual_residual": 6.295303358662376e-16,
+      "final": {
+        "t_ns": 85.0,
+        "N": 1.0375559855602641e-11,
+        "Npositive": 1260.5442241790904,
+        "Nnegative": 630.9422025014674,
+        "R_rms_m": 0.00014368962592078882,
+        "z_centroid_m": 0.0024740533360379886,
+        "losses_e": [
+          2.4515662733293854e-05,
+          629.6019971619506,
+          6.490438565094472e-16
+        ],
+        "radial_weighted_loss_e": 6.20002734081903e-16,
+        "relative_charge_residual": 7.215095546252828e-16,
+        "relative_moment_residual": 2.2547173582040087e-16,
+        "relative_eventual_residual": 5.411321659689622e-16,
+        "Qe_C": 4.253181844719838e-17,
+        "Qe_moment_C": 4.2531818447198426e-17,
+        "Qtotal_eventual_C": 2.0196144628249754e-16,
+        "Qtotal_count_C": 2.0196144628249744e-16,
+        "Qe_over_Qtotal": 0.2105937505899327,
+        "moment_residual_e": -2.8421709430404007e-13,
+        "eventual_residual_e": 6.821210263296962e-13
+      }
+    }
+  ]
+}

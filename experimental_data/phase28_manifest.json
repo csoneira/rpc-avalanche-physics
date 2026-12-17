@@ -1,0 +1,521 @@
+{
+  "phase": 28,
+  "status": "extracted_pending_visual_and_independent_review",
+  "source_path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+  "source_git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+  "source_bytes": 1208226,
+  "source_version": "same re-rendered archived PDF as Phase 27",
+  "page": 17,
+  "printed_page": 70,
+  "page_object": 97,
+  "content_object": 99,
+  "source_class": "numerical",
+  "observable": "electron-density contour geometry with unknown density levels",
+  "units": {
+    "source": "PDF top-origin pt",
+    "z": "mm",
+    "r": "signed mm",
+    "density_level": null
+  },
+  "specs": [
+    {
+      "panel": "a",
+      "time_ns": 0.5,
+      "electrons": 768610,
+      "bounds": [
+        106.922,
+        263.641,
+        134.676,
+        280.258
+      ],
+      "groups": [
+        [
+          11033,
+          64
+        ],
+        [
+          13488,
+          64
+        ],
+        [
+          15939,
+          64
+        ],
+        [
+          18414,
+          8
+        ],
+        [
+          18741,
+          64
+        ],
+        [
+          21181,
+          64
+        ]
+      ]
+    },
+    {
+      "panel": "b",
+      "time_ns": 0.65,
+      "electrons": 13130621,
+      "bounds": [
+        106.387,
+        264.48,
+        340.656,
+        487.516
+      ],
+      "groups": [
+        [
+          25909,
+          64
+        ],
+        [
+          28370,
+          64
+        ],
+        [
+          30831,
+          64
+        ],
+        [
+          33281,
+          8
+        ],
+        [
+          33608,
+          64
+        ],
+        [
+          36054,
+          64
+        ],
+        [
+          38521,
+          64
+        ],
+        [
+          40965,
+          8
+        ],
+        [
+          41289,
+          64
+        ],
+        [
+          43729,
+          64
+        ],
+        [
+          46172,
+          47
+        ]
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "panel": "a",
+      "segments": 328,
+      "unique_exact_vertices": 328,
+      "components": [
+        {
+          "id": 0,
+          "vertices": 30,
+          "segments": 30,
+          "degree_histogram": {
+            "2": 30
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 1,
+          "vertices": 28,
+          "segments": 28,
+          "degree_histogram": {
+            "2": 28
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 2,
+          "vertices": 28,
+          "segments": 28,
+          "degree_histogram": {
+            "2": 28
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 3,
+          "vertices": 26,
+          "segments": 26,
+          "degree_histogram": {
+            "2": 26
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 4,
+          "vertices": 20,
+          "segments": 20,
+          "degree_histogram": {
+            "2": 20
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 5,
+          "vertices": 20,
+          "segments": 20,
+          "degree_histogram": {
+            "2": 20
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 6,
+          "vertices": 20,
+          "segments": 20,
+          "degree_histogram": {
+            "2": 20
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 7,
+          "vertices": 20,
+          "segments": 20,
+          "degree_histogram": {
+            "2": 20
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 8,
+          "vertices": 20,
+          "segments": 20,
+          "degree_histogram": {
+            "2": 20
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 9,
+          "vertices": 18,
+          "segments": 18,
+          "degree_histogram": {
+            "2": 18
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 10,
+          "vertices": 16,
+          "segments": 16,
+          "degree_histogram": {
+            "2": 16
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 11,
+          "vertices": 12,
+          "segments": 12,
+          "degree_histogram": {
+            "2": 12
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 12,
+          "vertices": 12,
+          "segments": 12,
+          "degree_histogram": {
+            "2": 12
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 13,
+          "vertices": 12,
+          "segments": 12,
+          "degree_histogram": {
+            "2": 12
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 14,
+          "vertices": 10,
+          "segments": 10,
+          "degree_histogram": {
+            "2": 10
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 15,
+          "vertices": 10,
+          "segments": 10,
+          "degree_histogram": {
+            "2": 10
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 16,
+          "vertices": 10,
+          "segments": 10,
+          "degree_histogram": {
+            "2": 10
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 17,
+          "vertices": 8,
+          "segments": 8,
+          "degree_histogram": {
+            "2": 8
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 18,
+          "vertices": 8,
+          "segments": 8,
+          "degree_histogram": {
+            "2": 8
+          },
+          "closed_simple": true
+        }
+      ],
+      "closed_components": 19,
+      "z_extent_mm": [
+        0.1169264734971509,
+        0.18522706244935197
+      ],
+      "r_extent_mm": [
+        -0.034063277053481916,
+        0.03395062576417414
+      ],
+      "coordinate_allowance_mm": [
+        0.0009571270873346561,
+        0.000686898105535025
+      ]
+    },
+    {
+      "panel": "b",
+      "segments": 575,
+      "unique_exact_vertices": 575,
+      "components": [
+        {
+          "id": 0,
+          "vertices": 50,
+          "segments": 50,
+          "degree_histogram": {
+            "2": 50
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 1,
+          "vertices": 46,
+          "segments": 46,
+          "degree_histogram": {
+            "2": 46
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 2,
+          "vertices": 43,
+          "segments": 43,
+          "degree_histogram": {
+            "2": 43
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 3,
+          "vertices": 44,
+          "segments": 44,
+          "degree_histogram": {
+            "2": 44
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 4,
+          "vertices": 42,
+          "segments": 42,
+          "degree_histogram": {
+            "2": 42
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 5,
+          "vertices": 38,
+          "segments": 38,
+          "degree_histogram": {
+            "2": 38
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 6,
+          "vertices": 38,
+          "segments": 38,
+          "degree_histogram": {
+            "2": 38
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 7,
+          "vertices": 36,
+          "segments": 36,
+          "degree_histogram": {
+            "2": 36
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 8,
+          "vertices": 36,
+          "segments": 36,
+          "degree_histogram": {
+            "2": 36
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 9,
+          "vertices": 36,
+          "segments": 36,
+          "degree_histogram": {
+            "2": 36
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 10,
+          "vertices": 30,
+          "segments": 30,
+          "degree_histogram": {
+            "2": 30
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 11,
+          "vertices": 26,
+          "segments": 26,
+          "degree_histogram": {
+            "2": 26
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 12,
+          "vertices": 26,
+          "segments": 26,
+          "degree_histogram": {
+            "2": 26
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 13,
+          "vertices": 22,
+          "segments": 22,
+          "degree_histogram": {
+            "2": 22
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 14,
+          "vertices": 18,
+          "segments": 18,
+          "degree_histogram": {
+            "2": 18
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 15,
+          "vertices": 16,
+          "segments": 16,
+          "degree_histogram": {
+            "2": 16
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 16,
+          "vertices": 10,
+          "segments": 10,
+          "degree_histogram": {
+            "2": 10
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 17,
+          "vertices": 10,
+          "segments": 10,
+          "degree_histogram": {
+            "2": 10
+          },
+          "closed_simple": true
+        },
+        {
+          "id": 18,
+          "vertices": 8,
+          "segments": 8,
+          "degree_histogram": {
+            "2": 8
+          },
+          "closed_simple": true
+        }
+      ],
+      "closed_components": 19,
+      "z_extent_mm": [
+        0.14040849373470043,
+        0.25733397430626276
+      ],
+      "r_extent_mm": [
+        -0.047803350129374894,
+        0.047808797494212164
+      ],
+      "coordinate_allowance_mm": [
+        0.0009488086126520465,
+        0.0006809206046574969
+      ]
+    }
+  ],
+  "counts": {
+    "prior_primary_representation_rows": 33088,
+    "new_primary_representation_rows": 905,
+    "current_primary_representation_rows": 33993,
+    "new_contour_segment_rows": 903,
+    "new_printed_population_rows": 2,
+    "alternate_source_rows_excluded": 210,
+    "derived_rows_excluded": 107,
+    "graphical_records": 93,
+    "existing_png_comparisons": 56,
+    "accepted_datasets": 0
+  },
+  "limitations": [
+    "No numeric contour levels printed in inspected vector stream; leave null. No density normalization, integral or weighting from contours.",
+    "Signed radial coordinate is the displayed mirrored representation, not independent half-planes.",
+    "Exact PDF endpoint graph is diagnostic only; no tolerance merging or contour-level ordering.",
+    "Thesis Fig.7.3 is a matching representation and should not be counted independently.",
+    "SVGs are reconstructions, not source overlays. Public PDF screenshot retrieval failed; visual acceptance deferred.",
+    "Population labels identify two simulation snapshots, not two independent measured events; event pairing not established."
+  ],
+  "projection_inversion_status": "method specification only; actual physical wireframe inversion pending"
+}

@@ -1,0 +1,62 @@
+{
+  "paper_id": "lippmann_2003_thesis",
+  "dataset_id": "lippmann_2003_thesis-6_2a",
+  "figure": "6.2a",
+  "pdf_page_1based": 114,
+  "printed_page": 100,
+  "source_sha256": "5fff4cd5642e1dfde753f4ca45666abd8196ab8b4bcc17353735213625af8dc2",
+  "source_filename": "Dissertation.pdf",
+  "evidence_kind": "numerical",
+  "detector": "single_gap_trigger_RPC",
+  "voltage_kV": 10,
+  "temperature_K": 296.15,
+  "pressure_mbar": 970,
+  "point_count": 250,
+  "observable": "average_induced_signal_charge_vs_time",
+  "crop_pdf_points": [
+    98,
+    436,
+    500,
+    638
+  ],
+  "coordinate_bound_pt": 0.5,
+  "series": [
+    {
+      "space_charge": "disabled",
+      "path_index": 32,
+      "axis_x": [
+        129.82762146,
+        298.17460632,
+        0,
+        10
+      ],
+      "axis_y": [
+        602.0090332,
+        441.27209473,
+        0,
+        0.3
+      ],
+      "point_count": 113
+    },
+    {
+      "space_charge": "enabled",
+      "path_index": 37,
+      "axis_x": [
+        130.19888306,
+        298.54586792,
+        0,
+        10
+      ],
+      "axis_y": [
+        602.0090332,
+        441.27209473,
+        0,
+        0.3
+      ],
+      "point_count": 137
+    }
+  ],
+  "method": "All vector vertices (segment starts and final endpoint)",
+  "status": "extracted_pending_independent_review",
+  "notes": "Lippmann (2003) doctoral dissertation, PDF page 114 (printed page 100). Single-gap timing RPC at 3 kV or single-gap trigger RPC at 10 kV, T=296.15 K and p=970 mbar. Both are numerical simulations, not experimental observations. Panel (a) average induced signals at early stage; panel (b) intrinsic threshold crossing-time distributions without amplifier. Black dashed: space charge disabled; red solid: enabled. Caption indicates typical thresholds 20 fC (timing) and 100 fC (trigger); do not infer that individual-event histogram threshold is exactly those values if not explicitly specified. Crossings of average signal are not the means of individual-event crossing times. Per-curve affine calibration of panel (a) uses the underlying frame of each overlaid plot, correcting the approximately 0.37 PDF point offset of black relative to red; source coordinates preserved. Digitization bound +/-0.5 PDF point per axis; no simulation statistical uncertainty inferred. Raw points rounded to 0.001 PDF point. No extrapolation."
+}

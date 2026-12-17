@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "proposal_id": "gas_sensitivity_2400",
+  "abstract_experiments": {
+    "inverse_q4": {
+      "physical_setup": "../shared/gas_sensitivity_physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "law_id": "inverse_q4",
+        "q": 4,
+        "r": -1,
+        "n": 2400,
+        "duration_ns": 70
+      },
+      "axes": {
+        "matched_reference_field_V_m": [
+          700000,
+          775000,
+          850000
+        ]
+      }
+    },
+    "power_q2": {
+      "physical_setup": "../shared/gas_sensitivity_physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "law_id": "power_q2",
+        "q": 2,
+        "r": 0,
+        "n": 2400,
+        "duration_ns": 70
+      },
+      "axes": {
+        "matched_reference_field_V_m": [
+          700000,
+          775000,
+          850000
+        ]
+      }
+    },
+    "power_q6": {
+      "physical_setup": "../shared/gas_sensitivity_physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "law_id": "power_q6",
+        "q": 6,
+        "r": 0,
+        "n": 2400,
+        "duration_ns": 70
+      },
+      "axes": {
+        "matched_reference_field_V_m": [
+          700000,
+          775000,
+          850000
+        ]
+      }
+    },
+    "exponential_q4": {
+      "physical_setup": "../shared/gas_sensitivity_physical.json",
+      "computational_setup": "../shared/computational.json",
+      "fixed": {
+        "law_id": "exponential_q4",
+        "q": 4,
+        "r": 1,
+        "n": 2400,
+        "duration_ns": 70
+      },
+      "axes": {
+        "matched_reference_field_V_m": [
+          700000,
+          775000,
+          850000
+        ]
+      }
+    }
+  }
+}

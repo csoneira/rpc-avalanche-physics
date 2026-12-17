@@ -1,0 +1,513 @@
+{
+  "source_commit": "41f3d154edb0958da57f8a7345206b987f2e8beb",
+  "source_path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+  "source_git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+  "source_bytes": 1208226,
+  "source_version": "Archived re-rendered 2004 publication, not Phase23 publisher PDF.",
+  "figure13": {
+    "page": 10,
+    "printed_page": 63,
+    "page_object": 67,
+    "content_object": 69,
+    "initial_electrons": 1,
+    "initial_position": "same position for all avalanches, value not specified in caption",
+    "quantity": "induced charge pC",
+    "specs": [
+      {
+        "panel": "13a",
+        "x": [
+          96.18,
+          266.273,
+          0,
+          0.8
+        ],
+        "y_log10": [
+          288.09,
+          125.684,
+          -9,
+          -1
+        ],
+        "paths": [
+          [
+            39895,
+            274,
+            2
+          ],
+          [
+            45150,
+            269,
+            1
+          ],
+          [
+            50305,
+            270,
+            2
+          ],
+          [
+            55480,
+            268,
+            2
+          ],
+          [
+            60619,
+            269,
+            2
+          ],
+          [
+            65762,
+            261,
+            2
+          ],
+          [
+            70771,
+            259,
+            2
+          ],
+          [
+            75733,
+            261,
+            2
+          ],
+          [
+            80726,
+            263,
+            2
+          ],
+          [
+            85750,
+            267,
+            2
+          ]
+        ],
+        "time_role": "unshifted"
+      },
+      {
+        "panel": "13b",
+        "x": [
+          95.738,
+          265.605,
+          0.4,
+          0.8
+        ],
+        "y_log10": [
+          499.816,
+          337.629,
+          -3,
+          -1
+        ],
+        "paths": [
+          [
+            12699,
+            117,
+            2
+          ],
+          [
+            14969,
+            111,
+            2
+          ],
+          [
+            17129,
+            122,
+            2
+          ],
+          [
+            19500,
+            101,
+            2
+          ],
+          [
+            21470,
+            115,
+            2
+          ],
+          [
+            23702,
+            123,
+            2
+          ],
+          [
+            26092,
+            80,
+            2
+          ],
+          [
+            27665,
+            122,
+            2
+          ],
+          [
+            30030,
+            103,
+            2
+          ],
+          [
+            32015,
+            105,
+            2
+          ]
+        ],
+        "time_role": "shifted_to_common_20fC_threshold"
+      }
+    ],
+    "summary": [
+      {
+        "panel": "13a",
+        "rows": 2661,
+        "repeated_adjacent_coordinates": 9,
+        "threshold_crossing_rows": 28,
+        "series": [
+          {
+            "path_index": 0,
+            "rows": 274,
+            "subpaths": 2,
+            "t_min": 0.015450371267483066,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.0750455255363537
+          },
+          {
+            "path_index": 1,
+            "rows": 269,
+            "subpaths": 1,
+            "t_min": 0.02029948322388335,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.050611286866147374
+          },
+          {
+            "path_index": 2,
+            "rows": 270,
+            "subpaths": 2,
+            "t_min": 0.018959040054558347,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.06398324738361963
+          },
+          {
+            "path_index": 3,
+            "rows": 268,
+            "subpaths": 2,
+            "t_min": 0.023826965248422864,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.037201267572899245
+          },
+          {
+            "path_index": 4,
+            "rows": 269,
+            "subpaths": 2,
+            "t_min": 0.018959040054558347,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.056318309030275036
+          },
+          {
+            "path_index": 5,
+            "rows": 261,
+            "subpaths": 2,
+            "t_min": 0.015450371267483066,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.06131885749630554
+          },
+          {
+            "path_index": 6,
+            "rows": 259,
+            "subpaths": 2,
+            "t_min": 0.023826965248422864,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.021173295373585865
+          },
+          {
+            "path_index": 7,
+            "rows": 261,
+            "subpaths": 2,
+            "t_min": 0.022063224236153107,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.07115775020521144
+          },
+          {
+            "path_index": 8,
+            "rows": 263,
+            "subpaths": 2,
+            "t_min": 0.023826965248422864,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.04048602592062728
+          },
+          {
+            "path_index": 9,
+            "rows": 267,
+            "subpaths": 2,
+            "t_min": 0.023826965248422864,
+            "t_max": 0.8,
+            "q_min": 1e-9,
+            "q_max": 0.0436133278258514
+          }
+        ],
+        "threshold20_times": [
+          0.65243513955,
+          0.70181526321,
+          0.67237571266,
+          0.73709363958,
+          0.68859113062,
+          0.67810797294,
+          0.79531334531,
+          0.65904336784,
+          0.72698114055,
+          0.71901056225
+        ]
+      },
+      {
+        "panel": "13b",
+        "rows": 1099,
+        "repeated_adjacent_coordinates": 10,
+        "threshold_crossing_rows": 34,
+        "series": [
+          {
+            "path_index": 0,
+            "rows": 117,
+            "subpaths": 2,
+            "t_min": 0.4,
+            "t_max": 0.7806012939535049,
+            "q_min": 0.001077260451343746,
+            "q_max": 0.1
+          },
+          {
+            "path_index": 1,
+            "rows": 111,
+            "subpaths": 2,
+            "t_min": 0.4,
+            "t_max": 0.7514891061830726,
+            "q_min": 0.0010407298499418441,
+            "q_max": 0.0795645369825315
+          },
+          {
+            "path_index": 2,
+            "rows": 122,
+            "subpaths": 2,
+            "t_min": 0.4,
+            "t_max": 0.778613856723201,
+            "q_min": 0.001074511050430935,
+            "q_max": 0.1
+          },
+          {
+            "path_index": 3,
+            "rows": 101,
+            "subpaths": 2,
+            "t_min": 0.40044269928826676,
+            "t_max": 0.717095139138267,
+            "q_min": 0.001,
+            "q_max": 0.059545985193380155
+          },
+          {
+            "path_index": 4,
+            "rows": 115,
+            "subpaths": 2,
+            "t_min": 0.4,
+            "t_max": 0.7658203182489831,
+            "q_min": 0.0010242250839080224,
+            "q_max": 0.08873036886096904
+          },
+          {
+            "path_index": 5,
+            "rows": 123,
+            "subpaths": 2,
+            "t_min": 0.4,
+            "t_max": 0.7744199874019085,
+            "q_min": 0.001068669091793342,
+            "q_max": 0.0971260230670402
+          },
+          {
+            "path_index": 6,
+            "rows": 80,
+            "subpaths": 2,
+            "t_min": 0.4,
+            "t_max": 0.6571140951450252,
+            "q_min": 0.001008010685535142,
+            "q_max": 0.03622042597746795
+          },
+          {
+            "path_index": 7,
+            "rows": 122,
+            "subpaths": 2,
+            "t_min": 0.4,
+            "t_max": 0.781255923752112,
+            "q_min": 0.0010462705260274306,
+            "q_max": 0.1
+          },
+          {
+            "path_index": 8,
+            "rows": 103,
+            "subpaths": 2,
+            "t_min": 0.4,
+            "t_max": 0.7256971630746407,
+            "q_min": 0.0010297071286049784,
+            "q_max": 0.06466222861047634
+          },
+          {
+            "path_index": 9,
+            "rows": 105,
+            "subpaths": 2,
+            "t_min": 0.4,
+            "t_max": 0.7342874130937733,
+            "q_min": 0.0010133771701225421,
+            "q_max": 0.06892811771192871
+          }
+        ],
+        "threshold20_times": [
+          0.59783957397,
+          0.59835856698,
+          0.59757878193,
+          0.59992507557,
+          0.5994495035,
+          0.59754212891,
+          0.59754212891,
+          0.59913835204,
+          0.59825675859,
+          0.59897138827
+        ]
+      }
+    ],
+    "thresholds_pC": [
+      0.01,
+      0.02,
+      0.04,
+      0.08
+    ],
+    "notes": [
+      "Ten histories in 13a and the same ten shifted in time in 13b. Path indices local to panel; event correspondence not inferred from order. Both graphical representations archived, not independent samples.",
+      "Existing thesis Figures 6.3a/b archive derived crossings rather than full paths; treat as correlated evidence pending consolidation.",
+      "Axis tick anchors, original coordinates and path offsets retained. 0.5 pt coordinate allowance, not statistical uncertainty. Repeated adjacent points at move boundaries retained.",
+      "Threshold crossing diagnostics use linear interpolation in plotted log10(charge), only along connected segments, no extrapolation; not added to primary count. Missing crossings not assigned zero.",
+      "Shifted panel 20 fC crossings cluster around 0.598 ns, consistent with caption; residual spread is graphical and not intrinsic timing resolution."
+    ]
+  },
+  "surfaceSpecs": [
+    {
+      "figure": 19,
+      "page": 16,
+      "page_object": 93,
+      "content": 95,
+      "observable": "electron_density_arbitrary_units",
+      "kind": "projected_wireframe",
+      "panels": 6,
+      "times_ns": [
+        1,
+        1.05,
+        1.19,
+        1.29,
+        1.38,
+        1.52
+      ],
+      "conditions": "0.3 mm; 2.8 kV; standard timing gas; one cathode electron",
+      "caption_offset": 446922
+    },
+    {
+      "figure": 20,
+      "page": 17,
+      "page_object": 97,
+      "content": 99,
+      "observable": "electron_density",
+      "kind": "planar_contour_candidate",
+      "panels": 2,
+      "times_ns": [
+        0.5,
+        0.65
+      ],
+      "conditions": "0.3 mm; 2.8 kV; standard timing gas",
+      "caption_offset": 49783
+    },
+    {
+      "figure": 21,
+      "page": 18,
+      "page_object": 101,
+      "content": 103,
+      "observable": "net_ion_density_arbitrary_units",
+      "kind": "projected_wireframe",
+      "panels": 6,
+      "times_ns": [
+        0.71,
+        0.81,
+        1.05,
+        1.14,
+        1.24,
+        1.95
+      ],
+      "conditions": "2.8 kV; one electron at r=z=0",
+      "caption_offset": 407027
+    },
+    {
+      "figure": 22,
+      "page": 19,
+      "page_object": 105,
+      "content": 107,
+      "observable": "absolute_space_charge_field",
+      "kind": "projected_wireframe",
+      "panels": 4,
+      "times_ns": [
+        0.81,
+        1,
+        1.14,
+        1.48
+      ],
+      "conditions": "Field set to zero at grid points without electrons; not physical field everywhere",
+      "caption_offset": 286217
+    },
+    {
+      "figure": 23,
+      "page": 20,
+      "page_object": 109,
+      "content": 111,
+      "observable": "local_effective_Townsend_coefficient",
+      "kind": "projected_wireframe",
+      "panels": 6,
+      "times_ns": [
+        0.95,
+        1,
+        1.1,
+        1.24,
+        1.31,
+        1.62
+      ],
+      "conditions": "Only positions with electrons; population labels already archived",
+      "caption_offset": 423457
+    },
+    {
+      "figure": 24,
+      "page": 21,
+      "page_object": 115,
+      "content": 117,
+      "observable": "radial_space_charge_field_component",
+      "kind": "projected_wireframe",
+      "panels": 4,
+      "times_ns": [
+        0.81,
+        1,
+        1.1,
+        1.57
+      ],
+      "conditions": "Field set to zero at grid points without electrons",
+      "caption_offset": 269778
+    }
+  ],
+  "counts": {
+    "prior_primary_representation_rows": 29328,
+    "new_primary_representation_rows": 3760,
+    "current_primary_representation_rows": 33088,
+    "phase26_alternate_source_rows_excluded": 210,
+    "prior_phase17_derived_rows": 45,
+    "new_threshold_diagnostic_rows_excluded": 62,
+    "graphical_records": 91,
+    "existing_png_comparisons": 56
+  },
+  "status": "extracted_pending_visual_and_independent_review",
+  "limitations": [
+    "Figures 19–24 source page inventory only. Projected wireframes must not be interpreted as physical 3D grid coordinates without projection calibration and topology. Fig.20 planar contours are priority for next extraction.",
+    "Figure 23 printed populations already extracted earlier; not counted again.",
+    "No source raster comparison or full scientific validation. Standalone wrapper not separately run."
+  ]
+}

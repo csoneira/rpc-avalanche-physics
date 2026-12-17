@@ -1,0 +1,277 @@
+{
+  "source_commit": "6b116f9c5658111a73d1abb904f5ad6438dc2b46",
+  "source_path": "CONVERSATION/files/249-2004_article_space_charge_effects_in_resistive_plate_chambers.pdf",
+  "source_git_blob_sha1": "3a32b466335bd698dd766f990eee4a40e5eab0aa",
+  "source_bytes": 1208226,
+  "source_version": "Archived re-rendered 23-page copy of Lippmann & Riegler (2004), distinct from Phase23 publisher PDF.",
+  "coordinate_convention": "Top-origin centres of four-cubic-Bezier marker paths; source negative y transformed by absolute value. Marker dimensions are bounds of path coordinates before stroke width. Native content-stream offsets preserved.",
+  "digitization_allowance_page_pt": 0.5,
+  "specs": [
+    {
+      "figure": "15",
+      "page": 11,
+      "printed_page": 64,
+      "page_object": 72,
+      "content": 74,
+      "x": [
+        93.926,
+        269.344,
+        0,
+        12
+      ],
+      "y": [
+        664.25,
+        496.758,
+        0.3,
+        1.2
+      ],
+      "x_label": "total signal charge [pC]",
+      "y_label": "t [ns]",
+      "x_column": "charge_pC_as_axis_label",
+      "y_column": "threshold_crossing_time_ns",
+      "series": [
+        {
+          "id": "timing_RPC",
+          "range": [
+            11900,
+            389900
+          ],
+          "expected": 1395,
+          "operator_counts": {
+            "B*": 1395
+          },
+          "marker_width": [
+            0.67,
+            0.681
+          ]
+        }
+      ],
+      "gap_mm": 0.3,
+      "voltage_kV": 2.8,
+      "threshold_fC": 10,
+      "notes": "Axis says total signal charge; caption and section 2.3.4 say induced charge. Conflict unresolved, not canonical charge observable. Events that do not cross threshold excluded per text."
+    },
+    {
+      "figure": "16",
+      "page": 11,
+      "printed_page": 64,
+      "page_object": 72,
+      "content": 74,
+      "x": [
+        350.559,
+        490.18,
+        0,
+        80
+      ],
+      "y": [
+        265.449,
+        121.492,
+        0,
+        12
+      ],
+      "x_label": "position [step]",
+      "y_label": "total signal charge [pC]",
+      "x_column": "leading_cluster_position_step_as_plotted",
+      "y_column": "total_signal_charge_pC",
+      "series": [
+        {
+          "id": "timing_RPC",
+          "range": [
+            395100,
+            1022936
+          ],
+          "expected": 2006,
+          "operator_counts": {
+            "f*": 17,
+            "B*": 1989
+          },
+          "marker_width": [
+            0.479,
+            0.49
+          ]
+        }
+      ],
+      "gap_mm": 0.3,
+      "voltage_kV": 2.8,
+      "notes": "Y=0 tick 265.449 (not plot bottom); upper 12 tick inferred from 2–10 major ticks at spacing ~23.99 pt (121.492). Position is the first cluster that reaches anode per caption. Do not round to integer step or convert to mm before confirming grid. 17 fill-only markers lie near zero position; preserve signed coordinate offsets."
+    },
+    {
+      "figure": "17",
+      "page": 12,
+      "printed_page": 65,
+      "page_object": 76,
+      "content": 78,
+      "x": [
+        95.855,
+        266.488,
+        0,
+        2.4
+      ],
+      "y": [
+        677.094,
+        510.453,
+        0.4,
+        1.4
+      ],
+      "x_label": "total signal charge [pC]",
+      "y_label": "t [ns]",
+      "x_column": "total_signal_charge_pC",
+      "y_column": "time_ns_as_plotted",
+      "series": [
+        {
+          "id": "one_electron_random_z",
+          "range": [
+            13500,
+            347764
+          ],
+          "expected": 1228,
+          "operator_counts": {
+            "B*": 1228
+          },
+          "marker_width": [
+            0.467,
+            0.474
+          ]
+        },
+        {
+          "id": "one_electron_cathode",
+          "range": [
+            348000,
+            903594
+          ],
+          "expected": 1760,
+          "operator_counts": {
+            "B*": 1760
+          },
+          "marker_width": [
+            0.467,
+            0.474
+          ]
+        }
+      ],
+      "initial_electrons": 1,
+      "notes": "Black random-position and blue cathode-start marker groups per adjacent labels and stroke colours. Caption does not independently specify threshold, applied voltage or gas mixture; do not inherit unstated conditions as confirmed. No cross-panel event pairing."
+    }
+  ],
+  "summary": [
+    {
+      "figure": "15",
+      "rows": 1395,
+      "series": [
+        {
+          "series_id": "timing_RPC",
+          "markers": 1395,
+          "unique_coordinate_pairs": 1384,
+          "repeated_coordinate_rows": 11,
+          "operator_counts": {
+            "B*": 1395
+          },
+          "marker_width_range_pt": [
+            0.6709999999999923,
+            0.6800000000000068
+          ],
+          "x_range": [
+            0.39081508169059104,
+            11.86650172730279
+          ],
+          "y_range": [
+            0.5187238793494611,
+            0.9931137009528812
+          ]
+        }
+      ]
+    },
+    {
+      "figure": "16",
+      "rows": 2006,
+      "series": [
+        {
+          "series_id": "timing_RPC",
+          "markers": 2006,
+          "unique_coordinate_pairs": 1576,
+          "repeated_coordinate_rows": 430,
+          "operator_counts": {
+            "f*": 17,
+            "B*": 1989
+          },
+          "marker_width_range_pt": [
+            0.47999999999996135,
+            0.48900000000003274
+          ],
+          "x_range": [
+            -0.009167675349707884,
+            100.0138947579519
+          ],
+          "y_range": [
+            0.023757094132277695,
+            10.706322026716311
+          ]
+        }
+      ]
+    },
+    {
+      "figure": "17",
+      "rows": 2988,
+      "series": [
+        {
+          "series_id": "one_electron_random_z",
+          "markers": 1228,
+          "unique_coordinate_pairs": 1200,
+          "repeated_coordinate_rows": 28,
+          "operator_counts": {
+            "B*": 1228
+          },
+          "marker_width_range_pt": [
+            0.4679999999999893,
+            0.4730000000000132
+          ],
+          "x_range": [
+            0.2572468397086143,
+            2.3774744627358126
+          ],
+          "y_range": [
+            0.634951182482103,
+            1.2718922714097973
+          ]
+        },
+        {
+          "series_id": "one_electron_cathode",
+          "markers": 1760,
+          "unique_coordinate_pairs": 1035,
+          "repeated_coordinate_rows": 725,
+          "operator_counts": {
+            "B*": 1760
+          },
+          "marker_width_range_pt": [
+            0.4679999999999893,
+            0.4730000000000132
+          ],
+          "x_range": [
+            0.8186200793515909,
+            2.2134733609559696
+          ],
+          "y_range": [
+            0.7856553909302035,
+            1.3302512586938384
+          ]
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "prior": 22919,
+    "new_representation_rows": 6389,
+    "current": 29308,
+    "additional_derived_phase17": 45,
+    "graphical_records": 85,
+    "existing_png_comparisons": 56
+  },
+  "notes": [
+    "All rows are plotted marker representations, not recovered event records or statistically independent samples. Repeated centres retained, no deduplication across plots or papers at extraction stage.",
+    "Figure 15 charge definition conflicts between axis and caption/text; do not use as canonical charge until reconciled.",
+    "Figure 16 zero tick distinct from lower frame. Calibration uses extrapolation of upper major tick from printed ticks. Negative or fractional step offsets retained; no conversion to physical position.",
+    "Figure 17 conditions not confirmed beyond caption. Marker groups by colour and labels; no cross-panel event pairing.",
+    "No new raster rendering, overlay, acceptance or fitting. Possible duplicates of dissertation Figures 6.17–6.19 to be evaluated during consolidation."
+  ],
+  "status": "extracted_pending_visual_and_independent_review"
+}

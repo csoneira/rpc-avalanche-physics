@@ -1,0 +1,33 @@
+{
+  "dataset_id": "fonte_peskov_2002-03",
+  "source": "LIP/00-04, arXiv:physics/0103057v1, Fig.6, printed p.12",
+  "source_pdf_sha256": "5bfdf1c874ad36f14ea69f9ff60d313e1b32fd3647c55b16c83ef70e840f3f13",
+  "gas_gap_mm": 0.1,
+  "gases": {
+    "methane01": "pure methane",
+    "standard01": {
+      "C2H2F4": 85,
+      "SF6": 10,
+      "iC4H10": 5
+    }
+  },
+  "primary_ionization": "beam tests, exact Fig.6 event selection not stated",
+  "hv_kV": null,
+  "pressure": null,
+  "temperature": null,
+  "threshold": "discriminator typically equivalent to 0.2 pC total signal charge; exact Fig.6 selection not given",
+  "total_charge": "ADC calibrated via injected ion-like current pulse",
+  "fast_charge": "16 ns delayed subtraction removes ion component; ADC response proportional to electron signal, arbitrary units",
+  "observable": "paired graphical total signal charge (pC) and fast signal charge (arb. units)",
+  "uncertainty": "No error bars; conservative graphical coordinate allowance 0.4 pt covers maximum intermediate tick discrepancy (0.312 pt); no zero clipping. Not a statistical uncertainty.",
+  "dependency": "same experimental campaign and conditions studied in Fig.3 and Fig.5; event pairing across figures unknown",
+  "multiplicity": "coincident PDF marker paths grouped at observed 0.12 pt coordinate grid; counts retained, original path order not retained; not verified event counts",
+  "remaining_panels": [
+    "isobutane 0.1 mm",
+    "methane 0.3 mm",
+    "isobutane 0.3 mm",
+    "standard mixture 0.3 mm"
+  ],
+  "rights": "user authorized limited source crop archival; independent redistribution license unverified",
+  "status": "partial extraction; independent review pending"
+}
