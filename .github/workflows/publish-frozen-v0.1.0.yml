@@ -1,0 +1,63 @@
+name: Publish frozen research v0.1.0
+on:
+  push:
+    branches:
+      - release/v0.1.0-publication
+    paths:
+      - .github/workflows/publish-frozen-v0.1.0.yml
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    if: github.repository == 'csoneira/rpc-avalanche-physics'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TARGET: 5ec346af31dceeee076e0d221d70a46ead34f84d
+      VERSION: v0.1.0
+    steps:
+      - name: Verify the accepted frozen snapshot and publish only that revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo="$GITHUB_REPOSITORY"
+          test "$(gh api "repos/$repo/git/ref/heads/main" --jq .object.sha)" = "$TARGET"
+          test "$(gh api "repos/$repo/git/ref/heads/develop" --jq .object.sha)" = "0143240cbdadafdb41798a9d42cd26e97866b0c2"
+          test "$(gh api "repos/$repo/git/ref/heads/test" --jq .object.sha)" = "a5f0263cc8958bc8fe972a0a9b8ae34b5f2d0d2c"
+          for run in 50013672063 50013817319 50013955540 50014113216; do
+            test "$(gh api "repos/$repo/actions/runs/$run" --jq .conclusion)" = success
+          done
+          test "$(gh api "repos/$repo/actions/runs/50014113216" --jq .head_sha)" = "$TARGET"
+          test "$(gh api "repos/$repo/git/matching-refs/tags/$VERSION" --jq 'length')" = 0
+          test "$(gh api "repos/$repo/releases" --jq 'length')" = 0
+          cat > /tmp/research-release-notes.md <<'NOTES'
+          ## Frozen research foundation
+
+          This first pre-1.0 research release consolidates two independently completed workstreams, with both histories preserved. No new scientific execution was performed for release publication.
+
+          ### 1. Axisymmetric RPC avalanche numerical modelling
+          - Independent extension of Paulo Fonte's hydrodynamic model (1996; DOI 10.1109/23.502307).
+          - 213 saved scalar observations, 203 qualifying observations, and eight reproducible SVG coefficient figures; geometry-sensitive net multiplication, species-resolved charge accounting and conditional reduced-model comparisons.
+          - Partial collection reference through 43 ns, not complete electron collection or experimentally validated gas-specific prediction. Growth diagnostics end at 35 ns.
+          - [Simulation campaign findings](https://github.com/csoneira/rpc-avalanche-physics/blob/v0.1.0/docs/reports/AXISYMMETRIC_CAMPAIGN_FINDINGS_2026-12-16.md)
+          - [Full coefficient figures and reproducibility](https://github.com/csoneira/rpc-avalanche-physics/blob/v0.1.0/docs/reports/axisymmetric_alpha_figures_2026-12-17/README.md)
+
+          ### 2. Literature benchmark extraction and validation
+          - 56,495 historical primary numerical representations (not independent observations), 210 alternate-source rows, 125 derived representations.
+          - 51/51 source overlays and 51/51 paired numerical-axis comparisons approved by the user; 78 reconstruction references, 16 publications represented in the review. Zero scientifically accepted datasets.
+          - [Final literature report](https://github.com/csoneira/rpc-avalanche-physics/blob/v0.1.0/experimental_data/FINAL_REVIEW.md)
+          - [Decision register](https://github.com/csoneira/rpc-avalanche-physics/blob/v0.1.0/experimental_data/validation_review/decisions.json)
+          - [Paired gallery](https://github.com/csoneira/rpc-avalanche-physics/blob/v0.1.0/experimental_data/validation_review/axis_review/README.md)
+
+          ### Acceptance
+          The final develop, test and main snapshots share tree fcb6197b74998d8d9e19b977c2ab9ec6e2a0680b. Full release gates [50013672063](https://github.com/csoneira/rpc-avalanche-physics/actions/runs/50013672063), [50013817319](https://github.com/csoneira/rpc-avalanche-physics/actions/runs/50013817319), [50013955540](https://github.com/csoneira/rpc-avalanche-physics/actions/runs/50013955540), and [50014113216](https://github.com/csoneira/rpc-avalanche-physics/actions/runs/50014113216) passed: 104 regression tests, 10 coordination tests, 144 checksum entries, 756 literature references (529 unique), all scalar and SVG checks. Five inherited interpolation warnings are retained. Software and evidence integrity do not establish physical validation.
+
+          [Consolidated freeze](https://github.com/csoneira/rpc-avalanche-physics/blob/v0.1.0/docs/reports/project_freeze_2026-12-17/README.md) | [Acceptance record](https://github.com/csoneira/rpc-avalanche-physics/pull/3) | [Nonbinding roadmap](https://github.com/csoneira/rpc-avalanche-physics/blob/v0.1.0/docs/reports/project_freeze_2026-12-17/ROADMAP.md)
+
+          Research frozen, coordination IDLE #96, packet NONE. External raw payloads and original PDFs remain separately archived. No future science authorized.
+          NOTES
+          gh release create "$VERSION" --repo "$repo" --target "$TARGET" --title "v0.1.0 | RPC Avalanche Physics: Numerical Modelling and Literature Benchmark Foundation" --notes-file /tmp/research-release-notes.md
+          test "$(gh api "repos/$repo/git/ref/tags/$VERSION" --jq .object.sha)" = "$TARGET"
+          gh release view "$VERSION" --repo "$repo" --json tagName,isDraft,isPrerelease,url
