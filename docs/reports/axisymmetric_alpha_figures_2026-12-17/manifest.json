@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "data_kind": "synthetic_test",
+  "source_commit": "316fa7f1ccfcd052865d67b3ff472fde0ba0a3ea",
+  "source_csv": "../axisymmetric_alpha_export_2026-12-16/alpha_history.csv",
+  "source_csv_git_blob": "c7c965caa9d098f2a1fa39f8162649b1621dc90a",
+  "source_csv_sha256": "e4437e8cae50ebd2dd07842acff6169caf700002400266d0a3168843d1971bdf",
+  "source_csv_bytes": 88345,
+  "source_export_manifest_sha256": "5458e0b045bb08538b5abafe8fb3162194d20a306e060b4986d71511927b7b8d",
+  "original_input_sha256": {
+    "coarse": {
+      "charge": "d83de74fefac17d297ac52ad3241f40222d84385dd689cb23d7a9dda8787079c",
+      "growth": "cb2f5832722734a82d2bb09f50df14a5a6fead29fe23184a002c588dfbe9bf58",
+      "qualifying": 66,
+      "rows": 71
+    },
+    "fine": {
+      "charge": "0a3fe2bf228176278e1d4716373be2612d19d4fa841daedf7000d88a9121fb40",
+      "growth": "1acf4435c25927cd74def91c288147314362aa7f4adfb536cd09934637adb25d",
+      "qualifying": 66,
+      "rows": 71
+    },
+    "long": {
+      "charge": "89a185fc003d0fe4d589c1c5f36d918e2e48c86c635e1e559f30c23cc49c5136",
+      "growth": "84c7b66ddfaed414dc39f8687642a59d4ca274407ef6f0625a3d52b383f2e825",
+      "qualifying": 71,
+      "rows": 71
+    }
+  },
+  "render_method": "Online deterministic JavaScript SVG; local host not used; no browser raster inspection",
+  "rows": 213,
+  "qualifying_rows": {
+    "coarse": 66,
+    "fine": 66,
+    "long": 71
+  },
+  "figures": {
+    "alpha_time": {
+      "saved_markers": 213
+    },
+    "F_population_log": {
+      "saved_markers": 203
+    },
+    "F_population_linear": {
+      "saved_markers": 203
+    },
+    "F_population_all": {
+      "saved_markers": 213
+    },
+    "F_anode_distance": {
+      "saved_markers": 203
+    },
+    "rate_coefficients": {
+      "saved_markers": 852
+    },
+    "F_N_d": {
+      "saved_markers": 213
+    },
+    "frozen_models": {
+      "saved_markers": 203
+    }
+  },
+  "files": {
+    "alpha_time.svg": {
+      "sha256": "4597f1a20a8121145c67e7039010854640044b52f9962e88afd37b855ff634a5",
+      "bytes": 34150
+    },
+    "F_population_log.svg": {
+      "sha256": "bd4f59cf9ba20d4bb16e56bfde4458381d0a43548be5dc7b739408ba56fe8a62",
+      "bytes": 38728
+    },
+    "F_population_linear.svg": {
+      "sha256": "bfff3ca532af60fc0111ce1f16de63de94c945ef03d6b698fd2355f73189808b",
+      "bytes": 38089
+    },
+    "F_population_all.svg": {
+      "sha256": "deeccf5a6f5ae0a84175a28f08e844b4b5332ab24eaeaf2dcb2f7894d3c8f6a3",
+      "bytes": 33654
+    },
+    "F_anode_distance.svg": {
+      "sha256": "748892a95f05a60ecca8b26b4d72323a5dc63da5091d6fa373b843f055a2daac",
+      "bytes": 31521
+    },
+    "rate_coefficients.svg": {
+      "sha256": "8aae4af4f190f0c7ebdd9b5408e006528073c4755cee95b217fbe786ee6756a1",
+      "bytes": 123761
+    },
+    "F_N_d.svg": {
+      "sha256": "bf54ff97c49af9d2c2981918c52b08713cea2efccea40923d017d636e4500785",
+      "bytes": 34182
+    },
+    "frozen_models.svg": {
+      "sha256": "b483ff849a9fbb9145567f2595aef7c46f6626ee723ba1ac5e2fb19d3a00631b",
+      "bytes": 50428
+    },
+    "render.mjs": {
+      "sha256": "7eb77bf0587b9f75dfcc31e1d0f5969571785dacef47ed30cf12c9dfbd1d5e57",
+      "bytes": 15857
+    },
+    "diagnostics.json": {
+      "sha256": "c33cdc5e6006497572b24637aac2535d7c5c7b1912774e0c1252cf63e96318aa",
+      "bytes": 3432
+    },
+    "README.md": {
+      "sha256": "3b9f4f7c95a03f06ceee0a3e429d10f0596a52c004a996a67274703ba0cf5cb2",
+      "bytes": 8474
+    }
+  },
+  "limitations": [
+    "No PNG generated in this online turn",
+    "No simulation or refit",
+    "Original six local JSON hashes reported by Codex, not independently rehashed here",
+    "Growth through 35 ns only; 43 ns continuation charge-only",
+    "Frozen-model overlays use rounded published parameters"
+  ]
+}

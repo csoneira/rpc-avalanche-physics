@@ -20,3 +20,7 @@ Consolidates the recent weak-space-charge, modern transport, growth/charge, radi
 ## 2026-12-16
 
 [Axisymmetric RPC avalanche investigation: consolidated findings through 43 ns](AXISYMMETRIC_CAMPAIGN_FINDINGS_2026-12-16.md) (Markdown-only closure report). Summarizes numerical controls, geometry-sensitive reaction, conditional closure fits, species-resolved charge budgets and partial collection continuation. Execution closed at the user's request; no full collection or experimental validation claimed. Earlier detailed axisymmetric reports remain unchanged.
+
+## 2026-12-17
+
+[Complete effective Townsend coefficient curves](axisymmetric_alpha_figures_2026-12-17/README.md): eight embedded SVG figures, deterministic renderer, checksums and scientific interpretation using all 213 saved scalar observations (203 qualifying). [Original full-precision CSV](axisymmetric_alpha_export_2026-12-16/alpha_history.csv). No new simulation or refit; collection through 43 ns remains incomplete.
