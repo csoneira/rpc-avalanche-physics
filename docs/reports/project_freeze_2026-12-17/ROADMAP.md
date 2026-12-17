@@ -2,6 +2,10 @@
 
 Long-term goal: a computationally efficient, physically justified avalanche model that predicts compatible integrated electronic/ionic signals and measured charge distributions, not merely an instantaneous coefficient. The user may alter priorities. No task below is READY; only a new explicit user objective may reopen development. Start from the [freeze report](README.md) and current [handover](../../../CONTINUATION.md).
 
+## Maximum priority on resumption
+
+**Restore photoionization to the current axisymmetric hydrodynamic model.** Photoionization was included in Fonte's 1996 model but is absent from the present axisymmetric backend. Give this physical extension highest priority when the numerical research resumes. The project remains frozen; this priority is advisory and does not authorize implementation or execution.
+
 | Stage | Objective | Dependency and exit evidence |
 | --- | --- | --- |
 | A1 | Recover existing scalar frozen geometry, exact fit evaluations and charge history through 43 ns | Optional, lowest-cost. Use historical AXISYM-046 as specification only; reauthorize new packet if desired. Verify exact source hashes, publish CSV/JSON and SVG; no new solver. |
